@@ -18,13 +18,20 @@
   <meta property="og:description" content="A concise interactive overview of 217 open MIPLIB instances, optimality, infeasibility or unboundedness for 52 instances, and a paired workflow comparison.">
   <title>How Much Can LLMs Help Solve MIPs? | LLM4MIP</title>
   <link rel="icon" type="image/png" href="assets/llm4mip-icon.png">
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/site.css?v=7c8daa06">
 </head>
 <body class="home-page">
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
     <nav class="nav-wrap" aria-label="Primary navigation">
-      <a class="brand" href="./"><img class="brand-icon" src="assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+      <div class="nav-branding">
+        <a class="brand" href="./"><img class="brand-icon" src="assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
       <div class="nav-links">
         <a href="./" aria-current="page">Overview</a>
         <a href="instances/">Instances</a>
@@ -40,7 +47,18 @@
         <h1>How much can LLMs help solve MIPs?</h1>
         <p class="dek">LLM-assisted solver workflows resolved <strong>52 of 217</strong> open MIPLIB instances.</p>
         <div class="byline">
-          <p class="author-line"><span>Yicheng Huang<sup aria-label="co-lead author">*</sup></span><span>Wenzhi Gao<sup aria-label="co-lead author">*</sup></span><span>Dongdong Ge</span><span>Madeleine Udell</span><span>Yinyu Ye</span></p>
+          <p class="author-line">
+            <span><a href="https://scholar.google.com/citations?user=lx4gkOAAAAAJ&amp;hl=en&amp;oi=ao">Yicheng Huang</a><sup>1</sup><sup aria-label="co-lead author">*</sup></span>
+            <span><a href="https://web.stanford.edu/~gwz/">Wenzhi Gao</a><sup>2</sup><sup aria-label="co-lead author">*</sup></span>
+            <span><a href="https://www.acem.sjtu.edu.cn/en/faculty/gedongdong.html">Dongdong Ge</a><sup>3</sup></span>
+            <span><a href="https://web.stanford.edu/~udell/">Madeleine Udell</a><sup>2</sup></span>
+            <span><a href="https://web.stanford.edu/~yyye/index.html">Yinyu Ye</a><sup>2</sup></span>
+          </p>
+          <p class="author-affiliations">
+            <span><sup>1</sup> Shanghai University of Finance and Economics</span>
+            <span><sup>2</sup> Stanford University</span>
+            <span><sup>3</sup> Cardinal Operations</span>
+          </p>
           <p class="author-note"><sup aria-hidden="true">*</sup> Co-lead authors</p>
         </div>
         <div class="hero-actions">
@@ -130,7 +148,7 @@
               <figcaption><strong>Finding open instances.</strong> Filtering the Collection page for “open” reveals unresolved instances, with starred objective values. <a href="https://miplib.zib.de/tag_collection.html">Browse the Collection Set&nbsp;↗</a></figcaption>
             </figure>
           </div>
-          <p>We studied the complete set of 217 open MIPLIB instances in our benchmark snapshot with LLM-assisted workflows. LLM reasoning helped search for exploitable structure, primal heuristics, and dual certificates; optimization solvers and independent checks supplied numerical bounds and result verification.</p>
+          <p>We studied the complete set of 217 open MIPLIB instances in our benchmark snapshot with LLM-assisted workflows. We used <strong>GPT 5.6-sol</strong> in this study. Each attempt to solve an instance took place in a single chat. LLM reasoning helped search for exploitable structure, primal heuristics, and dual certificates. Optimization solvers and independent checks supplied numerical bounds and verified the results.</p>
           <aside class="research-takeaway" aria-labelledby="finding-heading">
             <p id="finding-heading" class="finding-label">Central finding</p>
             <p class="finding-statement"><strong>LLMs and optimization solvers form an effective research workflow.</strong></p>
