@@ -45,9 +45,10 @@
     },
     {
       "path": "skills-research/skills/SKILL_SOURCE_INSTANCES.csv",
-      "sha256": "cd5aca59772201e74911e95d67265d664b23b8ab7bfb7e182318d1b61f9ae5f6",
+      "sha256": "b6f34945d9fb3f5360560fd3f540accc20c6267743c973e3906e24bcb6ee3588",
       "original_sha256": "054ac480009ee58823119c1b4fe4940ad4969e260df252d0edf3ea066559857a",
-      "translation": "English prose translation; original experiment file preserved in prior source revision"
+      "translation": "English prose translation; original experiment file preserved in prior source revision",
+      "pre_link_update_sha256": "cd5aca59772201e74911e95d67265d664b23b8ab7bfb7e182318d1b61f9ae5f6"
     },
     {
       "path": "skills-research/experiments/primal/sources/skill-used/SKILL.md",
@@ -66,23 +67,26 @@
     {
       "path": "skills-research/experiments/primal/sources/skill-used/references/casebook.md",
       "local": "data/skill-study/packages/primal-frozen/references/casebook.md",
-      "sha256": "52e696ec38b6ae97a9d50ec2603f3a08d6622bfab401ddabd3874da4066ee38e",
+      "sha256": "5a5a7e722b2f8bab4931767b338e22ecbb016c4dc3bb04c51f05b61d54a1ba8b",
       "original_sha256": "177273de79fe460002d9654b4e539f131619152a3a80fb4c1f3b152778361bec",
-      "translation": "English prose translation; original experiment file preserved in prior source revision"
+      "translation": "English prose translation; original experiment file preserved in prior source revision",
+      "pre_link_update_sha256": "52e696ec38b6ae97a9d50ec2603f3a08d6622bfab401ddabd3874da4066ee38e"
     },
     {
       "path": "skills-research/experiments/primal/sources/skill-used/references/instances.json",
       "local": "data/skill-study/packages/primal-frozen/references/instances.json",
-      "sha256": "1a715bb5d655608eefd88f8483ca459bc6faa6b4a0974e46fe49e40907837429",
+      "sha256": "f29a44c823c74423ed643b482c25e87f51003a44647ab9701550ed17489759c4",
       "original_sha256": "98a7f51321e571b6c2fd4fea8f09a1b8780ec50a5c640bbb369fef98533c11f5",
-      "translation": "English prose translation; original experiment file preserved in prior source revision"
+      "translation": "English prose translation; original experiment file preserved in prior source revision",
+      "pre_link_update_sha256": "1a715bb5d655608eefd88f8483ca459bc6faa6b4a0974e46fe49e40907837429"
     },
     {
       "path": "skills-research/experiments/primal/sources/skill-used/references/instances.md",
       "local": "data/skill-study/packages/primal-frozen/references/instances.md",
-      "sha256": "4b344cb3ae949b9b551966c12674f171073716c4fb1c3a92a37ccdc6c8b96e2e",
+      "sha256": "16f9a6574cf5c1efea908300a2701f13f70bc8fd9f983094ab2125a43acdef01",
       "original_sha256": "47ba37e6da249b85851a4d451226131a7387b82ef48338ee912ba25a806782d3",
-      "translation": "English prose translation; original experiment file preserved in prior source revision"
+      "translation": "English prose translation; original experiment file preserved in prior source revision",
+      "pre_link_update_sha256": "4b344cb3ae949b9b551966c12674f171073716c4fb1c3a92a37ccdc6c8b96e2e"
     },
     {
       "path": "skills-research/experiments/primal/sources/skill-used/references/search-playbook.md",
@@ -94,9 +98,10 @@
     {
       "path": "skills-research/experiments/primal/sources/skill-used/references/validation-and-measurement.md",
       "local": "data/skill-study/packages/primal-frozen/references/validation-and-measurement.md",
-      "sha256": "44cef9cfb3706b4117787a6c6079550c55d0b0cdf735a86272399fec039f071d",
+      "sha256": "6daa41f059fcecb0b6c075eb37ecc74c768a6afffbe23e88130a358f480e9999",
       "original_sha256": "87109ba132c80c8d0338cf08c051342d9ce3abfb0a354205c27a4887a1e3cae4",
-      "translation": "English prose translation; original experiment file preserved in prior source revision"
+      "translation": "English prose translation; original experiment file preserved in prior source revision",
+      "pre_link_update_sha256": "44cef9cfb3706b4117787a6c6079550c55d0b0cdf735a86272399fec039f071d"
     },
     {
       "path": "skills-research/experiments/primal/sources/skill-used/scripts/case_lookup.py",
@@ -126,14 +131,16 @@
     {
       "path": "skills-research/experiments/dual/skills/frozen_20260917/references/casebook.md",
       "local": "data/skill-study/packages/dual-frozen/references/casebook.md",
-      "sha256": "f64de46103088357d0b73176fe305c63f2360a18ce6d2467b9b273f8e7a97fa9"
+      "sha256": "777a2eed77467c7adaedc86bbb628e39ef53683482cb610a81d598372c2dff6b",
+      "pre_link_update_sha256": "f64de46103088357d0b73176fe305c63f2360a18ce6d2467b9b273f8e7a97fa9"
     },
     {
       "path": "skills-research/experiments/dual/skills/frozen_20260917/references/corpus-index.json",
       "local": "data/skill-study/packages/dual-frozen/references/corpus-index.json",
-      "sha256": "763a0f749eb6a536cd94a2543ea3361d32ba8296de20b5c30c6f0da00a03eb60",
+      "sha256": "dafb32174e9056b54d093aca5e8b3543f3db44870d40e88546b5a348bf50a6cf",
       "original_sha256": "b8a33e831b049974f00cb52d62e32fcb3106753edb9616c926541af7b327d908",
-      "translation": "English prose translation; original experiment file preserved in prior source revision"
+      "translation": "English prose translation; original experiment file preserved in prior source revision",
+      "pre_link_update_sha256": "763a0f749eb6a536cd94a2543ea3361d32ba8296de20b5c30c6f0da00a03eb60"
     },
     {
       "path": "skills-research/experiments/dual/skills/frozen_20260917/references/dual-playbook.md",
@@ -170,20 +177,23 @@
     {
       "path": "skills/mip-primal-improve/references/casebook.md",
       "local": "data/skill-study/packages/primal-current/references/casebook.md",
-      "sha256": "4a2de9b8a1800d6187b26303a24cd98c16755d955e6da3aaf4f17dc7cf86c441",
-      "source_override": "local-installed-english-skills-20260922"
+      "sha256": "b29e01b0f581cbd529c4a2fbad3cdc5423ca206e53e6218f73a8592633f9be07",
+      "source_override": "local-installed-english-skills-20260922",
+      "pre_link_update_sha256": "4a2de9b8a1800d6187b26303a24cd98c16755d955e6da3aaf4f17dc7cf86c441"
     },
     {
       "path": "skills/mip-primal-improve/references/instances.json",
       "local": "data/skill-study/packages/primal-current/references/instances.json",
-      "sha256": "c902774acee6d11b6beb33ed9ba631acb3ed7903e174b7f0afcd6b3c67943f34",
-      "source_override": "local-installed-english-skills-20260922"
+      "sha256": "ede5298ebed95a650610bb2a073225f95427941853af74adcb4f6190fc5df152",
+      "source_override": "local-installed-english-skills-20260922",
+      "pre_link_update_sha256": "c902774acee6d11b6beb33ed9ba631acb3ed7903e174b7f0afcd6b3c67943f34"
     },
     {
       "path": "skills/mip-primal-improve/references/instances.md",
       "local": "data/skill-study/packages/primal-current/references/instances.md",
-      "sha256": "b2e566f5ed95c9a13df4d75bcd477482c3c8e52c5f08d22477ddc69cf4e32e8d",
-      "source_override": "local-installed-english-skills-20260922"
+      "sha256": "1e431d2955d609cc06bdb4813d5126eb0befa4099387ac5c5951dcf2e0435a2d",
+      "source_override": "local-installed-english-skills-20260922",
+      "pre_link_update_sha256": "b2e566f5ed95c9a13df4d75bcd477482c3c8e52c5f08d22477ddc69cf4e32e8d"
     },
     {
       "path": "skills/mip-primal-improve/references/search-playbook.md",
@@ -194,8 +204,9 @@
     {
       "path": "skills/mip-primal-improve/references/validation-and-measurement.md",
       "local": "data/skill-study/packages/primal-current/references/validation-and-measurement.md",
-      "sha256": "e26bc26cc9eeb28162d27f2ade5d989d30383494477df9015d42c372dd819786",
-      "source_override": "local-installed-english-skills-20260922"
+      "sha256": "9a0d8500b8a9825a1fd74e666c4d453a80732d577a449356627ef770a44eeea5",
+      "source_override": "local-installed-english-skills-20260922",
+      "pre_link_update_sha256": "e26bc26cc9eeb28162d27f2ade5d989d30383494477df9015d42c372dd819786"
     },
     {
       "path": "skills/mip-primal-improve/scripts/case_lookup.py",
@@ -230,14 +241,16 @@
     {
       "path": "skills/mip-dual-improve/references/casebook.md",
       "local": "data/skill-study/packages/dual-current/references/casebook.md",
-      "sha256": "f64de46103088357d0b73176fe305c63f2360a18ce6d2467b9b273f8e7a97fa9",
-      "source_override": "local-installed-english-skills-20260922"
+      "sha256": "777a2eed77467c7adaedc86bbb628e39ef53683482cb610a81d598372c2dff6b",
+      "source_override": "local-installed-english-skills-20260922",
+      "pre_link_update_sha256": "f64de46103088357d0b73176fe305c63f2360a18ce6d2467b9b273f8e7a97fa9"
     },
     {
       "path": "skills/mip-dual-improve/references/corpus-index.json",
       "local": "data/skill-study/packages/dual-current/references/corpus-index.json",
-      "sha256": "7e3ea98882504e569640ffb41da85d7db71dcec1d44f98eef92e0ba4747df107",
-      "source_override": "local-installed-english-skills-20260922"
+      "sha256": "279998e38067081c114e5c624b64a4684ebd414df018f254ec02ef7a413f5357",
+      "source_override": "local-installed-english-skills-20260922",
+      "pre_link_update_sha256": "7e3ea98882504e569640ffb41da85d7db71dcec1d44f98eef92e0ba4747df107"
     },
     {
       "path": "skills/mip-dual-improve/references/dual-playbook.md",
@@ -283,5 +296,6 @@
       "scope": "primal-current and dual-current packages; frozen experiment packages remain pinned to the original repository commit"
     }
   },
-  "public_copy_note": "Published text is privacy-sanitized. Current hashes describe the public copies; original experiment hashes remain historical references. Numerical results and solver acceptance criteria are unchanged."
+  "public_copy_note": "Published text is privacy-sanitized. Current hashes describe the public copies; original experiment hashes remain historical references. Numerical results and solver acceptance criteria are unchanged.",
+  "published_source_manifest": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/manifest.json"
 }

@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/ivu06/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/ivu06/source.md",
   "v36_source_line": "=best=     ivu06                                    142.86",
   "copt_source_line": "71 | 36000.0 2334 stop ok 2b7565f8 | 198.433669 135.944621 31.5 | ivu06",
   "primal_improvement": false,

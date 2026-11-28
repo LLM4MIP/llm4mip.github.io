@@ -16,7 +16,7 @@
   "notes": "Numerical difference shown, but frozen project attribution is not upgraded by this arithmetic audit.",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/rocII-10-11/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/rocII-10-11/source.md",
   "v36_source_line": "=best=     rocII-10-11                              -11.79399274280434",
   "copt_source_line": "170 | 36000.0 8882523 stop ok 6e92c9a5 | -3.72713474 -11.8947324 68.7 | rocII-10-11",
   "primal_improvement": false,

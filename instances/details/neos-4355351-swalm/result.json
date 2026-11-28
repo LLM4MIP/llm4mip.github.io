@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-4355351-swalm/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-4355351-swalm/source.md",
   "v36_source_line": "=best=     neos-4355351-swalm                       33.45757454008309",
   "copt_source_line": "116 | 12820.9 9257 ok ok 7312c0cc | 33.45763 33.45763 0.0000 | neos-4355351-swalm",
   "primal_improvement": false,

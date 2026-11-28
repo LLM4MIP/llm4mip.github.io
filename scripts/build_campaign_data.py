@@ -7,10 +7,12 @@ import gzip
 import hashlib
 import io
 import json
+from os.path import relpath
 import re
 import tarfile
 
 SITE = Path(__file__).resolve().parents[1]
+SITE_URL = 'https://llm4mip.github.io/'
 STATUS = {
     'optimal': ('Optimal', '#8c1515'),
     'infeasible': ('Infeasible', '#620059'),
@@ -66,6 +68,11 @@ def main():
     for row in sorted(rows,key=lambda r:r['instance'].lower()):
         name=row['instance']; status='optimal' if row['conclusion'].startswith('optimal') else row['conclusion']
         grade=row['evidence_grade']; folder=SITE/'instances/details'/name; folder.mkdir(parents=True,exist_ok=True)
+        source_url=row['instance_evidence_url']
+        assert source_url.startswith(SITE_URL), (name, source_url)
+        source=(SITE/source_url.removeprefix(SITE_URL)).resolve()
+        assert source.is_relative_to(SITE), (name, source_url)
+        source_raw=source.read_bytes()
         conclusion=STATUS[status][0]
         if row['conclusion']=='optimal_with_tolerance': conclusion+=' (tolerance-accepted)'
         summary=f'''# {name}
@@ -98,21 +105,23 @@ Result snapshot: {metrics['result_snapshot']}.
 
 ## Files and provenance
 
-[Result data](result.json) · [Source research record]({row['instance_evidence_url']})
-
-The result bundle contains this summary, the current result data, and the project license.
-Source research records may require repository access. Solver logs and full proof archives
-are not embedded in this compact result bundle. Numerical and tolerance-based conclusions
-retain their stated qualifications; the source-model qualification for tagus is recorded
-in its own result. These are project results against fixed baselines, not a live leaderboard.
 '''
+        footer='''
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.
+'''
+
+        links='[Result data](result.json) · [Source research record]({source})\n'
+        site_summary=summary+links.format(source=relpath(source,folder))+footer
+        bundle_summary=summary+links.format(source=source.name)+footer
         row_json=dump(row)
-        write(f'instances/details/{name}/summary.md',summary)
+        write(f'instances/details/{name}/summary.md',site_summary)
         write(f'instances/details/{name}/result.json',row_json)
-        files={'summary.md':summary.encode(),'result.json':row_json.encode(),'LICENSE':license_raw}
+        files={'summary.md':bundle_summary.encode(),'result.json':row_json.encode(),source.name:source_raw,'LICENSE':license_raw}
         archive=folder/f'{name}-findings.tar.gz'; bundle(archive,{f'{name}-findings/{k}':v for k,v in files.items()})
-        all_files[f'instances/{name}/summary.md']=summary.encode()
-        all_files[f'instances/{name}/result.json']=row_json.encode()
+        all_files.update({f'instances/{name}/{filename}':raw for filename,raw in files.items() if filename!='LICENSE'})
         details=' '.join(filter(None,[row['evidence'],row['notes']]))
         brief=display_summaries.get(name,details)
         assert brief and len(brief)<=180, (name,'Provide a concise display summary')
@@ -123,9 +132,9 @@ in its own result. These are project results against fixed baselines, not a live
             evidenceGrade=grade,evidenceLevel=GRADES[grade][0] if grade else None,
             primalImprovement=row['primal_improvement'],dualImprovement=row['dual_improvement'],
             miplibPrimal=row['v36_primal'],coptDual=row['copt10h_dual'],primalDelta=row['primal_gain'],dualDelta=row['dual_gain'],
-            sourceUrl=row['instance_evidence_url'],summary=f'details/{name}/summary.md',
+            sourceUrl=source_url,summary=f'details/{name}/summary.md',
             archive=f'details/{name}/{name}-findings.tar.gz',archiveBytes=archive.stat().st_size,
-            archiveSha256=hashlib.sha256(archive.read_bytes()).hexdigest(),includedFiles=3))
+            archiveSha256=hashlib.sha256(archive.read_bytes()).hexdigest(),includedFiles=len(files)))
     grades=Counter(r['evidenceGrade'] for r in records if r['status']!='open')
     assert sum(grades.values())==metrics['resolved']
     campaign=dict(metrics,statusCounts=dict(counts),evidenceCounts=dict(grades),

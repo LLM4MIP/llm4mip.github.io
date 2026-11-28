@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/cvrpp-n16k8vrpi/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/cvrpp-n16k8vrpi/source.md",
   "v36_source_line": "=best=     cvrpp-n16k8vrpi                          450",
   "copt_source_line": "20 | 36000.0 11146552 stop ok 8dc63cdd | 450 282.375839 37.2 | cvrpp-n16k8vrpi",
   "primal_improvement": false,

@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/fhnw-binschedule0/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/fhnw-binschedule0/source.md",
   "v36_source_line": "=best=     fhnw-binschedule0                        16088.0",
   "copt_source_line": "40 | 36000.0 544 stop ok 1ea2b33f | 16982 15642 7.9 | fhnw-binschedule0",
   "primal_improvement": true,

@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-5151569-mologa/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-5151569-mologa/source.md",
   "v36_source_line": "=best=     neos-5151569-mologa                      686748326.4866663",
   "copt_source_line": "129 | 36000.0 877783 stop ok a899c903 | 687477160 686479073 0.1452 | neos-5151569-mologa",
   "primal_improvement": true,

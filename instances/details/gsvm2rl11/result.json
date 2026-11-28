@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/gsvm2rl11/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/gsvm2rl11/source.md",
   "v36_source_line": "=best=     gsvm2rl11                                18121.6376441351",
   "copt_source_line": "65 | 36000.0 13072026 stop ok 862f45e3 | 19576.5741 3169.43538 83.8 | gsvm2rl11",
   "primal_improvement": false,

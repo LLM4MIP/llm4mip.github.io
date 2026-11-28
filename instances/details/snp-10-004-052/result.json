@@ -16,7 +16,7 @@
   "notes": "Use the archived exact primal value rather than the rounded or numerical catalogue display; the original display is retained separately.",
   "source_model_sha256": "1f26af8a955ec18afa7d7c74cb4601d01a1fd1249d00862e26eedc0cd689160d",
   "selected_solution_sha256": "f432a91cccdfa312e1064b1d12bb267854622b853b4f19cbe2fbee0cf51f34c2",
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/snp-10-004-052/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/snp-10-004-052/source.md",
   "v36_source_line": "=best=     snp-10-004-052                           5906642759.088037",
   "copt_source_line": "195 | 18148.5 1218940 stop ok d709d456 | 5.90743282e+09 5.90655716e+09 0.0148 | snp-10-004-052",
   "primal_improvement": true,

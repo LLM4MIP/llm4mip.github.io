@@ -19,7 +19,7 @@ Result snapshot: 2026-10-06.
 
 Equivalent Big-M strengthening improves same-budget numerical bound by 554.6058; global optimum open
 
-
+**Source credit.** The incumbent was transferred from the sibling instance’s [Robert Ashford and Alkis Vazacopoulos, MIPLIB solution 8](https://miplib.zib.de/downloads/solutions/bley_xs1/8/bley_xs1.sol.gz). LLM4MIP verified that the original variable assignment is feasible for this instance.
 
 - Primal validation: Historical evidence grade; see instance report
 - Dual validation: 3,344,924.0428 (solver, 720 s)
@@ -28,10 +28,9 @@ Equivalent Big-M strengthening improves same-budget numerical bound by 554.6058;
 
 ## Files and provenance
 
-[Result data](result.json) · [Source research record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/bley_xs1noM/README.md)
+[Result data](result.json) · [Source research record](source.md)
 
-The result bundle contains this summary, the current result data, and the project license.
-Source research records may require repository access. Solver logs and full proof archives
-are not embedded in this compact result bundle. Numerical and tolerance-based conclusions
-retain their stated qualifications; the source-model qualification for tagus is recorded
-in its own result. These are project results against fixed baselines, not a live leaderboard.
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.

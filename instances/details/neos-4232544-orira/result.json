@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-4232544-orira/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-4232544-orira/source.md",
   "v36_source_line": "=best=     neos-4232544-orira                       5538597.399999999",
   "copt_source_line": "111 | 36000.0 150010 stop better e327aee2 | 17443899 5070682.61 70.9 | neos-4232544-orira",
   "primal_improvement": false,

@@ -19,7 +19,7 @@ Result snapshot: 2026-10-06.
 
 Infeasible, exact encoding/core crosswalk + published theorem; proof archive not replayed locally
 
-
+**Source credit.** Infeasibility uses [Heule, Kullmann, and Marek’s published result for the Boolean Pythagorean triples problem](https://arxiv.org/abs/1605.00723). LLM4MIP checked the correspondence between the original MPS and the reduced Boolean formula.
 
 - Primal validation: Historical evidence grade; see instance report
 - Dual validation: published UNSAT theorem
@@ -28,10 +28,9 @@ Infeasible, exact encoding/core crosswalk + published theorem; proof archive not
 
 ## Files and provenance
 
-[Result data](result.json) · [Source research record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/pythago7825/README.md)
+[Result data](result.json) · [Source research record](source.md)
 
-The result bundle contains this summary, the current result data, and the project license.
-Source research records may require repository access. Solver logs and full proof archives
-are not embedded in this compact result bundle. Numerical and tolerance-based conclusions
-retain their stated qualifications; the source-model qualification for tagus is recorded
-in its own result. These are project results against fixed baselines, not a live leaderboard.
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.

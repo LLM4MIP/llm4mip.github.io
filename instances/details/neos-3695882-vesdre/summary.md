@@ -19,7 +19,7 @@ Result snapshot: 2026-10-06.
 
 Complete exact integer DP with source mapping and valid optimum-lattice rounding
 
-
+**Source credit.** The primal witness comes from rounding the route choices in [the published MIPLIB solution](https://miplib.zib.de/instance_details_neos-3695882-vesdre.html) and repairing the continuous variables.
 
 - Primal validation: See original-decimal Fraction check in instance package
 - Dual validation: Exact integer/rational certificate or complete DP replay
@@ -28,10 +28,9 @@ Complete exact integer DP with source mapping and valid optimum-lattice rounding
 
 ## Files and provenance
 
-[Result data](result.json) · [Source research record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-3695882-vesdre/README.md)
+[Result data](result.json) · [Source research record](source.md)
 
-The result bundle contains this summary, the current result data, and the project license.
-Source research records may require repository access. Solver logs and full proof archives
-are not embedded in this compact result bundle. Numerical and tolerance-based conclusions
-retain their stated qualifications; the source-model qualification for tagus is recorded
-in its own result. These are project results against fixed baselines, not a live leaderboard.
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.

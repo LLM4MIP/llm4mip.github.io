@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/allcolor58/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/allcolor58/source.md",
   "v36_source_line": "=best=     allcolor58                               258.0",
   "copt_source_line": "1 | 36000.0 299645 stop ok 56c81ac0 | 6695 42 99.4 | allcolor58",
   "primal_improvement": true,

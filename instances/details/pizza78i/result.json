@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": "76b4436000fe2a70c04d64542b70c24db6a56c7a73a2d86e489c7757da10dd4b",
   "selected_solution_sha256": "b10662ce874b9473ec792cf3806f2fa159f3083d5c9e4492c13da512e4e36028",
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/pizza78i/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/pizza78i/source.md",
   "v36_source_line": "=best=     pizza78i                                 564039",
   "copt_source_line": "154 | 36000.0 276988 stop ok 3050d51 | 645404 508093 21.3 | pizza78i",
   "primal_improvement": false,

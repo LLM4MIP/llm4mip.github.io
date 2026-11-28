@@ -19,7 +19,7 @@ Result snapshot: 2026-10-06.
 
 Full submitted-MPS geometry audit; no strict incumbent improvement; global optimum open
 
-
+**Source credit.** The reported primal is a strict-feasibility repair of [Robert Ashford and Alkis Vazacopoulos, MIPLIB solution 2](https://miplib.zib.de/downloads/solutions/polygonpack4-7/2/polygonpack4-7.sol.gz).
 
 - Primal validation: Historical evidence grade; see instance report
 - Dual validation: no new global lower bound
@@ -28,10 +28,9 @@ Full submitted-MPS geometry audit; no strict incumbent improvement; global optim
 
 ## Files and provenance
 
-[Result data](result.json) · [Source research record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/polygonpack4-7/README.md)
+[Result data](result.json) · [Source research record](source.md)
 
-The result bundle contains this summary, the current result data, and the project license.
-Source research records may require repository access. Solver logs and full proof archives
-are not embedded in this compact result bundle. Numerical and tolerance-based conclusions
-retain their stated qualifications; the source-model qualification for tagus is recorded
-in its own result. These are project results against fixed baselines, not a live leaderboard.
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.

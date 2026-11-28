@@ -21,6 +21,8 @@ Strict interval `[90,153]`; LB is our proof, UB is excluded from our primal coun
 
 Numerical difference shown, but frozen project attribution is not upgraded by this arithmetic audit.
 
+**Source credit.** The value 153 comes from the published rank-23 cyclic decomposition of [Ballard, Ikenmeyer, Landsberg, and Ryder (2018), Appendix B](https://arxiv.org/abs/1801.00843v1). LLM4MIP transcribed and checked the construction on the original MPS.
+
 - Primal validation: Historical evidence grade; see instance report
 - Dual validation: 90
 - Primal comparison: Numerically better; not project-attributed
@@ -28,10 +30,9 @@ Numerical difference shown, but frozen project attribution is not upgraded by th
 
 ## Files and provenance
 
-[Result data](result.json) · [Source research record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/fastxgemm-n3r23s5t6/README.md)
+[Result data](result.json) · [Source research record](source.md)
 
-The result bundle contains this summary, the current result data, and the project license.
-Source research records may require repository access. Solver logs and full proof archives
-are not embedded in this compact result bundle. Numerical and tolerance-based conclusions
-retain their stated qualifications; the source-model qualification for tagus is recorded
-in its own result. These are project results against fixed baselines, not a live leaderboard.
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.

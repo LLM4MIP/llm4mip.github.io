@@ -19,7 +19,7 @@ Result snapshot: 2026-10-06.
 
 Imported run improves the prior local LB by 19,778.272826703; archived PDF-only LB 18,605,207.3 remains stronger; runtime metadata is inconsistent; global optimum open
 
-
+**Source credit.** The reported primal is the checked incumbent from [the published MIPLIB solution](https://miplib.zib.de/instance_details_sing5.html).
 
 - Primal validation: Historical evidence grade; see instance report
 - Dual validation: 18,462,676.77864 (locally reproducible solver LB; 1.6815% gap)
@@ -28,10 +28,9 @@ Imported run improves the prior local LB by 19,778.272826703; archived PDF-only 
 
 ## Files and provenance
 
-[Result data](result.json) · [Source research record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/sing5/README.md)
+[Result data](result.json) · [Source research record](source.md)
 
-The result bundle contains this summary, the current result data, and the project license.
-Source research records may require repository access. Solver logs and full proof archives
-are not embedded in this compact result bundle. Numerical and tolerance-based conclusions
-retain their stated qualifications; the source-model qualification for tagus is recorded
-in its own result. These are project results against fixed baselines, not a live leaderboard.
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.

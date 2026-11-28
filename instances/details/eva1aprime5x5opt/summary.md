@@ -19,7 +19,7 @@ Result snapshot: 2026-10-06.
 
 Feasible; no `1e-6` improvement within bit radius 8; global optimum open
 
-
+**Source credit.** The study retained and independently checked [the published MIPLIB solution](https://miplib.zib.de/instance_details_eva1aprime5x5opt.html) as its best primal incumbent.
 
 - Primal validation: Historical evidence grade; see instance report
 - Dual validation: -458.919072061
@@ -28,10 +28,9 @@ Feasible; no `1e-6` improvement within bit radius 8; global optimum open
 
 ## Files and provenance
 
-[Result data](result.json) · [Source research record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/eva1aprime5x5opt/README.md)
+[Result data](result.json) · [Source research record](source.md)
 
-The result bundle contains this summary, the current result data, and the project license.
-Source research records may require repository access. Solver logs and full proof archives
-are not embedded in this compact result bundle. Numerical and tolerance-based conclusions
-retain their stated qualifications; the source-model qualification for tagus is recorded
-in its own result. These are project results against fixed baselines, not a live leaderboard.
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.

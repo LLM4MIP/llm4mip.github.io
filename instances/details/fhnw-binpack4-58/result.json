@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/fhnw-binpack4-58/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/fhnw-binpack4-58/source.md",
   "v36_source_line": "=unkn=     fhnw-binpack4-58                         ",
   "copt_source_line": "39 | 36000.0 69078009 stop ok b60d94e2 | 1e+20 0 -- | fhnw-binpack4-58",
   "primal_improvement": false,

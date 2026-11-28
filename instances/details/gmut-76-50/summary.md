@@ -19,7 +19,7 @@ Result snapshot: 2026-10-06.
 
 Public lower-looking witness is nonintegral; no incumbent improvement claimed
 
-
+**Source credit.** The retained primal witness is [MIPLIB solution 1](https://miplib.zib.de/downloads/solutions/gmut-76-50/1/gmut-76-50.sol.gz), rechecked against the original model.
 
 - Primal validation: Historical evidence grade; see instance report
 - Dual validation: no new certified global bound
@@ -28,10 +28,9 @@ Public lower-looking witness is nonintegral; no incumbent improvement claimed
 
 ## Files and provenance
 
-[Result data](result.json) · [Source research record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/gmut-76-50/README.md)
+[Result data](result.json) · [Source research record](source.md)
 
-The result bundle contains this summary, the current result data, and the project license.
-Source research records may require repository access. Solver logs and full proof archives
-are not embedded in this compact result bundle. Numerical and tolerance-based conclusions
-retain their stated qualifications; the source-model qualification for tagus is recorded
-in its own result. These are project results against fixed baselines, not a live leaderboard.
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.

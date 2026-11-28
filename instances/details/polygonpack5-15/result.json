@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/polygonpack5-15/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/polygonpack5-15/source.md",
   "v36_source_line": "=best=     polygonpack5-15                          -55494687.6476085",
   "copt_source_line": "159 | 36000.0 1774885 stop ok 1461a177 | -47660916.5 -66029891.1 27.8 | polygonpack5-15",
   "primal_improvement": false,

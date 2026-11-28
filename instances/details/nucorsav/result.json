@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/nucorsav/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/nucorsav/source.md",
   "v36_source_line": "=unkn=     nucorsav                                 ",
   "copt_source_line": "150 | 6977.9 0 stop ok 240ea497 | 1e+20 29.0461 -- | nucorsav",
   "primal_improvement": true,

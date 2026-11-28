@@ -19,7 +19,7 @@ Result snapshot: 2026-10-06.
 
 Same verified design; prior member-radius-7 result retained; global optimum open
 
-
+**Source credit.** The reported primal incumbent is [the published MIPLIB solution](https://miplib.zib.de/instance_details_milo-v13-4-3d-4-0.html), independently checked on the original model.
 
 - Primal validation: Historical evidence grade; see instance report
 - Dual validation: 221,230.41433552347 (solver)
@@ -28,10 +28,9 @@ Same verified design; prior member-radius-7 result retained; global optimum open
 
 ## Files and provenance
 
-[Result data](result.json) · [Source research record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/milo-v13-4-3d-4-0/README.md)
+[Result data](result.json) · [Source research record](source.md)
 
-The result bundle contains this summary, the current result data, and the project license.
-Source research records may require repository access. Solver logs and full proof archives
-are not embedded in this compact result bundle. Numerical and tolerance-based conclusions
-retain their stated qualifications; the source-model qualification for tagus is recorded
-in its own result. These are project results against fixed baselines, not a live leaderboard.
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.

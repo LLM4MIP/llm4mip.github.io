@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/minutedispatchstrategy/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/minutedispatchstrategy/source.md",
   "v36_source_line": "=best=     minutedispatchstrategy                   3109.903477759654",
   "copt_source_line": "82 | 36000.0 6990465 stop ok 83160615 | 3109.90308 3109.78686 0.0037 | minutedispatchstrategy",
   "primal_improvement": false,

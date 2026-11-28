@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/dfn-bwin-DBE/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/dfn-bwin-DBE/source.md",
   "v36_source_line": "=best=     dfn-bwin-DBE                             73623.78788664003",
   "copt_source_line": "25 | 36000.0 5529424 stop ok aa95adfb | 81869.81 56406.0914 31.1 | dfn-bwin-DBE",
   "primal_improvement": false,

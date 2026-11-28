@@ -19,7 +19,7 @@ Result snapshot: 2026-10-06.
 
 Public starting material required exact repair/canonicalization. No substantive primal improvement. Numerical dual is separate from the weaker independently replayed rational branch certificate.
 
-
+**Source credit.** The retained primal comes from exact repair of [the published MIPLIB solution](https://miplib.zib.de/instance_details_supportcase23.html).
 
 - Primal validation: Exact rational original-MPS feasibility, zero residual
 - Dual validation: See separately reported numerical and independent exact bounds
@@ -28,10 +28,9 @@ Public starting material required exact repair/canonicalization. No substantive 
 
 ## Files and provenance
 
-[Result data](result.json) · [Source research record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/supportcase23/README.md)
+[Result data](result.json) · [Source research record](source.md)
 
-The result bundle contains this summary, the current result data, and the project license.
-Source research records may require repository access. Solver logs and full proof archives
-are not embedded in this compact result bundle. Numerical and tolerance-based conclusions
-retain their stated qualifications; the source-model qualification for tagus is recorded
-in its own result. These are project results against fixed baselines, not a live leaderboard.
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.

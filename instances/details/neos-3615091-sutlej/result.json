@@ -16,7 +16,7 @@
   "notes": "Use strict original-model optimum -1048730.8. The catalogue display -1048730.9379120774 is a tolerance incumbent, retained separately.",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-3615091-sutlej/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-3615091-sutlej/source.md",
   "v36_source_line": "=best=     neos-3615091-sutlej                      -1048730.937912077",
   "copt_source_line": "104 | 36000.0 8825 stop ok b5cf5d22 | -637757.4 -1404604.89 54.6 | neos-3615091-sutlej",
   "primal_improvement": false,

@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/cdc7-4-3-2/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/cdc7-4-3-2/source.md",
   "v36_source_line": "=best=     cdc7-4-3-2                               -307.0",
   "copt_source_line": "9 | 36000.0 4192 stop ok 56e63e06 | -270 -381 29.1 | cdc7-4-3-2",
   "primal_improvement": false,

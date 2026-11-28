@@ -16,7 +16,7 @@
   "notes": "Reported numerical lower bound marginally exceeds primal; retain numerical qualification and do not clamp source values.",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/fhnw-schedule-paira100/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/fhnw-schedule-paira100/source.md",
   "v36_source_line": "=best=     fhnw-schedule-paira100                   -15.1131226682367",
   "copt_source_line": "43 | 36000.0 155099 stop ok eefb9a70 | -11.8907863 -23.8016842 50.0 | fhnw-schedule-paira100",
   "primal_improvement": false,

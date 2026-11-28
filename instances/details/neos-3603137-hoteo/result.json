@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-3603137-hoteo/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-3603137-hoteo/source.md",
   "v36_source_line": "=unkn=     neos-3603137-hoteo                       ",
   "copt_source_line": "103 | 36000.0 91624030 stop ok d136b271 | 1e+20 0 -- | neos-3603137-hoteo",
   "primal_improvement": false,

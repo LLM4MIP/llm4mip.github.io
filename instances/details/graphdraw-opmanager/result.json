@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/graphdraw-opmanager/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/graphdraw-opmanager/source.md",
   "v36_source_line": "=best=     graphdraw-opmanager                      99445.5",
   "copt_source_line": "64 | 36000.0 114236 stop ok 5e9cba7a | 143015.5 56741.4457 60.3 | graphdraw-opmanager",
   "primal_improvement": false,

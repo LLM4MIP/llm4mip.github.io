@@ -19,6 +19,7 @@ def main():
     assert sum(r['dual_improvement'] for r in rows)==136
     assert Counter(r['status'] for r in records)=={'optimal':49,'infeasible':2,'unbounded':1,'open':165}
     by_name={r['instance']:r for r in rows}
+    aggregate_files={}
     for record in records:
         row=by_name[record['instance']]
         assert (record['bestResult'],record['bestBound'])==(row['final_primal'],row['final_dual'])
@@ -30,15 +31,34 @@ def main():
                 rounding=max(abs(a),abs(b),abs(c),Decimal(1))*Decimal('1e-40')
                 assert abs((a-b)*sign-c)<=rounding,row['instance']
         path=ROOT/'instances'/record['archive']
+        assert path.stat().st_size==record['archiveBytes']
         assert hashlib.sha256(path.read_bytes()).hexdigest()==record['archiveSha256']
+        source_url=urlsplit(record['sourceUrl'])
+        assert record['sourceUrl']==row['instance_evidence_url']
+        assert source_url.scheme=='https' and source_url.netloc=='llm4mip.github.io'
+        source=(ROOT/source_url.path[1:]).resolve()
+        assert source.is_relative_to(ROOT)
+        summary=ROOT/'instances'/record['summary']
         with tarfile.open(path) as tar:
             base=row['instance']+'-findings/'
+            assert set(tar.getnames())=={base+f for f in ('LICENSE','result.json','summary.md',source.name)}
+            assert record['includedFiles']==len(tar.getnames())
             assert json.load(tar.extractfile(base+'result.json'))==row
-            assert tar.extractfile(base+'summary.md').read()==(ROOT/'instances'/record['summary']).read_bytes()
+            assert tar.extractfile(base+source.name).read()==source.read_bytes()
+            archive_summary=tar.extractfile(base+'summary.md').read().decode()
+            link_label='[Source research record]('
+            site_summary=summary.read_text(encoding='utf-8')
+            target=site_summary.split(link_label,1)[1].split(')',1)[0]
+            assert (summary.parent/target).resolve()==source
+            assert archive_summary==site_summary.replace(link_label+target+')',link_label+source.name+')',1)
+            for member in ('result.json','summary.md',source.name):
+                aggregate_files[f"instances/{row['instance']}/{member}"]=tar.extractfile(base+member).read()
     with tarfile.open(ROOT/'downloads/results-217.tar.gz') as tar:
         names=tar.getnames()
-        assert sum(n.endswith('/result.json') for n in names)==217
+        assert set(names)==aggregate_files.keys() | {'LICENSE','results-217.json','results-217.csv'}
         assert json.load(tar.extractfile('results-217.json'))==download
+        for member,expected in sorted(aggregate_files.items()):
+            assert tar.extractfile(member).read()==expected, member
     class Links(HTMLParser):
         def __init__(self): super().__init__();self.links=[];self.ids=set()
         def handle_starttag(self,tag,attrs):
@@ -54,6 +74,6 @@ def main():
                 continue
             target=(path.parent/unquote(url.path)).resolve()
             assert target.exists(),(name,link)
-    print('PASS: 217 unique instances, counts, decimal differences, 217 result bundles, complete download and local page links.')
+    print('PASS: 217 instances and source records, counts, decimal differences, result bundles, complete download and local page links.')
 
 if __name__=='__main__':main()

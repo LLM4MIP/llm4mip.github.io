@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-4562542-watut/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-4562542-watut/source.md",
   "v36_source_line": "=best=     neos-4562542-watut                       5684",
   "copt_source_line": "124 | 36000.0 42743 stop ok 13b4a1ce | 5882 4706.80045 20.0 | neos-4562542-watut",
   "primal_improvement": false,

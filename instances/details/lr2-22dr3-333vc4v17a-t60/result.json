@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/lr2-22dr3-333vc4v17a-t60/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/lr2-22dr3-333vc4v17a-t60/source.md",
   "v36_source_line": "=best=     lr2-22dr3-333vc4v17a-t60                 -27262.58917622233",
   "copt_source_line": "78 | 36000.0 11069 stop ok ae0ccc0d | 1e+20 -71836.9293 -- | lr2-22dr3-333vc4v17a-t60",
   "primal_improvement": true,

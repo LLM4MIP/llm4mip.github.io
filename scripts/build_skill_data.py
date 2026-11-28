@@ -127,8 +127,7 @@ def main():
             files.append(('ENGLISH-TRANSLATION.md',ROOT/'docs/english-localization.md'))
         if folder.name.endswith('-current'):
             zip_archive(ROOT/f'downloads/{folder.name}-skill.zip',f'{folder.name}-skill',files)
-        else:
-            archive(ROOT/f'downloads/{folder.name}-skill.tar.gz',files)
+        archive(ROOT/f'downloads/{folder.name}-skill.tar.gz',files)
     evidence=ROOT/'data/skill-study'
     archive(ROOT/'downloads/primal-dual-evidence.tar.gz',[(p.relative_to(ROOT).as_posix(),p) for p in evidence.rglob('*') if p.is_file()]+[('scripts/build_skill_data.py',Path(__file__)),('LICENSE',ROOT/'LICENSE'),('ENGLISH-TRANSLATION.md',ROOT/'docs/english-localization.md'),('data/english-localization-manifest.json',ROOT/'data/english-localization-manifest.json')])
     print(json.dumps(stats))

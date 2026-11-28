@@ -21,6 +21,8 @@ Original strict rational witness, separately graded numerical and independent ex
 
 Use the archived exact primal value rather than the rounded or numerical catalogue display; the original display is retained separately.
 
+**Source credit.** The reported numerical polish builds on fixed-integer repairs of [the published MIPLIB solution](https://miplib.zib.de/instance_details_snp-06-004-052.html).
+
 - Primal validation: Exact rational original-MPS feasibility, zero residual
 - Dual validation: numerical_solver
 - Primal comparison: No counted improvement
@@ -28,10 +30,9 @@ Use the archived exact primal value rather than the rounded or numerical catalog
 
 ## Files and provenance
 
-[Result data](result.json) · [Source research record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/snp-06-004-052/README.md)
+[Result data](result.json) · [Source research record](source.md)
 
-The result bundle contains this summary, the current result data, and the project license.
-Source research records may require repository access. Solver logs and full proof archives
-are not embedded in this compact result bundle. Numerical and tolerance-based conclusions
-retain their stated qualifications; the source-model qualification for tagus is recorded
-in its own result. These are project results against fixed baselines, not a live leaderboard.
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.

@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/tokyometro/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/tokyometro/source.md",
   "v36_source_line": "=best=     tokyometro                               8263.099999999999",
   "copt_source_line": "210 | 36000.0 4316525 stop ok e6a241e4 | 10230.8 6817.12644 33.4 | tokyometro",
   "primal_improvement": false,

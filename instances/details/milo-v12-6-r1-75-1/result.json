@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/milo-v12-6-r1-75-1/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/milo-v12-6-r1-75-1/source.md",
   "v36_source_line": "=best=     milo-v12-6-r1-75-1                       1153756.39820567",
   "copt_source_line": "79 | 36000.0 2496159 stop ok 17c7950 | 1153880.23 1135852.03 1.6 | milo-v12-6-r1-75-1",
   "primal_improvement": false,

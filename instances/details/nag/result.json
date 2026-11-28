@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/nag/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/nag/source.md",
   "v36_source_line": "=best=     nag                                      945",
   "copt_source_line": "89 | 36000.0 46535417 stop better c8577ef4 | 930 465 50.0 | nag",
   "primal_improvement": true,

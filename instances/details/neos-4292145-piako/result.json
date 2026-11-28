@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-4292145-piako/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-4292145-piako/source.md",
   "v36_source_line": "=best=     neos-4292145-piako                       19229.99836942454",
   "copt_source_line": "115 | 36000.0 15613 stop ok 258ef61e | 1e+20 15702.1569 -- | neos-4292145-piako",
   "primal_improvement": false,

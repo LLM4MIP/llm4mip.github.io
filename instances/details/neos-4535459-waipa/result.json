@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": "ee0f4b75e65056cfb4a037871d815412299a6ecc13b5cae88618396345d3a591",
   "selected_solution_sha256": "9487b741164e730bc52133ca519eb27ce5766658dc277441a65ecbefa77e4d72",
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-4535459-waipa/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-4535459-waipa/source.md",
   "v36_source_line": "=best=     neos-4535459-waipa                       26040609.0",
   "copt_source_line": "121 | 663.6 0 stop ok 70786c0a | 1e+20 0 -- | neos-4535459-waipa",
   "primal_improvement": true,

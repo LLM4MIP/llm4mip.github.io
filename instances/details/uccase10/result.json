@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/uccase10/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/uccase10/source.md",
   "v36_source_line": "=best=     uccase10                                 39133.58410997513",
   "copt_source_line": "212 | 36000.0 667131 stop ok 4ea476f8 | 39142.7662 39113.5635 0.0746 | uccase10",
   "primal_improvement": false,

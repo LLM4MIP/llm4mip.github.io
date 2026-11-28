@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/ramos3/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/ramos3/source.md",
   "v36_source_line": "=best=     ramos3                                   186.0",
   "copt_source_line": "163 | 36000.0 13251 stop ok 1e98c669 | 218 146.482178 32.8 | ramos3",
   "primal_improvement": false,

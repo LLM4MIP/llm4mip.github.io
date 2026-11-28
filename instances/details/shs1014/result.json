@@ -16,7 +16,7 @@
   "notes": "Use the archived exact primal value rather than the rounded or numerical catalogue display; the original display is retained separately. Historical COPT lower bound exceeds the archived feasible primal. Kept as a baseline inconsistency, not a valid superiority comparison.",
   "source_model_sha256": "5e952fcc3e11528f903d86d8a0a3eb54be694743c5e5a096fbaaf6edb4bd02a2",
   "selected_solution_sha256": "b2e0be3062543e18015ed81303376e0e5a0a3244e92cf72416b5b057798f27fa",
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/shs1014/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/shs1014/source.md",
   "v36_source_line": "=best=     shs1014                                  22671.19742691877",
   "copt_source_line": "187 | 36000.0 12846 stop fail d30b9b08 | 23122.4633 23116.6794 0.0250 | shs1014",
   "primal_improvement": false,

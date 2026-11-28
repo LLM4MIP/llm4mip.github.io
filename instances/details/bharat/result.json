@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/bharat/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/bharat/source.md",
   "v36_source_line": "=best=     bharat                                   4039608.50665507",
   "copt_source_line": "4 | 36000.0 1 stop better 98a77ad3 | 4053361.39 3783727.85 6.7 | bharat",
   "primal_improvement": true,

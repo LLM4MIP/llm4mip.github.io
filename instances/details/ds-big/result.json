@@ -16,7 +16,7 @@
   "notes": "Numerical difference shown, but frozen project attribution is not upgraded by this arithmetic audit.",
   "source_model_sha256": "1114f15fea99c5719b3d80ff766da83b28b49ff1fe3b8912cf6d012bd39bacb9",
   "selected_solution_sha256": "2589b121423eaa2ee8eb8ddd63e8d20494a1a520c46b4269cc8ab908a2aae73a",
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/ds-big/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/ds-big/source.md",
   "v36_source_line": "=best=     ds-big                                   194.58674798",
   "copt_source_line": "28 | 36000.0 7837 stop ok a4213efb | 316.543831 87.2719112 72.4 | ds-big",
   "primal_improvement": false,

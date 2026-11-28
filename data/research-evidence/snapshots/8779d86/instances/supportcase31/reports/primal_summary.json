@@ -1,0 +1,85 @@
+{
+  "instance": "supportcase31",
+  "role": "primal",
+  "status": "completed",
+  "best_exact": "-1860048649/500",
+  "best_decimal": "-3720097.298",
+  "strict_baseline_exact": "-3720096597/1000",
+  "strict_baseline_decimal": "-3720096.597",
+  "improvement_exact": "701/1000",
+  "improvement_decimal": "0.701",
+  "result_type": "strict_discrete_improvement",
+  "provenance": "New source-model-derived type-pool solver selection, followed by project-constructed original stack assignment. Public best was an external starting point.",
+  "best_solution_sha256": "cdeff359072b51cdbfd6c8af2c645da5d52a1da3657d58521f24d12e88a066a9",
+  "model_sha256": "82bbd5a6f4e48f04df6bf400062cdbbd8453e0bd1ba6360de8d80abb8dae5f22",
+  "validation_grade": "exact_rational_zero_complete_original",
+  "variables": 488882,
+  "rows": 26195,
+  "two_complete_witnesses": [
+    "best.sol",
+    "typepool_lift/pattern_0/candidate.sol"
+  ],
+  "native_crosscheck": "native_fixed_check.json",
+  "global_bound_numerical": "-3720097.298",
+  "numerical_gap": "0",
+  "numerical_optimality_basis": "Exact original-to-typepool source audit plus Gurobi13 and COPT8 zero-gap optimal termination, attained by complete original witness.",
+  "exact_global_optimality_proved": false,
+  "stopping_reason": "Parent explicitly authorized early numerical closure under the user-accepted solver numerical optimum criterion; no further unbounded primal search.",
+  "start_epoch": 1791219425.1433094,
+  "summary_epoch": 1791221904.4585702,
+  "elapsed_to_summary_seconds": 2479.315260887146,
+  "final_archive_elapsed_record": "portable_bundle.json includes archive/replay overhead",
+  "trajectory": [
+    {
+      "result": "partition_dp/result.json",
+      "objective_scaled1000": -3720097298,
+      "epoch": null,
+      "elapsed_s": 34.10926079750061
+    },
+    {
+      "result": "remote_archive/search_copt/run_0019/result.json",
+      "objective_scaled1000": -3720096636,
+      "epoch": 1791220756.4507706,
+      "elapsed_s": 18.561235189437866
+    },
+    {
+      "result": "search_gurobi/run_0000/result.json",
+      "objective_scaled1000": -3720096636,
+      "epoch": 1791220731.0001845,
+      "elapsed_s": 12.22998833656311
+    },
+    {
+      "result": "search_gurobi/run_0027/result.json",
+      "objective_scaled1000": -3720096643,
+      "epoch": 1791220968.3844457,
+      "elapsed_s": 163.9490966796875
+    },
+    {
+      "result": "search_gurobi/run_0033/result.json",
+      "objective_scaled1000": -3720096716,
+      "epoch": 1791221122.5845432,
+      "elapsed_s": 120.50702619552612
+    },
+    {
+      "result": "typepool_lift/pattern_0/result.json",
+      "objective_scaled1000": -3720097298,
+      "epoch": null,
+      "elapsed_s": 95.93579292297363
+    }
+  ],
+  "methods": [
+    "Original COPT automatic baseline, 180s solver limit and 281.566s total, no gain",
+    "Adaptive one through four stack original-matrix neighborhoods; strict small gains",
+    "Type-pool fixed wafer assignment MIP: first all-double pattern timed out; extra-A pattern produced exact original witness",
+    "Independent cardinality-constrained bitset subset-sum: first seed produced 19 double-order stacks and one empty stack, three supply groups exact"
+  ],
+  "negative_and_interrupted_runs_retained": true,
+  "local_threads_share_cpu8": true,
+  "physical_core_limit": 8,
+  "comparison_eligible": false,
+  "limitations": [
+    "Numerical optimality is not a fully rational branch-and-bound certificate. Exact dual work continues in the separately owned dual package.",
+    "Native integer matrix checks only screened candidates; complete original Fraction checks gate every saved best.",
+    "The elapsed DP time includes contention with other task processes sharing CPU8."
+  ]
+}

@@ -19,7 +19,7 @@ Recheck a repaired vector from scratch. Do not round a nearly integral vector an
 
 A zero computed with finite-precision `Decimal` arithmetic is not automatically a fully rational proof. If arithmetic may round, report the precision and error treatment. When mathematical zero tolerance is required, use `Fraction`, integer scaling, interval enclosures, or sufficient provable precision. A feasible point for a rational system need not have a terminating decimal representation, so arbitrary truncation of fractions is invalid.
 
-Source: [the repository's 22-candidate validation protocol](https://github.com/Huangyc98/MIPLIB_openproblem/blob/b329d3812c5acf51733e0e9f7baabdda7b1008d2/docs/comparisons/miplib-v36-primal-copt-validation-20260908/README.md). Its GMP checks use `1e-5` for linear rows and the objective and `1e-4` for integrality; COPT uses `1e-9`. Passing either check does not turn the 22 results into mathematical zero-error certificates.
+Source: [the repository's 22-candidate validation protocol](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/docs/comparisons/miplib-v36-primal-copt-validation-20260908/README.md). Its GMP checks use `1e-5` for linear rows and the objective and `1e-4` for integrality; COPT uses `1e-9`. Passing either check does not turn the 22 results into mathematical zero-error certificates.
 
 ## 2. Objective comparison and strict-improvement thresholds
 

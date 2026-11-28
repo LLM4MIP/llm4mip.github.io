@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-4360552-sangro/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-4360552-sangro/source.md",
   "v36_source_line": "=best=     neos-4360552-sangro                      -8.0",
   "copt_source_line": "118 | 36000.0 17597 stop ok 4fe8814d | -6 -12.0644768 50.3 | neos-4360552-sangro",
   "primal_improvement": false,

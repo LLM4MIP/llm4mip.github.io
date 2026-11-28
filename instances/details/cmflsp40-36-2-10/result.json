@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/cmflsp40-36-2-10/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/cmflsp40-36-2-10/source.md",
   "v36_source_line": "=best=     cmflsp40-36-2-10                         66452234.49456009",
   "copt_source_line": "12 | 36000.0 4333640 stop ok d3d2599e | 68154449.5 64134678.7 5.9 | cmflsp40-36-2-10",
   "primal_improvement": false,

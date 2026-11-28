@@ -21,6 +21,8 @@ Result snapshot: 2026-10-06.
 
 The bound difference is within half of the historical table last displayed digit; do not interpret it as a robust difference.
 
+**Source credit.** The selected incumbent improves [Ed Klotz, MIPLIB solution 4](https://miplib.zib.de/downloads/solutions/supportcase38/4/supportcase38.sol.gz) by changing part of its binary pattern and reoptimizing continuous variables.
+
 - Primal validation: See original-decimal Fraction check in instance package
 - Dual validation: Numerical global bound with structural audits; no independent exact lower-bound certificate is claimed
 - Primal comparison: Attributed improvement
@@ -28,10 +30,9 @@ The bound difference is within half of the historical table last displayed digit
 
 ## Files and provenance
 
-[Result data](result.json) · [Source research record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/supportcase38/README.md)
+[Result data](result.json) · [Source research record](source.md)
 
-The result bundle contains this summary, the current result data, and the project license.
-Source research records may require repository access. Solver logs and full proof archives
-are not embedded in this compact result bundle. Numerical and tolerance-based conclusions
-retain their stated qualifications; the source-model qualification for tagus is recorded
-in its own result. These are project results against fixed baselines, not a live leaderboard.
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.

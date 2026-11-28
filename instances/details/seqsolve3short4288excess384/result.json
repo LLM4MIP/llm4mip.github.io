@@ -16,7 +16,7 @@
   "notes": "Numerical difference shown, but frozen project attribution is not upgraded by this arithmetic audit.",
   "source_model_sha256": "f21e0e0fd71f39f9297de1b7ed93e16e7ec8536896e6b0afb4bb4c93f76fd8ba",
   "selected_solution_sha256": "5445962d4ce6e2432b9456b3121fd7552163054e5bff1936ba6ee03e8de5e115",
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/seqsolve3short4288excess384/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/seqsolve3short4288excess384/source.md",
   "v36_source_line": "=best=     seqsolve3short4288excess384              -40015.0",
   "copt_source_line": "183 | 36000.0 2074 stop ok c4eaee0 | 1e+20 -42615.0595 -- | seqsolve3short4288excess384",
   "primal_improvement": false,

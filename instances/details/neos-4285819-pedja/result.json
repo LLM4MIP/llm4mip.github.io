@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": "b11153eab3dac1345a205fddb182b81dbef6f52e00cc645db4837f575951a266",
   "selected_solution_sha256": "d7d8c51d4793ced187c216197cfd6f65c1358ac59cbd5ff2a1fd923fc2ba9cf7",
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-4285819-pedja/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-4285819-pedja/source.md",
   "v36_source_line": "=best=     neos-4285819-pedja                       88.49933630640803",
   "copt_source_line": "113 | 36000.0 1 stop ok 40483fd3 | 1e+20 63.3949254 -- | neos-4285819-pedja",
   "primal_improvement": false,

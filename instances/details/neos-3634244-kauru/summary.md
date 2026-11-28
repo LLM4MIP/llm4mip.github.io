@@ -19,7 +19,7 @@ Result snapshot: 2026-10-06.
 
 Equitable-minimax-clustering recovery; no incumbent improvement claimed
 
-
+**Source credit.** The primal witness is reconstructed from [the published MIPLIB solution](https://miplib.zib.de/instance_details_neos-3634244-kauru.html) and checked against the untouched MPS.
 
 - Primal validation: Historical evidence grade; see instance report
 - Dual validation: no new certified global bound
@@ -28,10 +28,9 @@ Equitable-minimax-clustering recovery; no incumbent improvement claimed
 
 ## Files and provenance
 
-[Result data](result.json) · [Source research record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-3634244-kauru/README.md)
+[Result data](result.json) · [Source research record](source.md)
 
-The result bundle contains this summary, the current result data, and the project license.
-Source research records may require repository access. Solver logs and full proof archives
-are not embedded in this compact result bundle. Numerical and tolerance-based conclusions
-retain their stated qualifications; the source-model qualification for tagus is recorded
-in its own result. These are project results against fixed baselines, not a live leaderboard.
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.

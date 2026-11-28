@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/ex1010-pi/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/ex1010-pi/source.md",
   "v36_source_line": "=best=     ex1010-pi                                233.0",
   "copt_source_line": "34 | 36000.0 463515 stop ok 8185cd66 | 236 224.057416 5.1 | ex1010-pi",
   "primal_improvement": false,

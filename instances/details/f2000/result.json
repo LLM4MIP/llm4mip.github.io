@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/f2000/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/f2000/source.md",
   "v36_source_line": "=best=     f2000                                    1810.0",
   "copt_source_line": "35 | 36000.0 41660 stop ok 6f6c4194 | 1e+20 1342.95881 -- | f2000",
   "primal_improvement": false,

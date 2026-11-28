@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-4230265-orari/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-4230265-orari/source.md",
   "v36_source_line": "=best=     neos-4230265-orari                       73755.00000000189",
   "copt_source_line": "110 | 36000.0 17245 stop ok d6b3013e | 952898 21013.257 97.8 | neos-4230265-orari",
   "primal_improvement": true,

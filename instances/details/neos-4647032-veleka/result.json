@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-4647032-veleka/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-4647032-veleka/source.md",
   "v36_source_line": "=best=     neos-4647032-veleka                      27214.4801",
   "copt_source_line": "125 | 4403.9 9908956 stop ok ffd03bf7 | 27214.9404 27213.9842 0.0035 | neos-4647032-veleka",
   "primal_improvement": false,

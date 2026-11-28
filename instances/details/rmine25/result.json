@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/rmine25/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/rmine25/source.md",
   "v36_source_line": "=best=     rmine25                                  -15541.66928749976",
   "copt_source_line": "169 | 24484.9 0 stop ok 11d36db3 | -2102.38838 -15667.8428 86.6 | rmine25",
   "primal_improvement": false,

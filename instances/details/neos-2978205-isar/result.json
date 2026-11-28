@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-2978205-isar/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-2978205-isar/source.md",
   "v36_source_line": "=best=     neos-2978205-isar                        -11.92580869",
   "copt_source_line": "96 | 36000.0 1554468 stop ok 5f1a69d6 | -11.9258087 -11.9872276 0.5124 | neos-2978205-isar",
   "primal_improvement": false,

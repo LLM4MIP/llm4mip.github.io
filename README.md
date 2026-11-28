@@ -23,9 +23,10 @@ an equal-budget causal comparison or a live MIPLIB leaderboard.
 - `skill/`: the separately frozen 20-instance skill comparison.
 - `solver-replacement/`: workflow discussion and comparison evidence.
 
-Per-instance bundles contain the current summary, result JSON and license.
-They link to source research records, which may require repository access;
-full experiment logs and proof archives are not embedded in these compact bundles.
+Per-instance bundles contain the current summary, result JSON, source research
+record and license. The website hosts the same source files for direct access.
+The source records retain their original language. The public copies omit
+private environment details and links to unpublished files.
 
 ## Rebuild and validate
 

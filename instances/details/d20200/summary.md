@@ -19,7 +19,7 @@ Result snapshot: 2026-10-06.
 
 Custom tree incomplete: 33 pending subtrees; no new bound
 
-
+**Source credit.** The verified value of 12,237 comes from [Mars Davletshin’s MIPLIB solution 4](https://miplib.zib.de/downloads/solutions/d20200/4/d20200.sol.gz), obtained with OptVerse and checked by LLM4MIP.
 
 - Primal validation: Historical evidence grade; see instance report
 - Dual validation: 12,232 solver; 12,230 independently exact
@@ -28,10 +28,9 @@ Custom tree incomplete: 33 pending subtrees; no new bound
 
 ## Files and provenance
 
-[Result data](result.json) · [Source research record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/d20200/README.md)
+[Result data](result.json) · [Source research record](source.md)
 
-The result bundle contains this summary, the current result data, and the project license.
-Source research records may require repository access. Solver logs and full proof archives
-are not embedded in this compact result bundle. Numerical and tolerance-based conclusions
-retain their stated qualifications; the source-model qualification for tagus is recorded
-in its own result. These are project results against fixed baselines, not a live leaderboard.
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.

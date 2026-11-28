@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/ger50-17-ptp-pop-3t/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/ger50-17-ptp-pop-3t/source.md",
   "v36_source_line": "=best=     ger50-17-ptp-pop-3t                      5224.5144",
   "copt_source_line": "54 | 36000.0 1282844 stop ok 7844600f | 5341.3766 4123.52638 22.8 | ger50-17-ptp-pop-3t",
   "primal_improvement": false,

@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-5266653-tugela/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-5266653-tugela/source.md",
   "v36_source_line": "=best=     neos-5266653-tugela                      65505.2005752763",
   "copt_source_line": "132 | 36000.0 1335060 stop ok c7776d72 | 86978.0071 40074.8618 53.9 | neos-5266653-tugela",
   "primal_improvement": true,

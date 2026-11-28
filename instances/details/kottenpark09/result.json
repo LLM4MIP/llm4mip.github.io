@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": "d184489b964e4bba3ea0e550257e173fd1548a2a824ad6c96953f106e1b6f4c6",
   "selected_solution_sha256": "a5aa2768d227ad8a4b9cf89dac03bb540c1066d4892a2f3f8ed4a5bb3a943c0e",
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/kottenpark09/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/kottenpark09/source.md",
   "v36_source_line": "=best=     kottenpark09                             1715.0",
   "copt_source_line": "73 | 36000.0 1 stop ok 27335ea8 | 1e+20 183.5 -- | kottenpark09",
   "primal_improvement": false,

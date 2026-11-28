@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-3009394-lami/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-3009394-lami/source.md",
   "v36_source_line": "=best=     neos-3009394-lami                        5.5",
   "copt_source_line": "98 | 36000.0 245860428 stop ok 5ea711fa | 5.5 1.92857143 64.9 | neos-3009394-lami",
   "primal_improvement": false,

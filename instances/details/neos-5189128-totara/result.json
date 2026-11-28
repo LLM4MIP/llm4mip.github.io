@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-5189128-totara/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-5189128-totara/source.md",
   "v36_source_line": "=best=     neos-5189128-totara                      6459876.138513831",
   "copt_source_line": "130 | 36000.0 131546 stop ok b37c0463 | 1e+20 501198.807 -- | neos-5189128-totara",
   "primal_improvement": true,

@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/skills-research/comparisons/per_instance_comparison.csv",
+  "instance_evidence_url": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
   "v36_source_line": "=best=     graphdraw-grafo2                         68613.49999999868",
   "copt_source_line": "62 | 36000.0 4222 stop ok 2e8f8787 | 109951.5 36314.1643 67.0 | graphdraw-grafo2",
   "primal_improvement": true,

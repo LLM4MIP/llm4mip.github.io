@@ -21,6 +21,8 @@ historically accepted numerical witness; not uniformly revalidated; exact fixed-
 
 Numerical difference shown, but frozen project attribution is not upgraded by this arithmetic audit.
 
+**Source credit.** The reported primal retains the binary setup decisions from [Hans Mittelmann, MIPLIB solution 3](https://miplib.zib.de/downloads/solutions/cmflsp60-36-2-6/3/cmflsp60-36-2-6.sol.gz). The continuous-variable change meets the study’s 1e-6 check.
+
 - Primal validation: Historical evidence grade; see instance report
 - Dual validation: dual skill Gurobi
 - Primal comparison: Numerically better; not project-attributed
@@ -28,10 +30,9 @@ Numerical difference shown, but frozen project attribution is not upgraded by th
 
 ## Files and provenance
 
-[Result data](result.json) · [Source research record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/skills-research/comparisons/per_instance_comparison.csv)
+[Result data](result.json) · [Source research record](../../../data/research-evidence/per_instance_comparison.csv)
 
-The result bundle contains this summary, the current result data, and the project license.
-Source research records may require repository access. Solver logs and full proof archives
-are not embedded in this compact result bundle. Numerical and tolerance-based conclusions
-retain their stated qualifications; the source-model qualification for tagus is recorded
-in its own result. These are project results against fixed baselines, not a live leaderboard.
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.

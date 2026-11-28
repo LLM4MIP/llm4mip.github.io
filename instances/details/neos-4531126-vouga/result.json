@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-4531126-vouga/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-4531126-vouga/source.md",
   "v36_source_line": "=best=     neos-4531126-vouga                       13216.63396836053",
   "copt_source_line": "119 | 36000.0 2392 stop ok e4a14f2 | 1e+20 412238.281 -- | neos-4531126-vouga",
   "primal_improvement": false,

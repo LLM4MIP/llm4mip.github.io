@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/nj3/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/nj3/source.md",
   "v36_source_line": "=unkn=     nj3                                      ",
   "copt_source_line": "136 | 36000.0 351 stop ok 20def11f | 1e+20 26.6759647 -- | nj3",
   "primal_improvement": true,

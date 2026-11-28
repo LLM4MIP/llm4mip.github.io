@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/dws012-03/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/dws012-03/source.md",
   "v36_source_line": "=best=     dws012-03                                140473.5764898607",
   "copt_source_line": "31 | 36000.0 660757 stop ok fc8a83c0 | 1e+20 63290.0397 -- | dws012-03",
   "primal_improvement": false,

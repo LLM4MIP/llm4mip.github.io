@@ -49,7 +49,15 @@
     archive.href = record.archive;
     archive.download = "";
     archive.textContent = `Result bundle · ${formatBytes(record.archiveBytes)}`;
-    wrap.append(summary, archive);
+    wrap.append(summary);
+    if (record.sourceUrl?.startsWith("https://llm4mip.github.io/")) {
+      const source = document.createElement("a");
+      source.className = "button small";
+      source.href = new URL(record.sourceUrl).pathname;
+      source.textContent = "Source record";
+      wrap.append(source);
+    }
+    wrap.append(archive);
     const meta = document.createElement("span");
     meta.className = "download-meta";
     meta.textContent = `${record.includedFiles} result files · SHA-256 ${record.archiveSha256.slice(0, 12)}…`;

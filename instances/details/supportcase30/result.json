@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/supportcase30/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/supportcase30/source.md",
   "v36_source_line": "=unkn=     supportcase30                            ",
   "copt_source_line": "202 | 36000.0 1698587 stop ok 35083209 | 1e+20 0 -- | supportcase30",
   "primal_improvement": false,

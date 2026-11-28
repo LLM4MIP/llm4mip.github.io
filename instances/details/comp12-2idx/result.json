@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/comp12-2idx/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/comp12-2idx/source.md",
   "v36_source_line": "=best=     comp12-2idx                              277.0",
   "copt_source_line": "14 | 36000.0 129884 stop ok af819628 | 293 180.108268 38.5 | comp12-2idx",
   "primal_improvement": false,

@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/sct5/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/sct5/source.md",
   "v36_source_line": "=best=     sct5                                     -228.1291920717949",
   "copt_source_line": "180 | 36000.0 1039371 stop ok fe8bddc6 | -228.106717 -228.154186 0.0208 | sct5",
   "primal_improvement": false,

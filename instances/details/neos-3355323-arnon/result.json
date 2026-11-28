@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-3355323-arnon/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-3355323-arnon/source.md",
   "v36_source_line": "=unkn=     neos-3355323-arnon                       ",
   "copt_source_line": "101 | 36000.0 53396532 stop ok 69891086 | 1e+20 0 -- | neos-3355323-arnon",
   "primal_improvement": false,

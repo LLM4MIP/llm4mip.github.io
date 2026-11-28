@@ -16,7 +16,7 @@
   "notes": "Numerical difference shown, but frozen project attribution is not upgraded by this arithmetic audit.",
   "source_model_sha256": "b1364d3147834de324008686b08508b915e702096141c469b952f9b659691c97",
   "selected_solution_sha256": "8dd90e723fe9f16dcd721c52e4d1f6ff5b08655d84f2c2aba89888d884a9fc25",
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/tpl-tub-ws1617/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/tpl-tub-ws1617/source.md",
   "v36_source_line": "=best=     tpl-tub-ws1617                           121066.0",
   "copt_source_line": "211 | 36000.0 255 stop ok 5abfd92a | 561224 120987.401 78.4 | tpl-tub-ws1617",
   "primal_improvement": false,

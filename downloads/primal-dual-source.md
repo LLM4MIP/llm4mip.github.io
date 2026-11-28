@@ -3,7 +3,7 @@
 Source: Huangyc98/MIPLIB_openproblem, branch organize/complete-results-20260921,
 commit b63b89634917ccde2f9e7dc7aefe1583a3eb55e8.
 
-The source-manifest.json in the evidence package records source paths and SHA-256 hashes. Original tables and study reports are copied unchanged. The focused CSV is a derived view, not a renamed experiment.
+The [source manifest](../data/skill-study/source-manifest.json) records source paths and SHA-256 hashes. The published tables and reports preserve the original numerical results and comparison criteria. The focused CSV is a derived view, not a renamed experiment.
 
 - Primal baseline: no_skill_primal. Treatment: primal_skill_primal. Absolute tolerance 1e-7. The tally is 10/9/1 against general AI and 17/1/2 against the best recorded solver primal. ns1456591 is accepted under its original 1e-6 row and integrality tolerances, with maximum violations 9.9e-7. Its numerical advantage is counted under that historical protocol, not as a strictly feasible improvement beyond the exact optimum.
 - Dual baseline: no_skill_dual. Treatment: dual_gurobi_strongest. Absolute tolerance 1e-7. Outcome 17/1/2. Independent certified values remain a separate column.
@@ -13,7 +13,7 @@ The source-manifest.json in the evidence package records source paths and SHA-25
 
 Primal/dual runs were independent, with different historical budgets and resources from the no-skill AI. The combined result is a post-hoc portfolio, not an online same-budget speedup. Witnesses retain original acceptance tolerances; no new solver runs or uniform revalidation were performed here.
 
-Frozen experimental packages and later current packages are separately named. The experiment did not use the later COPT-first primal skill. Original reports retain historical labels and references; this page does not reattribute their results.
+Frozen experimental packages and later current packages are separately named. The experiment did not use the later COPT-first primal skill. The packages link to [published research records](../data/research-evidence/snapshots/b329d38/README.md) from the original skill corpus. They retain historical source commits and result attributions.
 
 Rebuild in LLM4MIP: python scripts/build_skill_data.py (Python standard library, no network or solver). The evidence archive contains source data, skill packages, manifest, builder and license; full large models and complete remote logs are not embedded.
 

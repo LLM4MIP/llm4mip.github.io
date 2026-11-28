@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/ger50-17-trans-pop-3t/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/ger50-17-trans-pop-3t/source.md",
   "v36_source_line": "=best=     ger50-17-trans-pop-3t                    4038.441",
   "copt_source_line": "56 | 36000.0 263357 stop ok cf0afe49 | 4394.0664 3884.84515 11.6 | ger50-17-trans-pop-3t",
   "primal_improvement": false,

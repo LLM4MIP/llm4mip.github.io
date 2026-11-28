@@ -16,7 +16,7 @@
   "notes": "Numerical difference shown, but frozen project attribution is not upgraded by this arithmetic audit.",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/dlr1/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/dlr1/source.md",
   "v36_source_line": "=best=     dlr1                                     2708064.1369803",
   "copt_source_line": "26 | 36000.0 1 stop ok 8afdaacd | 4390789.85 -1e+20 -- | dlr1",
   "primal_improvement": false,

@@ -19,7 +19,7 @@ Result snapshot: 2026-10-06.
 
 Best known path reproduced; extensive cell-projection/LNS search; global optimum open
 
-
+**Source credit.** The 497-cell path was seeded from [DeepMind, MIPLIB solution 3](https://miplib.zib.de/downloads/solutions/xmas10-2/3/xmas10-2.sol.gz). LLM4MIP reconstructed the continuous flow and rechecked the complete MPS solution.
 
 - Primal validation: Historical evidence grade; see instance report
 - Dual validation: 511 cells official; 515 study solver
@@ -28,10 +28,9 @@ Best known path reproduced; extensive cell-projection/LNS search; global optimum
 
 ## Files and provenance
 
-[Result data](result.json) · [Source research record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/xmas10-2/README.md)
+[Result data](result.json) · [Source research record](source.md)
 
-The result bundle contains this summary, the current result data, and the project license.
-Source research records may require repository access. Solver logs and full proof archives
-are not embedded in this compact result bundle. Numerical and tolerance-based conclusions
-retain their stated qualifications; the source-model qualification for tagus is recorded
-in its own result. These are project results against fixed baselines, not a live leaderboard.
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.

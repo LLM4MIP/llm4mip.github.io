@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/graph40-20-1rand/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/graph40-20-1rand/source.md",
   "v36_source_line": "=best=     graph40-20-1rand                         -15",
   "copt_source_line": "59 | 36000.0 1 stop ok 27a68c66 | -15 -134.42884 88.8 | graph40-20-1rand",
   "primal_improvement": false,

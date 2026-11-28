@@ -2,11 +2,11 @@
 
 ## Evidence and reading scope
 
-Source: [Huangyc98/MIPLIB_openproblem, pinned snapshot](https://github.com/Huangyc98/MIPLIB_openproblem/tree/b329d3812c5acf51733e0e9f7baabdda7b1008d2), commit `b329d3812c5acf51733e0e9f7baabdda7b1008d2` (2026-09-14). Synthesis prepared 2026-09-16. The fixed 2026-09-04 MIPLIB-open cohort contains 112 studied instances, of which the repository lists 30 optimal and 2 infeasible; historical `rmine14` is outside that cohort. These are repository conclusions, not a claim that MIPLIB has accepted 32 new closures.
+Source: [Huangyc98/MIPLIB_openproblem, pinned snapshot](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/README.md), commit `b329d3812c5acf51733e0e9f7baabdda7b1008d2` (2026-09-14). Synthesis prepared 2026-09-16. The fixed 2026-09-04 MIPLIB-open cohort contains 112 studied instances, of which the repository lists 30 optimal and 2 infeasible; historical `rmine14` is outside that cohort. These are repository conclusions, not a claim that MIPLIB has accepted 32 new closures.
 
-The repository's [dual comparison table](https://github.com/Huangyc98/MIPLIB_openproblem/blob/b329d3812c5acf51733e0e9f7baabdda7b1008d2/README.md#dual-bound-improvements-over-copt-10h) lists 41 improvements against a frozen COPT table. It is not a same-hardware/same-budget trial. Portable bounds can be weaker than historical numerical bounds, as in `rmine25`; certification progress and numerical improvement differ.
+The repository's [dual comparison table](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/README.md#dual-bound-improvements-over-copt-10h) lists 41 improvements against a frozen COPT table. It is not a same-hardware/same-budget trial. Portable bounds can be weaker than historical numerical bounds, as in `rmine25`; certification progress and numerical improvement differ.
 
-This skill uses the existing full-cohort README inventory, solved-case summaries, selected reports, and the newer [20-case dual audit](https://github.com/Huangyc98/MIPLIB_openproblem/blob/b329d3812c5acf51733e0e9f7baabdda7b1008d2/docs/dual-bound-audit-2026-09-14/SUMMARY_20.zh.md). It does not rerun the 112 optimizations or independently replay their archived proofs. The September 14 audit supersedes older evidence labels/rounded values in some README rows. Its 20 cases must not be confused with any separate user's 20-instance primal campaign.
+This skill uses the existing full-cohort README inventory, solved-case summaries, selected reports, and the newer [20-case dual audit](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/docs/dual-bound-audit-2026-09-14/SUMMARY_20.zh.md). It does not rerun the 112 optimizations or independently replay their archived proofs. The September 14 audit supersedes older evidence labels/rounded values in some README rows. Its 20 cases must not be confused with any separate user's 20-instance primal campaign.
 
 `corpus-index.json` contains all 112 names, source links/hashes, repository summaries, the 32 closure records and 41 comparison rows; audit fields are preserved separately instead of silently rewriting historical tables. Search only the desired instance. Mechanism transfer below is retrospective synthesis unless the original logs explicitly establish the original decision rationale.
 
@@ -22,7 +22,7 @@ A small binary release-suffix master is a global relaxation. Complete binary bra
 
 **Transfer:** identify objective selections hidden by many auxiliaries; derive safe cumulative constraints; optimize the compact global relaxation and transfer its dual bound. Do not substitute latest start for completion deadline: that error invalidated earlier energy reasoning. Do not cite slightly higher floating-point printed values as literal exact bounds.
 
-Source: [complete FHNW proof](https://github.com/Huangyc98/MIPLIB_openproblem/blob/b329d3812c5acf51733e0e9f7baabdda7b1008d2/docs/dual-bound-audit-2026-09-14/proofs/fhnw-complete-proof.md).
+Source: [complete FHNW proof](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/docs/dual-bound-audit-2026-09-14/proofs/fhnw-complete-proof.md).
 
 ## 2. Replace continuous geometry by order, matching and arithmetic
 
@@ -54,7 +54,7 @@ Respectively: route/subset partition DP; spanning-tree DP plus a cheap exclusion
 
 `allcolor58` has 42 odd-demand stores whose even configurations each require a penalty; `assign1-10-4` uses exact categorical overlap counting. For `ramos3`, coverage inequalities plus their equality cases exclude a 155-point covering; finite lemma enumeration supports a complete global contradiction. `sorrell7` partitions a binary-string selection by Hamming weight, combines constant-weight counting bounds and proves cardinality ≤210. Neither of the latter two bounds alone proves optimality.
 
-**Transfer:** start with aggregate counting, then inspect equality cases to strengthen a weak bound. A finite checker for one lemma does not establish the global summation argument. Sources: [ramos3 proof](https://github.com/Huangyc98/MIPLIB_openproblem/blob/b329d3812c5acf51733e0e9f7baabdda7b1008d2/docs/dual-bound-audit-2026-09-14/proofs/ramos3-complete-proof.md), [sorrell7 proof](https://github.com/Huangyc98/MIPLIB_openproblem/blob/b329d3812c5acf51733e0e9f7baabdda7b1008d2/docs/dual-bound-audit-2026-09-14/proofs/sorrell7-complete-proof.md).
+**Transfer:** start with aggregate counting, then inspect equality cases to strengthen a weak bound. A finite checker for one lemma does not establish the global summation argument. Sources: [ramos3 proof](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/docs/dual-bound-audit-2026-09-14/proofs/ramos3-complete-proof.md), [sorrell7 proof](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/docs/dual-bound-audit-2026-09-14/proofs/sorrell7-complete-proof.md).
 
 ## 6. Prove only the next impossible level
 
@@ -87,7 +87,7 @@ CVRP needs more: the MPS permits a range of fleet sizes. A fixed-five or fixed-n
 | `sing11` | Full-model root-cut work after local primal neighborhoods plateau | Numeric LB 18,853,382.0323116. This does not certify a portable bound or validate incomplete decomposition |
 | `cmflsp40-36-2-10`, `siena1`, `neos-3355120-tarago`, `nag` | Full-model global numerical solver bounds | Preserve solver/model provenance; cmflsp's original runner is missing in the audit |
 
-The graphdraw proof is particularly reusable: all coordinates in a small group remain free; original bounds justify conservative boxes; four separation directions cover every placement; each leaf has a rational LP bound; groups share vertices but not charged edges. Source: [complete graphdraw proof](https://github.com/Huangyc98/MIPLIB_openproblem/blob/b329d3812c5acf51733e0e9f7baabdda7b1008d2/docs/dual-bound-audit-2026-09-14/proofs/graphdraw-complete-proof.md).
+The graphdraw proof is particularly reusable: all coordinates in a small group remain free; original bounds justify conservative boxes; four separation directions cover every placement; each leaf has a rational LP bound; groups share vertices but not charged edges. Source: [complete graphdraw proof](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/docs/dual-bound-audit-2026-09-14/proofs/graphdraw-complete-proof.md).
 
 The remaining closure, `minutedispatchstrategy`, illustrates the limit of numerical evidence: original-model zero-gap numerical closure is archived around 3109.9034777596576, but the newer audit retains a conflict with an old PDF primal value. It must not be advertised as an uncontested portable exact proof.
 

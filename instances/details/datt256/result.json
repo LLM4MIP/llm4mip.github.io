@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/datt256/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/datt256/source.md",
   "v36_source_line": "=unkn=     datt256                                  ",
   "copt_source_line": "23 | 36000.0 464 stop ok 54e63b35 | 1e+20 256 -- | datt256",
   "primal_improvement": false,

@@ -16,7 +16,7 @@
   "notes": "Numerical difference shown, but frozen project attribution is not upgraded by this arithmetic audit.",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-5041822-cockle/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-5041822-cockle/source.md",
   "v36_source_line": "=best=     neos-5041822-cockle                      5724245.704467608",
   "copt_source_line": "126 | 36000.0 116014 stop ok 337ef2f2 | 5738997.18 5697141.9 0.7293 | neos-5041822-cockle",
   "primal_improvement": false,

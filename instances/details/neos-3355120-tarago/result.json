@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-3355120-tarago/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-3355120-tarago/source.md",
   "v36_source_line": "=best=     neos-3355120-tarago                      -11115971.493905",
   "copt_source_line": "100 | 36000.0 208348 stop ok c363796f | -9056920.56 -11712060.9 22.7 | neos-3355120-tarago",
   "primal_improvement": false,

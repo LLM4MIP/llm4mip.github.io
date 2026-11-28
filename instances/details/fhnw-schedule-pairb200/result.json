@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/fhnw-schedule-pairb200/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/fhnw-schedule-pairb200/source.md",
   "v36_source_line": "=best=     fhnw-schedule-pairb200                   -19.24094384259708",
   "copt_source_line": "46 | 36000.0 499406 stop ok 6db4f773 | -14.017227 -51.5610835 72.8 | fhnw-schedule-pairb200",
   "primal_improvement": true,

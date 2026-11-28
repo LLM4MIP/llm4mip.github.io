@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": "b0c8915ad29aaab53aa809b62ca2bdf8398f03aad27b07c58d98f3217e67c48e",
   "selected_solution_sha256": "fe664d45c274bbcdb69cc4afb1358c1b4161dc8c32e85c70d573544e091c9f53",
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/ivu59/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/ivu59/source.md",
   "v36_source_line": "=best=     ivu59                                    927.8947518206729",
   "copt_source_line": "72 | 2475.7 0 stop ok ebaa0ae6 | 1510.60395 884.788371 41.4 | ivu59",
   "primal_improvement": true,

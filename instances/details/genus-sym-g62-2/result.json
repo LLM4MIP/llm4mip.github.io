@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/genus-sym-g62-2/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/genus-sym-g62-2/source.md",
   "v36_source_line": "=best=     genus-sym-g62-2                          -38.0",
   "copt_source_line": "52 | 36000.0 40316 stop ok 7eec8a2e | -26 -54 51.9 | genus-sym-g62-2",
   "primal_improvement": false,

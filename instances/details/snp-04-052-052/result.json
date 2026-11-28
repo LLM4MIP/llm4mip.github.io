@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": "b14fae320fb6f7912cb767088d611966a3367f49b7e6c151b973c5a8a8514d31",
   "selected_solution_sha256": "ec7e9932d2fe05d1fce587bd809cdf65256abd95e7b6e73b8331abeacf5c4475",
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/snp-04-052-052/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/snp-04-052-052/source.md",
   "v36_source_line": "=best=     snp-04-052-052                           881796490.7470638",
   "copt_source_line": "193 | 36000.0 883419 stop ok b8b2d66 | 4.70676615e+09 843534432 82.1 | snp-04-052-052",
   "primal_improvement": true,

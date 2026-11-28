@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/neos-2629914-sudost/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/neos-2629914-sudost/source.md",
   "v36_source_line": "=best=     neos-2629914-sudost                      48180",
   "copt_source_line": "94 | 36000.0 359771 stop ok 57b9f3c3 | 48364 42387.0653 12.4 | neos-2629914-sudost",
   "primal_improvement": false,

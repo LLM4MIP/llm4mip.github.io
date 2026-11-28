@@ -16,7 +16,7 @@
   "notes": "Use the archived exact primal value rather than the rounded or numerical catalogue display; the original display is retained separately.",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/nb10tb/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/nb10tb/source.md",
   "v36_source_line": "=best=     nb10tb                                   13796452423.08137",
   "copt_source_line": "90 | 36000.0 615 stop ok 2272458c | 1.4161795e+10 1.33301713e+10 5.9 | nb10tb",
   "primal_improvement": true,

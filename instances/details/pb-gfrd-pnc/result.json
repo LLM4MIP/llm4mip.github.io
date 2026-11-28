@@ -16,7 +16,7 @@
   "notes": "",
   "source_model_sha256": null,
   "selected_solution_sha256": null,
-  "instance_evidence_url": "https://github.com/Huangyc98/MIPLIB_openproblem/blob/organize/complete-results-20260921/instances/pb-gfrd-pnc/README.md",
+  "instance_evidence_url": "https://llm4mip.github.io/instances/details/pb-gfrd-pnc/source.md",
   "v36_source_line": "=best=     pb-gfrd-pnc                              8844.0",
   "copt_source_line": "151 | 36000.0 968691 stop ok 699a93c5 | 1e+20 8521.83408 -- | pb-gfrd-pnc",
   "primal_improvement": false,
