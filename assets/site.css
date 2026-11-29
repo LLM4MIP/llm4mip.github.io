@@ -139,6 +139,14 @@ p { margin: 0 0 1rem; text-align: justify; }
 .home-page .metric-grid { padding: 1.1rem 1.25rem; background: linear-gradient(110deg, #fcf7f6 0%, #f5e8e6 100%); }
 .home-page .research-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
 .home-page .research-links > a { align-items: flex-start; padding-block: 1rem; border-bottom: 0; }
+.home-page .section + .related-works-brief { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.15rem; margin-top: 1.2rem; padding-top: 0.8rem; }
+.related-works-brief h2 { font-size: 1rem; }
+.related-works-brief ul { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0; padding: 0; list-style: none; }
+.related-works-brief a { display: inline-flex; align-items: baseline; gap: 0.45rem; padding: 0.34rem 0.6rem; border: 1px solid #e4d6d3; border-radius: 4px; background: var(--cardinal-wash); color: var(--ink); font-size: 0.84rem; font-weight: 600; text-decoration: none; }
+.related-works-brief a:hover { border-color: #c5a29d; color: var(--cardinal); }
+.related-works-brief .link-arrow { margin-left: 0; }
+.related-works-brief time, .related-works-list time { color: var(--muted); font-size: 0.75rem; font-weight: 400; white-space: nowrap; }
+.related-works-list time { margin-inline-start: 0.5rem; }
 .news-section { padding: 0; overflow: hidden; border: 1px solid #ead5d2; border-left: 3px solid var(--cardinal); border-radius: 3px; background: linear-gradient(110deg, var(--paper) 0%, var(--cardinal-wash) 100%); }
 .home-page .news-section > h2 { margin: 0; padding: 0.5rem 0.85rem 0.4rem; border-bottom: 1px solid #ead5d2; color: var(--cardinal); font-size: 0.68rem; font-weight: 650; letter-spacing: 0.09em; text-transform: uppercase; }
 .news-list { display: grid; }
