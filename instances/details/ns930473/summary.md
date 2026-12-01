@@ -1,0 +1,40 @@
+# ns930473
+
+Result snapshot: 2026-10-06.
+
+[Evidence and reproduction notes](EVIDENCE.md)
+
+## Current result
+
+- Conclusion: Optimal
+- Primal bound: 821466
+- Dual bound: 821466
+- Normalized gap: 0
+- Primal improvement vs MIPLIB v36: False
+- MIPLIB v36 primal: 821466
+- Primal difference (baseline minus result): 0
+- Dual improvement vs historical COPT 10h: True
+- Historical COPT 10h dual: 1899.50067
+- Dual difference (result minus baseline): 819566.49933
+
+## Verification and qualifications
+
+The source arc graph forces increasing pickups followed by increasing deliveries, with at most15 requests per vehicle. Complete exact pricing covers2760 subproblems. Two independent Python integer DPs reproduce the certificate821466, matching the original feasible witness.
+
+
+
+- Primal validation: exact
+- Dual validation: exact
+- Primal comparison: No difference above 1e-7
+- Dual comparison: Improved
+
+## Files and provenance
+
+[Result data](result.json) · [Source research record](source.md)
+
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.
+
+The bundle also includes the evidence and reproduction notes linked above.

@@ -1,0 +1,13 @@
+{
+  "instances": 217,
+  "optimal": 49,
+  "infeasible": 2,
+  "unbounded": 1,
+  "open": 165,
+  "resolved": 52,
+  "first_finite": 5,
+  "primal_improvements": 59,
+  "dual_improvements": 136,
+  "updated": "2026-10-07",
+  "result_snapshot": "2026-10-06"
+}

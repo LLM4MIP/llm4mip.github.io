@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Comparative analysis of whether LLMs can fully replace optimization solvers, based on the LLM4MIP benchmark and a 20-instance workflow comparison.">
+  <title>Can LLMs Fully Replace Solvers? | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../assets/site.css?v=7c8daa06">
+</head>
+<body class="detail-page solver-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../"><img class="brand-icon" src="../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../">Overview</a>
+        <a href="../instances/">Instances</a>
+        <a href="../skill/">Skill comparison</a>
+        <a href="../related-works/" target="_blank" rel="noopener" aria-label="Recent related works (opens in a new tab)">Recent related works</a>
+        <a href="./" aria-current="page">Replace solvers?</a>
+        <!-- Temporarily hidden: <a href="../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+    <div class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">Discussion</p>
+        <h1>Can LLMs fully replace solvers?</h1>
+        <p class="dek">In the reported benchmark, LLMs did not replace optimization solvers. The workflow used LLMs to propose structural hypotheses, computational backends to search and bound, and independent checkers to validate results.</p>
+        <div class="hero-actions">
+          <a class="button" href="../skill/">Explore the comparison</a>
+          <a class="button ghost" href="../downloads/skill-comparison.csv">Download results CSV</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page-shell" tabindex="-1">
+    <div class="content">
+      <section class="section verdict" aria-labelledby="verdict-heading">
+        <div class="verdict-copy">
+          <p class="eyebrow">Benchmark conclusion</p>
+          <h2 id="verdict-heading">What the benchmark establishes</h2>
+          <p>The LLM did not independently certify feasibility, compute valid global dual bounds, or validate its own reductions. MILP solvers, SAT engines, exact dynamic programs, exhaustive searches, rational arithmetic, and deterministic original-model audits performed the computational search and verification tasks.</p>
+          <p>This is an empirical finding, not an impossibility theorem. The observed workflow did not replace solvers; the result does not establish that future systems cannot replace a particular computational component.</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="roles-heading">
+        <div class="section-head"><div><p class="eyebrow">What “solve” meant</p><h2 id="roles-heading">Roles in the computational workflow</h2></div></div>
+        <div class="division">
+          <article><p class="eyebrow">LLM</p><h3>Interpret and propose</h3><p>Recover formulation semantics, connect matrix patterns to algorithms, propose reductions and invariants, design falsification tests, and coordinate certificate construction.</p></article>
+          <article><p class="eyebrow">Backend</p><h3>Search and bound</h3><p>Find feasible points, optimize reduced models, enumerate finite state spaces, refute cutoffs, and compute numerical lower bounds or exact lower-bound certificates.</p></article>
+          <article><p class="eyebrow">Checker</p><h3>Accept or reject</h3><p>Replay proof traces, verify rational certificates, audit every original row, test mapping directions, and prevent claims from exceeding their verified scope.</p></article>
+        </div>
+        <div class="callout"><p><strong>Acceptance rule:</strong> no benchmark result is accepted solely from an LLM output. A hypothesis is reported as a result only after computational testing and independent validation appropriate to the claim.</p></div>
+      </section>
+
+      <section class="section" aria-labelledby="mixed-heading">
+        <div class="section-head">
+          <div><p class="eyebrow">20-instance comparison</p><h2 id="mixed-heading">Primal and dual bounds favor different workflows</h2></div>
+          <p>Choose a metric. “Skill-guided” means use of one structure-research workflow; it does not mean LLM-only.</p>
+        </div>
+        <div class="panel">
+          <div class="tabs" role="group" aria-label="Comparison metric">
+            <button type="button" data-metric="primal" aria-pressed="true">Primal bound</button>
+            <button type="button" data-metric="dual" aria-pressed="false">Dual bound</button>
+            <button type="button" data-metric="gap" aria-pressed="false">Relative gap</button>
+            <button type="button" data-metric="strict" aria-pressed="false">Strict primal-bound improvements</button>
+            <button type="button" data-metric="closure" aria-pressed="false">Certified optimality</button>
+          </div>
+          <h3 id="metric-title" class="chart-title"></h3>
+          <p id="metric-note" class="chart-note" aria-live="polite"></p>
+          <div id="metric-chart"></div>
+        </div>
+        <p>The structure-guided arm produced the better primal bound on 11 of 20 instances, four strict primal-bound improvements over its frozen public baseline, and certified global optimality for two instances. The comparison arm produced the stronger dual bound on 12 of 20 and the smaller relative gap on 11. Improving primal bounds does not replace global dual bounding; strong branch-and-bound performance does not by itself yield a portable optimality certificate.</p>
+        <p class="note">Six skill-arm primal bounds were tolerance-indexed. The two comparison-study certified global optima—<span class="mono">ns1456591</span> and <span class="mono">neos-3682128-sandon</span>—are included once in the complete 217-instance catalogue; this 20-instance experiment remains a separate comparison.</p>
+      </section>
+
+      <section class="section" aria-labelledby="verification-heading">
+        <div class="section-head"><div><p class="eyebrow">Benchmark-wide validation results</p><h2 id="verification-heading">52 resolved instances across the complete study</h2></div></div>
+        <div class="panel"><p>The 217-instance study reports 49 optimal, 2 infeasible and 1 unbounded result, together with 59 primal-bound and 136 dual-bound improvements. Exact certificates, numerical solver results, tolerance-accepted closures and source-model qualifications are documented individually.</p><a href="../instances/">Inspect all results and verification summaries →</a></div>
+      </section>
+
+      <section class="section" aria-labelledby="inspect-heading">
+        <div class="section-head"><div><p class="eyebrow">Paired benchmark results</p><h2 id="inspect-heading">Instance-level bound comparison</h2></div><a href="../downloads/skill-comparison.csv">Download CSV</a></div>
+        <div class="controls">
+          <div class="field"><label for="comparison-search">Search instance, method, or final status</label><input id="comparison-search" type="search" placeholder="Try “configuration” or “graphdraw”" autocomplete="off"></div>
+          <div class="field"><label for="comparison-filter">Outcome filter</label><select id="comparison-filter"><option value="all">All 20</option><option value="skill-primal">Skill better primal bound</option><option value="skill-dual">Skill better dual bound</option><option value="comparison-dual">Comparison better dual bound</option><option value="strict">Skill strict baseline improvement</option><option value="exact">Skill certified global optimum</option><option value="tolerance">Tolerance-indexed skill primal bound</option></select></div>
+        </div>
+        <p id="comparison-count" class="result-count" aria-live="polite"></p>
+        <p class="scroll-hint">Swipe sideways to see every column.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable solver-replacement comparison table"><table class="results-table"><thead><tr><th scope="col">Instance</th><th scope="col">Batch</th><th scope="col">Better primal bound</th><th scope="col">Better dual bound</th><th scope="col">Smaller relative gap</th><th scope="col">Skill bounds</th><th scope="col">Comparison bounds</th><th scope="col">Skill method</th></tr></thead><tbody id="comparison-body"></tbody></table></div>
+        <noscript><p class="noscript">The filterable table requires JavaScript. The complete values are available in the downloadable CSV.</p></noscript>
+      </section>
+
+      <section class="section" aria-labelledby="future-heading">
+        <div class="section-head"><div><p class="eyebrow">Requirements for a controlled benchmark</p><h2 id="future-heading">Design of a controlled solver-replacement study</h2></div></div>
+        <p>A causal test should freeze identical MPS hashes, machines, solver versions, threads, seeds, starts, external information, tolerances, and wall-clock budgets. It should also reserve separate budgets for structural analysis, primal construction, dual search, proof production, and independent verification—then score unsupported claims and verification failures, not only final objective values.</p>
+        <div class="download-grid">
+          <article class="download-card"><h3>Practical recommendation</h3><p>Use the LLM to enlarge the hypothesis space and compress human research overhead. Use the best available computational backend for search and proof. Keep acceptance outside both.</p></article>
+          <article class="download-card"><h3>Read the underlying study</h3><p>The full skill package, comparison dataset, CSV, audit JSON, and methods report are available on the comparison page.</p><a class="button small" href="../skill/">Open skill comparison</a></article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="footer-inner"><span>LLM4MIP · solver-replacement analysis</span><span>Contact <a href="mailto:llm4mip@gmail.com">llm4mip@gmail.com</a> · <a href="../">Overview</a> · <a href="../skill/">Skill comparison</a></span></div></footer>
+  <script src="../assets/comparison-data.js"></script>
+  <script src="../assets/comparison.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# Pinned evidence must retain byte-identical line endings for recorded hashes.
+data/skill-study/source/** -text
+data/skill-study/packages/** -text
+data/research-evidence/** -text
+instances/details/*/source.md -text

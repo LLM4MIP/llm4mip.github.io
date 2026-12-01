@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Searchable results and downloadable research bundles for 217 studied open MIPLIB instances.">
+  <title>Results for 217 Open MIPLIB Instances | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../assets/site.css?v=7c8daa06">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../"><img class="brand-icon" src="../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../">Overview</a>
+        <a href="./" aria-current="page">Instances</a>
+        <a href="../skill/">Skill comparison</a>
+        <a href="../related-works/" target="_blank" rel="noopener" aria-label="Recent related works (opens in a new tab)">Recent related works</a>
+        <!-- Temporarily hidden: <a href="../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+    <div class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">Benchmark catalogue</p>
+        <h1>Results for 217 open MIPLIB instances</h1>
+        <p class="dek">Results, verification summaries, and computational materials for all 217 studied open MIPLIB instances.</p>
+        <div class="hero-actions">
+          <a class="button" href="#catalogue">Browse the catalogue</a>
+          <a class="button ghost" href="../downloads/results-217.tar.gz" download>Download all results</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page-shell" tabindex="-1">
+    <div class="content">
+      <section class="section" aria-labelledby="snapshot-heading">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Results overview</p>
+            <h2 id="snapshot-heading">Optimization status</h2>
+          </div>
+          <p>Click a segment to filter the catalogue</p>
+        </div>
+        <!-- CAMPAIGN_STATUS_START -->
+<div class="status-strip" role="group" aria-label="Filter by benchmark outcome"><button type="button" data-status-filter="optimal" style="width:22.580645%;background:#8c1515" aria-label="Optimal: 49" aria-pressed="false">49</button><button type="button" data-status-filter="infeasible" style="width:0.921659%;background:#620059" aria-label="Infeasible: 2" aria-pressed="false"></button><button type="button" data-status-filter="unbounded" style="width:0.460829%;background:#176b5b" aria-label="Unbounded: 1" aria-pressed="false"></button><button type="button" data-status-filter="open" style="width:76.036866%;background:#006cb8" aria-label="Open: 165" aria-pressed="false">165</button></div><div class="legend legend-4"><div class="legend-item"><span class="swatch" style="background:#8c1515"></span><span>Optimal</span><strong>49</strong></div><div class="legend-item"><span class="swatch" style="background:#620059"></span><span>Infeasible</span><strong>2</strong></div><div class="legend-item"><span class="swatch" style="background:#176b5b"></span><span>Unbounded</span><strong>1</strong></div><div class="legend-item"><span class="swatch" style="background:#006cb8"></span><span>Open</span><strong>165</strong></div></div>
+<!-- CAMPAIGN_STATUS_END -->
+        <p class="note">The 52 resolved instances comprise 49 optimal, 2 infeasible and 1 unbounded result. Each summary records its verification method and any numerical, tolerance or source-model qualifications. Improvement counts use MIPLIB v36 for primal bounds and historical COPT 10-hour results for dual bounds. Categories overlap.</p>
+        <p class="note"><a href="../evidence/">Evidence and attribution</a> introduces the verification records. The Evidence notes link in a result row opens the notes included with that instance’s bundle.</p>
+      </section>
+
+      <section id="catalogue" class="section" aria-labelledby="catalogue-heading">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Instance results</p>
+            <h2 id="catalogue-heading">Instance catalogue</h2>
+          </div>
+          <span><a href="../downloads/results-217.csv">CSV</a> · <a href="../downloads/results-217.json">JSON</a></span>
+        </div>
+        <div class="controls">
+          <div class="field">
+            <label for="instance-search">Search instance, result, method, or status</label>
+            <input id="instance-search" type="search" placeholder="Try “parity”, “strict incumbent”, or “fhnw”" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="instance-filter">Benchmark outcome</label>
+            <select id="instance-filter"><!-- CAMPAIGN_OPTIONS_START -->
+<option value="all">All 217</option><option value="resolved">Resolved (52)</option><option value="optimal">Optimal (49)</option><option value="infeasible">Infeasible (2)</option><option value="unbounded">Unbounded (1)</option><option value="open">Open (165)</option><option value="primal-improved">Primal improvement (59)</option><option value="dual-improved">Dual improvement (136)</option>
+<!-- CAMPAIGN_OPTIONS_END --></select>
+          </div>
+        </div>
+        <p id="instance-count" class="result-count" aria-live="polite"></p>
+        <p class="scroll-hint">Swipe sideways to see every column.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable instance results table">
+          <table class="results-table">
+            <thead><tr><th scope="col">Instance</th><th scope="col">Status</th><th scope="col">Primal bound</th><th scope="col">Dual bound</th><th scope="col">Optimization result and verification</th><th scope="col">Files</th></tr></thead>
+            <tbody id="instance-body"></tbody>
+          </table>
+        </div>
+        <noscript><p class="noscript">The searchable table requires JavaScript. Download <a href="instances.json">the full JSON catalogue</a>, which contains every summary and archive path.</p></noscript>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="footer-inner"><span>LLM4MIP · 217-instance catalogue</span><span>Contact <a href="mailto:llm4mip@gmail.com">llm4mip@gmail.com</a> · <a href="../">Overview</a><!-- Temporarily hidden: · <a href="../technical-report.pdf">Technical report</a> --></span></div></footer>
+  <script src="data.js?v=20261201-folders"></script>
+  <script src="instances.js?v=20261201-folders"></script>
+</body>
+</html>

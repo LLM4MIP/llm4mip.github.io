@@ -1,0 +1,40 @@
+# neos-5045105-creuse
+
+Result snapshot: 2026-10-06.
+
+[Evidence and reproduction notes](EVIDENCE.md)
+
+## Current result
+
+- Conclusion: Open
+- Primal bound: 20.571410408673
+- Dual bound: 19.932229270717
+- Normalized gap: 0.0310713327505496818562563220877013332315496626
+- Primal improvement vs MIPLIB v36: False
+- MIPLIB v36 primal: 20.57124707548
+- Primal difference (baseline minus result): -0.000163333193
+- Dual improvement vs historical COPT 10h: False
+- Historical COPT 10h dual: 20.1974827
+- Dual difference (result minus baseline): -0.265253429283
+
+## Verification and qualifications
+
+Feasible under solver tolerances; combined observed gap 3.1071%; strict verification and global optimum open
+
+
+
+- Primal validation: Historical evidence grade; see instance report
+- Dual validation: 19.932229270717
+- Primal comparison: Above v36 primal
+- Dual comparison: Below historical COPT bound
+
+## Files and provenance
+
+[Result data](result.json) · [Source research record](source.md)
+
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.
+
+The bundle also includes the evidence and reproduction notes linked above.

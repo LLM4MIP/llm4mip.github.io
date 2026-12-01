@@ -1,0 +1,40 @@
+# a2864-99blp
+
+Result snapshot: 2026-10-06.
+
+[Evidence and reproduction notes](EVIDENCE.md)
+
+## Current result
+
+- Conclusion: Optimal
+- Primal bound: -257
+- Dual bound: -257
+- Normalized gap: 0
+- Primal improvement vs MIPLIB v36: False
+- MIPLIB v36 primal: -257
+- Primal difference (baseline minus result): 0
+- Dual improvement vs historical COPT 10h: True
+- Historical COPT 10h dual: -282.960474
+- Dual difference (result minus baseline): 25.960474
+
+## Verification and qualifications
+
+Optimal, exact geometry crosswalk + published theorem; theorem computation not replayed locally
+
+**Source credit.** LLM4MIP checked [the solution found during MIPLIB 2017 selection](https://miplib.zib.de/downloads/solutions/a2864-99blp/1/a2864-99blp.sol.gz) of value −257. The matching lower bound follows from [the theorem of Heinlein, Honold, Kiermaier, Kurz, and Wassermann](https://arxiv.org/abs/1711.06624) and the exact mapping to the MIPLIB model.
+
+- Primal validation: Historical evidence grade; see instance report
+- Dual validation: -257 published theorem
+- Primal comparison: No difference above 1e-7
+- Dual comparison: Improved
+
+## Files and provenance
+
+[Result data](result.json) · [Source research record](source.md)
+
+The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.
+
+The bundle also includes the evidence and reproduction notes linked above.
