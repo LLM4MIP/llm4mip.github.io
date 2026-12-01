@@ -61,31 +61,7 @@
 }
 .case-resource-arrow { font-size: 1.05em; line-height: 1; }
 
-.case-study-previews {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
-  padding-block: 2rem 3rem;
-}
-.case-study-preview {
-  display: flex;
-  flex-direction: column;
-  gap: 0.7rem;
-  padding: 1.35rem 1.45rem;
-  border: 1px solid var(--line);
-  border-top: 3px solid var(--cardinal);
-  border-radius: 4px;
-  background: var(--wash);
-  color: var(--ink);
-  text-decoration: none;
-}
-.case-study-preview:hover { border-color: #c5a29d; background: var(--cardinal-wash); }
-.case-study-preview:only-child { grid-column: 1 / -1; max-width: 760px; }
-.case-study-preview h2 { margin: 0; font-size: clamp(1.15rem, 2.5vw, 1.5rem); line-height: 1.27; letter-spacing: -0.025em; }
-.case-study-preview p { margin: 0; color: var(--muted); text-align: left; }
-.case-study-action { margin-top: auto; padding-top: 0.25rem; color: var(--cardinal); font-size: 0.88rem; font-weight: 600; }
-
-.case-post { max-width: 760px; margin-inline: auto; padding-block: 2.25rem 3rem; font-size: 1.04rem; }
+.case-post { max-width: 860px; margin-inline: auto; padding-block: 2.25rem 3rem; font-size: 1.04rem; }
 .case-post > section + section { margin-top: 2.3rem; }
 .case-post h2, .case-post h3 { margin: 0 0 0.65rem; line-height: 1.28; letter-spacing: -0.02em; }
 .case-post h2 { font-size: clamp(1.35rem, 2.7vw, 1.65rem); }
@@ -195,8 +171,6 @@
 
 @media (max-width: 650px) {
   .case-study-page .hero { padding-block: 1.7rem 1.5rem; }
-  .case-study-previews { grid-template-columns: minmax(0, 1fr); padding-block: 1.2rem 2rem; }
-  .case-study-preview { padding: 1rem 1.1rem; }
   .case-post { padding-block: 1.5rem 2rem; font-size: 1rem; }
   .case-post .case-proof { padding-inline: 0.8rem; }
   .case-post math[display="block"] { font-size: 1.02em; }
