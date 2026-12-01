@@ -1,27 +1,27 @@
 # 3. ramos3
 
-**采用下界：156；旧COPT PDF下界：146.482178；数值差：9.517822。**
+**Adopted lower bound: 156; old COPT PDF lower bound: 146.482178; numerical difference: 9.517822.**
 
-**判定：通过。证据类型：本地精确组合证明＋全量有限核算。**
+**Verdict: passed. Evidence type: local exact combinatorial proof plus exhaustive finite checks.**
 
-排除155点的三元半径一覆盖，从而证明目标≥156。
+Exclude a ternary radius-one covering code of size 155, proving objective≥156.
 
-**证明怎样成立：**
+**Proof argument:**
 
-1. 逐行识别原MPS为F₃⁷上的半径一覆盖：2187个二元变量，目标是选点数，每个点要求自己或14个距离一邻点被选。若存在至多155点的覆盖，可补点到恰好155，故只需排除后者。
+1. Identify every original-MPS row as radius-one covering on F₃⁷. There are 2187 binary variables; the objective counts selected points, and each point requires itself or one of its 14 distance-one neighbors to be selected. A cover with at most 155 points can be enlarged to exactly 155, so it suffices to exclude the latter.
 
-2. 按三个坐标划分27点纤维。覆盖计数给出k₄+Σ(i≥5)(7i−27)k_i≤58，导出纤维大小≤12和权重总和W≤7。对F₃⁴的直线建立局部收费不等式T(v)+H(v)≥0。
+2. Partition by three coordinates into fibers of 27 points. Cover counting gives k₄+Σ(i≥5)(7i−27)k_i≤58, which yields fiber size≤12 and total weight W≤7. Establish the local charging inequality T(v)+H(v)≥0 on lines of F₃⁴.
 
-3. 全局求和得到−28≥−4W≥−28，迫使所有中间不等式取等。结合饱和覆盖，大纤维至少漏掉两个内部点，进一步得k₄+10k₅+17k₆+24k₇≤58。仅剩大纤维大小(5,7,7)或(6,6,7)。
+3. Summing globally gives −28≥−4W≥−28, forcing equality in every intermediate inequality. Combined with saturated covering, every large fiber misses at least two internal points, giving k₄+10k₅+17k₆+24k₇≤58. The only remaining large-fiber size patterns are (5,7,7) or (6,6,7).
 
-4. 等号条件迫使三个大纤维两两距离4，可化为0000、1111、2222。由距离二邻点条件构造一条三点线，使其收费g≥1，但全局取等要求g=0，矛盾。因此155点覆盖不存在。
+4. Equality forces the three large fibers to have pairwise distance 4; normalize them to 0000, 1111, and 2222. The distance-two-neighbor condition then constructs a three-point line with charge g≥1, whereas global equality requires g=0. This contradiction excludes a 155-point cover.
 
-**我实际核查了什么：** 检查原2187行与32805个非零系数；完整有限枚举中心0的534100个状态、中心1的517931个状态，核对等号情况和最后数量分类。verify_ramos_complete.py重放退出0。检查器只核算有限引理；全局求和及最后矛盾是另行审查的完整数学推导。
+**Checks actually performed:** Checked the original 2187 rows and 32805 nonzero coefficients. Exhaustively enumerated 534100 states for center 0 and 517931 states for center 1, checking the equality cases and final cardinality classification. verify_ramos_complete.py exited with code 0. The checker establishes finite lemmas only; the global summation and final contradiction are a separately reviewed complete mathematical argument.
 
-**范围与保留事项：** 精确全局下界156通过；不由局部排除直接推广，也不声称已证明最优值等于156。
+**Scope and qualifications:** The exact global lower bound 156 passes review. It is not inferred by extrapolating a local exclusion, and this does not claim that the optimum equals 156.
 
-**关键出处：**
+**Key sources:**
 
-- [完整组合推导](../proofs/ramos3-complete-proof.md)
-- 完整检查入口 (source path: `docs/dual-bound-audit-2026-09-14/checks/verify_ramos_complete.py`)
-- 有限引理枚举 (source path: `docs/dual-bound-audit-2026-09-14/checks/ramos_local_lemmas.py`)
+- [Complete combinatorial derivation](../proofs/ramos3-complete-proof.md)
+- Complete verification entry point (source path: `docs/dual-bound-audit-2026-09-14/checks/verify_ramos_complete.py`)
+- Finite-lemma enumeration (source path: `docs/dual-bound-audit-2026-09-14/checks/ramos_local_lemmas.py`)

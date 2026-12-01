@@ -1,62 +1,62 @@
-# 五道 fhnw：原 MPS 至精确下界的完整共用证明
+# Five fhnw instances: complete shared proof from the original MPS to exact lower bounds
 
-适用实例为 paira100、paira200、pairb200、paira400、pairb400，完整名称均以 fhnw-schedule- 开头。每题的数字、证书和可行解见 exact_five_results.json。下面的共用逻辑只证明一次，但每题的全部原模型条件和证书都单独重放。
+Applies to paira100, paira200, pairb200, paira400 and pairb400, whose full names all begin with fhnw-schedule-. Per-instance values, certificates and feasible solutions are in exact_five_results.json. The common argument is stated once below, but all original-model conditions and certificates are replayed separately for each instance.
 
-## 1. 原模型的必要调度条件
+## 1. Necessary scheduling conditions from the original model
 
-原变量包括二元选择 z_i、开始时间 s_i，以及二元顺序变量。检查器按原 MPS 系数、行 sense、RHS 和变量上下界逐项匹配所有相关行，核对最小化方向、零目标常数，以及目标只包含选择变量。
+The original variables include binary selections z_i, start times s_i and binary ordering variables. The checker matches every relevant row against the original MPS coefficients, senses, RHS values and variable bounds. It verifies minimization, a zero objective constant and an objective containing only selection variables.
 
-PairA 的每对作业有
+For each pair of jobs, PairA has
 
 s_i−s_j−n y_ij≤−p_i^(ij)，−s_i+s_j+n y_ij≤n−p_j^(ij)。
 
-y=0 时第二作业在第一作业之后，y=1 时反之。选中作业还满足由 n z_i+s_i≤b_i 得到的 s_i≤b_i−n，并受原开始时间上界约束；显式 z_i=0 的作业排除。
+When y=0, the second job follows the first; when y=1, the order is reversed. Selected jobs also satisfy s_i≤b_i−n, derived from n z_i+s_i≤b_i, and the original start-time upper bound. Explicitly fixed z_i=0 jobs are excluded.
 
-PairB 的三行 AND 约束迫使两作业选中时 a_ij=1。此时另外两行化为
+The three PairB AND rows force a_ij=1 when both jobs are selected. The other two rows then reduce to
 
 s_i−s_j−2y_ij≤−p_i^(ij)，−s_i+s_j+2y_ij≤2−p_j^(ij)。
 
-二元顺序变量仍确保选中作业的两两分离。开始时间下界为 release r_i，上界为 latest start ℓ_i，不能把 ℓ_i 当作完成期限。
+The binary ordering variable still separates selected jobs pairwise. The start-time lower bound is release r_i and the upper bound is latest start ℓ_i; ℓ_i must not be interpreted as a completion deadline.
 
-由于字面十进制导出存在末位差异，为每个作业定义 p_i 为所有相关成对行所隐含时长的最小值。检查器用 Fraction 精确计算并验证 p_i>0。所有原可行解的选中作业区间 [s_i,s_i+p_i) 因此两两不交：每一对的原分离量都至少为对应 p_i。
+Because literal decimal exports differ in their final digits, define each job duration p_i as the minimum duration implied by all relevant pairwise rows. The checker computes this exactly with Fraction and verifies p_i>0. The selected intervals [s_i,s_i+p_i) of every original feasible solution are therefore pairwise disjoint: each original pairwise separation is at least the corresponding p_i.
 
-## 2. 构造全局有效的松弛
+## 2. Construct a globally valid relaxation
 
-取 D=max_i(ℓ_i+p_i)，最大值只遍历未被显式固定为零的作业。任一选中作业的缩短区间完成不晚于 D。对每个出现过的 release 值 t，选中且 r_i≥t 的缩短区间都位于 [t,D]，并且互不相交，因此
+Set D=max_i(ℓ_i+p_i), taking the maximum only over jobs not explicitly fixed to zero. Every selected shortened interval finishes by D. For each observed release value t, selected shortened intervals with r_i≥t lie in [t,D] and are disjoint, hence
 
 **Σ(i:r_i≥t)p_i z_i≤D−t。**
 
-这就是本轮证书所用的 release-suffix 不等式。D、p、r 和 RHS 全部直接由原 MPS 的字面有理数构造；不依赖历史 proof MPS、旧 energy cuts 或浮点 D_safe。其方向是放宽原问题，覆盖每个原可行解，而非限制某个邻域。
+These are the release-suffix inequalities used by the certificates. D, p, r and the RHS are constructed directly from the literal rational values in the original MPS, without historical proof MPS files, old energy cuts or floating-point D_safe. They relax the original problem and cover every original feasible solution, rather than restricting a neighborhood.
 
-把原最小化目标 Σ c_i z_i 改写成最大化收益 Σ q_i z_i，其中 q_i=−c_i。若能证明上述二元松弛的收益至多 U，就有原目标≥−U。
+Rewrite the original minimization objective Σ c_i z_i as maximization of profit Σ q_i z_i, with q_i=−c_i. Proving that this binary relaxation has profit at most U implies original objective≥−U.
 
-## 3. 完整二元分支覆盖
+## 3. Complete binary branching coverage
 
-证书树根节点没有固定变量。每个分支选择一个尚未固定的作业 j，同时保存 z_j=0 与 z_j=1 两个子节点。检查器沿树推导固定状态，不接受证书自报的状态；禁止重复节点、环、非法下标、重复分支变量和未访问节点。
+The certificate root fixes no variables. Each branch selects an unfixed job j and records both children z_j=0 and z_j=1. The checker derives the fixed state along the tree rather than trusting certificate-reported states; duplicate nodes, cycles, invalid indices, repeated branching variables and unvisited nodes are rejected.
 
-因此每个二元选择向量都沿唯一的一条根到叶路径，不能漏掉任何原问题解。分支不包含局部邻域条件。
+Every binary selection vector therefore follows a unique root-to-leaf path, so no original solution is omitted. The branching contains no local-neighborhood restrictions.
 
-对某叶，设 O 为固定为1的集合，F 为自由集合。原 suffix 矩阵 A 非负，剩余容量为 b′=b−Σ(j∈O)A_j。若某行 b′<0，则剩余自由非负变量不可能满足该行，这个叶严格不可行。
+At a leaf, let O be the set fixed to 1 and F the free set. The original suffix matrix A is nonnegative, with remaining capacity b′=b−Σ(j∈O)A_j. If any row has b′<0, the remaining nonnegative free variables cannot satisfy it, and the leaf is rigorously infeasible.
 
-## 4. 叶节点的精确弱对偶证明
+## 4. Exact weak-duality proof at each leaf
 
-其余叶保存非负有理行乘子 y。检查器自行定义每个自由变量的上界乘子
+Every other leaf records nonnegative rational row multipliers y. The checker independently defines each free variable's upper-bound multiplier as
 
 u_j=max(0,q_j−Σ_r y_r A_rj)。
 
-于是 yᵀA_j+u_j≥q_j，且 u_j≥0。利用 A_F z_F≤b′、0≤z_j≤1，得到
+Then yᵀA_j+u_j≥q_j and u_j≥0. Using A_F z_F≤b′ and 0≤z_j≤1 gives
 
 Σ(j∈F)q_j z_j≤yᵀb′+Σ(j∈F)u_j。
 
-加上固定收益 Σ(j∈O)q_j，即得到该叶的收益上界 U_leaf。每次加法、乘法和比较均为 Fraction 有理运算；乘子来源是否可靠不影响这条不等式，负乘子直接拒绝。
+Adding fixed profit Σ(j∈O)q_j gives the leaf profit bound U_leaf. Every addition, multiplication and comparison uses Fraction rational arithmetic. The reliability of the multiplier generator is irrelevant to this inequality, and negative multipliers are rejected.
 
-取全部非不可行叶的 U=max U_leaf，结合分支完整覆盖，证明松弛全局收益≤U，继而证明 **原 MPS 全局下界≥−U**。检查器不依赖候选生成器、solver status、complete 标志或数值 gap。
+Take U=max U_leaf over all non-infeasible leaves. Complete branch coverage then proves relaxation profit≤U and hence **original-MPS global lower bound≥−U**. The checker does not rely on the candidate generator, solver status, a complete flag or numerical gap.
 
-## 5. 精确可行解闭合
+## 5. Closure with an exact feasible solution
 
-另用原 MPS 逐行计算归档/重建可行解：原变量界、全部行以及整数性全部零违约。原系数读取和可行解核算开启 Decimal Inexact 陷阱，任何需要舍入的运算都会失败，不会把小残差舍入成零。最终五题分别满足精确可行目标=认证下界，因此这些值也是原 MPS 的最优值。
+Archived/reconstructed solutions are also checked row by row in the original MPS: variable bounds, all rows and integrality have zero violation. Reading original coefficients and evaluating feasibility use the Decimal Inexact trap, so any operation requiring rounding fails rather than rounding a small residual to zero. Each of the five instances satisfies exact feasible objective=certified lower bound, establishing the original-MPS optimum.
 
-| 实例后缀 | 精确下界=精确可行目标 |
+| Instance suffix | Exact lower bound=exact feasible objective |
 |---|---:|
 | paira100 | −15.113116512593401992 |
 | paira200 | −19.36996120464520581 |
@@ -64,14 +64,14 @@ u_j=max(0,q_j−Σ_r y_r A_rj)。
 | paira400 | −36.276966742368865136 |
 | pairb400 | −36.276966742368865136 |
 
-严格引用应采用表中值或向下舍入。仓库部分浮点打印值若逐字解释为精确十进制，会略高于这些最优值；不能以容差为由称这些字面值为严格下界。
+Strict citations must use the table values or round downward. Some floating-point values printed elsewhere in the repository are slightly above these optima when interpreted literally as exact decimals; tolerance does not make those literal values rigorous lower bounds.
 
-## 6. 重放与可信范围
+## 6. Replay and trusted scope
 
 ```powershell
 python docs/dual-bound-audit-2026-09-14/verify.py
 ```
 
-入口读取原 MPS、五份压缩 JSON 证书及五份可行解；共同验证 7,699 个树节点。无需商业求解器。禁止 Python -O/-OO，程序会主动拒绝关闭断言的运行方式。故意损坏的分支、负乘子、错误模型参数另有拒绝测试。
+The entry point reads the original MPS files, five compressed JSON certificates and five feasible solutions, checking 7,699 tree nodes altogether. No commercial solver is required. Python -O/-OO is prohibited, and the program explicitly rejects execution with assertions disabled. Separate rejection tests cover damaged branches, negative multipliers and incorrect model parameters.
 
-可信基础是上述数学推导、Python 的整数/有理运算以及公开的短检查器；这不是 Lean/Coq 一类形式化证明。候选生成器使用过浮点 LP，但它及其求解器均不处于证书检查的可信基础内。
+The trusted base consists of the mathematical argument above, Python integer/rational arithmetic and the public short checker; this is not a Lean/Coq formal proof. The candidate generator used floating-point LP, but neither it nor its solver belongs to the certificate checker's trusted base.

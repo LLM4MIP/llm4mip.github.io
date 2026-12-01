@@ -1,146 +1,146 @@
 {
   "source_commit": "b329d3812c5acf51733e0e9f7baabdda7b1008d2",
-  "scope": "Public copies of source records cited by the skill packages. Original language is preserved. Published copies may normalize links and omit private environment details. Source paths identify supporting artifacts outside this snapshot.",
+  "scope": "Public copies of source records cited by the skill packages. Source and published hashes identify separate editions. Published copies may normalize links and omit private environment details. Source paths identify supporting artifacts outside this snapshot.",
   "files": [
     {
       "path": "README.md",
       "source_sha256": "4dd92ccb9872f78788b2ca57c1d1ee613a9acbb51bad89f320bd3f8f5ad1e2bc",
-      "published_sha256": "288993c36fb29470f5162a64e688de89fb177f36c9bfa386e93309043792bb21"
+      "published_sha256": "a469463d180360dd6f57d9edf657f3fcdbad1ee268d01f6221a9a6b8f9e13d3d"
     },
     {
       "path": "docs/comparisons/miplib-v36-primal-copt-validation-20260908/README.md",
       "source_sha256": "49c218dd2ce1aece34c34d7dde84c1c11f387f1a0c1849fdb6fba23319a6693a",
-      "published_sha256": "be395f72710cfcd76d0d2450edfccd61db7fe0a8b27f2686d4a117cf2cbc29fc"
+      "published_sha256": "74c9f6bbc157e4967a41df583d3338b3d2cf739306bac7158b322640beb19d8b"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/SUMMARY_20.zh.md",
       "source_sha256": "b2eef1405079120b3ff3a5a34a3b901ee05a02b6e97b04a4b9a5e6675af9948a",
-      "published_sha256": "88e9193eb49b36f32f9d686112469a1cddcb6d177ef82014495dc7329a8c60b2"
+      "published_sha256": "0f8b425cf880f8aac3c52b9b5c14a619067c031d4c488519461c92075537eac6"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/a2864-99blp.zh.md",
       "source_sha256": "a65768ba2c350e7ee7500f75638d0461d5a3b8872d6c3e036a3aea19918ee6c9",
-      "published_sha256": "cde1636f08be92c64038c2541ebd86f7a610a608608a29d5213e79347577df1a"
+      "published_sha256": "9a68d72153e086217ab522b4638e4e565bc0127c85c04893fa14793385e7a3b9"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/circ10-3.zh.md",
       "source_sha256": "74e2ba30b9863bb654990e54c1249d1eab5ea20d1ee831f976e9113313bf1b59",
-      "published_sha256": "1c5514e236764e56ac5d06cd9852b974c482bde5a4fcc12b4b24d8cf5cfa66a4"
+      "published_sha256": "3087d6b35852b8df7cd230601fe484ec096b5fb7b56b98cd110230a4a89ac7a3"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/cmflsp40-36-2-10.zh.md",
       "source_sha256": "17ece52acdce52e457676187611d547e69b27748962d575ab6f630e810c1c797",
-      "published_sha256": "122f9d0154a4a3d650e69757ef772d8a1516cecde18720a78d52ee9eb66ed537"
+      "published_sha256": "d139f225269359ee262c928f3152ac6a58e71df4981ff826efd239f783203c65"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/cvrpa-n64k9vrpi.zh.md",
       "source_sha256": "907e7c5d8f460d3538bc8aeee510513c4d11578274d42296e05a29957d30e487",
-      "published_sha256": "76a66c20bb9fdd49bfb65c4e6874aad4abb813b0c6fd02badc03718deeca4372"
+      "published_sha256": "1c4ec8216adf882e1d13b7eb2d7d0c74c07f744c530042a84f0b25002d93ca55"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/cvrpb-n45k5vrpi.zh.md",
       "source_sha256": "3bb756c0db42a4d49203b615e63255d5d14fac2d43bda60ab0982dbc98b6921b",
-      "published_sha256": "a79f61b036b32e6245d018fb0699dee810df0f3ea577da3e5c233a712928c918"
+      "published_sha256": "e3f784b4ae6c975649ab695c3cb2ba9e6ba834d6ce65aa4313ec6bc87bb5b67f"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/fhnw-schedule-paira100.zh.md",
       "source_sha256": "be8aa229cc7afa420c899f9c0b2964642232104e146e0e2e82e631f9f7cf2508",
-      "published_sha256": "a49ba8b8a329c3c9aa3571a86bddd433544b8865863200e1a0ec50e8a855a664"
+      "published_sha256": "1083f4ee71125ff8def86ad839bdfd4d1f38a019dba10c167470ceb13d6b8f65"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/fhnw-schedule-paira200.zh.md",
       "source_sha256": "572ba9fb6309af588bbd1ad78909b330680e81cb7478822626263f2fa0ed7667",
-      "published_sha256": "ce4f5ea34ff62eb64d9296658ecb284d40fbb450407ee7f19ed9df810ba7b6d6"
+      "published_sha256": "3552e59817326141c41f4890853efdf6d0fd403b3db9af4c4eeaf11bc087482a"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/fhnw-schedule-paira400.zh.md",
       "source_sha256": "79703d337ae92ad4edf8b9cfed72731b90e4e5c2ce18ee2b6bd6c853347dff14",
-      "published_sha256": "18f8c8dd61a91b74e9475a2579208f655ce29456fa83183d8829f46d51b44c31"
+      "published_sha256": "c4074569c105c9bb7e00579ee70b250d058ebfe3beed605e35a9a21e5c92144b"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/fhnw-schedule-pairb200.zh.md",
       "source_sha256": "811c4a91a7a5878c4c57d49a0eb16d976963108339ee736dc80ac2f3d5a8a51d",
-      "published_sha256": "e67546e3a1da43620d302350a3f9258c848b2772860b8415e7baa9153169ba6d"
+      "published_sha256": "8434365023b32d689210087f2124f8108289f8d7e289b7306d269df88772f8ab"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/fhnw-schedule-pairb400.zh.md",
       "source_sha256": "dd0a95b30e54c79366fe10879764cb28cd608603834c024c7f03ba76925cdeaa",
-      "published_sha256": "03ff7129354e16bc3062e2a3d1eff511f8a80c102381333509292d8642738a07"
+      "published_sha256": "4431a35ca1df8454ebd56c4b951e6d3d1f70ee4a53947589384b7f518d291ea8"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/graphdraw-mainerd.zh.md",
       "source_sha256": "39eca8cab2fc3bc41b659fb3f156c4d40fdf2401d70980a7512064147085af2c",
-      "published_sha256": "cfe6788620508fb002891a3480b2c79ae4a66309ba0df86e02794aae5e4d0d28"
+      "published_sha256": "e7ee5b63a531d5b396c3dec8beb09db147cf3a3ebf995ca2efdda74d2d0033d4"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/graphdraw-opmanager.zh.md",
       "source_sha256": "5b69d970d88a46dfd2699ccf077eda116551dee33691dec560a44392b2bd09fc",
-      "published_sha256": "c78bfbdc963976a1c1e57125962f61106ddc50e449ec7add263c22898b2935b6"
+      "published_sha256": "e048060b584ad23bef8c67f82802d35e71296264f729fe31868d2b79d51c0868"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/minutedispatchstrategy.zh.md",
       "source_sha256": "34f5cf4e3b6df2f3699fe40237b7ffbd27ce119e42abb141db92a0316dd8687d",
-      "published_sha256": "3a34447d466011715673ca9f3724a3c3350ecb4c127af17a15e734013d9c345e"
+      "published_sha256": "cb1de7bf6de373542d575ebfd4b36ae0597b81141a4aeebd49a9b3734af82e5a"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/nag.zh.md",
       "source_sha256": "db8b311443e476ab977b1019c6ebd567e70625e48e87c977afb3e89cc4a65ff9",
-      "published_sha256": "6e17ede9cf12e8d64862cd158f0b400a753a5091f6b0976f9eaf6646f9e2c476"
+      "published_sha256": "15df2750d7961d2c7dec69808653d312056ad6d5e4b1a27900490fa0622a14fb"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/neos-3355120-tarago.zh.md",
       "source_sha256": "ccb785499e0855e241f354c3966baf6914b98fd10cd9094f63c08dce61f3fec0",
-      "published_sha256": "57f15c1d692f359b07af24cafa92b3339301cddcb0e866569efb7b2ed7d9ff7e"
+      "published_sha256": "623a59e2dafbe3403e2dd98d911d7f5280926fae2b92012e214f8fc4d1266b19"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/neos-3594536-henty.zh.md",
       "source_sha256": "e7c22a07c7790407e6b26e6bcd878a4fa69e0a61de991cb9c786316ef1bb7734",
-      "published_sha256": "09f2ad31bc3aa182f6278c8734ccf9902bc78e7141ae5f8ec7e48b65e1d9e88c"
+      "published_sha256": "ff9f57ded4f107e84932f1cef38fd9d0a13d77e0a47e5681ad477875cb59da32"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/ramos3.zh.md",
       "source_sha256": "d0d1288b11e826179b19f33f9026aba13ab420bcd7f0952411f4b8551c052113",
-      "published_sha256": "3a9193a345a8911190642ba86c51199faf0dd0055ccfc9224295fb5fb97479ba"
+      "published_sha256": "29792df36f6997f26386abba468885592023bd6a3624512de252d5bfe29bc833"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/siena1.zh.md",
       "source_sha256": "3cd0847fb8d1b5a099d69b4e9086ed95ef8879967a8d876826e2ce3dc6115990",
-      "published_sha256": "f4ce0c0afb135bc9da4492ebcfc9fceae3c7784e7f398762b38fde3a2426adbe"
+      "published_sha256": "6ecf544d997a5bad46204fe573fffc643a56c7e9aa8bb655bd2358c3e2d3d84e"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/sing11.zh.md",
       "source_sha256": "8e0f78288aedca3ea79a93d7e2b884ba12cbaa9b069bab8329849c3371b473df",
-      "published_sha256": "b75ab233575b2e68b7198e2f2403eb45267a73955f89a99e74f0f0e08c22f2f3"
+      "published_sha256": "6570dc8af933e79873e477b463dbc07db0f3a4d7b12bb41bc7487f4f9d7b33ab"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/cases/sorrell7.zh.md",
       "source_sha256": "5661a327dc52def93cff6be7959d12d5b8569983b8985d92d8cb2837a48a9de9",
-      "published_sha256": "b6c942d4ca408a437e717abe9e4fe5bcbd043f4709be3cae64b5c85e289f8a7d"
+      "published_sha256": "91722c6ce9847cadab11e82d394e46aeeee60752d1016afed6d761f33b5bc2dd"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/proofs/fhnw-complete-proof.md",
       "source_sha256": "63c1fca7ec2bcc64ac16258f00ef9ad409c5e08c7c02f05bd5d85045e53de4aa",
-      "published_sha256": "63c1fca7ec2bcc64ac16258f00ef9ad409c5e08c7c02f05bd5d85045e53de4aa"
+      "published_sha256": "2d6193431cc560c2b3c26fe58425c7627dfcc01ca6382d5af5f0069b2d395df4"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/proofs/graphdraw-complete-proof.md",
       "source_sha256": "63cb5a049fe1c76795d794695a99cece061a3e9f8f5ec9ec7637e2b71c8d57c1",
-      "published_sha256": "63cb5a049fe1c76795d794695a99cece061a3e9f8f5ec9ec7637e2b71c8d57c1"
+      "published_sha256": "53deb7e9da21e5bd46fb5bdfbc2d4ca090b30783729b00a8964f7927a4f1c233"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/proofs/ramos3-complete-proof.md",
       "source_sha256": "49634795cc2c972ef69ab6e6b6fe2075ab551d6a49b96d0a2936c0292a4240aa",
-      "published_sha256": "49634795cc2c972ef69ab6e6b6fe2075ab551d6a49b96d0a2936c0292a4240aa"
+      "published_sha256": "059e91dce67d40f50fd7f1811bb88466c227f0ece02b4baa2e44b42016f6ca4f"
     },
     {
       "path": "docs/dual-bound-audit-2026-09-14/proofs/sorrell7-complete-proof.md",
       "source_sha256": "ba6eccba19bf42a5b97b044b822fdec67bae8575f47d2f3892c79393749490a2",
-      "published_sha256": "ba6eccba19bf42a5b97b044b822fdec67bae8575f47d2f3892c79393749490a2"
+      "published_sha256": "5d08da87653f936c1e980c5813b1272ee485e17b07ff722cdac009fad08d48d2"
     },
     {
       "path": "docs/fhnw-schedule-pair-results-and-log-analysis-2026-09-08.zh.md",
       "source_sha256": "2be81222cb224ed7b53e57cb4d8500ef5798a0711389203c010d168a6682a007",
-      "published_sha256": "e43ba83214b396b60a445b9cd231b28b1d926bf6cf50d6c3c5771d938bb6ddb3"
+      "published_sha256": "79a56c579f1debea2e314ad7031ab3992e9adb4a47526423daab200e1d0b54e9"
     },
     {
       "path": "instances/a2864-99blp/README.md",
@@ -510,7 +510,7 @@
     {
       "path": "instances/neos-3691541-lonja/README.md",
       "source_sha256": "4fd7bf7d9094ad370bbedaa4bd2c968fe3cd57cd5b9e2d43d941b7fabd8d4421",
-      "published_sha256": "8e24aeeef32bf0d35d89f5e7b056cc9305b79ccfd1f482958e52e1a303b01075"
+      "published_sha256": "8534caae1c6c38d23e625d7516b2a6a55fec2fdcb59a2dc723126ad2dd324705"
     },
     {
       "path": "instances/neos-4355351-swalm/README.md",
@@ -535,7 +535,7 @@
     {
       "path": "instances/neos-5266653-tugela/README.md",
       "source_sha256": "a59ca8a64efaaf99c5cddd3ceebd2abefac8f99f5dc8dc062c34c5320b78735b",
-      "published_sha256": "e7f4bd4ee81bd76d077cd46283a0ea9a535d2fddfc2fe547104059e2f8bbf358"
+      "published_sha256": "1fbe917a13a2e21e2bcb1efe3dbae2fc3f58d28bb033f02fdce1b006bcba3170"
     },
     {
       "path": "instances/neos-5266653-tugela/experiments/copt_interleaved_block_lns.py",
@@ -590,7 +590,7 @@
     {
       "path": "instances/polygonpack4-15/README.md",
       "source_sha256": "0a2f010d09a1a8fd9011fdee3e976a64e7d5ad86b022432c3c5c1a6cf6ee7976",
-      "published_sha256": "21085ee2d3e9519c500dac1f096ebe43ccb1beaafa3d02f64017732a0bdc9b87"
+      "published_sha256": "bdbe43e4cf7b8a050904906fa4034da89ec8745a2e2c2682e9c92daf4914c221"
     },
     {
       "path": "instances/polygonpack4-7/README.md",
@@ -600,7 +600,7 @@
     {
       "path": "instances/polygonpack5-15/README.md",
       "source_sha256": "8ef27da1f430907eac6188b940efabcfa02860383ae149c3b4594548f548ceab",
-      "published_sha256": "fa4d5984d1c5b0a06ec3311703e1345c7ae4fba089dac0aab0101ab1428f3dfe"
+      "published_sha256": "da8bedac42e1d87212bb1e57fb43242f8e939fd80f21ab4664b2c3b27e64a730"
     },
     {
       "path": "instances/pythago7825/README.md",
@@ -620,7 +620,7 @@
     {
       "path": "instances/rmine13/README.md",
       "source_sha256": "31bb2726f3b682797eb0a67450834254303803eea1f8e7482bf43af0a1c0f810",
-      "published_sha256": "04d0eb1e214a69bd14de927b0410c709f847025f2e640700343a472376c01b7e"
+      "published_sha256": "28a977c173a09cd03671f65dc60dc5fe5c96e6477377dafda2918c31e955a658"
     },
     {
       "path": "instances/rmine15/README.md",
@@ -660,7 +660,7 @@
     {
       "path": "instances/set3-09/README.md",
       "source_sha256": "84a4440791a384ace38b7ef3a7f5ca0b5ea445efd414dcd3878f7517e291e81d",
-      "published_sha256": "a6cbc99dfdf6d444377b765466bdb668b44ee50c8f334f109d04d42c389bbe29"
+      "published_sha256": "141c4b783de05b9c1dd804099a02ede1d42917e997705bd244a58efc990bdcf3"
     },
     {
       "path": "instances/shs1042/README.md",

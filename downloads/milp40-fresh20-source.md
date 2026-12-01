@@ -46,7 +46,7 @@ Instances are sorted by final Altman gap in ascending order, with ties ordered b
 
 ## Evidence files
 
-The Altman experiment directory is `/home/huangyicheng/milp40_fresh20_20261127_v2/`.
+The original experiment archive contains the evidence files below. The published table provides the per-instance results. Raw timings and verification records require the original archive.
 
 - `verified_summary.csv` and `verified_summary.json` contain the unrounded elapsed times, exact objectives, and evidence paths.
 - `audit-final.log` records the final replay results. `schedule_validation.json` records batch timing, input checks, and search process cleanup.

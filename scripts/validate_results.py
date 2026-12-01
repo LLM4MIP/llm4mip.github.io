@@ -19,6 +19,11 @@ def main():
     assert sum(r['dual_improvement'] for r in rows)==136
     assert Counter(r['status'] for r in records)=={'optimal':49,'infeasible':2,'unbounded':1,'open':165}
     by_name={r['instance']:r for r in rows}
+    details = ROOT / 'instances/details'
+    assert {folder.name for folder in details.iterdir() if folder.is_dir()} == set(by_name)
+    assert len(records) == len(by_name) and {r['instance'] for r in records} == set(by_name)
+    frontend = (ROOT / 'instances/data.js').read_text(encoding='utf-8').strip()
+    assert json.loads(frontend.removeprefix('window.INSTANCE_DATA=').removesuffix(';')) == records
     aggregate_files={}
     for record in records:
         row=by_name[record['instance']]
@@ -39,9 +44,17 @@ def main():
         source=(ROOT/source_url.path[1:]).resolve()
         assert source.is_relative_to(ROOT)
         summary=ROOT/'instances'/record['summary']
+        assert read(summary.parent / 'result.json') == row
+        members = ['result.json', 'summary.md', source.name]
+        evidence = summary.parent / 'EVIDENCE.md'
+        if evidence.is_file():
+            assert record['evidence'] == evidence.relative_to(ROOT / 'instances').as_posix()
+            members.append(evidence.name)
+        else:
+            assert 'evidence' not in record
         with tarfile.open(path) as tar:
             base=row['instance']+'-findings/'
-            assert set(tar.getnames())=={base+f for f in ('LICENSE','result.json','summary.md',source.name)}
+            assert set(tar.getnames()) == {base + f for f in ['LICENSE', *members]}
             assert record['includedFiles']==len(tar.getnames())
             assert json.load(tar.extractfile(base+'result.json'))==row
             assert tar.extractfile(base+source.name).read()==source.read_bytes()
@@ -51,7 +64,10 @@ def main():
             target=site_summary.split(link_label,1)[1].split(')',1)[0]
             assert (summary.parent/target).resolve()==source
             assert archive_summary==site_summary.replace(link_label+target+')',link_label+source.name+')',1)
-            for member in ('result.json','summary.md',source.name):
+            if evidence.is_file():
+                assert '[Evidence and reproduction notes](EVIDENCE.md)' in site_summary
+                assert tar.extractfile(base + evidence.name).read().decode() == evidence.read_text(encoding='utf-8')
+            for member in members:
                 aggregate_files[f"instances/{row['instance']}/{member}"]=tar.extractfile(base+member).read()
     with tarfile.open(ROOT/'downloads/results-217.tar.gz') as tar:
         names=tar.getnames()
@@ -64,7 +80,7 @@ def main():
         def handle_starttag(self,tag,attrs):
             self.links.extend(v for k,v in attrs if k in ('src','href') and v)
             self.ids.update(v for k,v in attrs if k=='id')
-    for name in ['index.html','instances/index.html','skill/index.html','solver-replacement/index.html']:
+    for name in ['index.html','instances/index.html','skill/index.html','solver-replacement/index.html','evidence/index.html']:
         path=ROOT/name;p=Links();p.feed(path.read_text(encoding='utf-8'))
         for link in p.links:
             url=urlsplit(link)
@@ -74,6 +90,6 @@ def main():
                 continue
             target=(path.parent/unquote(url.path)).resolve()
             assert target.exists(),(name,link)
-    print('PASS: 217 instances and source records, counts, decimal differences, result bundles, complete download and local page links.')
+    print(f"PASS: {len(records)} instance folders, {sum('evidence' in r for r in records)} evidence notes, results, download bundles, and local page links.")
 
 if __name__=='__main__':main()

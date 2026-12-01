@@ -1,9 +1,9 @@
 # bharat
 
-2026-09-27–28，第43题 primal/dual 并行研究。
+2026-09-27–28: parallel primal/dual research for instance 43.
 
-P=4012280.088217262，全局D=3850713.469655116，gap=4.0268031%。
+P=4012280.088217262, global D=3850713.469655116, gap=4.0268031%.
 
-按周拉格朗日分解，覆盖全部54块；可行解修复与搜索。
+Weekly Lagrangian decomposition covering all 54 blocks; feasible-solution repair and search.
 
-结果与证据 (`../../studies/primal-dual10-r41-50-20260927/instances/bharat/README.md`) · 十题说明 (`../../studies/primal-dual10-r41-50-20260927/README.md`)
+Results and evidence (`../../studies/primal-dual10-r41-50-20260927/instances/bharat/README.md`) · Ten-instance study (`../../studies/primal-dual10-r41-50-20260927/README.md`)

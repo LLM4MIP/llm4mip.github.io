@@ -73,11 +73,14 @@ def main():
         source=(SITE/source_url.removeprefix(SITE_URL)).resolve()
         assert source.is_relative_to(SITE), (name, source_url)
         source_raw=source.read_bytes()
+        evidence = folder / 'EVIDENCE.md'
+        evidence_text = evidence.read_text(encoding='utf-8') if evidence.is_file() else None
+        evidence_link = '\n\n[Evidence and reproduction notes](EVIDENCE.md)' if evidence_text else ''
         conclusion=STATUS[status][0]
         if row['conclusion']=='optimal_with_tolerance': conclusion+=' (tolerance-accepted)'
         summary=f'''# {name}
 
-Result snapshot: {metrics['result_snapshot']}.
+Result snapshot: {metrics['result_snapshot']}.{evidence_link}
 
 ## Current result
 
@@ -114,12 +117,16 @@ own result. These are project results against fixed baselines.
 '''
 
         links='[Result data](result.json) · [Source research record]({source})\n'
-        site_summary=summary+links.format(source=relpath(source,folder))+footer
+        if evidence_text:
+            footer += '\nThe bundle also includes the evidence and reproduction notes linked above.\n'
+        site_summary=summary+links.format(source=Path(relpath(source,folder)).as_posix())+footer
         bundle_summary=summary+links.format(source=source.name)+footer
         row_json=dump(row)
         write(f'instances/details/{name}/summary.md',site_summary)
         write(f'instances/details/{name}/result.json',row_json)
         files={'summary.md':bundle_summary.encode(),'result.json':row_json.encode(),source.name:source_raw,'LICENSE':license_raw}
+        if evidence_text:
+            files[evidence.name] = evidence_text.encode('utf-8')
         archive=folder/f'{name}-findings.tar.gz'; bundle(archive,{f'{name}-findings/{k}':v for k,v in files.items()})
         all_files.update({f'instances/{name}/{filename}':raw for filename,raw in files.items() if filename!='LICENSE'})
         details=' '.join(filter(None,[row['evidence'],row['notes']]))
@@ -135,6 +142,8 @@ own result. These are project results against fixed baselines.
             sourceUrl=source_url,summary=f'details/{name}/summary.md',
             archive=f'details/{name}/{name}-findings.tar.gz',archiveBytes=archive.stat().st_size,
             archiveSha256=hashlib.sha256(archive.read_bytes()).hexdigest(),includedFiles=len(files)))
+        if evidence_text:
+            records[-1]['evidence'] = f'details/{name}/{evidence.name}'
     grades=Counter(r['evidenceGrade'] for r in records if r['status']!='open')
     assert sum(grades.values())==metrics['resolved']
     campaign=dict(metrics,statusCounts=dict(counts),evidenceCounts=dict(grades),

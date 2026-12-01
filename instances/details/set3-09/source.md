@@ -1,65 +1,70 @@
-# set3-09：多层批量计划结构、严格解重构与邻域实验
+# set3-09: multilevel lot sizing, strict reconstruction and neighborhood experiments
 
-研究日期：2026-09-08。
+Research date: 2026-09-08.
 
-官方 MIPLIB 页面：<https://miplib.zib.de/instance_details_set3-09.html>
+Official MIPLIB page: <https://miplib.zib.de/instance_details_set3-09.html>
 
-## 结论
+## Conclusion
 
-本轮没有改善 MIPLIB 的已知容差可行目标，也没有证明最优。
+This study neither improved MIPLIB's known tolerance-feasible objective nor proved optimality.
 
-- MIPLIB ID3 的目标为 `176497.15242401615`；它在通常 MIP 容差下可行，但直接 Decimal 回放有
-  163 个非零残差，最大为 `1.42985145e-11`。
-- 固定官方 1,424 位 setup 模式并精确重构连续变量后，得到 Decimal-zero 目标
-  `176497.15242568319286826271237029052439100`。
-- item group `1--6` 给出了一个 Hamming 距离为 2 的退化 setup 模式；严格重构后的目标
-  `176497.15242568249996140149385244688396511988701605000` 是本轮最好的 Decimal-zero 候选，
-  但仍比 MIPLIB ID3 差约 `1.66635e-6`。
-- 全模型、分期窗口、BOM 分组、Hamming local branching 和 sibling 模式迁移均未发现相对 MIPLIB 的新解。
+- MIPLIB ID3 has objective `176497.15242401615` and is feasible at normal MIP tolerances,
+  but direct Decimal replay finds 163 nonzero residuals, up to `1.42985145e-11`.
+- Fixing the official 1,424-bit setup pattern and exactly reconstructing the continuous variables yields
+  Decimal-zero objective `176497.15242568319286826271237029052439100`.
+- Item group `1--6` produced a degenerate setup pattern at Hamming distance 2.
+  Its strictly reconstructed objective, `176497.15242568249996140149385244688396511988701605000`,
+  is this study's best Decimal-zero candidate, but remains approximately `1.66635e-6` worse than MIPLIB ID3.
+- Full-model runs, period windows, BOM groups, Hamming local branching and sibling-pattern transfer
+  found no new solution improving MIPLIB.
 
-求解器输出中若目标只相差约 `1e-6`，必须结合 1,424-bit 整数签名和原 MPS Decimal 审计判断；
-本目录不把浮点重优化结果当成严格改进，也不把局部邻域闭合当成全局最优证明。
+Solver objective differences of approximately `1e-6` must be assessed using both the
+1,424-bit integer signature and a Decimal audit of the original MPS.
+Floating-point reoptimization is not treated as a strict improvement,
+and neighborhood closure is not treated as a global optimality proof.
 
-## 背景与结构
+## Background and structure
 
-该实例属于 Akartunali--Miller 的多层 big-bucket lot-sizing 测试族，包含 backlogging、
-物料清单依赖和 joint family setups。相关背景可参见：
+This instance belongs to the Akartunali--Miller multilevel big-bucket lot-sizing family,
+with backlogging, bill-of-materials dependencies and joint family setups.
+Background sources are:
 
-- [MIPLIB set3-09 页面](https://miplib.zib.de/instance_details_set3-09.html)
-- [Akartunali--Miller lower-bound 论文页面](https://optimization-online.org/2007/05/1668/)
-- [论文 PDF](https://optimization-online.org/wp-content/uploads/2007/05/1668.pdf)
-- [早期 heuristic 论文 PDF](https://optimization-online.org/wp-content/uploads/2006/10/1482.pdf)
+- [MIPLIB set3-09 page](https://miplib.zib.de/instance_details_set3-09.html)
+- [Akartunali--Miller lower-bound paper](https://optimization-online.org/2007/05/1668/)
+- [Paper PDF](https://optimization-online.org/wp-content/uploads/2007/05/1668.pdf)
+- [Earlier heuristic paper PDF](https://optimization-online.org/wp-content/uploads/2006/10/1482.pdf)
 
-Gurobi 13.0.1 在 research host 上对原始 MPS 做了只读审计，未调用优化器。证据在
-`analysis/gurobi-13.0.1-structure.json`。
+Gurobi 13.0.1 performed a read-only audit of the original MPS on research host,
+without invoking optimization. See `analysis/gurobi-13.0.1-structure.json`.
 
-| 项目 | 数值 |
+| Item | Value |
 | --- | ---: |
-| 变量总数 | 4,019 |
+| Total variables | 4,019 |
 | binary setup | 1,424 |
 | continuous | 2,595 |
-| 线性约束 | 3,747 |
-| 非零元 | 13,747 |
+| Linear constraints | 3,747 |
+| Nonzeros | 13,747 |
 | items | 78 |
 | periods | 16 |
 
-变量按命名完整分解为：
+The variable names give the complete partition:
 
-- production `x`：1,248 = 78 × 16；
-- inventory `s`：1,248；
-- item setup `y`：1,248；
-- joint-family setup `w`：176 = 11 × 16；
-- finished-product backlog `b`：96 = 6 × 16；
-- `cost`、`costinv`、`costb`：3。
+- production `x`: 1,248 = 78 × 16;
+- inventory `s`: 1,248;
+- item setup `y`: 1,248;
+- joint-family setup `w`: 176 = 11 × 16;
+- finished-product backlog `b`: 96 = 6 × 16;
+- `cost`, `costinv`, `costb`: 3.
 
-约束中有 1,248 条 BOM/inventory balance、1,248 条 production--setup link、576 条 `y <= w`、
-96 条容量行（6 个资源组 × 16 期）和 3 条 cost identity。自然的 BOM/item 分组为
-`1--6`、`7--12`、`13--18`、`19--30`、`31--54`、`55--78`。
+Constraints comprise 1,248 BOM/inventory balances, 1,248 production--setup links,
+576 rows `y <= w`, 96 capacity rows (6 resource groups × 16 periods)
+and 3 cost identities. The natural BOM/item groups are
+`1--6`, `7--12`, `13--18`, `19--30`, `31--54`, `55--78`.
 
-## 官方解与严格重构
+## Official solution and strict reconstruction
 
-官方 ID3 解保存在 `input/set3-09-public.sol.gz`。
-`logs/public-solution-exact.log` 给出：
+The official ID3 solution is `input/set3-09-public.sol.gz`.
+`logs/public-solution-exact.log` reports:
 
 ```text
 objective                         176497.15242401615
@@ -69,20 +74,21 @@ bound violations                  0
 integrality violations            0
 ```
 
-原 MPS 的 RHS 向量名是合法的 `*RHS*`。只有 `*` 位于第一列时才是 MPS 注释；若把所有首 token
-以 `*` 开头的行都跳过，会错误地把 RHS 当作 0。本目录的复现命令通过
-`scripts/fixed_rhs_exact_wrapper.py` 修正这一解析细节。
+The original MPS has the valid RHS-vector name `*RHS*`.
+An MPS comment requires `*` in the first column.
+Skipping every line whose first token starts with `*` would incorrectly replace the RHS by 0.
+The reproduction commands use `scripts/fixed_rhs_exact_wrapper.py` to correct this parser detail.
 
-严格重构步骤为：
+Strict reconstruction proceeds as follows:
 
-1. 固定并取整官方 1,424 个 setup binaries；
-2. 沿三角 BOM 顺序，对上层 production 做有限小数梯度收缩；
-3. 按 16 期 balance 精确递推 inventory/backlog；
-4. 精确重算三个 cost auxiliary；
-5. 对原始 MPS 做 tolerance 0 审计。
+1. Fix and round the official 1,424 setup binaries;
+2. contract upstream production by finite-decimal gradients along the triangular BOM order;
+3. propagate inventory/backlog exactly through the 16 period balances;
+4. recompute the three cost auxiliaries exactly;
+5. audit the original MPS at tolerance 0.
 
-官方模式严格解为
-`solutions/set3-09-strict-official-pattern.sol`：
+The strict solution for the official pattern is
+`solutions/set3-09-strict-official-pattern.sol`:
 
 ```text
 objective                         176497.15242568319286826271237029052439100
@@ -92,86 +98,96 @@ exact integrality violations     0
 SHA256                            df1a05b7b14f297c8346aa92df23f3fdc9d2639f3761a975160867d96824ac27
 ```
 
-重构报告和独立审计分别为
-`analysis/strict-reconstruction.json` 与
-`logs/strict-official-pattern-exact.log`。
+The reconstruction report and independent audit are
+`analysis/strict-reconstruction.json` and
+`logs/strict-official-pattern-exact.log`.
 
-## 求解实验
+## Solver experiments
 
-正式求解使用 research host 上的 COPT 8.0.4。research host 的 Gurobi 13.0.1 当前许可证为 size-limited，
-可读模和分析，但不能优化该规模实例。
+Formal solves used COPT 8.0.4 on research host.
+The Gurobi 13.0.1 license on research host was described as size-limited at this stage:
+it could read and analyze the model but could not optimize this instance size.
 
-### 全模型
+### Full model
 
-| 运行 | 时限 | 状态 | incumbent | numerical bound | nodes |
+| Run | Time limit | Status | incumbent | numerical bound | nodes |
 | --- | ---: | --- | ---: | ---: | ---: |
-| 无 start 的协调冷启动 | 600 s | TIME_LIMIT | `415953.5421` | `100003.1907` | 23,453 |
-| 官方 ID3 start | 600 s | TIME_LIMIT | `176497.15242401595` | `96465.19511549911` | 3,262 |
+| Coordinated cold start without a start | 600 s | TIME_LIMIT | `415953.5421` | `100003.1907` | 23,453 |
+| Official ID3 start | 600 s | TIME_LIMIT | `176497.15242401595` | `96465.19511549911` | 3,262 |
 | Decimal-zero start | 600 s | TIME_LIMIT | `176497.15242401432` | `95928.04286978129` | 3,582 |
 
-后两项归档在 `experiments/full-official-start` 和
-`experiments/full-strict-start`。第一项为同轮协调实验摘要，原始运行目录不在本实例归档。
-这些浮点 incumbent 的 setup 签名没有变化，不能据末位数值声称新解。
+The latter two runs are archived in `experiments/full-official-start` and
+`experiments/full-strict-start`.
+The first row summarizes a coordinated run from the same study;
+its original run directory is absent from this instance archive.
+These floating-point incumbents preserve the setup signature,
+so last-digit differences do not establish a new solution.
 
-### 连续四期窗口
+### Consecutive four-period windows
 
-窗口 `[1,4]`、`[3,6]`、`[5,8]`、`[7,10]`、`[9,12]`、`[11,14]`、`[13,16]`
-全部由 COPT 数值闭合，运行时间约 6.2--29.9 秒。七个输出都保持官方 setup 签名，严格目标无改善。
-完整结果在 `experiments/period-window-*`。
+COPT numerically closed all windows `[1,4]`, `[3,6]`, `[5,8]`, `[7,10]`,
+`[9,12]`, `[11,14]`, `[13,16]` in approximately 6.2--29.9 seconds.
+All seven outputs retain the official setup signature, with no strict objective improvement.
+Complete results are in `experiments/period-window-*`.
 
 ### BOM/item groups
 
-| 可自由变化的 items | 状态 | 求解器目标 | 与官方签名的 Hamming 距离 |
+| Free items | Status | Solver objective | Hamming distance from official signature |
 | --- | --- | ---: | ---: |
-| `1--6` | 数值局部最优 | `176497.15242401572` | 2 |
-| `7--12` | 数值局部最优 | `176497.15242401612` | 0 |
-| `13--18` | 数值局部最优 | `176497.15242401604` | 4 |
-| `19--30` | 数值局部最优 | `176497.15242401604` | 8 |
+| `1--6` | Numerically locally optimal | `176497.15242401572` | 2 |
+| `7--12` | Numerically locally optimal | `176497.15242401612` | 0 |
+| `13--18` | Numerically locally optimal | `176497.15242401604` | 4 |
+| `19--30` | Numerically locally optimal | `176497.15242401604` | 8 |
 | `31--54` | 120 s TIME_LIMIT | `176497.1524240095` | 0 |
-| `55--78` | 数值局部最优 | `176497.15242401604` | 0 |
+| `55--78` | Numerically locally optimal | `176497.15242401604` | 0 |
 
-`31--54` 看似最低的浮点目标仍是同一整数模式的连续变量容差重优化。全部原始结果在
-`experiments/item-group-*`。
+The apparently best floating-point objective for `31--54` still comes from
+continuous-variable reoptimization of the same integer pattern within tolerance.
+All original results are in `experiments/item-group-*`.
 
 ### Hamming local branching
 
-| 半径 | 状态 | 时间 | setup 模式 | 结论 |
+| Radius | Status | Time | Setup pattern | Conclusion |
 | ---: | --- | ---: | --- | --- |
-| 5 | COPT 数值局部最优 | 130.7 s | 官方签名 | 无改善 |
-| 15 | TIME_LIMIT | 240 s | 官方签名 | 无改善 |
-| 40 | TIME_LIMIT | 240 s | 官方签名 | 无改善 |
-| 100 | TIME_LIMIT | 240 s | 官方签名 | 无改善 |
+| 5 | COPT Numerically locally optimal | 130.7 s | Official signature | No improvement |
+| 15 | TIME_LIMIT | 240 s | Official signature | No improvement |
+| 40 | TIME_LIMIT | 240 s | Official signature | No improvement |
+| 100 | TIME_LIMIT | 240 s | Official signature | No improvement |
 
-半径 5 的结果只是当前浮点模型中的局部闭合，不是可移植证明，更不是原 MIP 的全局证明。
-结果在 `experiments/lb-r*`。
+The radius 5 result closes only a neighborhood in the current numerical model.
+It is neither a portable proof nor a global proof for the original MIP.
+See `experiments/lb-r*`.
 
-### sibling 模式迁移
+### Sibling-pattern transfer
 
-将 `set3-10`、`set3-16`、`set3-20` 的 setup 模式固定或作为 start 迁移到 `set3-09`，所得目标均明显更差：
+Fixing or warm-starting with setup patterns from `set3-10`, `set3-16` and
+`set3-20` on `set3-09` gave substantially worse objectives:
 
-| 模式来源 | fixed 模式目标 | 180 s start 搜索最好目标 |
+| Pattern source | Fixed-pattern objective | Best objective from a 180 s warm-start search |
 | --- | ---: | ---: |
 | set3-10 | `178276.65493374655` | `178276.65493374612` |
 | set3-16 | `196095.5079224431` | `196095.50792244283` |
 | set3-20 | `194987.9730363245` | `189649.07909143745` |
 
-输入 sibling 解在 `input`，运行证据在 `experiments/sibling*`。
+Sibling input solutions are in `input`; run evidence is in `experiments/sibling*`.
 
-## 整数签名与不同模式的严格化
+## Integer signatures and exactifying distinct patterns
 
-官方模式的 1,424-bit 签名 SHA256 为：
+The official pattern's 1,424-bit signature has SHA256:
 
 ```text
 3f836016368c554d0af1d0cc988756ab91c72fa9058c6e39e397ea0812445216
 ```
 
-它覆盖官方/严格 full start、七个 period window、四个 local-branching 输出，以及 item groups
-`7--12`、`31--54`、`55--78`。因此这些输出之间约 `1e-6` 的目标差异不是整数解改进。
-完整比较见 `analysis/pattern-comparison.json`。
+It covers the official/strict full starts, seven period windows, four local-branching
+outputs and item groups `7--12`, `31--54`, `55--78`.
+Objective differences near `1e-6` among these outputs therefore do not improve
+the integer assignment. See `analysis/pattern-comparison.json`.
 
-每个真正不同的模式都单独 exactify，并在原始 MPS 上 tolerance 0 通过：
+Every genuinely distinct pattern was exactified separately and passed the original MPS
+check at tolerance 0:
 
-| 来源模式 | Hamming 距离 | Decimal-zero 目标 | solution SHA256 |
+| Source pattern | Hamming distance | Decimal-zero objective | solution SHA256 |
 | --- | ---: | ---: | --- |
 | item `1--6` | 2 | `176497.15242568249996140149385244688396511988701605000` | `f2b6dc7b8ae238d7bdf29bc9f856fc935ec7e277bb892f0e813d43006caea0c9` |
 | item `13--18` | 4 | `176497.15242568344943845549562497735873075` | `9eb1110be9d6a487556d5e806b8aa3ff3c0eb633641ab1f1e7ec63e98c57fa5d` |
@@ -181,19 +197,20 @@ SHA256                            df1a05b7b14f297c8346aa92df23f3fdc9d2639f3761a9
 | sibling20 fixed | 283 | `194987.9730379513897137943030283800542600` | `76d7408e7e360b72d44ae0059401f4d292c51dc54047b2139716da513aee47b9` |
 | sibling20 start | 333 | `189649.0790931343978391824269366201746865846409577400` | `1bbccc92ca6441af4627629e070abe41161e62055eb84bb46287ebf3f3af45b4` |
 
-对应解位于 `solutions`，重构报告位于 `analysis/exactified-patterns`，逐行审计位于
-`logs/exactified-patterns`。`sibling20 start` 原输出在 `y=0` 时残留约 `2.2e-12` production；
-严格重构先将该 production 置 0，再递推所有 balance。
+Solutions are in `solutions`, reconstruction reports in `analysis/exactified-patterns`,
+and row-by-row audits in `logs/exactified-patterns`.
+The raw `sibling20 start` output retained approximately `2.2e-12` production when `y=0`;
+strict reconstruction first sets that production to 0 and then propagates all balances.
 
-## 复现
+## Reproduction
 
-检查输入和关键证据哈希：
+Check input and key-evidence hashes:
 
 ```sh
 sha256sum -c SHA256SUMS
 ```
 
-复核官方模式严格解：
+Recheck the strict official-pattern solution:
 
 ```sh
 python scripts/fixed_rhs_exact_wrapper.py \
@@ -203,7 +220,7 @@ python scripts/fixed_rhs_exact_wrapper.py \
   --tolerance 0
 ```
 
-从 item group `1--6` 的求解器点重构本轮最佳 Decimal-zero 候选：
+Reconstruct this study's best Decimal-zero candidate from the solver point for item group `1--6`:
 
 ```sh
 python scripts/set3_exactify.py \
@@ -220,4 +237,5 @@ python scripts/fixed_rhs_exact_wrapper.py \
   --tolerance 0
 ```
 
-预期目标为 `176497.15242568249996140149385244688396511988701605000`，所有行、界和整数性违规为 0。
+The expected objective is `176497.15242568249996140149385244688396511988701605000`,
+with 0 violations of rows, bounds and integrality.

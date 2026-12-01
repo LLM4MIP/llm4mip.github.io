@@ -1,28 +1,28 @@
 # 8. fhnw-schedule-paira200
 
-**采用下界：-19.36996120464520581；旧COPT PDF下界：-46.9081453；数值差：27.53818409535479419。**
+**Adopted lower bound: -19.36996120464520581; old COPT PDF lower bound: -46.9081453; numerical difference: 27.53818409535479419.**
 
-**判定：通过。证据类型：本地精确分支对偶证书＋精确原MPS可行解。**
+**Verdict: passed. Evidence type: local exact branching dual certificates plus an exact original-MPS feasible point.**
 
-安全release-suffix松弛，完整0/1分支，叶弱对偶证明，再用原解闭合。
+Use a safe release-suffix relaxation, complete 0/1 branching, and weak duality at the leaves; close with an original-model feasible witness.
 
-**证明怎样成立：**
+**Proof argument:**
 
-1. 本题单独从原MPS重建PairA的二元顺序两行及选择对应的开始上界。按字面有理系数，为每个作业取各成对分离量中最小的正时长p_i，核对release r_i、latest start ℓ_i和原显式零fixing。任意原选中作业的缩短区间[s_i,s_i+p_i)两两不交。
+1. Reconstruct this instance’s PairA binary ordering-row pair and selection-dependent start upper bound directly from the original MPS. Using the literal rational coefficients, take each job’s minimum positive pairwise separation as duration p_i. Check release r_i, latest start ℓ_i, and the original explicit zero fixings. The shortened intervals [s_i,s_i+p_i) of any originally selected jobs are pairwise disjoint.
 
-2. 定义D=max(ℓ_i+p_i)，只遍历未显式固定为0的作业。对每个release值t，有Σ[r_i≥t]p_i z_i≤D−t。这是任何原解都满足的必要条件；latest start没有被误作completion deadline，舍去其他条件得到安全松弛。
+2. Define D=max(ℓ_i+p_i) and consider only jobs not explicitly fixed to 0. For every release value t, Σ[r_i≥t]p_i z_i≤D−t is necessary for every original feasible point. Latest start is not mistaken for completion deadline; dropping other conditions gives a safe relaxation.
 
-3. 把负成本改写为收益q=−c。证书每次同时分支z_j=0和1，检查器自行沿树计算fixing并拒绝缺分支、环或重复节点。叶剩余容量若为负则严格不可行；否则验证非负有理乘子y，并取上界乘子u_j=max(0,q_j−A_jᵀy)。
+3. Rewrite negative costs as rewards q=−c. At each split, the certificate includes both z_j=0 and 1. The checker propagates fixings along the tree and rejects a missing branch, a cycle, or a duplicate node. A leaf with negative residual capacity is strictly infeasible. Otherwise check nonnegative rational multipliers y and upper-bound multipliers u_j=max(0,q_j−A_jᵀy).
 
-4. 每叶收益≤固定收益+yᵀb′+Σu_j。全树取最大收益U再取负，得到本题原目标≥-19.36996120464520581。另用全部原MPS行验证精确可行解达到相同值，故本题不仅下界成立，而且精确LB=UB。
+4. Each leaf’s reward is ≤ fixed reward+yᵀb′+Σu_j. Negating the maximum leaf reward U over the tree gives original objective≥-19.36996120464520581. A feasible witness attaining that value is checked against every original-MPS row, establishing exact LB=UB as well as the lower bound.
 
-**我实际核查了什么：** 本题完整证书实际重放退出0：581个树节点；原可行解检查40000条约束，行、变量界和整数性全部零违约。算术使用Fraction/高精度Decimal并禁止发生隐式舍入。五题共7699节点，公共逻辑只审查一次，各题参数、域与原行分别核对。
+**Checks actually performed:** The complete certificate for this instance was replayed and exited with code 0: 581 tree nodes. The original feasible witness was checked against 40000 constraints, with zero row, bound, and integrality violations. Arithmetic uses Fraction/high-precision Decimal with implicit rounding prohibited. The five instances contain 7699 nodes in total; common logic was reviewed once, while each instance’s parameters, domains, and original rows were checked separately.
 
-**范围与保留事项：** 采用认证值；旧headline末位偏高，不能把旧字面十进制恢复为严格下界。最终证明不依赖已撤回的旧energy cuts或浮点D_safe。精确树证书是后续补全，不冒充旧搜索轨迹重放。
+**Scope and qualifications:** Use the certified value. The last digits of the old headline were too high; its literal decimal cannot be restored as a rigorous lower bound. The final proof does not depend on the withdrawn old energy cuts or floating-point D_safe. The exact tree certificate is a subsequent completion, not a purported replay of the old search trajectory.
 
-**关键出处：**
+**Key sources:**
 
-- [共用数学推导及逐题认证值](../proofs/fhnw-complete-proof.md)
-- 原MPS映射与树检查器 (source path: `docs/dual-bound-audit-2026-09-14/checks/verify_exact_suffix_certificate.py`)
-- 本题完整证书 (source path: `docs/dual-bound-audit-2026-09-14/checks/exact_suffix/paira200.json.gz`)
-- 本题重放与primal记录 (source path: `docs/dual-bound-audit-2026-09-14/evidence/package/reviewer-reruns/portable_exact_replay.json`)
+- [Common mathematical argument and instance-specific certified values](../proofs/fhnw-complete-proof.md)
+- Original-MPS mapping and tree checker (source path: `docs/dual-bound-audit-2026-09-14/checks/verify_exact_suffix_certificate.py`)
+- Complete certificate for this instance (source path: `docs/dual-bound-audit-2026-09-14/checks/exact_suffix/paira200.json.gz`)
+- Replay and primal records for this instance (source path: `docs/dual-bound-audit-2026-09-14/evidence/package/reviewer-reruns/portable_exact_replay.json`)

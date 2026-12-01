@@ -2,4 +2,4 @@
 
 P = 27214.4801; D = 27214.4801; **optimal**.
 
-实验及证据 (`../../studies/primal-dual8-20260926/instances/neos-4647032-veleka/README.md`)
+Experiments and evidence (`../../studies/primal-dual8-20260926/instances/neos-4647032-veleka/README.md`)

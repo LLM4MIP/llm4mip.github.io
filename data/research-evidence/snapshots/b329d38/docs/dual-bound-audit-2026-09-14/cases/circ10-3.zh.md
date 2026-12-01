@@ -1,27 +1,27 @@
 # 1. circ10-3
 
-**采用下界：242；旧COPT PDF下界：141；数值差：101。**
+**Adopted lower bound: 242; old COPT PDF lower bound: 141; numerical difference: 101.**
 
-**判定：通过。证据类型：文献计算结果迁移。**
+**Verdict: passed. Evidence type: transfer of a published computational result.**
 
-原MPS对应标准CIRC10，再引用已发表最优值242。
+The original MPS corresponds to standard CIRC10; its published optimum 242 is then transferred.
 
-**证明怎样成立：**
+**Proof argument:**
 
-1. 将原MPS整数可行解解释为10队、18轮的双循环赛程，核对每轮比赛、主客场、禁止连续重赛、连续主/客场至多3场及圆环距离。旅行变量必须恰好记录实际行程，目标逐解等于标准CIRC10的总路程。
+1. Interpret an integer-feasible original-MPS point as a double round-robin schedule with 10 teams and 18 rounds. Check the games in each round, home and away assignments, the no-repeater rule, at most 3 consecutive home or away games, and circular distances. Travel variables must record exactly the actual journeys, so the objective equals the standard CIRC10 travel total for every feasible point.
 
-2. 原作者Uthus、Riddle、Guesgen的已发表TIDA*结果说明CIRC10已被最优求解；作者最优结果文件明确列CIRC10=242。由原模型对应关系，把该标准问题的下界242迁回原MPS。
+2. The published TIDA* result of Uthus, Riddle, and Guesgen states that CIRC10 was solved to optimality; their optimal-results file explicitly lists CIRC10=242. The checked model correspondence transfers the standard problem’s lower bound 242 to the original MPS.
 
-3. 因此任意原可行解成本≥242。归档242赛程提供匹配上界，但下界依据是外部最优计算结果，不能只由该赛程推出。
+3. Consequently, every originally feasible point costs ≥242. The archived 242 schedule supplies the matching upper bound, but the lower bound rests on the external optimality computation and cannot follow from that schedule alone.
 
-**我实际核查了什么：** 此前全量重建42620行、307320个矩阵系数、2700个二元域和900个目标系数；审查对应检查器与执行记录。已取得原作者ICAPS发表说明、结果文件和242赛程，并核对其问题定义。
+**Checks actually performed:** The prior audit reconstructed all 42620 rows, 307320 matrix coefficients, 2700 binary domains, and 900 objective coefficients. The corresponding checker and execution records were reviewed. The authors’ ICAPS publication, results file, and 242 schedule were obtained, and their problem definition was checked.
 
-**范围与保留事项：** 通过文献迁移审核。未独立重放外部完整搜索，也未取得期刊14页完整正文；本地242可行性日志、较弱220界均不充当外部最优性证明。
+**Scope and qualifications:** The literature transfer passes review. The complete external search was not independently replayed, and the full 14-page journal article was not obtained. Neither the local 242 feasibility log nor the weaker 220 bound serves as the external optimality proof.
 
-**关键出处：**
+**Key sources:**
 
-- 原MPS逐行对应说明 (source path: `instances/circ10-3/reports/exact-formulation-audit.md`)
-- 实际模型核验日志 (source path: `docs/dual-bound-audit-2026-09-14/evidence/prior-review/circ-formulation-current.log`)
-- 文献与242数值的来源链 (source path: `docs/dual-bound-audit-2026-09-14/evidence/completion/circ_sources/CIRC10_242_SOURCE_CHAIN.zh.md`)
-- [原作者发表PDF](https://cdn.aaai.org/ojs/13576/13576-40-17094-1-2-20201228.pdf)
-- 作者CIRC10结果 (source path: `docs/dual-bound-audit-2026-09-14/evidence/completion/circ_sources/TTPOptimalSolutions_http.txt`)
+- Row-by-row original-MPS correspondence (source path: `instances/circ10-3/reports/exact-formulation-audit.md`)
+- Executed model-verification log (source path: `docs/dual-bound-audit-2026-09-14/evidence/prior-review/circ-formulation-current.log`)
+- Literature and objective-242 source chain (source path: `docs/dual-bound-audit-2026-09-14/evidence/completion/circ_sources/CIRC10_242_SOURCE_CHAIN.zh.md`)
+- [Authors’ published PDF](https://cdn.aaai.org/ojs/13576/13576-40-17094-1-2-20201228.pdf)
+- Authors’ CIRC10 result (source path: `docs/dual-bound-audit-2026-09-14/evidence/completion/circ_sources/TTPOptimalSolutions_http.txt`)

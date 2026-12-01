@@ -1,5 +1,5 @@
 # sct5
 
-2026-09-27：P=-228.12919207179488，D=-228.1478805738048；未闭合。
+2026-09-27: P=-228.12919207179488, D=-228.1478805738048; not closed.
 
-结果、最终解与证据 (`../../studies/primal-dual10-r31-40-20260927/instances/sct5/README.md`)
+Results, final solution and evidence (`../../studies/primal-dual10-r31-40-20260927/instances/sct5/README.md`)

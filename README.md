@@ -25,8 +25,12 @@ an equal-budget causal comparison or a live MIPLIB leaderboard.
 
 Per-instance bundles contain the current summary, result JSON, source research
 record and license. The website hosts the same source files for direct access.
-The source records retain their original language. The public copies omit
-private environment details and links to unpublished files.
+Where available, `EVIDENCE.md` in the same instance folder gives prior-work
+attribution, verification scope, or links to the referenced research scripts.
+The per-instance bundle and the aggregate download include these notes. Links
+to the research archive require permission to access that repository.
+Published source records may differ from the original experiment files.
+Snapshot manifests identify the source revision and published checksums.
 
 ## Rebuild and validate
 
@@ -35,7 +39,6 @@ No solver or network access is required to rebuild from the checked-in inputs:
 ```sh
 python scripts/build_site_data.py
 python scripts/validate_results.py
-python scripts/check_english_content.py
 python scripts/check_public_content.py
 ```
 

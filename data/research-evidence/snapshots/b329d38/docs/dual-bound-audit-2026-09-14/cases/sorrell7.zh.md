@@ -1,26 +1,26 @@
 # 4. sorrell7
 
-**采用下界：-210；旧COPT PDF下界：-223.02692；数值差：13.02692。**
+**Adopted lower bound: -210; old COPT PDF lower bound: -223.02692; numerical difference: 13.02692.**
 
-**判定：通过。证据类型：本地精确组合证明＋全量模型核算。**
+**Verdict: passed. Evidence type: local exact combinatorial proof plus full-model checks.**
 
-把原解转成二元串集合，按重量层计数得最多210个。
+Convert an original solution to a set of binary strings and count by weight layers to obtain at most 210 strings.
 
-**证明怎样成立：**
+**Proof argument:**
 
-1. 原2048个二元变量对应11位二元串，目标为负选串数。78848行对应39424条冲突边各重复两次：距离1，或距离2且重量相同的两串不能同时选。
+1. The original 2048 binary variables represent 11-bit strings, and the objective is minus the number selected. The 78848 rows repeat each of 39424 conflict edges twice: strings at distance 1, or at distance 2 with equal weight, cannot both be selected.
 
-2. 重量0/1层至多一个串，可换成全零串而不减少集合大小；重量10/11层同理换成全一串。两端合计2个，其余只需约束重量2…9层。
+2. The weight-0/1 layers contain at most one string; replacing it with the all-zero string does not reduce cardinality. Likewise replace the weight-10/11 endpoint with the all-one string. These contribute 2 strings in total, leaving weights 2…9 to bound.
 
-3. 把相邻重量层分别补1、补0，得到长度12、同重量、距离至少4的集合。由A(n,2)≤⌊n/2⌋及计数递推A(n,w)≤⌊nA(n−1,w−1)/w⌋，得到A(12,3)≤20、A(12,5)≤84。
+3. Append 1 and 0 respectively to adjacent weight layers, obtaining length-12, constant-weight sets with distance at least 4. The bound A(n,2)≤⌊n/2⌋ and the counting recurrence A(n,w)≤⌊nA(n−1,w−1)/w⌋ give A(12,3)≤20 and A(12,5)≤84.
 
-4. 对补集重复上述界，得a₂+a₃≤20、a₄+a₅≤84、a₆+a₇≤84、a₈+a₉≤20。每层恰计一次，|C|≤2+20+84+84+20=210，所以原目标≥−210。
+4. Repeat the bounds for complements to get a₂+a₃≤20, a₄+a₅≤84, a₆+a₇≤84, and a₈+a₉≤20. Every layer is counted once, so |C|≤2+20+84+84+20=210, and the original objective is ≥−210.
 
-**我实际核查了什么：** 全量核对原冲突图、负目标、零常数和二元域；重算整数取整链及重量层覆盖系数，verify_sorrell_complete.py退出0。逐步审查替换不減基数、补位保持距离和全局相加，未把检查器的部分引理输出当成全部证明。
+**Checks actually performed:** Checked the full original conflict graph, negative objective, zero constant, and binary domains. Recomputed the integer-flooring chain and weight-layer coverage coefficients; verify_sorrell_complete.py exited with code 0. Reviewed step by step why replacement does not reduce cardinality, appended bits preserve distance, and the bounds can be summed globally. Partial lemma outputs from the checker are not treated as the entire proof.
 
-**范围与保留事项：** 精确全局下界−210通过；不宣称有210串可行解或原问题最优值已闭合。
+**Scope and qualifications:** The exact global lower bound −210 passes review. No feasible 210-string set or closure of the original optimum is claimed.
 
-**关键出处：**
+**Key sources:**
 
-- [完整组合推导](../proofs/sorrell7-complete-proof.md)
-- 原图及算式检查器 (source path: `docs/dual-bound-audit-2026-09-14/checks/verify_sorrell_complete.py`)
+- [Complete combinatorial derivation](../proofs/sorrell7-complete-proof.md)
+- Original-graph and formula checker (source path: `docs/dual-bound-audit-2026-09-14/checks/verify_sorrell_complete.py`)

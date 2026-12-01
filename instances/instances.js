@@ -50,6 +50,13 @@
     archive.download = "";
     archive.textContent = `Result bundle · ${formatBytes(record.archiveBytes)}`;
     wrap.append(summary);
+    if (record.evidence) {
+      const evidence = document.createElement("a");
+      evidence.className = "button small";
+      evidence.href = record.evidence;
+      evidence.textContent = "Evidence notes";
+      wrap.append(evidence);
+    }
     if (record.sourceUrl?.startsWith("https://llm4mip.github.io/")) {
       const source = document.createElement("a");
       source.className = "button small";

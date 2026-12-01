@@ -1,73 +1,77 @@
-# `rmine13`：严格修复解、精确 closure 下界与历史实验归档
+# `rmine13`: strict repair, an exact closure bound and historical experiments
 
-研究日期：2026-09-08。
+Research date: 2026-09-08.
 
-官方 MIPLIB 页面：<https://miplib.zib.de/instance_details_rmine13.html>
+Official MIPLIB page: <https://miplib.zib.de/instance_details_rmine13.html>
 
-官方 MPS：[下载 `rmine13.mps.gz`](https://miplib.zib.de/WebData/instances/rmine13.mps.gz)
+Official MPS: [Download `rmine13.mps.gz`](https://miplib.zib.de/WebData/instances/rmine13.mps.gz)
 
-## 当前结论
+## Current conclusion
 
-`rmine13` 的全局最优值仍然 **open**。本目录中的 primal 搜索、有限 cut 筛选和
-受限邻域证书均没有证明原问题最优。当前证据按等级分列如下：
+The global optimum of `rmine13` remains **open**. The primal searches, finite cut screens
+and restricted-neighborhood certificates in this directory do not prove original-model
+optimality. The evidence is separated by type:
 
 | bound | value | evidence status |
 |---|---:|---|
-| strict feasible UB | `-3495.3706609999999806509` | 将公开 tolerance 解逐变量取整后，在原始 MPS 上按有限十进制精确回放 |
-| strongest recorded numerical LB | `-3496.99083` | COPT 10 小时浮点 dual bound；没有 portable proof trace |
-| portable exact global LB | `-3504.689959073912780` | 有理数 Lagrangian maximum-closure 证书，保留可行整数 max-flow 与同容量 cut |
+| strict feasible UB | `-3495.3706609999999806509` | Round each variable of the public tolerance-based solution and replay the original MPS exactly with finite decimals |
+| strongest recorded numerical LB | `-3496.99083` | COPT 10-hour numerical dual bound; no portable proof trace |
+| portable exact global LB | `-3504.689959073912780` | Rational Lagrangian maximum-closure certificate with a feasible integer max-flow and equal-capacity cut |
 
-因此，对这个最小化问题，当前可独立检查的严格区间是
+For this minimization problem, the independently checkable strict interval is therefore
 
 ```text
 -3504.689959073912780 <= OPT <= -3495.3706609999999806509.
 ```
 
-区间宽度为 `9.3192980739127993491`，即 strict UB 绝对值的 `0.266618%`。
-COPT 数值界更强，其相对 strict UB 的数值 gap 为
-`1.6201690000000193491`（`0.046352%`），但它不能替代 portable exact 证书。
+Its width is `9.3192980739127993491`, or `0.266618%` of the absolute strict UB.
+The stronger COPT numerical bound gives a gap of
+`1.6201690000000193491` (`0.046352%`) relative to the strict UB,
+but does not replace the portable exact certificate.
 
-早期归档中的 exact LB
-`-3508.946737452 = -877236684363 / 250000000` 仍作为当次实验的可回放结果保留；
-当前证书的 `-3504.689959073912780` 更大、因而对最小化问题更强，已经取代旧值
-成为 canonical portable exact LB。两个结果都没有与 strict UB 闭合，均不是
-最优性证明。
+The earlier exact LB
+`-3508.946737452 = -877236684363 / 250000000` remains as a replayable historical result.
+The current certificate's `-3504.689959073912780` is larger and hence stronger for
+minimization, and supersedes it as the canonical portable exact LB.
+Neither matches the strict UB; neither proves optimality.
 
-## 问题背景与模型结构
+## Background and model structure
 
-`rmine13` 属于 MineLib 露天矿生产调度实例。背景可参见
-[MineLib 论文](https://doi.org/10.1007/s10479-012-1258-3)。原模型有 23,980 个
-`[0,1]` 整数变量、197,155 行和 485,784 个非零元，表示 2,197（`13^3`）个
-矿块和 13 个时期。
+`rmine13` is a MineLib open-pit production-scheduling instance; see the
+[MineLib paper](https://doi.org/10.1007/s10479-012-1258-3).
+The original model has 23,980 integer variables in `[0,1]`, 197,155 rows and
+485,784 nonzeros, representing 2,197 (`13^3`) blocks over 13 periods.
 
 | row family | count | meaning |
 |---|---:|---|
-| spatial precedence `gprec` | 175,346 | 三维边坡/空间先后关系 |
-| temporal precedence `tprec` | 21,783 | 同一矿块的累计时间链 |
-| capacity `tcap` | 26 | 每期两个资源容量约束 |
+| spatial precedence `gprec` | 175,346 | Three-dimensional slope/spatial precedence |
+| temporal precedence `tprec` | 21,783 | Cumulative time chain for the same block |
+| capacity `tcap` | 26 | Two resource-capacity constraints per period |
 
-去掉 26 条容量行后，其余 197,129 行都是 RHS 为 0、系数为 `+1/-1` 的二元
-precedence；固定容量乘子后的子问题因此是 maximum closure / minimum cut。
+Removing the 26 capacity rows leaves 197,129 binary precedence rows with RHS 0
+and coefficients `+1/-1`. Fixing capacity multipliers therefore yields a
+maximum-closure/minimum-cut subproblem.
 
-原始 MPS SHA-256 为
-`b99d1c9a31d724fade70872d02518e48b1ca60880b21206872303a0d147e4b95`。
-当前结构清单见 `artifacts/structure.json`，早期结构读取
-记录继续保存在
-`analysis/gurobi-13.0.1-structure.json`。
+The original MPS SHA-256 is
+`b99d1c9a31d724fade70872d02518e48b1ca60880b21206872303a0d147e4b95`.
+The current structure inventory is `artifacts/structure.json`;
+the earlier structure read is retained in
+`analysis/gurobi-13.0.1-structure.json`.
 
-## 严格 primal 证据
+## Strict primal evidence
 
-MIPLIB ID 2 的公开向量目标为 `-3495.3706624382535`，但它不是严格整数点：
-3 个变量偏离整数，最大偏差约 `5.8576e-6`，并有两条 precedence 行各违反
-`5e-9`。原始公开解和逐字审计分别见
-`input/rmine13-public.sol.gz` 与
-`logs/public-solution-exact.log`。
+MIPLIB solution ID 2 has objective `-3495.3706624382535` but is not exactly integral:
+3 variables differ from integers by up to approximately `5.8576e-6`,
+and two precedence rows each violate their constraint by `5e-9`.
+The original public solution and literal audit are
+`input/rmine13-public.sol.gz` and
+`logs/public-solution-exact.log`.
 
-逐变量取整只损失 `0.0000014382534443491` 的目标值，并得到 strict UB
-`-3495.3706609999999806509`。当前 canonical 解是
-`solutions/rmine13-strict-rounded.sol`，
-独立 Decimal-60 记录见
-`artifacts/strict-ub-exact-audit.json`：
+Rounding each variable worsens the objective by only `0.0000014382534443491`
+and yields strict UB `-3495.3706609999999806509`.
+The canonical solution is `solutions/rmine13-strict-rounded.sol`;
+the independent Decimal-60 audit is
+`artifacts/strict-ub-exact-audit.json`:
 
 ```text
 exact row violations             0 / 197155
@@ -75,94 +79,100 @@ exact bound violations           0
 exact integrality violations     0
 ```
 
-origin/main 的早期严格候选格式
-`solutions/rmine13-public-rounded-strict.sol`
-及其审计
-`logs/public-rounded-strict-exact.log` 继续保留，
-以保证原实验入口与哈希记录可追溯。
+The earlier origin/main strict candidate,
+`solutions/rmine13-public-rounded-strict.sol`,
+and its audit,
+`logs/public-rounded-strict-exact.log`,
+are retained to preserve the original experiment entry points and hash provenance.
 
-## 当前 portable exact lower bound
+## Current portable exact lower bound
 
-26 个有理化容量乘子保存在
-`artifacts/exact-lb-lambda.json`。整数 max-flow、
-同容量 cut 和完整有理数 witness 保存在
-`artifacts/exact-lb-cert.json.gz`，其 SHA-256 为
-`cdcb5882d1ee03817746325465a7ca473576cff06f5b21aa7f84aef0ba33290b`。
+The 26 rationalized capacity multipliers are in
+`artifacts/exact-lb-lambda.json`. The integer max-flow,
+equal-capacity cut and complete rational witness are in
+`artifacts/exact-lb-cert.json.gz`, with SHA-256
+`cdcb5882d1ee03817746325465a7ca473576cff06f5b21aa7f84aef0ba33290b`.
 
-独立 replay 返回 `verified=true`，scaled flow 与 cut 均为
-`1231971994479658124406100329`，并给出
+Independent replay returns `verified=true`, with scaled flow and cut both equal to
+`1231971994479658124406100329`, and gives
 
 ```text
 -876172489768478194996176911 / 250000000000000000000000
   = -3504.689959073912780.
 ```
 
-保留的输出见
-`artifacts/exact-lb-verification.json`。验证器
-不调用 Gurobi/COPT，也不重新求 max-flow；它检查模型 SHA、乘子非负性、网络
-容量、flow 容量与守恒、`flow=cut` 及最终有理下界。
+The saved output is `artifacts/exact-lb-verification.json`.
+The verifier neither calls Gurobi/COPT nor recomputes max-flow.
+It checks the model SHA, nonnegative multipliers, network capacities,
+flow capacities and conservation, `flow=cut` and the final rational bound.
 
-## 当前结构化负结果
+## Current structural negative results
 
-以下结果只排除明确限定的候选集或邻域，不能外推成全局最优证明：
+These results exclude only their stated candidate sets or neighborhoods;
+they do not imply global optimality:
 
-- 有限 `K=80` pair-conflict 筛选没有加入 cut；
-- 600 秒 triple-cover 筛选覆盖 periods 0--8，检查 881,568 个 triples，其中
-  866,619 个满足 root LP sum 大于 2，未找到 exact minimal triple cover；
-- 非局部一对一交换扫描 1,454,216 个 pair，三期 cycle 扫描 33,628 个，未得到
-  同时满足 precedence 和两个资源的严格改善；
-- 4,800-column、18,434-row multi-cone restricted master 在 480.108 秒内搜索
-  2,616,228 个节点，未找到 incumbent；这不是完整 master 的 infeasibility proof；
-- 12 个单边界子问题各自使用该边界全部 193--277 个生成列，均在 root 证明
-  严格改善不可行，但不覆盖跨多个边界组合。
+- The finite `K=80` pair-conflict screen added no cut;
+- a 600-second triple-cover screen over periods 0--8 checked 881,568 triples,
+  of which 866,619 had root-LP sum greater than 2, without finding an exact minimal triple cover;
+- nonlocal one-for-one exchange scanned 1,454,216 pairs and three-period cycles scanned 33,628 cases,
+  without a strict improvement satisfying precedence and both resources;
+- the 4,800-column, 18,434-row multi-cone restricted master explored 2,616,228 nodes
+  in 480.108 seconds without an incumbent; this does not prove the complete master infeasible;
+- 12 single-boundary subproblems each used all 193--277 generated columns for that boundary
+  and excluded strict improvement at the root, but do not cover combinations across boundaries.
 
-详细说明与机器记录见
-`reports/structured-search.md`、
-`artifacts/multi-cone/`、
-`artifacts/triple-cover-screen-result.json` 和
-`artifacts/triple-cover-screen-validation.json`。
+Details and machine-readable records are
+`reports/structured-search.md`,
+`artifacts/multi-cone/`,
+`artifacts/triple-cover-screen-result.json` and
+`artifacts/triple-cover-screen-validation.json`.
 
-## origin/main 早期实验归档
+## Earlier origin/main experiments
 
-以下入口全部继续保留。它们仍有校准和复现价值，但旧下界已被上面的 10 小时
-数值界和新 exact certificate 取代。
+All entry points below remain available for calibration and reproduction,
+but their older lower bounds have been superseded by the 10-hour numerical bound
+and the new exact certificate above.
 
-### 全模型短跑
+### Short full-model runs
 
-| 运行 | 时限 | 状态 | incumbent | numerical bound | nodes |
+| Run | Time limit | Status | incumbent | numerical bound | nodes |
 |---|---:|---|---:|---:|---:|
-| 无 start 的协调冷启动 | 600 s | TIME_LIMIT | `-3475.085457` | `-3502.2642471768054` | 544 |
-| 严格候选 warm start | 600 s | TIME_LIMIT | `-3495.3706610000013` | `-3503.6206933022077` | 1 |
+| Coordinated cold start without a start | 600 s | TIME_LIMIT | `-3475.085457` | `-3502.2642471768054` | 544 |
+| Strict-candidate warm start | 600 s | TIME_LIMIT | `-3495.3706610000013` | `-3503.6206933022077` | 1 |
 
-warm-start 的结果与日志位于
-`experiments/full-rounded-start/`。冷启动原始目录
-未收入该归档；两行都是浮点数值，且均弱于当前 COPT 10 小时数值界。
+Warm-start results and logs are in `experiments/full-rounded-start/`.
+The original cold-start directory is not included in this archive.
+Both rows are numerical and weaker than the current COPT 10-hour bound.
 
-### 连续三期与五期窗口
+### Consecutive three-period and five-period windows
 
-三期窗口固定窗口外开采进度。11 个窗口中 9 个由 COPT 数值闭合，`[1,3]` 和
-`[2,4]` 在 90 秒限时；所有严格 incumbent 均未改善。各 `result.json`、
-`solver.log` 和输出解保存在 `experiments/` 下的
-`extraction-window-*` 目录。
+Three-period windows fix extraction decisions outside the window.
+COPT numerically closed 9 of 11 windows; `[1,3]` and `[2,4]` reached the
+90-second limit. No strict incumbent improved.
+The `result.json`, `solver.log` and output solutions are retained under
+`experiments/` in directories named `extraction-window-*`.
 
-`[10,12]` 曾显示 `-3495.3706614869925`，但原始输出有 23 个非整数值及一条极小
-容量残差；取整后回到 strict UB。因此约 `4.87e-7` 的表面改善只是容差效应：
+Window `[10,12]` displayed `-3495.3706614869925`,
+but its raw output had 23 nonintegral values and a tiny capacity residual.
+Rounding returned the strict UB, so the apparent gain of approximately `4.87e-7`
+was a tolerance effect:
 
 - `solutions/rmine13-window10-12-raw-copt.sol`
 - `logs/window10-12-raw-copt-exact.log`
 - `solutions/rmine13-window10-12-rounded.sol`
 - `logs/window10-12-rounded-exact.log`
 
-四个五期窗口 `[0,4]`、`[3,7]`、`[6,10]`、`[8,12]` 也全部限时且 incumbent
-不变；完整材料位于 `experiments/extraction-window5-*`。
+The four five-period windows `[0,4]`, `[3,7]`, `[6,10]`, `[8,12]`
+also timed out without changing the incumbent.
+Complete records are in `experiments/extraction-window5-*`.
 
-### 已被取代的早期 closure 证书
+### Superseded early closure certificate
 
-早期 300 次 closure-oracle 搜索的最好浮点值是 `-3508.929020352369`，记录见
-`analysis/lagrangian-search.json`。旧的大整数
-replay 证书
+The best floating-point result of the earlier 300-call closure-oracle search was
+`-3508.929020352369`, recorded in `analysis/lagrangian-search.json`.
+The older large-integer replay certificate
 `analysis/lagrangian-exact-replay.json`
-给出：
+gives:
 
 ```text
 integer max-flow = recomputed cut    2302599098935
@@ -172,25 +182,28 @@ old exact lower bound               -877236684363 / 250000000
                                     = -3508.946737452
 ```
 
-该值仍是有效严格全局下界，但已被 `-3504.689959073912780` 严格加强。
+This remains a valid strict global bound, but is strictly weaker than
+`-3504.689959073912780`.
 
-### 求解环境与许可证纠正
+### Solver environment and license correction
 
-早期正式优化主要使用 altman 上的 COPT 8.0.4。旧文曾把 euler4 的 Gurobi
-许可证描述成 size-limited；该判断不正确。2026-09-08 已现场验证 euler4 使用
-**full Gurobi 13.0.1 license**，能够读取并优化该规模模型。归档继续保留当时的
-COPT 运行事实，但不能把 solver 选择解释成 Gurobi license size limit。
+Earlier formal optimization mainly used COPT 8.0.4 on altman.
+An older statement that euler4 had a size-limited Gurobi license was incorrect.
+On 2026-09-08, euler4 was verified to have a **full Gurobi 13.0.1 license**
+capable of reading and optimizing this model size.
+The archive preserves the COPT runs that actually occurred;
+solver selection cannot be attributed to a Gurobi license size limit.
 
-## 复现
+## Reproduction
 
-在 `instances/rmine13/` 下检查旧归档与当前关键文件哈希：
+From `instances/rmine13/`, check hashes of the old archive and current key files:
 
 ```sh
 sha256sum -c SHA256SUMS
 sha256sum -c input/SHA256SUMS
 ```
 
-复核当前 strict UB：
+Recheck the current strict UB:
 
 ```sh
 python scripts/exact_decimal_audit.py \
@@ -199,7 +212,7 @@ python scripts/exact_decimal_audit.py \
   --out rmine13-strict-ub-audit.json
 ```
 
-重放当前 portable exact LB：
+Replay the current portable exact LB:
 
 ```sh
 python scripts/exact_lagrangian_certificate.py verify \
@@ -207,7 +220,7 @@ python scripts/exact_lagrangian_certificate.py verify \
   artifacts/exact-lb-cert.json.gz
 ```
 
-从保留乘子重建新证书：
+Rebuild the new certificate from the retained multipliers:
 
 ```sh
 python scripts/exact_lagrangian_certificate.py make \
@@ -216,7 +229,7 @@ python scripts/exact_lagrangian_certificate.py make \
   rmine13-exact-lb-cert.json.gz
 ```
 
-重放旧 closure 证书：
+Replay the older closure certificate:
 
 ```sh
 python scripts/rmine_lagrangian_exact_replay.py \
@@ -227,7 +240,8 @@ python scripts/rmine_lagrangian_exact_replay.py \
   --weight-places 9
 ```
 
-旧 replay 的预期结果是 `exact_bound_decimal = -3508.946737452` 且
-`flow_cut_equality_verified = true`。早期 exact checker、COPT 搜索和窗口实验入口
-仍保存在 `scripts/` 与 `experiments/`；它们不改变
-当前“未证明 optimal”的结论。
+The older replay should return `exact_bound_decimal = -3508.946737452` and
+`flow_cut_equality_verified = true`.
+The earlier exact checker, COPT search and window-experiment entry points remain
+under `scripts/` and `experiments/`; they do not change the conclusion
+that optimality remains unproved.

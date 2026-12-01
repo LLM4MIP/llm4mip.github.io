@@ -1,48 +1,48 @@
-# 两道 graphdraw 的完整精确下界证明
+# Complete exact lower-bound proofs for two graphdraw instances
 
-本次独立证明 **graphdraw-mainerd ≥31,882**，**graphdraw-opmanager ≥58,950**。因此原声称的31,769和58,625.5均成立。这是新增的全局下界证明，不声称验证了缺失日志的真实性，也不声称求得最优值。
+This independent argument proves **graphdraw-mainerd ≥31,882** and **graphdraw-opmanager ≥58,950**, also establishing the previous claims of 31,769 and 58,625.5. These are new global lower-bound proofs, not verification of the authenticity of missing logs or claims of optimality.
 
-## 1. 从原 MPS 得到必要几何条件
+## 1. Necessary geometric conditions from the original MPS
 
-独立检查器重读每题原 MPS，逐项核查目标、零常数、坐标域、全部矩形对的四选一二元变量及分离行、关系边的绝对距离行、距离和下界行。mainerd有31矩形、465对；opmanager有48矩形、1,128对。
+The independent checker rereads each original MPS and checks the objective, zero constant, coordinate domains, four-way binary separation variables and separation rows for every rectangle pair, absolute-distance rows for relation edges, and distance-sum lower-bound rows. mainerd has 31 rectangles and 465 pairs; opmanager has 48 rectangles and 1,128 pairs.
 
-令 s_(a,i)>0 为矩形i在轴a上的尺寸，x_(a,i)为其原坐标，定义二倍中心坐标 q_(a,i)=2x_(a,i)+s_(a,i)。原四选一分离行保证每对矩形至少满足以下四式之一：
+Let s_(a,i)>0 be rectangle i's size along axis a, and x_(a,i) its original coordinate. Define doubled center q_(a,i)=2x_(a,i)+s_(a,i). The original four-way separation rows ensure that every pair satisfies at least one of the following four inequalities:
 
-q_(r,j)−q_(r,i)≥s_(r,i)+s_(r,j)；反向同式；以及c轴的两个方向。
+q_(r,j)−q_(r,i)≥s_(r,i)+s_(r,j); the reverse direction; and both directions along axis c.
 
-对每条有目标成本的关系边e={i,j}，令 d_(a,e)=2 dist_(a,e)。检查器核对原两条绝对值行的RHS恰为正负尺寸差的一半，由此有
+For each relation edge e={i,j} with objective cost, define d_(a,e)=2 dist_(a,e). The checker verifies that the two original absolute-value rows have RHS values equal to plus and minus half the size difference, implying
 
 **d_(a,e)≥|q_(a,i)−q_(a,j)|。**
 
-原 DistSumLB 行另给 d_(r,e)+d_(c,e)≥b_e，其中 b_e 是原RHS的两倍。目标恰为
+The original DistSumLB row additionally gives d_(r,e)+d_(c,e)≥b_e, where b_e is twice the original RHS. The objective is exactly
 
 **F=K Σ_e[d_(r,e)+d_(c,e)]+Σ center_dist。**
 
-mainerd的K=63，opmanager的K=83。原 CenterDistSumLB 行分别给最后一项至少67、103。其他不进入证明的约束可以舍去，因为必要条件的松弛仍覆盖原可行集。
+mainerd has K=63 and opmanager has K=83. Their original CenterDistSumLB rows bound the final term below by 67 and 103 respectively. Other constraints may be omitted because a relaxation to necessary conditions still covers the original feasible set.
 
-## 2. 小矩形组产生可相加的全局不等式
+## 2. Small rectangle groups give additive global inequalities
 
-选一个中心矩形与若干关系邻居，把它们组成一组。保留组内全部矩形对的不重叠条件，但只将中心至邻居的关系边距离计入该组目标。组内矩形的位置都可以变化，没有固定到任何现有解，也没有“最多移动几个矩形”的限制。
+Form a group from one central rectangle and several relation neighbors. Retain all within-group pairwise non-overlap constraints, but charge only distances on relation edges from the center to its neighbors. All rectangle positions in the group remain variable; none are fixed to an existing solution, and no restriction limits how many rectangles may move.
 
-将该组中心的q平移到0不改变距离。其余q保留在一个保守的有限盒中，d也有有限上界。检查器用原坐标和dist变量上下界逐个证明：所有原可行解的平移投影都落入这个盒；没有凭经验缩小坐标域。mainerd的q盒为[−200,200]、d盒为[0,400]；opmanager分别为[−1000,1000]、[0,2000]。
+Translate the group center q to 0 without changing distances. The other q values remain in a conservative finite box, and d has finite upper bounds. From the original coordinate and dist bounds, the checker proves individually that every translated projection of an original feasible solution lies in this box; coordinate domains are not narrowed heuristically. The mainerd q box is [−200,200] and its d box [0,400]; opmanager uses [−1000,1000] and [0,2000].
 
-于是该组最小距离和的任何有效下界，对原问题也成立。不同组可以共享矩形，但**不允许重复计算同一条有成本的关系边**。检查器明确核查所用边集合两两不交，未分组的边沿用原 b_e。
+Any valid lower bound on the group's minimum distance sum therefore also applies to the original problem. Groups may share rectangles, but **must not charge the same cost-bearing relation edge twice**. The checker explicitly verifies pairwise disjoint charged-edge sets; ungrouped edges retain the original b_e.
 
-## 3. 每组的完整分支与有理下界
+## 3. Complete branching and rational bounds for each group
 
-每个证书从没有预先选定分离方向的根开始。遇到一对矩形需要分离时，生成四个子节点，分别加入第1节的四个方向约束。任何原可行投影至少属于其中一个子节点；分支可能重叠，但不能遗漏。检查器验证四个子节点完整、无环、无重用或未访问节点，并自行重建每条分支约束。
+Each certificate starts at a root with no separation directions preselected. When a rectangle pair needs separation, four children are generated, adding the four directions from Section 1. Every original feasible projection belongs to at least one child; overlap is allowed, omission is not. The checker verifies all four children, rejects cycles, reused or unvisited nodes, and independently reconstructs each branch constraint.
 
-固定部分分离方向后，剩余模型是有界线性松弛，写为 min cᵀz，Az≤b，l≤z≤u。叶节点只保存有理乘子y≤0。令r=c−Aᵀy，则对任意叶内可行z，
+After fixing some separation directions, the remaining model is a bounded linear relaxation min cᵀz, Az≤b, l≤z≤u. A leaf stores only rational multipliers y≤0. Let r=c−Aᵀy; for any feasible z in that leaf,
 
 **cᵀz=yᵀAz+rᵀz≥yᵀb+Σ_j min(r_j l_j,r_j u_j)。**
 
-右边由检查器使用Fraction逐项计算。这是无浮点容差的严格下界。每组取其全部叶下界的最小值，结合完整分支覆盖，即得到该组的全局必要不等式。
+The checker evaluates the right-hand side term by term with Fraction. This is a rigorous lower bound without floating-point tolerance. Taking the minimum of all leaf bounds for a group, together with complete branch coverage, gives a globally necessary inequality for that group.
 
-本次八份最终证书的叶全部使用上述对偶证明，没有依赖求解器的不可行状态。候选搜索和乘子发现使用过浮点优化，但检查器不导入优化库、不信任候选target或OPTIMAL标志。最终下界都是精确整数。
+All leaves in the eight final certificates use this dual argument, without relying on a solver infeasibility status. Candidate search and multiplier discovery used floating-point optimization, but the checker imports no optimization library and trusts neither candidate targets nor OPTIMAL flags. The final bounds are exact integers.
 
-## 4. mainerd 的合成
+## 4. Combining the mainerd groups
 
-| 组中心 | 原边下界之和（二倍距离） | 认证组下界 | 提升 | 树节点 |
+| Group center | Sum of original edge bounds (doubled distance) | Certified group bound | Gain | Tree nodes |
 |---|---:|---:|---:|---:|
 | location_attributes_values | 47 | 51 | 4 | 189 |
 | occurrence_attributes | 41 | 45 | 4 | 77 |
@@ -50,33 +50,33 @@ mainerd的K=63，opmanager的K=83。原 CenterDistSumLB 行分别给最后一项
 | termlists_terms | 38 | 40 | 2 | 197 |
 | users | 47 | 50 | 3 | 197 |
 
-五组覆盖16条互不重复的关系边，其余17条使用原下界。所有原关系边的二倍距离下界总和为483，故
+The five groups cover 16 distinct relation edges; the other 17 edges retain their original bounds. The doubled-distance lower bounds over all original relation edges sum to 483, so
 
 **F≥63×(483+4+4+9+2+3)+67=31,882≥31,769。**
 
-五份证书共1,629个节点，全部核验通过。
+The five certificates have 1,629 nodes in total and all pass verification.
 
-## 5. opmanager 的合成
+## 5. Combining the opmanager groups
 
-| 组中心 | 原边下界之和（二倍距离） | 认证组下界 | 提升 | 树节点 |
+| Group center | Sum of original edge bounds (doubled distance) | Certified group bound | Gain | Tree nodes |
 |---|---:|---:|---:|---:|
 | devicepackagetograph | 34 | 44 | 10 | 53 |
 | elementavailabilityhourly2012_02_08_17 | 53 | 71 | 18 | 637 |
 | protocoldetails | 49 | 72 | 23 | 1,529 |
 
-三组覆盖11条互不重复的关系边，其余43条使用原下界。所有原关系边的二倍距离下界总和为658，故
+The three groups cover 11 distinct relation edges; the other 43 edges retain their original bounds. The doubled-distance lower bounds over all original relation edges sum to 658, so
 
 **F≥83×(658+10+18+23)+103=58,950≥58,625.5。**
 
-三份证书共2,219个节点，全部核验通过。这条证明不需要原先缺失的58,625.5全局日志。
+The three certificates have 2,219 nodes in total and all pass verification. This proof does not require the previously missing global log for 58,625.5.
 
-## 6. 重放
+## 6. Replay
 
 ```powershell
 python docs/dual-bound-audit-2026-09-14/verify.py
 python docs/dual-bound-audit-2026-09-14/verify.py
 ```
 
-检查器为纯Python标准库。证书分别位于 checks/graph_star_proofs 和 checks/graph_op_star_proofs；执行结果为 checks/graphdraw-mainerd-completed.json 与 checks/graphdraw-opmanager-completed.json。故意缺少一个分离方向和使用错误符号乘子的证书另做拒绝测试。
+The checker uses only the Python standard library. Certificates are in checks/graph_star_proofs and checks/graph_op_star_proofs; execution results are checks/graphdraw-mainerd-completed.json and checks/graphdraw-opmanager-completed.json. Rejection tests cover a certificate missing a separation direction and multipliers with incorrect signs.
 
-完整可信过程由本推导、原 MPS、八份有限证书及独立检查器共同构成。这些小组模型的下界能够用于全局，是因为它们是对任意原解成立的投影不等式，且合成时没有重复计费；不是把受限邻域最优值直接当作原问题下界。
+The complete trusted process consists of this argument, the original MPS, eight finite certificates and the independent checker. The group-model bounds apply globally because they are projection inequalities valid for every original solution and are combined without double charging; restricted-neighborhood optima are not promoted to original-model lower bounds.
