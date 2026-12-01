@@ -1,3 +1,13 @@
+@media screen {
+  .case-study-list-page {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
+  .case-study-list-page > .page-shell { width: 100%; }
+}
+
 .case-study-page .hero { padding-block: 2.4rem 2rem; }
 .case-study-page .hero h1 { max-width: 880px; font-size: clamp(2rem, 4.4vw, 3.35rem); }
 .case-study-page .hero .dek { max-width: 740px; margin-top: 0.75rem; font-size: clamp(1rem, 2.1vw, 1.2rem); text-align: left; }
