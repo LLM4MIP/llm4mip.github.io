@@ -186,7 +186,7 @@ Which problems and results shaped the skills? / Skill source instances and resul
 - Dual skill yields stronger final global bounds on **16/20 instances versus general** within the Gurobi family (2 ties, 2 losses), and **15/20 versus a separate original-MPS Gurobi 150-minute run** (1 tie, 4 losses).
 - A **Gurobi-only primal + dual post-hoc portfolio** reduces symmetric gap by **19.2762 percentage points on average** versus that pure Gurobi run across 19 finite pairs: 16 wins, 1 tie and 2 losses; one missing baseline primal is excluded. This supports complementary search, not a measured equal-budget online parallel speedup. Historical resource and validation differences remain explicit.
 
-[Full Chinese report](https://llm4mip.github.io/data/research-evidence/snapshots/8779d86/skills-research/comparisons/SKILL_COMPARISON_REPORT_ZH.md) · Pure Gurobi baseline supplement · Install the skills · Recompute
+[Full skill comparison report](https://llm4mip.github.io/data/research-evidence/snapshots/8779d86/skills-research/comparisons/SKILL_COMPARISON_REPORT_ZH.md) · Pure Gurobi baseline supplement · Install the skills · Recompute
 
 
 2026-09-20: complete MIPLIB20 experiment handoff and entry point for subsequent primal/dual skill comparisons. Includes the original request, actual protocol, 20 per-instance reports, historical result limitations and requirements for adding new experiments; the current structure skill now defaults to COPT.
@@ -274,7 +274,7 @@ Latest `sing` family study: complete report on three open instances (2026-09-08)
 Machine-readable summary . For `sing5/11/17`, **0/3 obtained a new
 global optimality proof**; `sing11` has a new reproducible lower bound, while `sing17` has only
 numerical-scale primal polishing from continuous-variable reoptimization. All three instances remain open.
-Complete historical Chinese-language audit through 0906: experimental results audit and lessons (2026-09-06) .
+Complete audit of experimental results through 2026-09-06, with lessons from the study.
 Latest `fhnw-schedule-pair` family study: complete report on five formulations (2026-09-08) · Results, logs and optimality lessons · Machine-readable summary .
 The family represents 3 underlying data sets; **5/5 MIPLIB instances have a solver-verified
 global optimum, and 4/5 strict primal values improve the official headline**. Each conclusion has
@@ -628,7 +628,7 @@ on 2026-09-09 is documented in the family study.
 ### Other bound/status improvements
 
 The comparison baseline varies by row and is stated explicitly in the full
-Chinese audit report.
+audit of experimental results.
 Exact/certificate-backed changes are not mixed with floating-point solver
 bounds or experiment-internal baseline improvements.
 

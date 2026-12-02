@@ -69,7 +69,7 @@ Latest `sing` family study: complete report on three open instances (2026-09-08)
 Machine-readable summary (source path: `docs/sing-family-2026-09-08.json`). For `sing5/11/17`, **0/3 obtained a new
 global optimality proof**; `sing11` has a new reproducible lower bound, while `sing17` has only
 numerical-scale primal polishing from continuous-variable reoptimization. All three instances remain open.
-Complete historical Chinese-language audit through 0906: experimental results audit and lessons (2026-09-06) (source path: `docs/comprehensive-results-report-2026-09-06.zh.md`).
+Complete audit of experimental results through 2026-09-06, with lessons from the study (source path: `docs/comprehensive-results-report-2026-09-06.zh.md`).
 Latest `fhnw-schedule-pair` family study: complete report on five formulations (2026-09-08) (source path: `docs/fhnw-schedule-pair-family-2026-09-08.zh.md`) · [Results, logs and optimality lessons](docs/fhnw-schedule-pair-results-and-log-analysis-2026-09-08.zh.md) · Machine-readable summary (source path: `docs/fhnw-schedule-pair-family-2026-09-08.json`).
 The family represents 3 underlying data sets; **5/5 MIPLIB instances have a solver-verified
 global optimum, and 4/5 strict primal values improve the official headline**. Each conclusion has
@@ -404,7 +404,7 @@ on 2026-09-09 is documented in the family study (source path: `studies/fastxgemm
 ### Other bound/status improvements
 
 The comparison baseline varies by row and is stated explicitly in the full
-Chinese audit report (source path: `docs/comprehensive-results-report-2026-09-06.zh.md`).
+audit of experimental results (source path: `docs/comprehensive-results-report-2026-09-06.zh.md`).
 Exact/certificate-backed changes are not mixed with floating-point solver
 bounds or experiment-internal baseline improvements.
 
