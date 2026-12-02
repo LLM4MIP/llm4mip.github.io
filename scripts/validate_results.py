@@ -80,7 +80,11 @@ def main():
         def handle_starttag(self,tag,attrs):
             self.links.extend(v for k,v in attrs if k in ('src','href') and v)
             self.ids.update(v for k,v in attrs if k=='id')
-    for name in ['index.html','instances/index.html','skill/index.html','solver-replacement/index.html','evidence/index.html']:
+    pages = (
+        'index.html', 'instances/index.html', 'skill/index.html', 'solver-replacement/index.html',
+        'related-works/index.html', 'case-study/index.html', 'case-study/supportcase26.html', 'evidence/index.html',
+    )
+    for name in pages:
         path=ROOT/name;p=Links();p.feed(path.read_text(encoding='utf-8'))
         for link in p.links:
             url=urlsplit(link)

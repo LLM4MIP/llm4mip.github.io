@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How two ordered chains in supportcase26 give rank-conditioned lower bounds and one valid timing constraint per event.">
+  <title>Two-time chain valid constraint | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../assets/site.css?v=20261128-related-works-inline-arrows">
+  <link rel="stylesheet" href="../assets/case-study.css?v=20261201-listing-layout">
+</head>
+<body class="detail-page case-study-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../"><img class="brand-icon" src="../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../">Overview</a>
+        <a href="../instances/">Instances</a>
+        <a href="../skill/">Skill comparison</a>
+        <a href="./">Case study</a>
+        <a href="../related-works/" target="_blank" rel="noopener" aria-label="Recent works (opens in a new tab)">Recent works</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <div class="hero-inner">
+        <a class="case-study-back" href="./"><span class="case-back-arrow" aria-hidden="true"></span>Case study</a>
+        <h1 id="case-post-title">Two-time chain valid constraint</h1>
+        <p class="dek">derived from MIPLIB instance <code>supportcase26</code></p>
+        <p class="case-auditor">Auditor: Wenzhi Gao <span aria-hidden="true">·</span> <time datetime="2026-12-01">Dec 1, 2026</time></p>
+        <div class="case-proof-downloads">
+          <a class="case-resource-link" href="two-chain-timing-cuts-proof.pdf">Proof of validity <span class="case-resource-format">PDF</span></a>
+          <a class="case-resource-link" href="supportcase26-lean-proof.zip" download>Lean proof <span class="case-resource-format">ZIP</span></a>
+          <a class="case-resource-link" href="https://miplib.zib.de/instance_details_supportcase26.html">MIPLIB instance record <span class="case-resource-arrow" aria-hidden="true">↗</span></a>
+          <a class="case-resource-link" href="#mps-detector-heading">MPS detector <span class="case-resource-arrow" aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page-shell" tabindex="-1">
+    <article class="case-post" aria-labelledby="case-post-title">
+      <section aria-labelledby="structure-heading">
+        <h2 id="structure-heading">Timing constraints within and across two ordered chains</h2>
+        <p>Consider two nonempty chains of events, <i>A</i> = (<i>a</i><sub>1</sub>, …, <i>a</i><sub><i>n</i></sub>) and <i>B</i> = (<i>b</i><sub>1</sub>, …, <i>b</i><sub><i>m</i></sub>). Each chain has a fixed internal order, but the chains can interleave. Each event <i>v</i> has a finite release time <i>r</i><sub><i>v</i></sub> and a scheduled time <i>t</i><sub><i>v</i></sub> at or after that release. Consecutive events in each chain must be separated by a positive time gap.</p>
+        <p>For each cross-chain pair (<i>a</i><sub><i>i</i></sub>, <i>b</i><sub><i>j</i></sub>), a binary variable <i>y</i><sub><i>ij</i></sub> chooses which event comes first. The two directions have their own positive gaps, <math><msubsup><mi>d</mi><mrow><mi>i</mi><mi>j</mi></mrow><mrow><mi>A</mi><mi>B</mi></mrow></msubsup></math> and <math><msubsup><mi>d</mi><mrow><mi>i</mi><mi>j</mi></mrow><mrow><mi>B</mi><mi>A</mi></mrow></msubsup></math>.</p>
+        <div class="case-equation">
+          <math display="block">
+            <mtable displaystyle="true">
+              <mtr>
+                <mtd><msub><mi>y</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><mn>1</mn></mtd>
+                <mtd><mo>⇒</mo><msub><mi>t</mi><msub><mi>b</mi><mi>j</mi></msub></msub><mo>≥</mo><msub><mi>t</mi><msub><mi>a</mi><mi>i</mi></msub></msub><mo>+</mo><msubsup><mi>d</mi><mrow><mi>i</mi><mi>j</mi></mrow><mrow><mi>A</mi><mi>B</mi></mrow></msubsup><mo>,</mo></mtd>
+              </mtr>
+              <mtr>
+                <mtd><msub><mi>y</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><mn>0</mn></mtd>
+                <mtd><mo>⇒</mo><msub><mi>t</mi><msub><mi>a</mi><mi>i</mi></msub></msub><mo>≥</mo><msub><mi>t</mi><msub><mi>b</mi><mi>j</mi></msub></msub><mo>+</mo><msubsup><mi>d</mi><mrow><mi>i</mi><mi>j</mi></mrow><mrow><mi>B</mi><mi>A</mi></mrow></msubsup><mo>.</mo></mtd>
+              </mtr>
+            </mtable>
+          </math>
+        </div>
+        <p>Because every one of these gaps is positive, every feasible schedule places the events in a strict order that preserves both chains. In an interleaving that begins <i>a</i><sub>1</sub>, <i>b</i><sub>1</sub>, <i>b</i><sub>2</sub>, <i>a</i><sub>2</sub>, exactly two events from <i>B</i> occur before <i>a</i><sub>2</sub>. We call this rank 2 relative to <i>B</i>.</p>
+      </section>
+
+      <section aria-labelledby="rank-heading">
+        <h2 id="rank-heading">Rank gives a lower bound on time</h2>
+        <p>At rank <i>k</i> relative to <i>B</i>, the events from <i>B</i> before <i>a</i><sub><i>i</i></sub> must be <i>b</i><sub>1</sub>, …, <i>b</i><sub><i>k</i></sub>. The schedule up to and including <i>a</i><sub><i>i</i></sub> therefore interleaves the first <i>i</i> events of <i>A</i> and the first <i>k</i> of <i>B</i>, ending at <i>a</i><sub><i>i</i></sub>.</p>
+        <p>Take one such prefix <i>w</i> of length <i>s</i>. Start the first event at its release time. For each later event <i>h</i> = 2, …, <i>s</i>, wait until both its release time and the preceding event’s time plus the applicable gap <i>δ</i>. Use the within-chain gap when both events belong to the same chain. For a cross-chain pair, use the gap for their order in <i>w</i>.</p>
+        <div class="case-equation">
+          <math display="block">
+            <mtable displaystyle="true">
+              <mtr>
+                <mtd><msub><mi>E</mi><mi>w</mi></msub><mo>(</mo><msub><mi>w</mi><mn>1</mn></msub><mo>)</mo></mtd>
+                <mtd><mo>=</mo><msub><mi>r</mi><msub><mi>w</mi><mn>1</mn></msub></msub><mo>,</mo></mtd>
+              </mtr>
+              <mtr>
+                <mtd><msub><mi>E</mi><mi>w</mi></msub><mo>(</mo><msub><mi>w</mi><mi>h</mi></msub><mo>)</mo></mtd>
+                <mtd><mo>=</mo><mi>max</mi><mo stretchy="false">{</mo><msub><mi>r</mi><msub><mi>w</mi><mi>h</mi></msub></msub><mo>,</mo></mtd>
+              </mtr>
+              <mtr>
+                <mtd></mtd>
+                <mtd>
+                  <mspace width="1em"/>
+                  <msub><mi>E</mi><mi>w</mi></msub><mo>(</mo><msub><mi>w</mi><mrow><mi>h</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>)</mo>
+                  <mo>+</mo><mi>δ</mi><mo>(</mo><msub><mi>w</mi><mrow><mi>h</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>w</mi><mi>h</mi></msub><mo>)</mo><mo stretchy="false">}</mo><mo>.</mo>
+                </mtd>
+              </mtr>
+            </mtable>
+          </math>
+        </div>
+        <p>In the actual schedule, each event occurs at or after the time this recurrence assigns it, by induction along the prefix. Taking the smallest last-event time over all such prefixes gives a lower bound <i>T</i><sup><i>A</i></sup><sub><i>i</i>,<i>k</i></sub> for <i>a</i><sub><i>i</i></sub> at rank <i>k</i>. Exchanging the chains gives <i>T</i><sup><i>B</i></sup><sub><i>j</i>,<i>ℓ</i></sub> for <i>b</i><sub><i>j</i></sub> at rank <i>ℓ</i>. Constraints between events that are farther apart in the interleaving may push the actual time higher.</p>
+        <p>A dynamic program computes the whole table with <i>O</i>(<i>nm</i>) states. Each state records how many events have been placed from each chain and which chain supplied the last event. The next update is nondecreasing in the last time, so keeping the earliest time at each state suffices.</p>
+      </section>
+
+      <section aria-labelledby="constraints-heading">
+        <h2 id="constraints-heading">The order variables select the bound</h2>
+        <p>At rank <i>k</i> for <i>a</i><sub><i>i</i></sub>, row <i>i</i> of the order matrix starts with <i>k</i> zeros and ends with ones. At rank <i>ℓ</i> for <i>b</i><sub><i>j</i></sub>, column <i>j</i> starts with <i>ℓ</i> ones and ends with zeros. These patterns let a linear expression select the bound for the actual rank.</p>
+        <div class="case-proof">
+          <h3>Valid rank-conditioned timing constraints</h3>
+          <p>Use the rank bounds above or any valid lower bounds with the same rank interpretation. Every feasible schedule satisfies the first inequality for each <i>a</i><sub><i>i</i></sub> and the second for each <i>b</i><sub><i>j</i></sub>.</p>
+          <div class="case-equation">
+            <math display="block">
+              <mtable displaystyle="true">
+                <mtr>
+                  <mtd><msub><mi>t</mi><msub><mi>a</mi><mi>i</mi></msub></msub></mtd>
+                  <mtd>
+                    <mo>≥</mo><msubsup><mi>T</mi><mrow><mi>i</mi><mo>,</mo><mi>m</mi></mrow><mi>A</mi></msubsup><mo>+</mo>
+                    <munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mi>m</mi></munderover>
+                    <mrow>
+                      <mo>(</mo><msubsup><mi>T</mi><mrow><mi>i</mi><mo>,</mo><mi>j</mi><mo>−</mo><mn>1</mn></mrow><mi>A</mi></msubsup><mo>−</mo><msubsup><mi>T</mi><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow><mi>A</mi></msubsup><mo>)</mo>
+                    </mrow>
+                    <msub><mi>y</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>,</mo>
+                  </mtd>
+                </mtr>
+                <mtr>
+                  <mtd><msub><mi>t</mi><msub><mi>b</mi><mi>j</mi></msub></msub></mtd>
+                  <mtd>
+                    <mo>≥</mo><msubsup><mi>T</mi><mrow><mi>j</mi><mo>,</mo><mn>0</mn></mrow><mi>B</mi></msubsup><mo>+</mo>
+                    <munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover>
+                    <mrow>
+                      <mo>(</mo><msubsup><mi>T</mi><mrow><mi>j</mi><mo>,</mo><mi>i</mi></mrow><mi>B</mi></msubsup><mo>−</mo><msubsup><mi>T</mi><mrow><mi>j</mi><mo>,</mo><mi>i</mi><mo>−</mo><mn>1</mn></mrow><mi>B</mi></msubsup><mo>)</mo>
+                    </mrow>
+                    <msub><mi>y</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>.</mo>
+                  </mtd>
+                </mtr>
+              </mtable>
+            </math>
+          </div>
+          <p><strong>Proof.</strong> In the first constraint, only the terms with <i>j</i> &gt; <i>k</i> survive. Adding these adjacent differences cancels all intermediate entries and the initial constant, leaving the rank-<i>k</i> bound. In the second constraint, the terms with <i>i</i> ≤ <i>ℓ</i> survive, and the same cancellation leaves the rank-<i>ℓ</i> bound. The argument works for any sequence of valid rank bounds, including a nonmonotone one.</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="miplib-effect-heading">
+        <h2 id="miplib-effect-heading">Effect on MIPLIB</h2>
+
+        <section aria-labelledby="acceleration-heading">
+          <h3 id="acceleration-heading">Acceleration on <code>supportcase26</code></h3>
+          <figure class="case-runtime-chart" id="gurobi-runtime">
+            <figcaption>Gurobi solve time</figcaption>
+            <div class="case-runtime-scale" aria-hidden="true">
+              <span>40</span><span>30</span><span>20</span><span>10</span><span>0</span>
+            </div>
+            <dl class="case-runtime-bars">
+              <div class="case-runtime-bar" style="--bar-height: 100%;">
+                <dt>Before valid constraints</dt>
+                <dd><span>40 s</span></dd>
+              </div>
+              <div class="case-runtime-bar" style="--bar-height: 7.5%;">
+                <dt>After valid constraints</dt>
+                <dd><span>3 s</span></dd>
+              </div>
+            </dl>
+          </figure>
+        </section>
+
+        <section aria-labelledby="similar-instance-heading">
+          <h3 id="similar-instance-heading">Instance with similar structure</h3>
+          <p>In <a href="https://miplib.zib.de/instance_details_neos-5107597-kakapo.html"><code>neos-5107597-kakapo</code></a>, presolve exposes 12 ordered chains. All 66 pairs of chains have the cross-chain timing structure needed for the same valid constraints.</p>
+        </section>
+
+        <section aria-labelledby="mps-detector-heading">
+          <h3 id="mps-detector-heading">MPS detector</h3>
+          <p>The Python detector checks for models with exactly two ordered chains, such as <code>supportcase26</code>. It uses Gurobi to read MPS files.</p>
+          <p><a class="case-resource-link" href="two-chain-mps-detector.zip" download>Download the MPS detector <span class="case-resource-format">Python ZIP</span></a></p>
+          <p>From the extracted folder, run the detector with the path to your MPS file.</p>
+          <pre class="case-command"><code>python3 two_chain_cut_detector.py supportcase26.mps.gz</code></pre>
+        </section>
+      </section>
+
+      <nav class="case-post-links" aria-label="Case studies">
+        <a href="./"><span aria-hidden="true">←</span> All case studies</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="footer"><div class="footer-inner"><span>LLM4MIP</span><span>Contact <a href="mailto:llm4mip@gmail.com">llm4mip@gmail.com</a> · <a href="../">Overview</a></span></div></footer>
+</body>
+</html>
