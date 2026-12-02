@@ -1,140 +1,152 @@
-# polygonpack5-15：零容差几何审计与严格可行解
+# polygonpack5-15: zero-tolerance geometry audit and a strictly feasible solution
 
-## 当前结论
+## Current conclusion
 
-本目录不声称求得全局最优解，也没有给出新的严格全局下界。
-截至 2026-09-08，[MIPLIB 实例页](https://miplib.zib.de/instance_details_polygonpack5-15.html)
-仍将该实例标为 `open`，页面 headline 为
-`-55494687.6476085*`。
+This directory claims neither global optimality nor a new strict global lower bound.
+As of 2026-09-08, the [MIPLIB instance page](https://miplib.zib.de/instance_details_polygonpack5-15.html)
+still marked the instance `open` and displayed the headline
+`-55494687.6476085*`.
 
-本次研究得到一个对原始 MPS **Decimal-zero 严格可行**的解：
+The study obtained a solution that is **Decimal-zero feasible on the original MPS**:
 
 ```text
 -55494687.647606651289167114364937742743466392774487603790135450562431565816687970
 ```
 
-对原始 163,429 条约束、所有变量界及所有整数变量逐项使用 80 位
-`Decimal` 重放后，违约数均为零。严格解保存在
-`solutions/polygonpack5-15-strict.sol`，
-复核输出保存在
-`solutions/strict-candidate.validation.log`。
+An 80-digit `Decimal` replay of all 163,429 original constraints,
+all variable bounds and all integer variables found zero violations.
+The strict solution is `solutions/polygonpack5-15-strict.sol`;
+the verification output is `solutions/strict-candidate.validation.log`.
 
-这是一个最小化模型。严格点比页面 tolerance headline **差**
-`0.000001848710832885635062257256533607225512396209864549437568434183312030`，
-所以不能写成页面 incumbent 的改善。不过七个公开 revision 中仅 revision 3
-是 Decimal-zero 可行点，其目标为 `-54836088.62253`；本次严格点相对这个唯一的
-官方严格基线改善
-`658599.025076651289167114364937742743466392774487603790135450562431565816687970`。
-因此可以称为“相对已审计官方严格点的新严格 incumbent”，但不能称为
-MIPLIB headline 改善，更不能称为 optimal。
+This is a minimization model. The strict point is **worse** than the tolerance headline by
+`0.000001848710832885635062257256533607225512396209864549437568434183312030`,
+so it is not a headline incumbent improvement.
+Among seven public revisions, only revision 3 is Decimal-zero feasible,
+with objective `-54836088.62253`.
+The new strict point improves that sole official strict baseline by
+`658599.025076651289167114364937742743466392774487603790135450562431565816687970`.
+It can therefore be described as a new strict incumbent relative to the audited
+official strict point, but not as a MIPLIB headline improvement or an optimum.
 
-## 问题背景
+## Background
 
-MIPLIB 将问题描述为：从 15 个允许非凸的多边形中选择总面积尽可能大的
-子集，将它们无重叠地放入给定矩形，并允许每个多边形采用
-0、90、180 或 270 度旋转。多边形没有完全包围的洞，但可以有凹入的
-“bays”。官方页面没有给出 bibliography。
+MIPLIB describes the problem as selecting a maximum-area subset of 15 possibly
+nonconvex polygons and packing them without overlap inside a given rectangle.
+Each polygon can be rotated by 0, 90, 180 or 270 degrees.
+The polygons have no fully enclosed holes, but can have concave “bays”.
+The official page gives no bibliography.
 
-原始 MPS 的意大利语行名直接暴露了提交模型的结构：
+Italian row names in the original MPS reveal the submitted formulation:
 
-- `contenimento`：容器内包含约束；
-- `vincoli_di_scelta_della_slice`：为对象对及旋转对选择 no-fit slice；
-- `vincoli_di_non_sovrapposizione`：激活 slice 后的线性无重叠半空间。
+- `contenimento`: containment within the container;
+- `vincoli_di_scelta_della_slice`: selecting a no-fit slice for an object pair and rotation pair;
+- `vincoli_di_non_sovrapposizione`: linear nonoverlap halfspaces activated by the selected slice.
 
-这种结构与 no-fit-polygon 的分片 MIP 建模一致。
-[Lastra-Díaz 与 Ortuño 的 vertical-slice NFP 论文](https://arxiv.org/abs/2206.00032)
-可作为方法背景，但本文不将它声称为本实例的来源。未找到原始多边形顶点，
-所以这里的“几何恢复”是对已提交 decimal MPS 的精确恢复，不是对未知的
-MPS 之前几何数据进行独立碰撞验证。
+This matches piecewise no-fit-polygon MIP modeling.
+[Lastra-Díaz and Ortuño's vertical-slice NFP paper](https://arxiv.org/abs/2206.00032)
+provides methodological context; it is not asserted to be this instance's source.
+The original polygon vertices were unavailable.
+“Geometry recovery” here therefore means exactly recovering the submitted decimal MPS,
+not independently checking collisions in unknown geometric data predating the MPS.
 
-## 必需的 Gurobi 只读结构检查
+## Required read-only Gurobi structure check
 
-原始压缩 MPS 先在 `euler4` 上由 Gurobi 13.0.1 读取；没有调用
-`presolve()` 或 `optimize()`。完整记录见
+Gurobi 13.0.1 first read the original compressed MPS on `euler4`
+without invoking `presolve()` or `optimize()`. The complete records are
 `analysis/gurobi-13.0.1-structure.json`
-和 `logs/gurobi-13.0.1-structure.log`。
+and `logs/gurobi-13.0.1-structure.log`.
 
-| 属性 | 数值 |
+| Property | Value |
 |---|---:|
-| 变量 | 48,163 |
-| 约束 | 163,429 |
-| 非零元 | 804,740 |
-| 连续变量 | 30 |
-| `0..1` 整数变量 | 48,133 |
-| 非零目标列 | 90：60 个负系数、30 个正系数 |
-| 非零矩阵系数绝对值范围 | `1e-5` 至 `44681.07324` |
+| Variables | 48,163 |
+| Constraints | 163,429 |
+| Nonzeros | 804,740 |
+| Continuous variables | 30 |
+| `0..1` Integer variables | 48,133 |
+| Nonzero objective columns | 90: 60 negative coefficients, 30 positive coefficients |
+| Absolute nonzero matrix-coefficient range | `1e-5` to `44681.07324` |
 
-原始模型还含两条空且平凡满足的 `-Infinity` RHS 行；严格复核保留总行数
-163,429，但不会把这两条平凡行误作违约。压缩 MPS SHA-256 为
-`b17ab6bd54ec97a9f6d8ae89b22d6890a5a9ae4a6260ad5a8974974796156f12`。
-输入文件为 `input/polygonpack5-15.mps.gz`。
+The original model also has two empty, trivially satisfied rows with `-Infinity` RHS.
+The strict check retains the total of 163,429 rows without counting those trivial rows as violations.
+The compressed MPS SHA-256 is
+`b17ab6bd54ec97a9f6d8ae89b22d6890a5a9ae4a6260ad5a8974974796156f12`.
+The input file is `input/polygonpack5-15.mps.gz`.
 
-## 从 MPS 恢复的精确块结构
+## Exact block structure recovered from the MPS
 
 `analysis/exact-geometry-structure.json`
-由 MPS 中的有限十进制字符串直接生成。
+is generated directly from the finite-decimal MPS literals.
 
-| 角色 | 数量 |
+| Role | Count |
 |---|---:|
-| 对象坐标变量 | 30，即 15 对 `(x_i,y_i)` |
-| presence/orientation 变量 | 60，即 `15 × 4` |
-| no-fit slice 二元变量 | 48,073 |
-| containment 行 | 60 |
-| orientation-cardinality 行 | 30 |
-| slice-choice 行 | 1,680 |
-| no-fit 半空间行 | 161,659 |
+| Object-coordinate variables | 30, representing 15 pairs of `(x_i,y_i)` |
+| presence/orientation variables | 60, representing `15 × 4` |
+| no-fit slice binary variables | 48,073 |
+| containment rows | 60 |
+| orientation-cardinality rows | 30 |
+| slice-choice rows | 1,680 |
+| no-fit halfspace rows | 161,659 |
 
-1,680 个 choice 块恰为
-`C(15,2) × 4 × 4`：每个无序对象对及旋转对各有一个。包含约束右端项
-恢复出的容器尺寸为 `400 × 200`。目标函数的 60 个 orientation 项为负，
-30 个非负坐标变量具有正成本，slice 变量成本为零；这一符号结构也用于后面的
-presence-mask 目标层筛选。
+The 1,680 choice blocks are exactly
+`C(15,2) × 4 × 4`: one per unordered object pair and rotation pair.
+Containment right-hand sides recover a container of size `400 × 200`.
+The objective's 60 orientation terms have negative coefficients,
+the 30 nonnegative coordinate variables have positive costs,
+and slice variables have zero cost.
+These signs also support the presence-mask objective-layer screen below.
 
-大部分对象的包围盒或 orientation 目标数据不同。对象 9 和 10 有相同的包围盒及
-坐标成本，但部分旋转目标仍有差别；本目录没有建立 projected no-fit union 的
-精确等价证明，因此没有采用对象置换作为可证对称性。
+Most objects differ in bounding boxes or orientation objectives.
+Objects 9 and 10 share bounding boxes and coordinate costs, but some rotation
+objectives differ. This directory has not proved exact equivalence of the projected
+no-fit unions, so object permutations were not used as certified symmetries.
 
-## 全部公开 revision 的严格审计
+## Strict audit of every public revision
 
-审计直接读取 MPS 与 solution 文件中的十进制字符串；solution 未列出的变量
-按零处理。下表中的“整数违约数”会计入任何非零整数距离，包括小于通常 solver
-容差的量。所有 revision 的变量界违约数均为零。
+The audit reads decimal strings directly from the MPS and solution files;
+omitted solution variables are zero.
+“Integrality violations” below counts every nonzero distance to an integer,
+including values smaller than normal solver tolerances.
+All revisions have zero bound violations.
 
-| revision | literal objective | 行违约数 | 最大行违约 | 整数违约数 | Decimal-zero |
+| revision | literal objective | Row violations | Maximum row violation | Integrality violations | Decimal-zero |
 |---:|---:|---:|---:|---:|---|
-| 1 | `-46870192.423645968399858367376` | 5 | `2.68e-14` | 0 | 否 |
-| 2 | `-50940915.37687850269135430680` | 10 | `3.539350e-14` | 0 | 否 |
-| 3 | `-54836088.62253` | 0 | `0` | 0 | **是** |
-| 4 | `-54950356.265622078516613284742` | 11 | `1.96504234e-12` | 0 | 否 |
-| 5 | `-55494653.8357854045779237770972024416` | 17 | `6.6597077934301472e-7` | 9 | 否 |
-| 6 | `-55494686.5559903636301614737736` | 17 | `8.2603912e-13` | 0 | 否 |
-| 7 | `-55494687.64760849726010661386` | 9 | `5.1602e-13` | 0 | 否 |
+| 1 | `-46870192.423645968399858367376` | 5 | `2.68e-14` | 0 | No |
+| 2 | `-50940915.37687850269135430680` | 10 | `3.539350e-14` | 0 | No |
+| 3 | `-54836088.62253` | 0 | `0` | 0 | **Yes** |
+| 4 | `-54950356.265622078516613284742` | 11 | `1.96504234e-12` | 0 | No |
+| 5 | `-55494653.8357854045779237770972024416` | 17 | `6.6597077934301472e-7` | 9 | No |
+| 6 | `-55494686.5559903636301614737736` | 17 | `8.2603912e-13` | 0 | No |
+| 7 | `-55494687.64760849726010661386` | 9 | `5.1602e-13` | 0 | No |
 
-逐 revision 的完整证据为
+Complete per-revision evidence runs from
 `analysis/polygonpack5-15-public-1-exact-audit.json`
-至
-`analysis/polygonpack5-15-public-7-exact-audit.json`，
-对应的原始公开解保存在 `input/` 中。
+through
+`analysis/polygonpack5-15-public-7-exact-audit.json`.
+The original public solutions are retained in `input/`.
 
-MIPLIB 页面把若干非常小的违约显示为 `0e+00`，不代表 solution 文件按字面
-十进制重放时恰好为零。这里的 Decimal-zero 判定有意比页面的 solver 容差更严格。
+The MIPLIB page displays some tiny violations as `0e+00`.
+That does not mean literal-decimal replay of the serialized solution is exactly zero.
+The Decimal-zero criterion here is deliberately stricter than the page's solver tolerance.
 
-## 严格修复点
+## Strictly repaired point
 
-修复过程先将所有离散变量取整并固定，只对 30 个坐标变量求一个内部可行点；
-随后在所有含坐标的不等式上保留至多 `1e-8` 的安全边距，优化坐标目标，并将坐标
-有理化到分母不超过 `10^9`。最终再次读取原始 MPS 做全量复核。
+The repair first rounds and fixes every discrete variable, finding an interior feasible
+point only for the 30 coordinates.
+It then retains a safety margin of at most `1e-8` on inequalities involving coordinates,
+optimizes the coordinate objective and rationalizes coordinates to denominators
+no larger than `10^9`.
+Finally, it rereads the original MPS and checks the entire model.
 
-严格点选中的对象与旋转为：
+The strict point selects the following objects and rotations:
 
 ```text
 {0:r2, 1:r3, 2:r3, 3:r3, 4:r2, 5:r2,
  10:r3, 11:r2, 12:r0, 13:r3, 14:r1}
 ```
 
-机器可读审计为
-`analysis/strict-candidate-literal-audit.json`。
-解、审计和第二套 checker 日志的 SHA-256 分别为：
+The machine-readable audit is
+`analysis/strict-candidate-literal-audit.json`.
+SHA-256 hashes for the solution, audit and second checker log are:
 
 ```text
 25cd76ec9819d44f798f8395109196f03eacd9a26ad59964ea84872f0d9cacb4  solutions/polygonpack5-15-strict.sol
@@ -142,57 +154,66 @@ ba48396dccadc9b47c8c0c847659cf8ad9c7b66ee5118f5feb7401a1507e886d  analysis/stric
 3772739510d39fa790dc24554407e3c0ae7980f404da9fc1fd61798d00893935  solutions/strict-candidate.validation.log
 ```
 
-## 求解实验
+## Solver experiments
 
-### 固定离散布局
+### Fixed discrete layout
 
-COPT 8.0.4 固定全部 48,133 个离散变量，仅重新优化 30 个坐标变量，
-在 0.262 秒内以 status 1 返回浮点目标 `-55494687.647608496`。
-见 `experiments/fixed-pattern-summary.json`。
-该结果只说明给定离散布局下的数值坐标优化；严格参考值仍是上面的有理安全点。
+COPT 8.0.4 fixed all 48,133 discrete variables and reoptimized only the
+30 coordinates, returning status 1 in 0.262 seconds with numerical objective
+`-55494687.647608496`.
+See `experiments/fixed-pattern-summary.json`.
+This establishes only numerical coordinate optimization for a fixed discrete layout;
+the strict reference remains the rational safe point above.
 
-### orientation/presence 局部分支
+### Orientation/presence local branching
 
-坐标与全部 slice 变量保持自由，只限制 60 个 orientation/presence 位相对严格点的
-Hamming 距离。
+Coordinates and all slice variables remain free.
+Only the Hamming distance of the 60 orientation/presence bits from the strict point is restricted.
 
-| 半径 | 时限 / 线程 | 节点 | 浮点 incumbent | 浮点 bound | 结果 |
+| Radius | Time limit / threads | Nodes | Numerical incumbent | Numerical bound | Result |
 |---:|---:|---:|---:|---:|---|
-| 2 | 600 秒 / 12 | 1,715 | `-55494687.647608496` | `-61595755.95874563` | 超时；离散布局未变 |
-| 3 | 420 秒 / 10 | 516 | `-55494687.647608496` | `-64580442.63032283` | 超时；离散布局未变 |
+| 2 | 600 s / 12 | 1,715 | `-55494687.647608496` | `-61595755.95874563` | Time limit; discrete layout unchanged |
+| 3 | 420 s / 10 | 516 | `-55494687.647608496` | `-64580442.63032283` | Time limit; discrete layout unchanged |
 
-摘要分别为 `experiments/radius2-summary.json`
-和 `experiments/radius3-summary.json`。执行脚本的
-`interpretation` 文本被硬编码成 radius 2；radius 3 文件中的
-`radius_on_60_presence_orientation_bits=3` 才是正确参数。这个文字瑕疵不影响数值字段。
+Summaries are `experiments/radius2-summary.json`
+and `experiments/radius3-summary.json`.
+The script's `interpretation` text was hard-coded to radius 2;
+`radius_on_60_presence_orientation_bits=3` is the correct parameter in the radius 3 file.
+This textual defect does not change the numerical fields.
 
-### 单/双对象邻域
+### Single-object and two-object neighborhoods
 
-`experiments/object-neighborhoods/` 保存 38 个
-30 秒、4 线程摘要：15 个单对象自由邻域和 23 个定向双对象交换邻域。所有实验
-均以 status 8 达到时限，共探索 26,219 个节点、累计求解约 1,141.62 秒；
-38 个 incumbent 的离散签名都与严格起点相同，未产生需要进一步严格复核的新布局。
+`experiments/object-neighborhoods/` contains 38 summaries using 30-second
+limits and 4 threads: 15 single-object neighborhoods and 23 directed two-object exchanges.
+Every run ended at status 8, collectively exploring 26,219 nodes in approximately
+1,141.62 solver-seconds.
+All 38 incumbent signatures match the strict start;
+no new discrete layout required further strict validation.
 
-### 精确目标层筛选
+### Exact objective-layer screening
 
 `analysis/objective-layer-screen.json`
-枚举全部 `2^15=32,768` 个 presence masks。由于坐标目标项非负且 slice 成本为零，
-每个 mask 的四旋转最小系数之和是严格的目标下界。该筛选证明 31,627 个 masks
-不可能严格改善当前严格点，仍有 1,141 个 masks 未排除。
+enumerates all `2^15=32,768` presence masks.
+Because coordinate objective terms are nonnegative and slice costs are zero,
+summing each selected object's minimum coefficient across its four orientations gives
+a strict objective lower bound for that mask.
+The screen proves that 31,627 masks cannot strictly improve the current strict point;
+1,141 masks remain unexcluded.
 
-这只是目标层排除，不是原 MIP 的新全局 lower bound，也没有闭合剩余 masks。
+This is only objective-layer exclusion: it supplies no new global lower bound for
+the original MIP and does not close the remaining masks.
 
-## 证据边界
+## Evidence scope
 
-- 严格解为最小化问题提供严格可行上界，不提供下界。
-- COPT 的 `best_bound` 是浮点 solver 输出；局部分支中的 bound 还只对应受限邻域。
-- status 8 仅表示达到时限，不能解释为邻域最优或不可行。
-- fixed-pattern status 1 只对固定离散布局成立。
-- 当前没有可移植的全局最优性证明，不得将本实例标为 `optimal`。
+- The strict solution gives a feasible upper bound for minimization, not a lower bound.
+- COPT `best_bound` is numerical; local-branching bounds additionally apply only to restricted neighborhoods.
+- Status 8 means a time limit, not neighborhood optimality or infeasibility.
+- Fixed-pattern status 1 applies only to the fixed discrete layout.
+- No portable global optimality proof is available; the instance must not be labeled `optimal`.
 
-## 复现零容差检查
+## Reproduce the zero-tolerance checks
 
-从仓库根目录运行：
+Run from the repository root:
 
 ```bash
 python common/exact_mps_solution_check.py \
@@ -221,27 +242,29 @@ python instances/polygonpack5-15/experiments/screen_object_subsets15.py \
 (cd instances/polygonpack5-15 && sha256sum -c SHA256SUMS)
 ```
 
-第一个命令应报告零行、界和整数性违约；revision 循环会复现官方解审计表。
-几何恢复和目标筛选命令会创建新的复现输出，
-不要覆盖归档文件；生成后可与归档 JSON 的结论字段比较。
-Windows PowerShell 没有 `sha256sum` 时，可用 `Get-FileHash -Algorithm SHA256`
-逐项核对 `SHA256SUMS`。
+The first command should report zero row, bound and integrality violations;
+the revision loop reproduces the official-solution audit table.
+Geometry-recovery and objective-screening commands create new replay outputs.
+Do not overwrite archived files; compare the generated conclusion fields with the archived JSON.
+When Windows PowerShell lacks `sha256sum`, use `Get-FileHash -Algorithm SHA256`
+to check entries in `SHA256SUMS` individually.
 
-## 文件清单与排除项
+## File inventory and exclusions
 
-- `input/`：原始 MPS 与七个官方 solution revisions；
-- `analysis/`：Gurobi 只读结构、精确几何结构、七个官方审计、严格点审计和 mask 筛选；
-- `solutions/`：最终严格 solution 与第二 checker 日志；
-- `experiments/`：结构恢复、目标筛选、COPT 脚本及局部实验摘要；
-- `logs/`：Gurobi 读取日志；
-- `SHA256SUMS`：除清单自身外，本目录全部归档文件的 SHA-256。
+- `input/`: original MPS and seven official solution revisions;
+- `analysis/`: read-only Gurobi structure, exact geometry structure, seven official audits, strict-point audit and mask screen;
+- `solutions/`: final strict solution and second-checker log;
+- `experiments/`: structure recovery, objective screening, COPT scripts and local-experiment summaries;
+- `logs/`: Gurobi read log;
+- `SHA256SUMS`: SHA-256 of every archived file except the checksum list itself.
 
-以下旧文件没有归档：
+The following older file was not archived:
 
 ```text
 polygonpack5-15-rev7-polished-literal-audit.json
 ```
 
-该文件来自尚不支持 XML solution 的旧解析器，曾把非空 XML 解误当成全零解。
-较早的 `*-polished-literal-audit-v2.json` 是 `1e-5` 安全边距版本，也没有保留；
-最终依据是本目录的 `margin1e8` 严格解及两套零容差复核。
+It came from an older parser without XML-solution support, which incorrectly treated a
+nonempty XML solution as all zeros.
+The earlier `*-polished-literal-audit-v2.json` used a `1e-5` safety margin and is also omitted.
+The final evidence is the `margin1e8` strict solution and two zero-tolerance checks in this directory.

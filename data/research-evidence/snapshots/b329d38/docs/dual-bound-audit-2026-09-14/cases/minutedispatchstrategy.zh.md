@@ -1,27 +1,27 @@
 # 13. minutedispatchstrategy
 
-**采用下界：≈3109.9034777596576；旧COPT PDF下界：3109.78686；数值差：0.1166177596576。**
+**Adopted lower bound: ≈3109.9034777596576; old COPT PDF lower bound: 3109.78686; numerical difference: 0.1166177596576.**
 
-**判定：采用新数值界；旧PDF差异待核。证据类型：原模型＋历史全局solver数值闭合；历史差异保留备注。**
+**Verdict: new numerical bound adopted; old-PDF discrepancy remains unresolved. Evidence type: original model plus historical global numerical solver closure; historical discrepancy retained as a qualification.**
 
-直接求解原MPS，采用全局ObjBound；精确复算现有解以审查容差。
+Solve the original MPS directly and use its global ObjBound; recompute the existing witnesses exactly to examine tolerances.
 
-**证明怎样成立：**
+**Proof argument:**
 
-1. run_gurobi.py的solve分支直接读取原MPS；只设置起点Start，不执行fixed分支的整数变量LB/UB固定。因此此次global baseline覆盖原可行域，无人工归约或局部限制。
+1. The solve branch of run_gurobi.py reads the original MPS directly and sets only the Start. It does not apply the integer-variable LB/UB fixings of the fixed branch. This global baseline therefore covers the original feasible set without a manual reduction or local restriction.
 
-2. 终端日志为全局OPTIMAL；API记录ObjBound=3109.9034777596576、同值incumbent和gap=0。原模型为80194行、41761列，最小化且目标常数0。
+2. The terminal global status is OPTIMAL. The API records ObjBound=3109.9034777596576, an incumbent of the same value, and gap=0. The original model has 80194 rows and 41761 columns, is a minimization problem, and has objective constant 0.
 
-3. 由原模型一致和已审查的全局solver结果，保留约3109.90347776的数值下界。对原可行解的残差核算是数值质量交叉检查，不以primal代替dual证明。
+3. The unchanged original model and reviewed global solver result support retaining approximately 3109.90347776 as a numerical lower bound. Residual calculations on the primal point cross-check numerical quality; they do not substitute a primal witness for a dual proof.
 
-**我实际核查了什么：** 独立全量复算6份现有解。严格全局解最大行残差约1.109×10⁻¹¹；另一COPT窗口解目标3109.903146813258但最大行违反约7.576×10⁻⁷，确实不精确可行。核对原全局runner、容差1e-9与历史终端，未重新启动优化。
+**Checks actually performed:** Independently recomputed all rows for 6 existing points. The strict global solution has maximum row residual approximately 1.109×10⁻¹¹. Another COPT-window solution has objective 3109.903146813258 but maximum row violation approximately 7.576×10⁻⁷ and is indeed not exactly feasible. Checked the original global runner, tolerance 1e-9, and historical terminal log without restarting optimization.
 
-**范围与保留事项：** 按用户决定采用新下界，但冻结旧PDF primal=3109.90308低于新界约0.00039776，对应原解仍缺。另一份COPT残差不能解释该特定旧记录；历史差异尚未解决，未发现经验证反例。采用新值是使用决定，不把未决事项改写成证明已闭合。
+**Scope and qualifications:** The new lower bound is adopted under the user’s decision. However, the frozen old-PDF primal=3109.90308 lies approximately 0.00039776 below it, and that particular original solution is still missing. A residual in a different COPT solution cannot explain that specific old record. The historical discrepancy remains unresolved; no validated counterexample was found. Adopting the value is a usage decision, not a declaration that the unresolved issue has been proved closed.
 
-**关键出处：**
+**Key sources:**
 
-- 全局与fixed分支代码 (source path: `instances/minutedispatchstrategy/scripts/run_gurobi.py`)
-- 全局终端 (source path: `instances/minutedispatchstrategy/experiments/baseline-gurobi/gurobi.log`)
-- API数值 (source path: `instances/minutedispatchstrategy/experiments/baseline-gurobi/summary.json`)
-- 六份原解独立全量核算 (source path: `docs/dual-bound-audit-2026-09-14/evidence/completion/two_case_recheck/solution_audit.json`)
-- 最近完整复查 (source path: `docs/dual-bound-audit-2026-09-14/evidence/completion/two_case_recheck/RECHECK.zh.md`)
+- Global and fixed-branch code (source path: `instances/minutedispatchstrategy/scripts/run_gurobi.py`)
+- Global terminal log (source path: `instances/minutedispatchstrategy/experiments/baseline-gurobi/gurobi.log`)
+- API values (source path: `instances/minutedispatchstrategy/experiments/baseline-gurobi/summary.json`)
+- Independent full checks of six original-model points (source path: `docs/dual-bound-audit-2026-09-14/evidence/completion/two_case_recheck/solution_audit.json`)
+- Latest complete recheck (source path: `docs/dual-bound-audit-2026-09-14/evidence/completion/two_case_recheck/RECHECK.zh.md`)

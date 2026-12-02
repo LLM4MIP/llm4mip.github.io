@@ -1,40 +1,40 @@
-# sorrell7：全局下界 −210 的完整精确证明
+# sorrell7: complete exact proof of global lower bound −210
 
-结论：原 MPS 的每个可行解均满足目标值≥**−210**。下面只需二元串的集合计数，无求解器、无浮点数、无外部最优值前提。它证明下界，不证明最优值就是 −210。
+Conclusion: every original-MPS feasible solution has objective≥**−210**. Only set counting of binary strings is needed below: no solver, floating-point arithmetic or assumed external optimum. This establishes a lower bound, not that the optimum equals −210.
 
-## 1. 全量确认原模型
+## 1. Exhaustively confirm the original model
 
-独立脚本直接读取原 MPS：2,048 个变量 x_1…x_2048 都是二元变量，目标为负的选择个数，无目标常数。全部 78,848 行是 −x_i−x_j≥−1 的二元冲突不等式，每条冲突边恰好重复两次；独立生成的 39,424 条边与原模型完全相同。
+The independent script directly reads the original MPS: all 2,048 variables x_1…x_2048 are binary, the objective is minus the selected count, and there is no constant. All 78,848 rows are binary conflict inequalities −x_i−x_j≥−1, each conflict edge appearing exactly twice; the independently generated 39,424 edges match the original model exactly.
 
-把变量下标减1后视为 11 位二元串，冲突恰是：汉明距离为 1，或者汉明距离为 2 且重量相同。因此任何可行解对应一个集合 C，其中任意两个不同串的有向差异数量至少一侧≥2。用支持集语言，即 max(|A\B|,|B\A|)≥2。目标为 −|C|。
+Subtract 1 from each variable index and interpret it as an 11-bit binary string. Conflicts occur exactly at Hamming distance 1, or at Hamming distance 2 with equal weight. Every feasible solution therefore corresponds to a set C where one directed difference between any distinct strings has size≥2. In support-set notation, max(|A\B|,|B\A|)≥2. The objective is −|C|.
 
-## 2. 可同时保留两个端点
+## 2. Both endpoints may be retained simultaneously
 
-重量 0 或 1 的串互相冲突，C 中至多选一个。删除这些串并加入全零串，不减少 |C|，且与任何重量≥2的串不冲突。同理，将重量10或11的串替换为全一串，也不减少大小且不产生冲突。两个操作可以同时执行，因为全零和全一互不冲突。
+Strings of weight 0 or 1 conflict pairwise, so at most one belongs to C. Replace these strings with the all-zero string: |C| does not decrease, and no conflict arises with strings of weight≥2. Likewise, replacing strings of weight 10 or 11 with the all-one string does not reduce size or introduce conflict. Both replacements can be performed simultaneously because the all-zero and all-one strings do not conflict.
 
-因此若所有经过这种替换的集合大小至多210，则所有原集合也至多210。以下记 a_j 为替换后重量j的串数，有 a₀=a₁₁=1、a₁=a₁₀=0。
+Thus, if all replaced sets have size at most 210, all original sets also have size at most 210. Let a_j count weight-j strings after replacement; a₀=a₁₁=1 and a₁=a₁₀=0.
 
-## 3. 相邻重量层补一位
+## 3. Append one bit to adjacent weight layers
 
-对于 C 中重量 w−1 的串在末尾补1，重量w的串补0，得到长度12、统一重量w的集合，大小为 a_(w−1)+a_w。
+Append 1 to weight w−1 strings of C and 0 to weight-w strings. The resulting length-12, constant-weight-w set has size a_(w−1)+a_w.
 
-这个集合中任意两串的汉明距离至少4：相同原重量的两串本来就不能距离2；不同原重量相差1，若原距离为1会违反原冲突约束，所以原距离至少3，再补的一位不同，距离至少4。没有重复串。
+Every pair in this set has Hamming distance at least 4. Pairs of the same original weight already cannot have distance 2. Pairs whose original weights differ by 1 would violate the original conflict constraints at original distance 1, so their original distance is at least 3; their appended bits differ, giving distance at least 4. No strings are duplicated.
 
-记 A(n,w) 为长度n、重量w、两两汉明距离至少4的集合最大大小。于是
+Let A(n,w) be the largest size of a length-n, weight-w set with pairwise Hamming distance at least 4. Then
 
 **a₂+a₃≤A(12,3)，a₄+a₅≤A(12,5)。**
 
-## 4. 从头证明所需的两个常重量界
+## 4. Derive the two required constant-weight bounds from first principles
 
-重量2的支持集必须两两不交，否则距离2；故 A(n,2)≤⌊n/2⌋。
+Weight-2 supports must be pairwise disjoint, since overlap would give distance 2. Hence A(n,2)≤⌊n/2⌋.
 
-对任意重量w的集合，固定一个坐标，只保留包含它的支持集，再删去该坐标，得到长度n−1、重量w−1、距离至少4的集合。每个原支持集恰被w个坐标计数，因此
+For any constant-weight-w set, fix a coordinate, retain supports containing it, and delete it. This gives a length n−1, weight w−1 set with distance at least 4. Every original support is counted by exactly w coordinates, so
 
 **A(n,w)≤⌊n A(n−1,w−1)/w⌋。**
 
-连续使用整数取整，得到
+Applying integer rounding repeatedly gives
 
-| 推导 | 严格上界 |
+| Derivation | Rigorous upper bound |
 |---|---:|
 | A(11,2)≤⌊11/2⌋ | 5 |
 | A(12,3)≤⌊12×5/3⌋ | 20 |
@@ -43,24 +43,24 @@
 | A(11,4)≤⌊11×13/4⌋ | 35 |
 | A(12,5)≤⌊12×35/5⌋ | 84 |
 
-这些全是由计数得到的上界，不需要证明存在达到它们的集合。
+These are counting upper bounds; no construction attaining them is required.
 
-## 5. 四条不等式相加
+## 5. Sum four inequalities
 
-逐位取补保持原冲突关系，并把重量j换成11−j。所以第3节两条不等式也适用于互补的重量层。共得
+Bitwise complementation preserves conflicts and maps weight j to 11−j. The two inequalities from Section 3 therefore also hold for the complementary layers, giving
 
 **a₂+a₃≤20；a₄+a₅≤84；a₆+a₇≤84；a₈+a₉≤20。**
 
-每个中间重量恰出现一次，因此
+Each intermediate weight occurs exactly once, so
 
 **|C|=2+Σ(j=2…9)a_j≤2+20+84+84+20=210。**
 
-替换从不减少集合大小，故这也约束替换前的任意原可行解。原目标是负的集合大小，最终得到 **原 MPS 全局下界 −210**。
+Replacement never decreases set size, so this also bounds every original feasible set before replacement. The original objective is negative set size, giving **original-MPS global lower bound −210**.
 
-## 可执行核验
+## Executable verification
 
 ```powershell
 python docs/dual-bound-audit-2026-09-14/verify.py
 ```
 
-脚本全量核查原图、目标及变量域，重算全部整数界，并确认四条不等式对中间层的系数恰为1。数学论证是本文件；执行记录为 checks/sorrell-completed.json。此前有限优化探查仅用于发现这四条不等式，不进入最终证明的可信前提。
+The script exhaustively checks the original graph, objective and variable domains, recomputes all integer bounds, and confirms that the four inequalities give coefficient exactly 1 on every intermediate layer. This document contains the mathematical argument; the execution record is checks/sorrell-completed.json. Earlier finite optimization probes only helped discover the four inequalities and are not trusted premises of the final proof.

@@ -1,6 +1,6 @@
 # `genus-sym-g31-8`
 
-> 当前 132 题汇总采用“忽略小于 `1e-10` 的可行残差”的口径，故本题以 **P=D=-23、容差内 optimal** 计入。下面保留原零容差审计的区别，不代表撤回本次容差闭合。见统一验证说明 (`../../docs/overview/VALIDATION.md`)。
+> The current 132-instance summary ignores feasibility residuals below `1e-10` and therefore counts this instance as **P=D=-23, optimal within tolerance**. The earlier zero-tolerance audit distinction is retained below; it does not withdraw this tolerance-accepted closure. See the unified validation notes (`../../docs/overview/VALIDATION.md`).
 
 ## Result
 

@@ -46,148 +46,148 @@ remain open or unresolved; their exact reductions, certified bounds, failed
 proof searches, and evidence boundaries are archived without promoting
 incomplete solver/SAT runs to proofs.
 
-最新附件复核见：九组实例材料的筛选、核验与导入报告（2026-09-08） (source path: `docs/nice-could-import-2026-09-08.zh.md`) ·
-机器可读摘要 (source path: `docs/nice-could-import-2026-09-08.json`)。附件新增收录
+Latest attachment review: screening, verification and import report for nine groups of instances (2026-09-08) (source path: `docs/nice-could-import-2026-09-08.zh.md`) ·
+Machine-readable summary (source path: `docs/nice-could-import-2026-09-08.json`). The attachments add
 `gmut-76-40`、`dws012-01`、`core2586-950`、`pb-gfrd-pnc`、
-`ger50-17-ptp-pop-3t` 与 `tokyometro` 六题；六题均有独立核验的可行解，
-但仍全部 open。另对 `sing5`、`rmine11` 和 `fhnw-schedule-paira100`
-补充数值界、结构脚本或独立零-gap 复核；本次没有新增全局最优性结论。
-原始 MPS 未随附件导入，仓库仅保留官方 MIPLIB 下载链接和输入哈希。
+`ger50-17-ptp-pop-3t` and `tokyometro`: six instances in total, all with independently verified feasible solutions,
+but all still open. Additional work on `sing5`, `rmine11` and `fhnw-schedule-paira100`
+provides numerical bounds, structural scripts or independent zero-gap checks; no new global optimality conclusion is added here.
+Original MPS files were not imported with the attachments; the repository retains official MIPLIB download links and input hashes.
 
-最新 `fastxgemm` 家族专项见：完整研究包（2026-09-09） (source path: `studies/fastxgemm-family-2026-09-09`) ·
-机器可读结果 (source path: `studies/fastxgemm-family-2026-09-09/RESULTS.csv`) ·
-第三方归属说明 (source path: `studies/fastxgemm-family-2026-09-09/THIRD_PARTY_NOTICE.md`)。
-当前三个 N3 严格区间为 R21 **[93,2147]**、R22 **[90,1150]**、R23
-**[90,153]**。R23 的 153 是 BILR 2018 已发表构造；R22/R21 的 1150/2147
-由该外部构造删除固定 A 项得到，保守归类为 **external-derived**。三者均
-**不是 GPT/本项目 primal 贡献，项目 primal 贡献计数仍为 0**。可计作本项目
-优化贡献的是 global lower bounds **84→93 / 84→90 / 84→90**；三题仍全部 open。
+Latest `fastxgemm` family study: complete research package (2026-09-09) (source path: `studies/fastxgemm-family-2026-09-09`) ·
+Machine-readable results (source path: `studies/fastxgemm-family-2026-09-09/RESULTS.csv`) ·
+Third-party attribution notice (source path: `studies/fastxgemm-family-2026-09-09/THIRD_PARTY_NOTICE.md`).
+The current three strict N3 intervals are R21 **[93,2147]**, R22 **[90,1150]**, and R23
+**[90,153]**. R23 value 153 is a published BILR 2018 construction; R22/R21 values 1150/2147
+are obtained by deleting fixed A terms from that external construction and conservatively classified as **external-derived**. All three
+**are not GPT/project primal contributions; the project primal contribution count remains 0**. The project
+optimization contributions are global lower bounds **84→93 / 84→90 / 84→90**; all three instances remain open.
 
-0906 组会汇报（2026-09-06）：PDF 演示稿 (source path: `docs/latex/group-meeting-miplib-results-2026-09-06.pdf`) · LaTeX 源码 (source path: `docs/latex/group-meeting-miplib-results-2026-09-06.tex`) · 编译说明 (source path: `docs/latex/README.md`)。
+0906 group meeting presentation (2026-09-06): PDF slides (source path: `docs/latex/group-meeting-miplib-results-2026-09-06.pdf`) · LaTeX source (source path: `docs/latex/group-meeting-miplib-results-2026-09-06.tex`) · Compilation instructions (source path: `docs/latex/README.md`).
 
-最新 `sing` 家族专项见：三个 open 实例完整研究报告（2026-09-08） (source path: `docs/sing-family-2026-09-08.zh.md`) ·
-机器可读摘要 (source path: `docs/sing-family-2026-09-08.json`)。`sing5/11/17` **0/3 得到新的
-global optimality proof**；`sing11` 得到新的可复现 lower bound，`sing17` 仅有
-连续变量重优化带来的数值级 primal polishing，三题仍全部 open。
-截至 0906 的完整中文审计：实验结果审计与经验总结（2026-09-06） (source path: `docs/comprehensive-results-report-2026-09-06.zh.md`)。
-最新 `fhnw-schedule-pair` 家族专项见：五个 formulation 完整研究报告（2026-09-08） (source path: `docs/fhnw-schedule-pair-family-2026-09-08.zh.md`) · [结果、日志与最优性经验总结](docs/fhnw-schedule-pair-results-and-log-analysis-2026-09-08.zh.md) · 机器可读摘要 (source path: `docs/fhnw-schedule-pair-family-2026-09-08.json`)。
-该家族对应 3 组底层数据；**5/5 个 MIPLIB 实例均得到 solver-verified
-global optimum，4/5 的严格 primal 数值优于官方 headline**。这些结论均有
-原 MPS 回代与独立重跑，但不是 DRAT/LRAT 或完全有理数形式化证书；截至本次
-审计，MIPLIB 页面仍将五题标为 `open`。
-最新 `rmine` 家族专项见：五个当前 open 实例及历史校准的结构、上下界与证据审计 (source path: `docs/rmine-family-2026-09-08.zh.md`) ·
-机器可读摘要 (source path: `docs/rmine-family-2026-09-08.json`)。
-当前 `rmine11/13/15/21/25` **5/5 均未证明 global optimum**；仓库分别保留
-严格可行 UB、COPT 数值 LB 和可独立重放的有理数 flow=cut 全局 LB。
-`rmine11` 保存了 pair/clique/triple-cover 的完整验证链，`rmine15` 保存了
-pair/clique 验证链并归档 0-cut triple-cover 筛选；历史 open 的 `rmine14` 也新增
-了严格可行点与 exact closure 证书。
-十题专项报告见：十题研究结果与证明分级 (source path: `docs/ten-instance-results-2026-09-06.zh.md`)。
-三个新增候选的研究见：三题结果与证明分级（2026-09-07） (source path: `docs/selected-three-results-2026-09-07.zh.md`)。
-本轮五题的统一结论与证据边界见：五题并行研究结果与证据分级（2026-09-08） (source path: `docs/five-instance-results-2026-09-08.zh.md`)。
-随后完成的五题深度研究见：五个 MIPLIB open instances 并行深度研究报告（2026-09-08） (source path: `docs/five-instance-deep-research-2026-09-08.zh.md`)。
-该批新证明 [`fhnw-schedule-pairb200`](instances/fhnw-schedule-pairb200/README.md)
-**OPT = -19.3699612046452058100（solver-verified）**，并将
-[`rmine15`](instances/rmine15/README.md) 的严格 primal 改进到
-**-5018.823005000000004879**；另对 `s82`、`bley_xs1noM` 和
-`cmflsp40-36-2-10` 给出明确分级的结构、条件或局部结论。
-第二组五题的结构、背景与求解证据见：nj/cvrpa 五题并行研究结果（2026-09-08） (source path: `docs/five-instance-results-2026-09-08-nj-cvrpa.zh.md`)。
-`nj1`、`nj2` 与新增 `nj3` 的后续大邻域研究见：
-NJ 三模型继续实验与严格新上界（2026-09-08） (source path: `docs/nj1-nj2-nj3-continuation-2026-09-08.zh.md`)。
-本轮另外六题的结构恢复、严格可行性审计和并行实验见：
-polygonpack/rmine/NEOS 六题研究结果（2026-09-08） (source path: `docs/six-instance-results-2026-09-08-polygon-rmine-neos.zh.md`)。
-其中 [`neos-5266653-tugela`](instances/neos-5266653-tugela/README.md) 得到严格新上界
-**65,257.573990387**，较 MIPLIB incumbent 改善 **247.6265848893**；
-[`rmine13`](instances/rmine13/README.md) 得到可移植精确区间
-**[-3504.689959073912780, -3495.3706609999999806509]**。六题均仍未证明全局最优。
-COPT 10 小时结果的导入前快照见当时 94 题的 primal/dual-bound 两张改进表 (source path: `docs/comparisons/copt-10h-vs-github-20260907/current-improvements-20260908.zh.md`)
-及机器可读审计 (source path: `docs/comparisons/copt-10h-vs-github-20260907/current-improvements-20260908.json`)。
-原有62 题上下界分类清单 (source path: `docs/comparisons/copt-10h-vs-github-20260907`)和完整数值表 (source path: `docs/comparisons/copt-10h-vs-github-20260907/full-table.md`)
-保留固定的早期 62 题比较集合；其表内旧 fastxgemm 数值属于冻结快照，当前结果
-以 2026-09-09 家族研究包 (source path: `studies/fastxgemm-family-2026-09-09`)为准。
-其中 `graph40-80-1rand` **OPT = -7**，`bppc6-06` **OPT = 208**，
-`genus-g61-25` **LB = -42**；最后一题尚未证明最优。
+Latest `sing` family study: complete report on three open instances (2026-09-08) (source path: `docs/sing-family-2026-09-08.zh.md`) ·
+Machine-readable summary (source path: `docs/sing-family-2026-09-08.json`). For `sing5/11/17`, **0/3 obtained a new
+global optimality proof**; `sing11` has a new reproducible lower bound, while `sing17` has only
+numerical-scale primal polishing from continuous-variable reoptimization. All three instances remain open.
+Complete audit of experimental results through 2026-09-06, with lessons from the study (source path: `docs/comprehensive-results-report-2026-09-06.zh.md`).
+Latest `fhnw-schedule-pair` family study: complete report on five formulations (2026-09-08) (source path: `docs/fhnw-schedule-pair-family-2026-09-08.zh.md`) · [Results, logs and optimality lessons](docs/fhnw-schedule-pair-results-and-log-analysis-2026-09-08.zh.md) · Machine-readable summary (source path: `docs/fhnw-schedule-pair-family-2026-09-08.json`).
+The family represents 3 underlying data sets; **5/5 MIPLIB instances have a solver-verified
+global optimum, and 4/5 strict primal values improve the official headline**. Each conclusion has
+an original-MPS substitution check and an independent rerun, but not a DRAT/LRAT or fully rational formal certificate; at the time of this
+audit, MIPLIB still marked all five instances as `open`.
+Latest `rmine` family study: structure, bounds and evidence audit for five currently open instances and historical calibration (source path: `docs/rmine-family-2026-09-08.zh.md`) ·
+Machine-readable summary (source path: `docs/rmine-family-2026-09-08.json`).
+For the current `rmine11/13/15/21/25`, **5/5 have no global optimum proof**; the repository separately retains
+strict feasible upper bounds, COPT numerical lower bounds and independently replayable rational flow=cut global lower bounds.
+`rmine11` retains the full pair/clique/triple-cover verification chain; `rmine15` retains
+the pair/clique verification chain and an archived 0-cut triple-cover screening. The historically open `rmine14` also gained
+a strictly feasible point and an exact closure certificate.
+Ten-instance report: research results and proof grades (source path: `docs/ten-instance-results-2026-09-06.zh.md`).
+Research on three additional candidates: results and proof grades (2026-09-07) (source path: `docs/selected-three-results-2026-09-07.zh.md`).
+Unified conclusions and evidence limits for this five-instance round: parallel research results and evidence grades (2026-09-08) (source path: `docs/five-instance-results-2026-09-08.zh.md`).
+Subsequent in-depth research: parallel in-depth report on five MIPLIB open instances (2026-09-08) (source path: `docs/five-instance-deep-research-2026-09-08.zh.md`).
+This batch newly established [`fhnw-schedule-pairb200`](instances/fhnw-schedule-pairb200/README.md)
+**OPT = -19.3699612046452058100 (solver-verified)**, and improved
+the strict primal for [`rmine15`](instances/rmine15/README.md) to
+**-5018.823005000000004879**; additional work on `s82`, `bley_xs1noM` and
+`cmflsp40-36-2-10` provides explicitly graded structural, conditional or local conclusions.
+Structure, background and solution evidence for the second five-instance group: nj/cvrpa parallel research results (2026-09-08) (source path: `docs/five-instance-results-2026-09-08-nj-cvrpa.zh.md`).
+Further large-neighborhood research on `nj1`, `nj2` and the added `nj3`:
+NJ three-model continuation and strict new upper bounds (2026-09-08) (source path: `docs/nj1-nj2-nj3-continuation-2026-09-08.zh.md`).
+Structural recovery, strict feasibility audits and parallel experiments for six additional instances:
+polygonpack/rmine/NEOS six-instance research results (2026-09-08) (source path: `docs/six-instance-results-2026-09-08-polygon-rmine-neos.zh.md`).
+In this group, [`neos-5266653-tugela`](instances/neos-5266653-tugela/README.md) obtained a strict new upper bound of
+**65,257.573990387**, improving the MIPLIB incumbent by **247.6265848893**;
+[`rmine13`](instances/rmine13/README.md) obtained the portable exact interval
+**[-3504.689959073912780, -3495.3706609999999806509]**. Global optimality remains unproved for all six instances.
+The pre-import snapshot of the COPT 10-hour results contains two primal/dual-bound improvement tables for the then-studied 94 instances (source path: `docs/comparisons/copt-10h-vs-github-20260907/current-improvements-20260908.zh.md`)
+and a machine-readable audit (source path: `docs/comparisons/copt-10h-vs-github-20260907/current-improvements-20260908.json`).
+The original classification of bounds for 62 instances (source path: `docs/comparisons/copt-10h-vs-github-20260907`) and the complete numerical table (source path: `docs/comparisons/copt-10h-vs-github-20260907/full-table.md`)
+retain the fixed early 62-instance comparison set. Their old fastxgemm values are frozen snapshots; current results
+are given by the 2026-09-09 family research package (source path: `studies/fastxgemm-family-2026-09-09`).
+These include `graph40-80-1rand` **OPT = -7**, `bppc6-06` **OPT = 208**, and
+`genus-g61-25` **LB = -42**; the last instance has not been proved optimal.
 
-2026-09-07 的最新研究已证明 [`ns1631475`](instances/ns1631475/README.md)
-**OPT = 11,100**，并用原 MPS 审计、CNF、DRAT/LRAT 完整链证明
+The latest research on 2026-09-07 proved [`ns1631475`](instances/ns1631475/README.md)
+**OPT = 11,100**, and used the complete original-MPS audit, CNF and DRAT/LRAT chain to prove
 [`graph40-40-1rand`](instances/graph40-40-1rand/README.md) **OPT = -9**。
-同日对 [`neos-3594536-henty`](instances/neos-3594536-henty/README.md) 的精确结构约简
-得到计算最优值 **401,092**；原空间解已严格核验，最优性下界来自双求解器数值分支定界，
-不等同于可移植的精确证明证书。
-[`scpj4scip`](instances/scpj4scip/README.md) 的严格区间为 **[107, 128]**，相关长实验已暂停。
+On the same day, an exact structural reduction for [`neos-3594536-henty`](instances/neos-3594536-henty/README.md)
+gave the computational optimum **401,092**. The original-space solution was strictly verified; the optimality lower bound comes from numerical branch-and-bound with two solvers,
+which is not equivalent to a portable exact proof certificate.
+The strict interval for [`scpj4scip`](instances/scpj4scip/README.md) is **[107, 128]**; the related long experiments have been paused.
 
-同日新增两项研究：[`neos-4355351-swalm`](instances/neos-4355351-swalm/README.md)
-通过恢复“禁止转弯的四终端有向 Steiner 树”并做整数成本状态图动态规划，
-严格证明 **OPT = 33.45763**；[`minutedispatchstrategy`](instances/minutedispatchstrategy/README.md)
-在 `1e-9` 可行性/整数容差下由 Gurobi 13.0.1 闭合为
-**UB = LB = 3109.9034777596576（仓库计算型闭合）**。后者另有一项 COPT 低目标候选被
-精确复算确认是 `7.58e-7` 约束误差造成的容差假改进。需要特别说明：截至
-2026-09-09，MIPLIB 官网仍将该题标为 `open`；仓库中的零 gap 运行产生于
-2026-09-07，晚于最新官方 `miplib2017-v36.solu`（2026-01-26），尚未被
-MIPLIB 收录或确认为官方结果。该运行没有改善官方 primal，而是在未经修改的
-官方 MPS 上加载公开解作为 MIP start，使用非默认参数和 Gurobi 内置通用 cuts
-闭合 lower bound；没有加入问题背景的人工 cuts。因此这里的等界只表示
-仓库证据支持的、尚未获官方收录的计算型闭合，不表示 MIPLIB 已撤销 `open` 标签。
+Two additional studies on the same day: [`neos-4355351-swalm`](instances/neos-4355351-swalm/README.md)
+rigorously recovers a four-terminal directed Steiner tree with forbidden turns and applies integer-cost state-graph dynamic programming,
+proving **OPT = 33.45763**; [`minutedispatchstrategy`](instances/minutedispatchstrategy/README.md)
+closed under feasibility/integrality tolerance `1e-9` with Gurobi 13.0.1 at
+**UB = LB = 3109.9034777596576 (repository computational closure)**. A separate low-objective COPT candidate was
+confirmed by exact recomputation to be a tolerance-induced false improvement caused by a `7.58e-7` constraint violation. Specifically, as of
+2026-09-09, the MIPLIB website still marked this instance as `open`; the repository zero-gap run was produced on
+2026-09-07, after the latest official `miplib2017-v36.solu` (2026-01-26), and had not been
+included or confirmed as an official result by MIPLIB. The run did not improve the official primal; it loaded the public solution into the unmodified
+official MPS as a MIP start, used nondefault parameters and Gurobi built-in general cuts,
+and closed the lower bound without adding application-specific manual cuts. Equality of the bounds here therefore indicates only
+a computational closure supported by repository evidence and not yet included officially, rather than withdrawal of the MIPLIB `open` label.
 
-同日新增的区间偏序证书证明 [`fhnw-binschedule0`](instances/fhnw-binschedule0/README.md)
-**OPT = 15,958**，将 MIPLIB 公开可行值 16,088 改进了 130；
+A new interval partial-order certificate on the same day proved [`fhnw-binschedule0`](instances/fhnw-binschedule0/README.md)
+**OPT = 15,958**, improving the MIPLIB public feasible value 16,088 by 130;
 [`fhnw-binschedule1`](instances/fhnw-binschedule1/README.md)
-**OPT = 55,158**，将公开可行值 55,198 改进了 40；
-[`supportcase39`](instances/supportcase39/README.md) 得到新的严格上界
+**OPT = 55,158**, improving the public feasible value 55,198 by 40;
+[`supportcase39`](instances/supportcase39/README.md) obtained a new strict upper bound of
 **-1,085,083.856820570460**。
 
-同日对 [`bley_xs1noM`](instances/bley_xs1noM/README.md) 的精确兄弟模型审计证明，
-其与 `bley_xs1` 的行列、矩阵、目标和整数性完全相同，仅有 883 个一般整数变量的
-上界从无穷收紧到 100。迁移后的公开兄弟解在原始 `bley_xs1noM` MPS 上零容差可行，
-给出新严格 incumbent **3,855,895.86**，较 MIPLIB 公开值 **3,873,690.77**
-改善 **17,794.91**；全局最优性仍然开放。
+An exact sibling-model audit for [`bley_xs1noM`](instances/bley_xs1noM/README.md) on the same day proved
+that its rows, columns, matrix, objective and integrality are identical to `bley_xs1`, except that the upper bounds of 883 general integer variables
+tighten from infinity to 100. The transferred public sibling solution is zero-tolerance feasible in the original `bley_xs1noM` MPS,
+giving a new strict incumbent **3,855,895.86**, compared with the MIPLIB public value **3,873,690.77**,
+an improvement of **17,794.91**. Global optimality remains open.
 
-同日完成五题并行专项研究：[`cvrpb-n45k5vrpi`](instances/cvrpb-n45k5vrpi/README.md)
-得到新严格解 **751**，并以“原 MPS 系数级投影 + CVRPLIB 五路线最优记录 +
-Gurobi 六路线以上排除”的混合证据闭合为 **OPT = 751**；
-[`ns1905797`](instances/ns1905797/README.md) 首次归档并继续改进到严格可行解 **13.98258**，但尚未证明最优。
-[`mining`](instances/mining/README.md) 得到严格区间
+Parallel research on five instances was completed on the same day: [`cvrpb-n45k5vrpi`](instances/cvrpb-n45k5vrpi/README.md)
+obtained a new strict solution **751** and closed optimality using mixed evidence: original-MPS coefficient-level projection, the CVRPLIB five-route optimum record, and
+Gurobi exclusion of six or more routes, establishing **OPT = 751**;
+[`ns1905797`](instances/ns1905797/README.md) was first archived and subsequently improved to the strict feasible solution **13.98258**, without an optimality proof.
+[`mining`](instances/mining/README.md) obtained the strict interval
 **[-835361895.5863052144840282387439, -833589149.2736538586882046]**，
-[`z26`](instances/z26/README.md) 得到严格区间 **[-1646, -1198]**；
-[`polygonpack4-7`](instances/polygonpack4-7/README.md) 完成几何结构与数值容差审计，
-严格修复值为 **-51837707.95034043267785954996**，未改善公开 incumbent。
+[`z26`](instances/z26/README.md) obtained the strict interval **[-1646, -1198]**;
+[`polygonpack4-7`](instances/polygonpack4-7/README.md) completed geometric-structure and numerical-tolerance audits;
+the strict repaired value is **-51837707.95034043267785954996**, without improving the public incumbent.
 
-同日完成第二组五题并行研究：[`nj1`](instances/nj1/README.md) 与
-[`nj2`](instances/nj2/README.md) 分别得到首个原 MPS 零容差可行解；后续将相同分区方法
-扩展到 [`nj3`](instances/nj3/README.md)，并把三个模型的共同严格上界改进到
-**382.0606208032**；[`ns2122698`](instances/ns2122698/README.md) 得到可移植严格区间
-**[62785.565316, 68750]**；[`scpl4`](instances/scpl4/README.md) 以独立回放的
-69 节点 branch/dual 证书把可移植严格下界提高到 **214**，区间为
-**[214, 259]**；COPT 终端 cutoff 排除独立达到同一下界，作为计算旁证。
-[`cvrpa-n64k9vrpi`](instances/cvrpa-n64k9vrpi/README.md) 将 MIPLIB incumbent 1617
-改进并严格验证为 **1401**，再由系数级 MPS 投影、CVRPLIB 固定九路线最优记录、
-Gurobi/COPT 路线数排除和 17 路线以上的精确有理双证书闭合为
-**OPT = 1401（混合数据库/计算证据）**；完整下界链没有可移植 formal proof trace。
+A second five-instance parallel research group was completed on the same day: [`nj1`](instances/nj1/README.md) and
+[`nj2`](instances/nj2/README.md) each obtained a first zero-tolerance feasible solution of the original MPS. The same partition method was subsequently
+extended to [`nj3`](instances/nj3/README.md), and the common strict upper bound for the three models was improved to
+**382.0606208032**; [`ns2122698`](instances/ns2122698/README.md) obtained the portable strict interval
+**[62785.565316, 68750]**; [`scpl4`](instances/scpl4/README.md) used an independently replayed
+69-node branch/dual certificate to raise the portable strict lower bound to **214**, giving the interval
+**[214, 259]**. A terminal COPT cutoff exclusion independently reached the same lower bound as computational corroboration.
+[`cvrpa-n64k9vrpi`](instances/cvrpa-n64k9vrpi/README.md) improved the MIPLIB incumbent 1617
+to the strictly verified value **1401**, then combined a coefficient-level MPS projection, the CVRPLIB fixed-nine-route optimum record,
+Gurobi/COPT route-count exclusions and an exact rational dual certificate for 17 or more routes to close at
+**OPT = 1401 (mixed database/computational evidence)**; the complete lower-bound chain has no portable formal proof trace.
 
-同日新增研究将 [`scpk4`](instances/scpk4/README.md) 的独立可复核全局下界提高到
-**283**，严格区间为 **[283, 318]**；
-[`graphdraw-opmanager`](instances/graphdraw-opmanager/README.md) 完整排除了最多移动四个矩形的
-所有严格改进；[`milo-v12-6-r1-75-1`](instances/milo-v12-6-r1-75-1/README.md)
-在 900 秒全局运行中将数值 gap 收紧到 **2.4138%**。后两项分别是局部求解器结论和
-数值计算结果，不是全局最优证明。
+Additional research on the same day raised the independently checkable global lower bound for [`scpk4`](instances/scpk4/README.md) to
+**283**, giving the strict interval **[283, 318]**;
+[`graphdraw-opmanager`](instances/graphdraw-opmanager/README.md) exhaustively excluded all strict improvements
+that move at most four rectangles; [`milo-v12-6-r1-75-1`](instances/milo-v12-6-r1-75-1/README.md)
+used a 900-second global run to reduce the numerical gap to **2.4138%**. These last two outcomes are respectively a local solver conclusion and
+a numerical computational result, rather than global optimality proofs.
 
-[`shs1042`](instances/shs1042/README.md) 的扩展研究得到严格可行解
-**11070.7016616034** 和本地可复现下界 **10905.7397762548**（gap **1.4901%**），
-并精确排除 1,728 个小域卡车决策上 Hamming 距离不超过 2 的 `1e-5` 改进。
-这些是结构与局部最优性结论，`shs1042` 的全局最优性仍然开放。
+Extended research on [`shs1042`](instances/shs1042/README.md) obtained a strict feasible solution
+**11070.7016616034** and a locally reproducible lower bound **10905.7397762548** (gap **1.4901%**),
+and exactly excluded improvement across 1,728 small-domain truck decisions at Hamming distance at most 2, using a `1e-5` improvement threshold.
+These are structural and local-optimality conclusions; global optimality for `shs1042` remains open.
 
-同日完成了排名前五候选的逐题结构研究，详见
+Instance-by-instance structural research was completed for the top five ranked candidates on the same day; see
 Top-five ranked follow-up (source path: `docs/top-five-followup-results-2026-09-07.md`)。
-该文档和其中的附加脚本记录一套独立的初轮研究：当时
-[`cvrpb-n45k5vrpi`](instances/cvrpb-n45k5vrpi/README.md) 首先得到完整可行解 751，
-其余四题尚未产生新界。上文五题专项结论是后续强化结果；初轮报告保留作历史与
-独立复核记录，不覆盖后来得到的最优性论证、严格界和 `ns1905797` 可行解。
+That document and its supplementary scripts record a separate initial research round: at that time,
+[`cvrpb-n45k5vrpi`](instances/cvrpb-n45k5vrpi/README.md) first obtained a complete feasible solution of 751,
+while the other four instances had not produced new bounds. The five-instance conclusions above are subsequent strengthened results; the initial report is retained as a historical and
+independent review record and does not override the later optimality argument, strict bounds or feasible solution for `ns1905797`.
 
-此前的结构研究已证明 [`neos-4360552-sangro`](instances/neos-4360552-sangro/README.md)
-**OPT = -8**：删除 48 层模型中的恒等空层后，精确区间链在 A=9 的更强松弛上不可行，
-而展开的 A=8 见证通过全部 46,012 条原始约束的 Decimal 审计。
+Earlier structural research proved [`neos-4360552-sangro`](instances/neos-4360552-sangro/README.md)
+**OPT = -8**: after removing identically empty layers from the 48-layer model, the exact interval chain was infeasible in a stronger relaxation at A=9,
+while the expanded A=8 witness passed the Decimal audit of all 46,012 original constraints.
 
-中文历史总览：实验结果汇总（截至 2026-09-02） (source path: `docs/current-results-zh.md`)
+Historical Chinese-language overview: experimental results summary (through 2026-09-02) (source path: `docs/current-results-zh.md`)
 
 ## Verified global conclusions
 
@@ -404,7 +404,7 @@ on 2026-09-09 is documented in the family study (source path: `studies/fastxgemm
 ### Other bound/status improvements
 
 The comparison baseline varies by row and is stated explicitly in the full
-Chinese audit report (source path: `docs/comprehensive-results-report-2026-09-06.zh.md`).
+audit of experimental results (source path: `docs/comprehensive-results-report-2026-09-06.zh.md`).
 Exact/certificate-backed changes are not mixed with floating-point solver
 bounds or experiment-internal baseline improvements.
 

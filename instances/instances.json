@@ -25,9 +25,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/a2864-99blp/source.md",
     "summary": "details/a2864-99blp/summary.md",
     "archive": "details/a2864-99blp/a2864-99blp-findings.tar.gz",
-    "archiveBytes": 4668,
-    "archiveSha256": "8084f25f6b0524a74bd9ffc68a47b6356a5b4cca3f442259046c74a73ae79200",
-    "includedFiles": 4
+    "archiveBytes": 5101,
+    "archiveSha256": "996d45758d8ce6f2e41baffb104d0ebb7aaa52a425081b034617e7e1a47f6c8c",
+    "includedFiles": 5,
+    "evidence": "details/a2864-99blp/EVIDENCE.md"
   },
   {
     "instance": "allcolor58",
@@ -55,9 +56,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/allcolor58/source.md",
     "summary": "details/allcolor58/summary.md",
     "archive": "details/allcolor58/allcolor58-findings.tar.gz",
-    "archiveBytes": 5028,
-    "archiveSha256": "cb24f0b5730efa1bd511a2bb8384e07f44e4fb11be00015504e082e46e74c47b",
-    "includedFiles": 4
+    "archiveBytes": 5257,
+    "archiveSha256": "1c7e952869aac6e267ad654e06864a0f0d7135debe57cf1b71b2ce80d8cb046e",
+    "includedFiles": 5,
+    "evidence": "details/allcolor58/EVIDENCE.md"
   },
   {
     "instance": "assign1-10-4",
@@ -85,9 +87,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/assign1-10-4/source.md",
     "summary": "details/assign1-10-4/summary.md",
     "archive": "details/assign1-10-4/assign1-10-4-findings.tar.gz",
-    "archiveBytes": 2323,
-    "archiveSha256": "1e0483c316836c8e12d8ddd6326ca3f2ee77fea57505558a6a0e4ace2e65756d",
-    "includedFiles": 4
+    "archiveBytes": 2727,
+    "archiveSha256": "1d3dbe2f42735f1d84e93ec2669578b7f5bb99f8230cb626e28fe23e161326c7",
+    "includedFiles": 5,
+    "evidence": "details/assign1-10-4/EVIDENCE.md"
   },
   {
     "instance": "bab3",
@@ -115,9 +118,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/bab3/source.md",
     "summary": "details/bab3/summary.md",
     "archive": "details/bab3/bab3-findings.tar.gz",
-    "archiveBytes": 2318,
-    "archiveSha256": "82cbf38801cd0a28367703d257e2b28e2eebba386436bd2b5fa1a34009da6220",
-    "includedFiles": 4
+    "archiveBytes": 2507,
+    "archiveSha256": "1bc7330581f3f78cae5967c13ce86ef52988a27e26457a1551bd9dcec8e6f281",
+    "includedFiles": 5,
+    "evidence": "details/bab3/EVIDENCE.md"
   },
   {
     "instance": "bharat",
@@ -145,9 +149,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/bharat/source.md",
     "summary": "details/bharat/summary.md",
     "archive": "details/bharat/bharat-findings.tar.gz",
-    "archiveBytes": 2176,
-    "archiveSha256": "6d37642d97477ad809d0cec78fe4d63321d2de13c2690fd8a9d1c018839674e9",
-    "includedFiles": 4
+    "archiveBytes": 2264,
+    "archiveSha256": "0c7588f2023b2fb4ae3f345f587ceeff244755f78a7ac2715b3d5936b27def49",
+    "includedFiles": 5,
+    "evidence": "details/bharat/EVIDENCE.md"
   },
   {
     "instance": "bley_xs1",
@@ -175,9 +180,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/bley_xs1/source.md",
     "summary": "details/bley_xs1/summary.md",
     "archive": "details/bley_xs1/bley_xs1-findings.tar.gz",
-    "archiveBytes": 2521,
-    "archiveSha256": "e50e211ccd140768d6aa26fc01be384a1d6cdcb3a038efb13733c15c48405195",
-    "includedFiles": 4
+    "archiveBytes": 2896,
+    "archiveSha256": "abd7cd762a981cb450370cf7103195534897b67f08b67656bf7e47329d9f9a71",
+    "includedFiles": 5,
+    "evidence": "details/bley_xs1/EVIDENCE.md"
   },
   {
     "instance": "bley_xs1noM",
@@ -205,9 +211,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/bley_xs1noM/source.md",
     "summary": "details/bley_xs1noM/summary.md",
     "archive": "details/bley_xs1noM/bley_xs1noM-findings.tar.gz",
-    "archiveBytes": 3991,
-    "archiveSha256": "12e43897291e979556d6dda05b012a3f76ad9262de53ffc3ae2ea227248d2402",
-    "includedFiles": 4
+    "archiveBytes": 4313,
+    "archiveSha256": "b793ea548795bf9ea5ef5fbcc11c83837da0e599ac2b4e8ab5bf5251bf1728a4",
+    "includedFiles": 5,
+    "evidence": "details/bley_xs1noM/EVIDENCE.md"
   },
   {
     "instance": "bmocbd3",
@@ -235,9 +242,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/bmocbd3/source.md",
     "summary": "details/bmocbd3/summary.md",
     "archive": "details/bmocbd3/bmocbd3-findings.tar.gz",
-    "archiveBytes": 2165,
-    "archiveSha256": "f13f864935dfb39a1eb027a705880a3e861793ad9a97642f23365651c12ed4ae",
-    "includedFiles": 4
+    "archiveBytes": 2245,
+    "archiveSha256": "39bd8ec52ab37bc4137bca8958b3dadf1b316c43e07be399a2a0843231c370a4",
+    "includedFiles": 5,
+    "evidence": "details/bmocbd3/EVIDENCE.md"
   },
   {
     "instance": "bppc6-06",
@@ -265,9 +273,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/bppc6-06/source.md",
     "summary": "details/bppc6-06/summary.md",
     "archive": "details/bppc6-06/bppc6-06-findings.tar.gz",
-    "archiveBytes": 4050,
-    "archiveSha256": "5ee08779067bf7bf1643f57f046f5bbb449191fec894bd79d48af6a8fc9d0b91",
-    "includedFiles": 4
+    "archiveBytes": 4510,
+    "archiveSha256": "e9a61641fd331248c6ce8e8dd0e3f4c4e8b3bb4cb73a0eed63d29ea0431a5471",
+    "includedFiles": 5,
+    "evidence": "details/bppc6-06/EVIDENCE.md"
   },
   {
     "instance": "cdc7-4-3-2",
@@ -295,9 +304,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/cdc7-4-3-2/source.md",
     "summary": "details/cdc7-4-3-2/summary.md",
     "archive": "details/cdc7-4-3-2/cdc7-4-3-2-findings.tar.gz",
-    "archiveBytes": 2325,
-    "archiveSha256": "7dade021cd1ee51c3465eb4bcd12a39e3e97cb674e7361e454daa28e02225f79",
-    "includedFiles": 4
+    "archiveBytes": 2705,
+    "archiveSha256": "306d2e47f71536915ec5fcab3d03539bc673a12f001c2493dc25b08604954534",
+    "includedFiles": 5,
+    "evidence": "details/cdc7-4-3-2/EVIDENCE.md"
   },
   {
     "instance": "cdma",
@@ -325,9 +335,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/cdma/summary.md",
     "archive": "details/cdma/cdma-findings.tar.gz",
-    "archiveBytes": 15997,
-    "archiveSha256": "750418f02afc75fe7af3687dc9e1a69be10a0483832ceba91f039ba759ea9931",
-    "includedFiles": 4
+    "archiveBytes": 16227,
+    "archiveSha256": "0202a75790ff12c144cea7c33e495b79b5bb2354a864fe8f870ebc2575b43489",
+    "includedFiles": 5,
+    "evidence": "details/cdma/EVIDENCE.md"
   },
   {
     "instance": "circ10-3",
@@ -355,9 +366,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/circ10-3/source.md",
     "summary": "details/circ10-3/summary.md",
     "archive": "details/circ10-3/circ10-3-findings.tar.gz",
-    "archiveBytes": 2858,
-    "archiveSha256": "c7e370cf8a0536914fb96b32a129c59c8fa31640b918c5d37a7b0f22ad813ace",
-    "includedFiles": 4
+    "archiveBytes": 3436,
+    "archiveSha256": "2e13abbb01f9069ba700da9dd67d4cda4ad552e8971eab4dbbd1265d522e68fe",
+    "includedFiles": 5,
+    "evidence": "details/circ10-3/EVIDENCE.md"
   },
   {
     "instance": "cmflsp40-36-2-10",
@@ -385,9 +397,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/cmflsp40-36-2-10/source.md",
     "summary": "details/cmflsp40-36-2-10/summary.md",
     "archive": "details/cmflsp40-36-2-10/cmflsp40-36-2-10-findings.tar.gz",
-    "archiveBytes": 2956,
-    "archiveSha256": "6417afaceedae094b123dd0497f8d72244c6cc15be3a4e0a2acdf85a7dadc346",
-    "includedFiles": 4
+    "archiveBytes": 3241,
+    "archiveSha256": "7ab3e7947f92abe92902ee38493d71d965f76a0f2c85e529f23e123410146837",
+    "includedFiles": 5,
+    "evidence": "details/cmflsp40-36-2-10/EVIDENCE.md"
   },
   {
     "instance": "cmflsp60-36-2-6",
@@ -415,9 +428,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/cmflsp60-36-2-6/summary.md",
     "archive": "details/cmflsp60-36-2-6/cmflsp60-36-2-6-findings.tar.gz",
-    "archiveBytes": 16127,
-    "archiveSha256": "33c095211dc5681192be73218ba951c071dde06ec425987f9fd3a2871bbab9cc",
-    "includedFiles": 4
+    "archiveBytes": 16358,
+    "archiveSha256": "41ebb7ce204e93b588a38bf78867139c6c6569e2d6c860bde77b41f0b584d410",
+    "includedFiles": 5,
+    "evidence": "details/cmflsp60-36-2-6/EVIDENCE.md"
   },
   {
     "instance": "comp12-2idx",
@@ -445,9 +459,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/comp12-2idx/source.md",
     "summary": "details/comp12-2idx/summary.md",
     "archive": "details/comp12-2idx/comp12-2idx-findings.tar.gz",
-    "archiveBytes": 2696,
-    "archiveSha256": "3aa5480208b642cc81b92c91f91b7eab8414aa348220cd717ae8422d707c2416",
-    "includedFiles": 4
+    "archiveBytes": 3066,
+    "archiveSha256": "c7c458b1fdd4b4dc976fb2ed4acd9e5104dc808f3784d49e7b4090347247134b",
+    "includedFiles": 5,
+    "evidence": "details/comp12-2idx/EVIDENCE.md"
   },
   {
     "instance": "core2586-950",
@@ -475,9 +490,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/core2586-950/source.md",
     "summary": "details/core2586-950/summary.md",
     "archive": "details/core2586-950/core2586-950-findings.tar.gz",
-    "archiveBytes": 2872,
-    "archiveSha256": "95854b32744088d8e6fa18c64887b951065747e07fdcb346d0f97e9163558f0a",
-    "includedFiles": 4
+    "archiveBytes": 3156,
+    "archiveSha256": "e1f0ab3423389d77b9036b3569dd562f3586d6c9b2cda4f6b76a5a0b573efdd3",
+    "includedFiles": 5,
+    "evidence": "details/core2586-950/EVIDENCE.md"
   },
   {
     "instance": "core4284-1064",
@@ -505,9 +521,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/core4284-1064/source.md",
     "summary": "details/core4284-1064/summary.md",
     "archive": "details/core4284-1064/core4284-1064-findings.tar.gz",
-    "archiveBytes": 3092,
-    "archiveSha256": "baec1df74a2fd98b8b6eceae1cbe38d36bd7d3c517fe4624eb7e106106a48e6d",
-    "includedFiles": 4
+    "archiveBytes": 3488,
+    "archiveSha256": "a75aa49316a859c6045716f0ed596d300ccf34fcb5b44ff034ef37409f41a3f7",
+    "includedFiles": 5,
+    "evidence": "details/core4284-1064/EVIDENCE.md"
   },
   {
     "instance": "core4872-1529",
@@ -535,9 +552,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/core4872-1529/source.md",
     "summary": "details/core4872-1529/summary.md",
     "archive": "details/core4872-1529/core4872-1529-findings.tar.gz",
-    "archiveBytes": 2942,
-    "archiveSha256": "cdb3b2b8e7cc4c1c1a00b2288580dc6441ee69c1e82081cfb9516226824b3db7",
-    "includedFiles": 4
+    "archiveBytes": 3320,
+    "archiveSha256": "b3517ebc25723226940b7401c7a1575ea793cba94d2163c4d45ce2ffcc6d102d",
+    "includedFiles": 5,
+    "evidence": "details/core4872-1529/EVIDENCE.md"
   },
   {
     "instance": "cvrpa-n64k9vrpi",
@@ -565,9 +583,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/cvrpa-n64k9vrpi/source.md",
     "summary": "details/cvrpa-n64k9vrpi/summary.md",
     "archive": "details/cvrpa-n64k9vrpi/cvrpa-n64k9vrpi-findings.tar.gz",
-    "archiveBytes": 6588,
-    "archiveSha256": "64fed5f26fdc82aae2b8b68976f4d522621a09a1b368f2e0d58a0d32e19815cf",
-    "includedFiles": 4
+    "archiveBytes": 7345,
+    "archiveSha256": "640a1d9a4dace6ecb5f0cdbf89932dfc99d393a9de4634ffcd3c093ccf037156",
+    "includedFiles": 5,
+    "evidence": "details/cvrpa-n64k9vrpi/EVIDENCE.md"
   },
   {
     "instance": "cvrpb-n45k5vrpi",
@@ -595,9 +614,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/cvrpb-n45k5vrpi/source.md",
     "summary": "details/cvrpb-n45k5vrpi/summary.md",
     "archive": "details/cvrpb-n45k5vrpi/cvrpb-n45k5vrpi-findings.tar.gz",
-    "archiveBytes": 6559,
-    "archiveSha256": "9bc004a767a7b9fc9dadd1d91b832eb48ad8f30d318aa1e8465c2bfb47e7e16a",
-    "includedFiles": 4
+    "archiveBytes": 7346,
+    "archiveSha256": "b8ab919b2b9b370b4253bff1d599acf7499d8586d64555678617e60969008479",
+    "includedFiles": 5,
+    "evidence": "details/cvrpb-n45k5vrpi/EVIDENCE.md"
   },
   {
     "instance": "cvrpp-n16k8vrpi",
@@ -625,9 +645,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/cvrpp-n16k8vrpi/source.md",
     "summary": "details/cvrpp-n16k8vrpi/summary.md",
     "archive": "details/cvrpp-n16k8vrpi/cvrpp-n16k8vrpi-findings.tar.gz",
-    "archiveBytes": 2243,
-    "archiveSha256": "19d43ed9587379c866cdea82370fb3986ae14a69d247e5e05f420db6a2a4ff0c",
-    "includedFiles": 4
+    "archiveBytes": 2904,
+    "archiveSha256": "7237fe3844d198db12b3dcce076fed8efa5434079dddcb5dbca666cbf9539771",
+    "includedFiles": 5,
+    "evidence": "details/cvrpp-n16k8vrpi/EVIDENCE.md"
   },
   {
     "instance": "d20200",
@@ -655,9 +676,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/d20200/source.md",
     "summary": "details/d20200/summary.md",
     "archive": "details/d20200/d20200-findings.tar.gz",
-    "archiveBytes": 2612,
-    "archiveSha256": "0c45e9bfa597dc2d693c389499249c115c86d26a31f5251dc147bc82616146cc",
-    "includedFiles": 4
+    "archiveBytes": 2798,
+    "archiveSha256": "1e6306e2339002f62f3e09e918e3cdc22d367024d09766e28541eef09f0a70df",
+    "includedFiles": 5,
+    "evidence": "details/d20200/EVIDENCE.md"
   },
   {
     "instance": "dano3mip",
@@ -685,9 +707,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/dano3mip/source.md",
     "summary": "details/dano3mip/summary.md",
     "archive": "details/dano3mip/dano3mip-findings.tar.gz",
-    "archiveBytes": 2401,
-    "archiveSha256": "8a712479b49699af4ffe7e5cf72c7517e323ed800fe3f2d5f21a1e21ac59e23a",
-    "includedFiles": 4
+    "archiveBytes": 2801,
+    "archiveSha256": "363ea64b3cea6e25e2dd44d5208ebfdfb60398594aaa2e8ee80a42fdd3f9aaed",
+    "includedFiles": 5,
+    "evidence": "details/dano3mip/EVIDENCE.md"
   },
   {
     "instance": "datt256",
@@ -715,9 +738,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/datt256/source.md",
     "summary": "details/datt256/summary.md",
     "archive": "details/datt256/datt256-findings.tar.gz",
-    "archiveBytes": 2554,
-    "archiveSha256": "567b35072bd8ff5798534196c5049216537534c4fac05f105efda7f5cdac83d4",
-    "includedFiles": 4
+    "archiveBytes": 2935,
+    "archiveSha256": "4251e4b446b59f774846d461f6e75235eb30ba2c4caf1491b69d8242c8a0b83f",
+    "includedFiles": 5,
+    "evidence": "details/datt256/EVIDENCE.md"
   },
   {
     "instance": "dc1l",
@@ -745,9 +769,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/dc1l/summary.md",
     "archive": "details/dc1l/dc1l-findings.tar.gz",
-    "archiveBytes": 15981,
-    "archiveSha256": "4fdeff864081a856142f8c8c29925560500a110a8a7d2ece50128d7a102e60ab",
-    "includedFiles": 4
+    "archiveBytes": 16206,
+    "archiveSha256": "a9809d6da896ecd58ec8aebe4db228f85f9f345976e7b46997918ae3b0fb03c2",
+    "includedFiles": 5,
+    "evidence": "details/dc1l/EVIDENCE.md"
   },
   {
     "instance": "dfn-bwin-DBE",
@@ -775,9 +800,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/dfn-bwin-DBE/source.md",
     "summary": "details/dfn-bwin-DBE/summary.md",
     "archive": "details/dfn-bwin-DBE/dfn-bwin-DBE-findings.tar.gz",
-    "archiveBytes": 3119,
-    "archiveSha256": "7ba44c4690867715c5d31be87f73fb877a23df9614732b28f4523a77c325a8fd",
-    "includedFiles": 4
+    "archiveBytes": 3481,
+    "archiveSha256": "9dd5d1824ece5d1fea9840f09305eee0091546b5465e35b4051d2b8d598f9e85",
+    "includedFiles": 5,
+    "evidence": "details/dfn-bwin-DBE/EVIDENCE.md"
   },
   {
     "instance": "dlr1",
@@ -805,9 +831,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/dlr1/source.md",
     "summary": "details/dlr1/summary.md",
     "archive": "details/dlr1/dlr1-findings.tar.gz",
-    "archiveBytes": 2243,
-    "archiveSha256": "16e715f09b2ac9bc3e1672ceaaca43c19aedd48ea4e2c5a2bc7547fb8877ca44",
-    "includedFiles": 4
+    "archiveBytes": 2325,
+    "archiveSha256": "932fb7266007b0f3a5d4ea475ea2e826c08813049a41e85301288ca77c13989d",
+    "includedFiles": 5,
+    "evidence": "details/dlr1/EVIDENCE.md"
   },
   {
     "instance": "dlr2",
@@ -835,9 +862,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/dlr2/source.md",
     "summary": "details/dlr2/summary.md",
     "archive": "details/dlr2/dlr2-findings.tar.gz",
-    "archiveBytes": 3543,
-    "archiveSha256": "462600f97d5b693a0bfe07ea3f20bdb016a07952907d3c51c8774456950f6f7a",
-    "includedFiles": 4
+    "archiveBytes": 3917,
+    "archiveSha256": "9e475b994a34fb4f55f24b2f71f22b8bc3d711ede1345e76a89a1f9edfc770c4",
+    "includedFiles": 5,
+    "evidence": "details/dlr2/EVIDENCE.md"
   },
   {
     "instance": "ds-big",
@@ -865,9 +893,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ds-big/source.md",
     "summary": "details/ds-big/summary.md",
     "archive": "details/ds-big/ds-big-findings.tar.gz",
-    "archiveBytes": 3520,
-    "archiveSha256": "0b08b183cfa9936c151f21784ed93f10bbc4304a435312c0d900116f80082128",
-    "includedFiles": 4
+    "archiveBytes": 3873,
+    "archiveSha256": "aa489ba6c0013b304e3950cb17ec4bca54ef13585b2e58fe3ac19d75fc53109a",
+    "includedFiles": 5,
+    "evidence": "details/ds-big/EVIDENCE.md"
   },
   {
     "instance": "dws012-01",
@@ -895,9 +924,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/dws012-01/source.md",
     "summary": "details/dws012-01/summary.md",
     "archive": "details/dws012-01/dws012-01-findings.tar.gz",
-    "archiveBytes": 2989,
-    "archiveSha256": "70be3882f97ed21ebbc9d65a4a8257ea35b9669c50b24f24bf0c40f2beb3c59b",
-    "includedFiles": 4
+    "archiveBytes": 3353,
+    "archiveSha256": "849491e9c705260902537729bf3099b0ab1fecde178e076bf0d57c15d0cc40f9",
+    "includedFiles": 5,
+    "evidence": "details/dws012-01/EVIDENCE.md"
   },
   {
     "instance": "dws012-02",
@@ -925,9 +955,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/dws012-02/source.md",
     "summary": "details/dws012-02/summary.md",
     "archive": "details/dws012-02/dws012-02-findings.tar.gz",
-    "archiveBytes": 3276,
-    "archiveSha256": "d3e6163b1387f7995f88a05b067202212aa1f6be6d5212e3380956af3a728d09",
-    "includedFiles": 4
+    "archiveBytes": 3496,
+    "archiveSha256": "b1a0debd7c5947744a652b8958ee74f34bda745e07e4357e68349d7fa53c37cc",
+    "includedFiles": 5,
+    "evidence": "details/dws012-02/EVIDENCE.md"
   },
   {
     "instance": "dws012-03",
@@ -955,9 +986,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/dws012-03/source.md",
     "summary": "details/dws012-03/summary.md",
     "archive": "details/dws012-03/dws012-03-findings.tar.gz",
-    "archiveBytes": 2015,
-    "archiveSha256": "e681b229de734e04abd1488c4a569a940fffd5c447014500432002c1ef98b3f9",
-    "includedFiles": 4
+    "archiveBytes": 2132,
+    "archiveSha256": "9796b3ddf5e97926dd5931d64e9958deb79f6fb5f4550a8c7d71b5a7cbd8f9d0",
+    "includedFiles": 5,
+    "evidence": "details/dws012-03/EVIDENCE.md"
   },
   {
     "instance": "eva1aprime5x5opt",
@@ -985,9 +1017,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/eva1aprime5x5opt/source.md",
     "summary": "details/eva1aprime5x5opt/summary.md",
     "archive": "details/eva1aprime5x5opt/eva1aprime5x5opt-findings.tar.gz",
-    "archiveBytes": 4284,
-    "archiveSha256": "bb7b7272a842cb4ba489977320f39774df6946201d799b583596f1335896fc9f",
-    "includedFiles": 4
+    "archiveBytes": 4620,
+    "archiveSha256": "76e7215a00058d9d72e4b51f0bb6de9fce255f6e400e398c1bfa547dcdc5b2f6",
+    "includedFiles": 5,
+    "evidence": "details/eva1aprime5x5opt/EVIDENCE.md"
   },
   {
     "instance": "eva1aprime6x6opt",
@@ -1015,9 +1048,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/eva1aprime6x6opt/summary.md",
     "archive": "details/eva1aprime6x6opt/eva1aprime6x6opt-findings.tar.gz",
-    "archiveBytes": 16141,
-    "archiveSha256": "cbedc15a7db2491cdc88547a44c82320302b70e64e162656e66d05b0f7c8cd88",
-    "includedFiles": 4
+    "archiveBytes": 16365,
+    "archiveSha256": "d80bee9e808204216a4af6155a18c5a53561108a75d7c973634762b5621fa3e0",
+    "includedFiles": 5,
+    "evidence": "details/eva1aprime6x6opt/EVIDENCE.md"
   },
   {
     "instance": "ex1010-pi",
@@ -1045,9 +1079,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ex1010-pi/source.md",
     "summary": "details/ex1010-pi/summary.md",
     "archive": "details/ex1010-pi/ex1010-pi-findings.tar.gz",
-    "archiveBytes": 3058,
-    "archiveSha256": "4387f34da6fbc0f9936ce33ee287cbf8e6395e8d3d75a9bef7061c9927cb2082",
-    "includedFiles": 4
+    "archiveBytes": 3487,
+    "archiveSha256": "1a56258cc4edfead6ad9103dec32209b29a4ff997d7f2eb010a7bc71ae88f196",
+    "includedFiles": 5,
+    "evidence": "details/ex1010-pi/EVIDENCE.md"
   },
   {
     "instance": "f2000",
@@ -1075,9 +1110,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/f2000/source.md",
     "summary": "details/f2000/summary.md",
     "archive": "details/f2000/f2000-findings.tar.gz",
-    "archiveBytes": 2459,
-    "archiveSha256": "92d2188d0e49be59f05081a355f4080326c5fabd12429f80a2cbac53c1d82c0f",
-    "includedFiles": 4
+    "archiveBytes": 2825,
+    "archiveSha256": "f3a35cf9453c9db5966cd5b15f60f565beb2250a1b0a50049ac75daf19c728e0",
+    "includedFiles": 5,
+    "evidence": "details/f2000/EVIDENCE.md"
   },
   {
     "instance": "fastxgemm-n3r21s3t6",
@@ -1105,9 +1141,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/fastxgemm-n3r21s3t6/source.md",
     "summary": "details/fastxgemm-n3r21s3t6/summary.md",
     "archive": "details/fastxgemm-n3r21s3t6/fastxgemm-n3r21s3t6-findings.tar.gz",
-    "archiveBytes": 3298,
-    "archiveSha256": "ec022b38063d269a491130478dae4d0ab09e645a773aae26aca8e18795e8dcfd",
-    "includedFiles": 4
+    "archiveBytes": 3707,
+    "archiveSha256": "11c3c7cb1a04c100d06c2f678cb5c1edea3b6014631fd1717201ffd198d62ea0",
+    "includedFiles": 5,
+    "evidence": "details/fastxgemm-n3r21s3t6/EVIDENCE.md"
   },
   {
     "instance": "fastxgemm-n3r22s4t6",
@@ -1135,9 +1172,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/fastxgemm-n3r22s4t6/source.md",
     "summary": "details/fastxgemm-n3r22s4t6/summary.md",
     "archive": "details/fastxgemm-n3r22s4t6/fastxgemm-n3r22s4t6-findings.tar.gz",
-    "archiveBytes": 3642,
-    "archiveSha256": "20a40329a515802ac8f2583185dcce53f4cebd0328b96793050578e95809abf0",
-    "includedFiles": 4
+    "archiveBytes": 4170,
+    "archiveSha256": "de0da688600d8fc690c9a352ade0d40ca1163e3932dc6e05aa49e99d3bd7ffab",
+    "includedFiles": 5,
+    "evidence": "details/fastxgemm-n3r22s4t6/EVIDENCE.md"
   },
   {
     "instance": "fastxgemm-n3r23s5t6",
@@ -1165,9 +1203,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/fastxgemm-n3r23s5t6/source.md",
     "summary": "details/fastxgemm-n3r23s5t6/summary.md",
     "archive": "details/fastxgemm-n3r23s5t6/fastxgemm-n3r23s5t6-findings.tar.gz",
-    "archiveBytes": 5544,
-    "archiveSha256": "82a91d5192cb33e2eb6730bda15e6fde9b37c0c61760056d043c24f3c33be991",
-    "includedFiles": 4
+    "archiveBytes": 6138,
+    "archiveSha256": "3a4be9480cdab98eeb10140731ccfd7db6641198c566e7f32619f06f3469f95c",
+    "includedFiles": 5,
+    "evidence": "details/fastxgemm-n3r23s5t6/EVIDENCE.md"
   },
   {
     "instance": "fhnw-binpack4-58",
@@ -1195,9 +1234,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/fhnw-binpack4-58/source.md",
     "summary": "details/fhnw-binpack4-58/summary.md",
     "archive": "details/fhnw-binpack4-58/fhnw-binpack4-58-findings.tar.gz",
-    "archiveBytes": 2300,
-    "archiveSha256": "4c869ea9c56e88521958beca8c7e790e6fddbefc26b3e25c2f72a8a35e9f983d",
-    "includedFiles": 4
+    "archiveBytes": 2683,
+    "archiveSha256": "f3e5e7d14e3fdb385cbeed4610bd914af6040c6c02a285c53db0f6af6459c080",
+    "includedFiles": 5,
+    "evidence": "details/fhnw-binpack4-58/EVIDENCE.md"
   },
   {
     "instance": "fhnw-binschedule0",
@@ -1225,9 +1265,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/fhnw-binschedule0/source.md",
     "summary": "details/fhnw-binschedule0/summary.md",
     "archive": "details/fhnw-binschedule0/fhnw-binschedule0-findings.tar.gz",
-    "archiveBytes": 3067,
-    "archiveSha256": "b1e5e713936453c1c819fcb5268ced76caefc18fae1376b38d961cff005eb10a",
-    "includedFiles": 4
+    "archiveBytes": 3416,
+    "archiveSha256": "6f5968eb4eecd4a132f9c7fde5de3a4799fdd2dc50e25fe2541d894a08f20bf1",
+    "includedFiles": 5,
+    "evidence": "details/fhnw-binschedule0/EVIDENCE.md"
   },
   {
     "instance": "fhnw-binschedule1",
@@ -1255,9 +1296,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/fhnw-binschedule1/source.md",
     "summary": "details/fhnw-binschedule1/summary.md",
     "archive": "details/fhnw-binschedule1/fhnw-binschedule1-findings.tar.gz",
-    "archiveBytes": 3207,
-    "archiveSha256": "8a203b51831a711568bd9f05875e4eaabfec60d0a59b97e2cb2bb42411473055",
-    "includedFiles": 4
+    "archiveBytes": 3543,
+    "archiveSha256": "2aa9cefed415084f459707de09f3da71c4a615af54b8575fa4d7136e3becacc7",
+    "includedFiles": 5,
+    "evidence": "details/fhnw-binschedule1/EVIDENCE.md"
   },
   {
     "instance": "fhnw-binschedule2",
@@ -1285,9 +1327,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/fhnw-binschedule2/source.md",
     "summary": "details/fhnw-binschedule2/summary.md",
     "archive": "details/fhnw-binschedule2/fhnw-binschedule2-findings.tar.gz",
-    "archiveBytes": 3304,
-    "archiveSha256": "78234df259af5f3d6b9570f35441d03c058875ad467e9811a426c00ca23aee14",
-    "includedFiles": 4
+    "archiveBytes": 3634,
+    "archiveSha256": "9cf1069a6ad4875394bb051dba2d64c5764e01926e35744c9832e37eb4303c63",
+    "includedFiles": 5,
+    "evidence": "details/fhnw-binschedule2/EVIDENCE.md"
   },
   {
     "instance": "fhnw-schedule-paira100",
@@ -1315,9 +1358,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/fhnw-schedule-paira100/source.md",
     "summary": "details/fhnw-schedule-paira100/summary.md",
     "archive": "details/fhnw-schedule-paira100/fhnw-schedule-paira100-findings.tar.gz",
-    "archiveBytes": 3918,
-    "archiveSha256": "1ce16a4b37037beacdf85dc958ee42b71a1d05d8497ff42cce845a5961ad8d2e",
-    "includedFiles": 4
+    "archiveBytes": 4253,
+    "archiveSha256": "a12727ff19a2b301421af0aefc8b6b4fc334a31bb43d0a8ca772e52ef06fcd24",
+    "includedFiles": 5,
+    "evidence": "details/fhnw-schedule-paira100/EVIDENCE.md"
   },
   {
     "instance": "fhnw-schedule-paira200",
@@ -1345,9 +1389,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/fhnw-schedule-paira200/source.md",
     "summary": "details/fhnw-schedule-paira200/summary.md",
     "archive": "details/fhnw-schedule-paira200/fhnw-schedule-paira200-findings.tar.gz",
-    "archiveBytes": 3296,
-    "archiveSha256": "0bbb3427598118f487655df217f258295087bbe4517cae05535c0442ac8f07d3",
-    "includedFiles": 4
+    "archiveBytes": 3634,
+    "archiveSha256": "4519395b62e58a32d6e72e189816f1f190179f27ff493ddb766512e8f0235890",
+    "includedFiles": 5,
+    "evidence": "details/fhnw-schedule-paira200/EVIDENCE.md"
   },
   {
     "instance": "fhnw-schedule-paira400",
@@ -1375,9 +1420,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/fhnw-schedule-paira400/source.md",
     "summary": "details/fhnw-schedule-paira400/summary.md",
     "archive": "details/fhnw-schedule-paira400/fhnw-schedule-paira400-findings.tar.gz",
-    "archiveBytes": 3500,
-    "archiveSha256": "04bfd9dfb8b39d14929f47ec4f24126dca2472b11857197c6f085bd0dd3ccb31",
-    "includedFiles": 4
+    "archiveBytes": 3699,
+    "archiveSha256": "c36aae9200cd0d4497d4b061bf56345030d2aadc462384747eda76a23f5afef1",
+    "includedFiles": 5,
+    "evidence": "details/fhnw-schedule-paira400/EVIDENCE.md"
   },
   {
     "instance": "fhnw-schedule-pairb200",
@@ -1405,9 +1451,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/fhnw-schedule-pairb200/source.md",
     "summary": "details/fhnw-schedule-pairb200/summary.md",
     "archive": "details/fhnw-schedule-pairb200/fhnw-schedule-pairb200-findings.tar.gz",
-    "archiveBytes": 4162,
-    "archiveSha256": "5580d281f6adc4deb1099b3caf44b2b0914e0324f99fa357bc0019a9eb7e0e65",
-    "includedFiles": 4
+    "archiveBytes": 4533,
+    "archiveSha256": "14a0b81beb5c592b24eac571c9009dbfe9d9483a26c2c5096f98fb9e78f74df0",
+    "includedFiles": 5,
+    "evidence": "details/fhnw-schedule-pairb200/EVIDENCE.md"
   },
   {
     "instance": "fhnw-schedule-pairb400",
@@ -1435,9 +1482,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/fhnw-schedule-pairb400/source.md",
     "summary": "details/fhnw-schedule-pairb400/summary.md",
     "archive": "details/fhnw-schedule-pairb400/fhnw-schedule-pairb400-findings.tar.gz",
-    "archiveBytes": 3458,
-    "archiveSha256": "37ffa6c56862a6158b37edabbd3453e6e774da616974de62da260535ffef9a69",
-    "includedFiles": 4
+    "archiveBytes": 3795,
+    "archiveSha256": "5be8319e699541b2006096aa08b10d833c67dcbafbe0bedfafe492a9314aba61",
+    "includedFiles": 5,
+    "evidence": "details/fhnw-schedule-pairb400/EVIDENCE.md"
   },
   {
     "instance": "gasprod1-1",
@@ -1465,9 +1513,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/gasprod1-1/source.md",
     "summary": "details/gasprod1-1/summary.md",
     "archive": "details/gasprod1-1/gasprod1-1-findings.tar.gz",
-    "archiveBytes": 4842,
-    "archiveSha256": "a721a005e8da11b8a1c9f7b9eee375026999f8b379fb98c3de46f58097bd647d",
-    "includedFiles": 4
+    "archiveBytes": 5296,
+    "archiveSha256": "a1e022e64b2cab3182f6540be044d09c6f9b9f7cc47c8fb4f2ced01eace47035",
+    "includedFiles": 5,
+    "evidence": "details/gasprod1-1/EVIDENCE.md"
   },
   {
     "instance": "genus-g31-8",
@@ -1495,9 +1544,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/genus-g31-8/source.md",
     "summary": "details/genus-g31-8/summary.md",
     "archive": "details/genus-g31-8/genus-g31-8-findings.tar.gz",
-    "archiveBytes": 2831,
-    "archiveSha256": "86c4a9b440e0ec187f365a38112624c9a1563bdb6d43507e505d6d020258b07c",
-    "includedFiles": 4
+    "archiveBytes": 3251,
+    "archiveSha256": "fb9786a2997854f6b9e1cb5bc3cf58813c9d77141eb266ad3ec4043653f3b9fe",
+    "includedFiles": 5,
+    "evidence": "details/genus-g31-8/EVIDENCE.md"
   },
   {
     "instance": "genus-g61-25",
@@ -1525,9 +1575,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/genus-g61-25/source.md",
     "summary": "details/genus-g61-25/summary.md",
     "archive": "details/genus-g61-25/genus-g61-25-findings.tar.gz",
-    "archiveBytes": 2709,
-    "archiveSha256": "69849a3fc331318a9cda75ce3d77cdf4661983c96de223886ccc1fc6805b94e0",
-    "includedFiles": 4
+    "archiveBytes": 3289,
+    "archiveSha256": "629fd7ce07ed10bf4a86728dfbdaeb70bb751ee936c146b1ef0132dea8f8430e",
+    "includedFiles": 5,
+    "evidence": "details/genus-g61-25/EVIDENCE.md"
   },
   {
     "instance": "genus-sym-g31-8",
@@ -1555,9 +1606,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/genus-sym-g31-8/source.md",
     "summary": "details/genus-sym-g31-8/summary.md",
     "archive": "details/genus-sym-g31-8/genus-sym-g31-8-findings.tar.gz",
-    "archiveBytes": 2887,
-    "archiveSha256": "4c65b4c5b8748d5e520888afc30f63dbd6d07eddeb5daf1f8ccc30067543f06f",
-    "includedFiles": 4
+    "archiveBytes": 3319,
+    "archiveSha256": "5ca2aae703dff1fe374478a282366cf6c5b91a9540c50bd317dc886603e3a633",
+    "includedFiles": 5,
+    "evidence": "details/genus-sym-g31-8/EVIDENCE.md"
   },
   {
     "instance": "genus-sym-g62-2",
@@ -1585,9 +1637,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/genus-sym-g62-2/source.md",
     "summary": "details/genus-sym-g62-2/summary.md",
     "archive": "details/genus-sym-g62-2/genus-sym-g62-2-findings.tar.gz",
-    "archiveBytes": 2318,
-    "archiveSha256": "b875df2ad17fd26ed26b62a494a361a56a215793ab05f4326376572ea6d8e382",
-    "includedFiles": 4
+    "archiveBytes": 2502,
+    "archiveSha256": "d2ef75926e6cffff909e8633044c6d4ab187edd5250cd8e80a0efc6cecb88bb3",
+    "includedFiles": 5,
+    "evidence": "details/genus-sym-g62-2/EVIDENCE.md"
   },
   {
     "instance": "genus-sym-grafo5708-48",
@@ -1615,9 +1668,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/genus-sym-grafo5708-48/source.md",
     "summary": "details/genus-sym-grafo5708-48/summary.md",
     "archive": "details/genus-sym-grafo5708-48/genus-sym-grafo5708-48-findings.tar.gz",
-    "archiveBytes": 2432,
-    "archiveSha256": "3bd465c981219a0403d222beab2a33f3bc133b1bb0066dabf867030ff47ddae2",
-    "includedFiles": 4
+    "archiveBytes": 3010,
+    "archiveSha256": "326c0eb5713d83052f79f91d82d7f9cc7fe88ecf3fc36594919c3704f34a7c89",
+    "includedFiles": 5,
+    "evidence": "details/genus-sym-grafo5708-48/EVIDENCE.md"
   },
   {
     "instance": "ger50-17-ptp-pop-3t",
@@ -1645,9 +1699,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ger50-17-ptp-pop-3t/source.md",
     "summary": "details/ger50-17-ptp-pop-3t/summary.md",
     "archive": "details/ger50-17-ptp-pop-3t/ger50-17-ptp-pop-3t-findings.tar.gz",
-    "archiveBytes": 3255,
-    "archiveSha256": "2a0dcdd11d43e65c5979c2c5fc7f7140e0a8e2c04783b6466271049a5f050483",
-    "includedFiles": 4
+    "archiveBytes": 3481,
+    "archiveSha256": "60acbf4983469246f677556680133ab33a155d99705780d6d9d688c0d1d0867c",
+    "includedFiles": 5,
+    "evidence": "details/ger50-17-ptp-pop-3t/EVIDENCE.md"
   },
   {
     "instance": "ger50-17-trans-dfn-3t",
@@ -1675,9 +1730,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/ger50-17-trans-dfn-3t/summary.md",
     "archive": "details/ger50-17-trans-dfn-3t/ger50-17-trans-dfn-3t-findings.tar.gz",
-    "archiveBytes": 16068,
-    "archiveSha256": "07526b750f009505fd7bea106eee91fcaea6b0b657a7926f4e83ac630fd169c1",
-    "includedFiles": 4
+    "archiveBytes": 16291,
+    "archiveSha256": "3c4015e2fee841391528f750d3acf856efb6217908bcfe97a88feec12ee15848",
+    "includedFiles": 5,
+    "evidence": "details/ger50-17-trans-dfn-3t/EVIDENCE.md"
   },
   {
     "instance": "ger50-17-trans-pop-3t",
@@ -1705,9 +1761,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ger50-17-trans-pop-3t/source.md",
     "summary": "details/ger50-17-trans-pop-3t/summary.md",
     "archive": "details/ger50-17-trans-pop-3t/ger50-17-trans-pop-3t-findings.tar.gz",
-    "archiveBytes": 1900,
-    "archiveSha256": "50752da287b8674abd2ebe02137284aa7c21c00cfb5b8c5504df67ee634f15a1",
-    "includedFiles": 4
+    "archiveBytes": 2149,
+    "archiveSha256": "4dec8553349e8de632dea12ed6dffac0a214a2865c6c06a9626c07ce27e9b186",
+    "includedFiles": 5,
+    "evidence": "details/ger50-17-trans-pop-3t/EVIDENCE.md"
   },
   {
     "instance": "gmut-76-40",
@@ -1735,9 +1792,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/gmut-76-40/source.md",
     "summary": "details/gmut-76-40/summary.md",
     "archive": "details/gmut-76-40/gmut-76-40-findings.tar.gz",
-    "archiveBytes": 2873,
-    "archiveSha256": "38c020b790ee76ee0bb6c6f247b658618de0b69f9de9f79f8814b3f2b4417baa",
-    "includedFiles": 4
+    "archiveBytes": 3255,
+    "archiveSha256": "ae302922c224b535a7c0f1250a0f646b98e262164d656089297268fe0d25d055",
+    "includedFiles": 5,
+    "evidence": "details/gmut-76-40/EVIDENCE.md"
   },
   {
     "instance": "gmut-76-50",
@@ -1765,9 +1823,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/gmut-76-50/source.md",
     "summary": "details/gmut-76-50/summary.md",
     "archive": "details/gmut-76-50/gmut-76-50-findings.tar.gz",
-    "archiveBytes": 3238,
-    "archiveSha256": "d6f9b613e818d35b40dec15362656c7c5a5afd6a466cefe31c749251093d5d31",
-    "includedFiles": 4
+    "archiveBytes": 3470,
+    "archiveSha256": "1dd8e8983b25a7c706315734a9ab6acf32dab7e3399c6461118aa5345dcc15d5",
+    "includedFiles": 5,
+    "evidence": "details/gmut-76-50/EVIDENCE.md"
   },
   {
     "instance": "graph40-20-1rand",
@@ -1795,9 +1854,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/graph40-20-1rand/source.md",
     "summary": "details/graph40-20-1rand/summary.md",
     "archive": "details/graph40-20-1rand/graph40-20-1rand-findings.tar.gz",
-    "archiveBytes": 2416,
-    "archiveSha256": "2be18ad4c878cbe216eaf87199f38d5767ea505727543d89d90b15392f2fd9a0",
-    "includedFiles": 4
+    "archiveBytes": 2849,
+    "archiveSha256": "0a841a4e9840f734581d69914a68582034f60f6952622e9f4bdafb86be52b480",
+    "includedFiles": 5,
+    "evidence": "details/graph40-20-1rand/EVIDENCE.md"
   },
   {
     "instance": "graph40-40-1rand",
@@ -1825,9 +1885,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/graph40-40-1rand/source.md",
     "summary": "details/graph40-40-1rand/summary.md",
     "archive": "details/graph40-40-1rand/graph40-40-1rand-findings.tar.gz",
-    "archiveBytes": 3416,
-    "archiveSha256": "a0ec3a1d933e6a6951ce64258c5d25db82e6ad80d6806dd676a5f7f6f92ac9a0",
-    "includedFiles": 4
+    "archiveBytes": 4095,
+    "archiveSha256": "8f46d4b7fb810878c7a6462e1fd60f56a57e43e4278de339203f123e33c7e959",
+    "includedFiles": 5,
+    "evidence": "details/graph40-40-1rand/EVIDENCE.md"
   },
   {
     "instance": "graph40-80-1rand",
@@ -1855,9 +1916,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/graph40-80-1rand/source.md",
     "summary": "details/graph40-80-1rand/summary.md",
     "archive": "details/graph40-80-1rand/graph40-80-1rand-findings.tar.gz",
-    "archiveBytes": 2501,
-    "archiveSha256": "329fef1c67c710002fff556c65b888f9ca9d0684148ad52f70ae351a14c5f60f",
-    "includedFiles": 4
+    "archiveBytes": 3250,
+    "archiveSha256": "0d9b899fcfbcf06b3b2dacbf47ddcc8386f3e70fb8582d42abff1eb251325267",
+    "includedFiles": 5,
+    "evidence": "details/graph40-80-1rand/EVIDENCE.md"
   },
   {
     "instance": "graphdraw-grafo2",
@@ -1885,9 +1947,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/graphdraw-grafo2/summary.md",
     "archive": "details/graphdraw-grafo2/graphdraw-grafo2-findings.tar.gz",
-    "archiveBytes": 15970,
-    "archiveSha256": "b56e83cc08a21ab33d5b34b327402be7f7c1dbdc1e49b466278505ebdc7f64b2",
-    "includedFiles": 4
+    "archiveBytes": 16198,
+    "archiveSha256": "481981fb83ad8552692e6ab7c987e03315d30d387621c606aae186734ed0d523",
+    "includedFiles": 5,
+    "evidence": "details/graphdraw-grafo2/EVIDENCE.md"
   },
   {
     "instance": "graphdraw-mainerd",
@@ -1915,9 +1978,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/graphdraw-mainerd/source.md",
     "summary": "details/graphdraw-mainerd/summary.md",
     "archive": "details/graphdraw-mainerd/graphdraw-mainerd-findings.tar.gz",
-    "archiveBytes": 5031,
-    "archiveSha256": "08aed133abd7713c801a2636c7a766cd97206e2999cacc455c86131e372b9494",
-    "includedFiles": 4
+    "archiveBytes": 5373,
+    "archiveSha256": "714f0d299e67134fbe772eeefcea2e38dae9b81554f8ce3371bfb15ec2145a65",
+    "includedFiles": 5,
+    "evidence": "details/graphdraw-mainerd/EVIDENCE.md"
   },
   {
     "instance": "graphdraw-opmanager",
@@ -1945,9 +2009,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/graphdraw-opmanager/source.md",
     "summary": "details/graphdraw-opmanager/summary.md",
     "archive": "details/graphdraw-opmanager/graphdraw-opmanager-findings.tar.gz",
-    "archiveBytes": 3300,
-    "archiveSha256": "84c9ab767966712180938858e7b685effe8b62885be4cba22b0712c90ffa6f0f",
-    "includedFiles": 4
+    "archiveBytes": 3625,
+    "archiveSha256": "fc4643fa7f71db9131e80ae577d3a4ff4a6b743809b20526390dd62dc5575854",
+    "includedFiles": 5,
+    "evidence": "details/graphdraw-opmanager/EVIDENCE.md"
   },
   {
     "instance": "gsvm2rl11",
@@ -1975,9 +2040,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/gsvm2rl11/source.md",
     "summary": "details/gsvm2rl11/summary.md",
     "archive": "details/gsvm2rl11/gsvm2rl11-findings.tar.gz",
-    "archiveBytes": 3336,
-    "archiveSha256": "d063a0bb20328030b7580409f52f9ad97f895c8b094c808c8b3ee7f0d5141cbe",
-    "includedFiles": 4
+    "archiveBytes": 3524,
+    "archiveSha256": "d88ed5a1d8685623e464c41ad71c9dbcb891db487cc05fb6c5b1307e87af3343",
+    "includedFiles": 5,
+    "evidence": "details/gsvm2rl11/EVIDENCE.md"
   },
   {
     "instance": "gsvm2rl12",
@@ -2005,9 +2071,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/gsvm2rl12/source.md",
     "summary": "details/gsvm2rl12/summary.md",
     "archive": "details/gsvm2rl12/gsvm2rl12-findings.tar.gz",
-    "archiveBytes": 3628,
-    "archiveSha256": "7db77d8328c9c55ed65a0aa3463bc0eef4f18ae769921b394fca202119357f15",
-    "includedFiles": 4
+    "archiveBytes": 3946,
+    "archiveSha256": "50b7c921bccaf35de3b81c07e8837dc55e8412a9934ce5c396116a186c469e22",
+    "includedFiles": 5,
+    "evidence": "details/gsvm2rl12/EVIDENCE.md"
   },
   {
     "instance": "gsvm2rl9",
@@ -2035,9 +2102,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/gsvm2rl9/source.md",
     "summary": "details/gsvm2rl9/summary.md",
     "archive": "details/gsvm2rl9/gsvm2rl9-findings.tar.gz",
-    "archiveBytes": 4921,
-    "archiveSha256": "e12562ac86e6e3b262c67ca3566b6dc00761598b09899deb0b489cb781449ba9",
-    "includedFiles": 4
+    "archiveBytes": 5395,
+    "archiveSha256": "0b7837dc62cae2f65fafbb76499107325a8be23b1db69b1402ac881bb5c69015",
+    "includedFiles": 5,
+    "evidence": "details/gsvm2rl9/EVIDENCE.md"
   },
   {
     "instance": "hgms30",
@@ -2065,9 +2133,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/hgms30/source.md",
     "summary": "details/hgms30/summary.md",
     "archive": "details/hgms30/hgms30-findings.tar.gz",
-    "archiveBytes": 3611,
-    "archiveSha256": "92f5a4d330936d59ab6eb0495716f626bfbed4df590a9b5e8649233555afd1d4",
-    "includedFiles": 4
+    "archiveBytes": 3938,
+    "archiveSha256": "e2ed070dddd2df4785c8a6f49610f1c9178deafae3cdb814290e7a5f11c43c3e",
+    "includedFiles": 5,
+    "evidence": "details/hgms30/EVIDENCE.md"
   },
   {
     "instance": "hgms62",
@@ -2095,9 +2164,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/hgms62/source.md",
     "summary": "details/hgms62/summary.md",
     "archive": "details/hgms62/hgms62-findings.tar.gz",
-    "archiveBytes": 3606,
-    "archiveSha256": "4296fde8bec91ee0dd4d1c6226fb66a304d6257eff84b89a404072df48dfa722",
-    "includedFiles": 4
+    "archiveBytes": 3933,
+    "archiveSha256": "2853839d13c84352b41e8dbc1e30c88d544110c1d4472eb0cf1edbad4e68e16d",
+    "includedFiles": 5,
+    "evidence": "details/hgms62/EVIDENCE.md"
   },
   {
     "instance": "ivu06",
@@ -2125,9 +2195,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ivu06/source.md",
     "summary": "details/ivu06/summary.md",
     "archive": "details/ivu06/ivu06-findings.tar.gz",
-    "archiveBytes": 3010,
-    "archiveSha256": "ec7ee4671f7e8f8147c369e415480a8c1635d91d70da1fff9c26295783c4c133",
-    "includedFiles": 4
+    "archiveBytes": 3393,
+    "archiveSha256": "6f79cf06ef40934c2d1473f215b18aefa4648c6dce2e9582d69db73b81b848ad",
+    "includedFiles": 5,
+    "evidence": "details/ivu06/EVIDENCE.md"
   },
   {
     "instance": "ivu06-big",
@@ -2155,9 +2226,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ivu06-big/source.md",
     "summary": "details/ivu06-big/summary.md",
     "archive": "details/ivu06-big/ivu06-big-findings.tar.gz",
-    "archiveBytes": 3603,
-    "archiveSha256": "0de68fef0d5ca4818712050a72ef1eaed144d4758b52cb39c8e7bc67bf3e1801",
-    "includedFiles": 4
+    "archiveBytes": 3976,
+    "archiveSha256": "63d233969322f700ad2ea3e24a9a404bf771357753c5461a3360e72b641cbfde",
+    "includedFiles": 5,
+    "evidence": "details/ivu06-big/EVIDENCE.md"
   },
   {
     "instance": "ivu59",
@@ -2185,9 +2257,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ivu59/source.md",
     "summary": "details/ivu59/summary.md",
     "archive": "details/ivu59/ivu59-findings.tar.gz",
-    "archiveBytes": 3563,
-    "archiveSha256": "e5cf73616625f9d501ecc658270b4baab485488b4527264fb3a899a0cfb079a9",
-    "includedFiles": 4
+    "archiveBytes": 3932,
+    "archiveSha256": "f68e06afa808220ec799427a0485f636bb8efdbbecb34b1ef2b574d4f21eb231",
+    "includedFiles": 5,
+    "evidence": "details/ivu59/EVIDENCE.md"
   },
   {
     "instance": "kottenpark09",
@@ -2215,9 +2288,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/kottenpark09/source.md",
     "summary": "details/kottenpark09/summary.md",
     "archive": "details/kottenpark09/kottenpark09-findings.tar.gz",
-    "archiveBytes": 3588,
-    "archiveSha256": "0fb0c013a26a26196608f208f10ec9598a271db750f0b6cf77b04c4be1501fc5",
-    "includedFiles": 4
+    "archiveBytes": 3964,
+    "archiveSha256": "c1ecdf9cde6add48556ffd4bb2ece418b65cb50927e9cc8ed73381d7f679e7bc",
+    "includedFiles": 5,
+    "evidence": "details/kottenpark09/EVIDENCE.md"
   },
   {
     "instance": "liu",
@@ -2245,9 +2319,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/liu/source.md",
     "summary": "details/liu/summary.md",
     "archive": "details/liu/liu-findings.tar.gz",
-    "archiveBytes": 5842,
-    "archiveSha256": "70c9813512598e0600a29b845e6f3bbdf6c5dcdc51307cee18a551d19729563e",
-    "includedFiles": 4
+    "archiveBytes": 6223,
+    "archiveSha256": "847526deb20d7052678a859aeba850ef153a9c498aacd6841f1584f69a78f003",
+    "includedFiles": 5,
+    "evidence": "details/liu/EVIDENCE.md"
   },
   {
     "instance": "lr1dr02vc05v8a-t360",
@@ -2275,9 +2350,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/lr1dr02vc05v8a-t360/source.md",
     "summary": "details/lr1dr02vc05v8a-t360/summary.md",
     "archive": "details/lr1dr02vc05v8a-t360/lr1dr02vc05v8a-t360-findings.tar.gz",
-    "archiveBytes": 2820,
-    "archiveSha256": "029c39877245bd38d10901015fb80daf1b86ee3cbef959ce813219a6fa690fa8",
-    "includedFiles": 4
+    "archiveBytes": 3066,
+    "archiveSha256": "262a4a5d8a0f581bbf5a92fc8fc960183b6d6aaef2ca99d55c37021cee3b1ad7",
+    "includedFiles": 5,
+    "evidence": "details/lr1dr02vc05v8a-t360/EVIDENCE.md"
   },
   {
     "instance": "lr1dr04vc05v17a-t360",
@@ -2305,9 +2381,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/lr1dr04vc05v17a-t360/source.md",
     "summary": "details/lr1dr04vc05v17a-t360/summary.md",
     "archive": "details/lr1dr04vc05v17a-t360/lr1dr04vc05v17a-t360-findings.tar.gz",
-    "archiveBytes": 2023,
-    "archiveSha256": "e13f9b958a3897596770eb64ab9765f495d5c788f4e9e894ac837122fef99813",
-    "includedFiles": 4
+    "archiveBytes": 2142,
+    "archiveSha256": "2c12df540d07798754d1ec0a6af1803381fb190e9e02e27238acf14b9d6ea120",
+    "includedFiles": 5,
+    "evidence": "details/lr1dr04vc05v17a-t360/EVIDENCE.md"
   },
   {
     "instance": "lr1dr12vc10v70b-t360",
@@ -2335,9 +2412,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/lr1dr12vc10v70b-t360/source.md",
     "summary": "details/lr1dr12vc10v70b-t360/summary.md",
     "archive": "details/lr1dr12vc10v70b-t360/lr1dr12vc10v70b-t360-findings.tar.gz",
-    "archiveBytes": 3816,
-    "archiveSha256": "a14136361601de732e5e16104fd419194d651471fec7dce17a6f28e47b9649ae",
-    "includedFiles": 4
+    "archiveBytes": 4138,
+    "archiveSha256": "0191dc3baecf6c1b43459a86f8bd8dc8e85014c2a4aab103b5bf3e76f095ea57",
+    "includedFiles": 5,
+    "evidence": "details/lr1dr12vc10v70b-t360/EVIDENCE.md"
   },
   {
     "instance": "lr2-22dr3-333vc4v17a-t60",
@@ -2365,9 +2443,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/lr2-22dr3-333vc4v17a-t60/source.md",
     "summary": "details/lr2-22dr3-333vc4v17a-t60/summary.md",
     "archive": "details/lr2-22dr3-333vc4v17a-t60/lr2-22dr3-333vc4v17a-t60-findings.tar.gz",
-    "archiveBytes": 2196,
-    "archiveSha256": "6ebf1a1365045b30538cbf843f4ddd5779d8b5e586f3ff1b35701caede02e5aa",
-    "includedFiles": 4
+    "archiveBytes": 2279,
+    "archiveSha256": "6a48c7ab1b197acd082ee2844b7546a905097b06f5725f6679aa21e302ada3e5",
+    "includedFiles": 5,
+    "evidence": "details/lr2-22dr3-333vc4v17a-t60/EVIDENCE.md"
   },
   {
     "instance": "milo-v12-6-r1-75-1",
@@ -2395,9 +2474,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/milo-v12-6-r1-75-1/source.md",
     "summary": "details/milo-v12-6-r1-75-1/summary.md",
     "archive": "details/milo-v12-6-r1-75-1/milo-v12-6-r1-75-1-findings.tar.gz",
-    "archiveBytes": 3057,
-    "archiveSha256": "e94252dd01d9de0eafe622e73defae1a7eba88a24791119bfa096cfb9f8fd770",
-    "includedFiles": 4
+    "archiveBytes": 3375,
+    "archiveSha256": "3d266684fac51d4c7cc3c8e2f422b24e2759d1ea49540ab57fa3d5e23c653b3a",
+    "includedFiles": 5,
+    "evidence": "details/milo-v12-6-r1-75-1/EVIDENCE.md"
   },
   {
     "instance": "milo-v13-4-3d-4-0",
@@ -2425,9 +2505,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/milo-v13-4-3d-4-0/source.md",
     "summary": "details/milo-v13-4-3d-4-0/summary.md",
     "archive": "details/milo-v13-4-3d-4-0/milo-v13-4-3d-4-0-findings.tar.gz",
-    "archiveBytes": 4494,
-    "archiveSha256": "ffe648bba9bfdf69c232b95d5acf572c9e7a6f1c59ffb5083747bb6d508044f6",
-    "includedFiles": 4
+    "archiveBytes": 4831,
+    "archiveSha256": "278b9afcbe0d90cb4598eb2067234321ec8618237bab23df0991d45c0c4848af",
+    "includedFiles": 5,
+    "evidence": "details/milo-v13-4-3d-4-0/EVIDENCE.md"
   },
   {
     "instance": "mining",
@@ -2455,9 +2536,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/mining/source.md",
     "summary": "details/mining/summary.md",
     "archive": "details/mining/mining-findings.tar.gz",
-    "archiveBytes": 5117,
-    "archiveSha256": "82915315ee4a6d7c2e9622b11989beda1515ef99802e94cd9ac6976a8d52ea71",
-    "includedFiles": 4
+    "archiveBytes": 5462,
+    "archiveSha256": "17c99f6f1837625128b40a88b302b0c86a955b891557e9f845a1e0ea804f7cc4",
+    "includedFiles": 5,
+    "evidence": "details/mining/EVIDENCE.md"
   },
   {
     "instance": "minutedispatchstrategy",
@@ -2485,9 +2567,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/minutedispatchstrategy/source.md",
     "summary": "details/minutedispatchstrategy/summary.md",
     "archive": "details/minutedispatchstrategy/minutedispatchstrategy-findings.tar.gz",
-    "archiveBytes": 4715,
-    "archiveSha256": "e7e5b19bff66ed13464530b52490597ca168c2bf616fe9917dd251dfa34d8e34",
-    "includedFiles": 4
+    "archiveBytes": 5078,
+    "archiveSha256": "dadcad3b788163075db5cbcc818741bebe22a5c25dde07c3cfc751bfe3fe1b2a",
+    "includedFiles": 5,
+    "evidence": "details/minutedispatchstrategy/EVIDENCE.md"
   },
   {
     "instance": "momentum3",
@@ -2515,9 +2598,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/momentum3/source.md",
     "summary": "details/momentum3/summary.md",
     "archive": "details/momentum3/momentum3-findings.tar.gz",
-    "archiveBytes": 3374,
-    "archiveSha256": "9b087893c4578e29076038aa355a4ff03a808733d7aa654864e3f9c4754baaee",
-    "includedFiles": 4
+    "archiveBytes": 3699,
+    "archiveSha256": "91b2e091c19454e3bdcc8f2f0024d78ca141e2182a7ee3efeffb5888c6384f6f",
+    "includedFiles": 5,
+    "evidence": "details/momentum3/EVIDENCE.md"
   },
   {
     "instance": "n3700",
@@ -2545,9 +2629,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/n3700/source.md",
     "summary": "details/n3700/summary.md",
     "archive": "details/n3700/n3700-findings.tar.gz",
-    "archiveBytes": 3553,
-    "archiveSha256": "114b4a866af8892815a03c08474e899f5aae3f134cbb09042e11128fe19cb5c6",
-    "includedFiles": 4
+    "archiveBytes": 3746,
+    "archiveSha256": "9465378a402ff00043440b4a42d6b316c245661af35a7900f9eb963e773e4f3c",
+    "includedFiles": 5,
+    "evidence": "details/n3700/EVIDENCE.md"
   },
   {
     "instance": "n3705",
@@ -2575,9 +2660,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/n3705/source.md",
     "summary": "details/n3705/summary.md",
     "archive": "details/n3705/n3705-findings.tar.gz",
-    "archiveBytes": 3217,
-    "archiveSha256": "ffd861aaa71169e0256b92cb431b2fd76056057f3a54cbc0fd6bbb0c9c50b8ac",
-    "includedFiles": 4
+    "archiveBytes": 3540,
+    "archiveSha256": "f06906d7168b5b2997f31a70cb5cee071487a01c9cb30f853d6a29264cddc2b7",
+    "includedFiles": 5,
+    "evidence": "details/n3705/EVIDENCE.md"
   },
   {
     "instance": "n3707",
@@ -2605,9 +2691,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/n3707/source.md",
     "summary": "details/n3707/summary.md",
     "archive": "details/n3707/n3707-findings.tar.gz",
-    "archiveBytes": 3196,
-    "archiveSha256": "a25134baba68f0667fc83b59abc36c9188f0120bc3a1a3e008f2ea79d9b892bb",
-    "includedFiles": 4
+    "archiveBytes": 3520,
+    "archiveSha256": "738d1269171efbf916477f5b28c983c3046186dedddc904bb71f595fe2a41d44",
+    "includedFiles": 5,
+    "evidence": "details/n3707/EVIDENCE.md"
   },
   {
     "instance": "n3709",
@@ -2635,9 +2722,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/n3709/source.md",
     "summary": "details/n3709/summary.md",
     "archive": "details/n3709/n3709-findings.tar.gz",
-    "archiveBytes": 2985,
-    "archiveSha256": "481ce7537804db4444e829de0f7266dc8878a0f049b7b6bf08bd7b1a224dfff7",
-    "includedFiles": 4
+    "archiveBytes": 3360,
+    "archiveSha256": "d15f1aba46df25f512d705816a2e2b9b5a8e1f7d8a5f33cfeaba030b1b67725d",
+    "includedFiles": 5,
+    "evidence": "details/n3709/EVIDENCE.md"
   },
   {
     "instance": "n370b",
@@ -2665,9 +2753,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/n370b/source.md",
     "summary": "details/n370b/summary.md",
     "archive": "details/n370b/n370b-findings.tar.gz",
-    "archiveBytes": 3328,
-    "archiveSha256": "239b2e5fa80abf071c2403fa04d89be16e66740994c04e7568485d80afc3e5da",
-    "includedFiles": 4
+    "archiveBytes": 3659,
+    "archiveSha256": "42fd1a3bbbe967302a6707384ce9b0a6e8406360ed85d1d7cf410b2b9f8f0bce",
+    "includedFiles": 5,
+    "evidence": "details/n370b/EVIDENCE.md"
   },
   {
     "instance": "nag",
@@ -2695,9 +2784,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/nag/source.md",
     "summary": "details/nag/summary.md",
     "archive": "details/nag/nag-findings.tar.gz",
-    "archiveBytes": 2504,
-    "archiveSha256": "639173d8e167c8c8b468fce889f63c0384abc1b51efacb475fc34679ad408fa0",
-    "includedFiles": 4
+    "archiveBytes": 2756,
+    "archiveSha256": "e331532ca25fd564d07b2981069dca848039d55575abc6a6563b09f651b94a66",
+    "includedFiles": 5,
+    "evidence": "details/nag/EVIDENCE.md"
   },
   {
     "instance": "nb10tb",
@@ -2725,9 +2815,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/nb10tb/source.md",
     "summary": "details/nb10tb/summary.md",
     "archive": "details/nb10tb/nb10tb-findings.tar.gz",
-    "archiveBytes": 2055,
-    "archiveSha256": "985161b3892197cd04cd1665adce785d857566379c276c2abd48efa0928df7bd",
-    "includedFiles": 4
+    "archiveBytes": 2207,
+    "archiveSha256": "4b62f35878389dfa1e3ce8350a44e567a15f405c280db5bff6f33a8533023a5e",
+    "includedFiles": 5,
+    "evidence": "details/nb10tb/EVIDENCE.md"
   },
   {
     "instance": "neos-1420546",
@@ -2755,9 +2846,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-1420546/source.md",
     "summary": "details/neos-1420546/summary.md",
     "archive": "details/neos-1420546/neos-1420546-findings.tar.gz",
-    "archiveBytes": 3508,
-    "archiveSha256": "45883f2162cf9855796daa9fa169976f3ddf82c1d60eaf03fc66a2ef2de23b35",
-    "includedFiles": 4
+    "archiveBytes": 3834,
+    "archiveSha256": "be2b2dadf15a20b09c4d97793437e01b9945af70cd06f99da038ad12dd0e2079",
+    "includedFiles": 5,
+    "evidence": "details/neos-1420546/EVIDENCE.md"
   },
   {
     "instance": "neos-1420790",
@@ -2785,9 +2877,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-1420790/source.md",
     "summary": "details/neos-1420790/summary.md",
     "archive": "details/neos-1420790/neos-1420790-findings.tar.gz",
-    "archiveBytes": 3619,
-    "archiveSha256": "783e2bcb99217d847eeaa339442dce7d34dec18eb8b3de5dd9ee556306fe6029",
-    "includedFiles": 4
+    "archiveBytes": 3943,
+    "archiveSha256": "e71ebfbbcdc73ab8fe96d7a02d09784bc8d1d3ae9e5f23f0cf783d0aca6722b2",
+    "includedFiles": 5,
+    "evidence": "details/neos-1420790/EVIDENCE.md"
   },
   {
     "instance": "neos-1423785",
@@ -2815,9 +2908,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-1423785/source.md",
     "summary": "details/neos-1423785/summary.md",
     "archive": "details/neos-1423785/neos-1423785-findings.tar.gz",
-    "archiveBytes": 3354,
-    "archiveSha256": "5c96d605be2ac0c9d0240dabd4bce29b16f9f130340748208d246acdc0f78b86",
-    "includedFiles": 4
+    "archiveBytes": 3687,
+    "archiveSha256": "5a39840dd0f731067400d73e179f3072e90469ce60e5a0353e5db8897d7acab5",
+    "includedFiles": 5,
+    "evidence": "details/neos-1423785/EVIDENCE.md"
   },
   {
     "instance": "neos-2629914-sudost",
@@ -2845,9 +2939,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-2629914-sudost/source.md",
     "summary": "details/neos-2629914-sudost/summary.md",
     "archive": "details/neos-2629914-sudost/neos-2629914-sudost-findings.tar.gz",
-    "archiveBytes": 3392,
-    "archiveSha256": "baaa8dae864802cdcc538643353b22a787fd426169dbd977ccaa5c5a33e132c4",
-    "includedFiles": 4
+    "archiveBytes": 3736,
+    "archiveSha256": "757932bc6ffeb826e648324de577464ce05b501ee1d4a562006c3420c9a8e140",
+    "includedFiles": 5,
+    "evidence": "details/neos-2629914-sudost/EVIDENCE.md"
   },
   {
     "instance": "neos-2974461-ibar",
@@ -2875,9 +2970,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-2974461-ibar/source.md",
     "summary": "details/neos-2974461-ibar/summary.md",
     "archive": "details/neos-2974461-ibar/neos-2974461-ibar-findings.tar.gz",
-    "archiveBytes": 3470,
-    "archiveSha256": "1ef71e7c6c84e35da447beeb783587316863d0eae4aa5ace738fda7a3edcca66",
-    "includedFiles": 4
+    "archiveBytes": 3844,
+    "archiveSha256": "b14107b29c2a48811a15bd6b8f5e167f55557ecea99425a8fae1b075b978fe59",
+    "includedFiles": 5,
+    "evidence": "details/neos-2974461-ibar/EVIDENCE.md"
   },
   {
     "instance": "neos-2978205-isar",
@@ -2905,9 +3001,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-2978205-isar/source.md",
     "summary": "details/neos-2978205-isar/summary.md",
     "archive": "details/neos-2978205-isar/neos-2978205-isar-findings.tar.gz",
-    "archiveBytes": 3170,
-    "archiveSha256": "7fd0441d905a09ed1998d50f82bb34feb71b897184f9c0f799437125638fa6b6",
-    "includedFiles": 4
+    "archiveBytes": 3507,
+    "archiveSha256": "b3375254b97f4a92d426deb3bb65e83eadce69c5c927ed992fe70720deaf4433",
+    "includedFiles": 5,
+    "evidence": "details/neos-2978205-isar/EVIDENCE.md"
   },
   {
     "instance": "neos-2991472-kalu",
@@ -2935,9 +3032,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-2991472-kalu/source.md",
     "summary": "details/neos-2991472-kalu/summary.md",
     "archive": "details/neos-2991472-kalu/neos-2991472-kalu-findings.tar.gz",
-    "archiveBytes": 3146,
-    "archiveSha256": "3f49eb1f4cd2087e310f33d91fd98b11806b360fb8e904c08863f789cd51f8c7",
-    "includedFiles": 4
+    "archiveBytes": 3475,
+    "archiveSha256": "6e27fe39442722eb5f1520b1d8687df1c69d9b76d65b8077a17096525560560d",
+    "includedFiles": 5,
+    "evidence": "details/neos-2991472-kalu/EVIDENCE.md"
   },
   {
     "instance": "neos-3009394-lami",
@@ -2965,9 +3063,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-3009394-lami/source.md",
     "summary": "details/neos-3009394-lami/summary.md",
     "archive": "details/neos-3009394-lami/neos-3009394-lami-findings.tar.gz",
-    "archiveBytes": 3829,
-    "archiveSha256": "d31f7750a9483c4e77253e8d12d67abc55d1a5529785b5701dabee1cea432774",
-    "includedFiles": 4
+    "archiveBytes": 4185,
+    "archiveSha256": "1cea47536d3901a95aef06be2d6bdf448a04a858bd2cfc5a670c5bb4bd747ada",
+    "includedFiles": 5,
+    "evidence": "details/neos-3009394-lami/EVIDENCE.md"
   },
   {
     "instance": "neos-3208254-reiu",
@@ -2995,9 +3094,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-3208254-reiu/source.md",
     "summary": "details/neos-3208254-reiu/summary.md",
     "archive": "details/neos-3208254-reiu/neos-3208254-reiu-findings.tar.gz",
-    "archiveBytes": 3117,
-    "archiveSha256": "51a594bf4a33d43eb52219f42dfe13845d189968303a5f077cba7defe5fefcc3",
-    "includedFiles": 4
+    "archiveBytes": 3447,
+    "archiveSha256": "f365cd56215d8a82c6482131934971a0248e38fbb07cdec49c50e1e8de17baca",
+    "includedFiles": 5,
+    "evidence": "details/neos-3208254-reiu/EVIDENCE.md"
   },
   {
     "instance": "neos-3355120-tarago",
@@ -3025,9 +3125,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-3355120-tarago/source.md",
     "summary": "details/neos-3355120-tarago/summary.md",
     "archive": "details/neos-3355120-tarago/neos-3355120-tarago-findings.tar.gz",
-    "archiveBytes": 3933,
-    "archiveSha256": "a4547df354a4af251fa073f402cf19789e052453ea9172a9a1c58b69939ddd4d",
-    "includedFiles": 4
+    "archiveBytes": 4122,
+    "archiveSha256": "070e5f1afdd315a83705c3b2683c349f9dd8a5b6e6dceb869962c9eac4bcfa94",
+    "includedFiles": 5,
+    "evidence": "details/neos-3355120-tarago/EVIDENCE.md"
   },
   {
     "instance": "neos-3355323-arnon",
@@ -3055,9 +3156,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-3355323-arnon/source.md",
     "summary": "details/neos-3355323-arnon/summary.md",
     "archive": "details/neos-3355323-arnon/neos-3355323-arnon-findings.tar.gz",
-    "archiveBytes": 2720,
-    "archiveSha256": "deddd9972519a45fbf5d1565e4650a890ecf149b930929e0bc52f0ee58406171",
-    "includedFiles": 4
+    "archiveBytes": 3126,
+    "archiveSha256": "63d07346a8079721c75171d07952eb1846e7b7fd52cda50098e23953fd692539",
+    "includedFiles": 5,
+    "evidence": "details/neos-3355323-arnon/EVIDENCE.md"
   },
   {
     "instance": "neos-3594536-henty",
@@ -3085,9 +3187,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-3594536-henty/source.md",
     "summary": "details/neos-3594536-henty/summary.md",
     "archive": "details/neos-3594536-henty/neos-3594536-henty-findings.tar.gz",
-    "archiveBytes": 4040,
-    "archiveSha256": "056110fa45af6a40fd287b34e3c2a813e2d9f829de8c19843f43b719cbe566c4",
-    "includedFiles": 4
+    "archiveBytes": 4368,
+    "archiveSha256": "347120f1bb891011a28839f9ef75f548f98c01af5bd2f838f308cec08b1aa7e8",
+    "includedFiles": 5,
+    "evidence": "details/neos-3594536-henty/EVIDENCE.md"
   },
   {
     "instance": "neos-3603137-hoteo",
@@ -3115,9 +3218,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-3603137-hoteo/source.md",
     "summary": "details/neos-3603137-hoteo/summary.md",
     "archive": "details/neos-3603137-hoteo/neos-3603137-hoteo-findings.tar.gz",
-    "archiveBytes": 2166,
-    "archiveSha256": "c7cbf4e5b0b734aff0da7e5c5ef53f4aaa4a333d0951641cf8f98e93af007b3c",
-    "includedFiles": 4
+    "archiveBytes": 2497,
+    "archiveSha256": "cc71cd6ca04bce2067c39d39379f0f7eb294b37408dde0e73fca99b0058f4cff",
+    "includedFiles": 5,
+    "evidence": "details/neos-3603137-hoteo/EVIDENCE.md"
   },
   {
     "instance": "neos-3615091-sutlej",
@@ -3145,9 +3249,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-3615091-sutlej/source.md",
     "summary": "details/neos-3615091-sutlej/summary.md",
     "archive": "details/neos-3615091-sutlej/neos-3615091-sutlej-findings.tar.gz",
-    "archiveBytes": 2164,
-    "archiveSha256": "c3d4efb984529699c5191fe067d2f66ee52fde12e166d6526e7c5862eef9f384",
-    "includedFiles": 4
+    "archiveBytes": 2247,
+    "archiveSha256": "12846ae7cbd73201db3ef573d05347f8cd06b4d9e135f4a800137e5b276f4a02",
+    "includedFiles": 5,
+    "evidence": "details/neos-3615091-sutlej/EVIDENCE.md"
   },
   {
     "instance": "neos-3634244-kauru",
@@ -3175,9 +3280,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-3634244-kauru/source.md",
     "summary": "details/neos-3634244-kauru/summary.md",
     "archive": "details/neos-3634244-kauru/neos-3634244-kauru-findings.tar.gz",
-    "archiveBytes": 2934,
-    "archiveSha256": "cab554af9bf1f5917d542887b312bd19157731e46bd21c9fff80418c7e215417",
-    "includedFiles": 4
+    "archiveBytes": 3325,
+    "archiveSha256": "a0703d26b5822d2f87e2ffdc3c02dd0cad36534ddcbd091bb53d80d2b5da95fc",
+    "includedFiles": 5,
+    "evidence": "details/neos-3634244-kauru/EVIDENCE.md"
   },
   {
     "instance": "neos-3682128-sandon",
@@ -3205,9 +3311,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/neos-3682128-sandon/summary.md",
     "archive": "details/neos-3682128-sandon/neos-3682128-sandon-findings.tar.gz",
-    "archiveBytes": 15879,
-    "archiveSha256": "1890029ecea6786efe8f17e70d5dd550d6ac68553b00bbd0305bbbd3ffb17bf5",
-    "includedFiles": 4
+    "archiveBytes": 16108,
+    "archiveSha256": "1c3a82de9dfa60452e36d77c860ff16e3eb90de8d7587f4a074a77680924d046",
+    "includedFiles": 5,
+    "evidence": "details/neos-3682128-sandon/EVIDENCE.md"
   },
   {
     "instance": "neos-3691541-lonja",
@@ -3235,9 +3342,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-3691541-lonja/source.md",
     "summary": "details/neos-3691541-lonja/summary.md",
     "archive": "details/neos-3691541-lonja/neos-3691541-lonja-findings.tar.gz",
-    "archiveBytes": 5398,
-    "archiveSha256": "240c1eb2031ed8ca7a13342cf99635883ed05a61ea8d1f5288d27de0e65fbd0d",
-    "includedFiles": 4
+    "archiveBytes": 5341,
+    "archiveSha256": "fac29c8cb0771cb38e127d8ff5f36d05803ad50befc4231384ed64ed6e88f7f9",
+    "includedFiles": 5,
+    "evidence": "details/neos-3691541-lonja/EVIDENCE.md"
   },
   {
     "instance": "neos-3695882-vesdre",
@@ -3265,9 +3373,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-3695882-vesdre/source.md",
     "summary": "details/neos-3695882-vesdre/summary.md",
     "archive": "details/neos-3695882-vesdre/neos-3695882-vesdre-findings.tar.gz",
-    "archiveBytes": 3706,
-    "archiveSha256": "876fb10c821ff7a59cbaa5d2b2fe828d3d5ec4dfd523aebdb66e76b8809c41b9",
-    "includedFiles": 4
+    "archiveBytes": 4043,
+    "archiveSha256": "397ffbea72037e13a0dd1f098558e16b960748184702ff14f37f7ac55193b61b",
+    "includedFiles": 5,
+    "evidence": "details/neos-3695882-vesdre/EVIDENCE.md"
   },
   {
     "instance": "neos-3754224-navua",
@@ -3295,9 +3404,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-3754224-navua/source.md",
     "summary": "details/neos-3754224-navua/summary.md",
     "archive": "details/neos-3754224-navua/neos-3754224-navua-findings.tar.gz",
-    "archiveBytes": 3901,
-    "archiveSha256": "35450bc3201a971f97e58cc22d9339137779137a782262e69e2413e7576d8748",
-    "includedFiles": 4
+    "archiveBytes": 4232,
+    "archiveSha256": "125cac7b867ba2eb16f34b8403c701331a0be3f907664fd19b857d7a85826f60",
+    "includedFiles": 5,
+    "evidence": "details/neos-3754224-navua/EVIDENCE.md"
   },
   {
     "instance": "neos-4230265-orari",
@@ -3325,9 +3435,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-4230265-orari/source.md",
     "summary": "details/neos-4230265-orari/summary.md",
     "archive": "details/neos-4230265-orari/neos-4230265-orari-findings.tar.gz",
-    "archiveBytes": 1972,
-    "archiveSha256": "0aa73a0523d603e93937f6cf804d817e26b4295c14db8b9572fba54934927284",
-    "includedFiles": 4
+    "archiveBytes": 2125,
+    "archiveSha256": "03bafd7ad6ab471075fc9b5d4f963629ae9805646ca787b4837744f9b79b6523",
+    "includedFiles": 5,
+    "evidence": "details/neos-4230265-orari/EVIDENCE.md"
   },
   {
     "instance": "neos-4232544-orira",
@@ -3355,9 +3466,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-4232544-orira/source.md",
     "summary": "details/neos-4232544-orira/summary.md",
     "archive": "details/neos-4232544-orira/neos-4232544-orira-findings.tar.gz",
-    "archiveBytes": 2020,
-    "archiveSha256": "ba46af6e0b22ca874b630df511639ee3fadb69fa736431518039061412077f3d",
-    "includedFiles": 4
+    "archiveBytes": 2140,
+    "archiveSha256": "05b474787de3d6d0315d6b30231b74e888d54b232ac7496a9b8855cd03e7f75b",
+    "includedFiles": 5,
+    "evidence": "details/neos-4232544-orira/EVIDENCE.md"
   },
   {
     "instance": "neos-4264598-oueme",
@@ -3385,9 +3497,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-4264598-oueme/source.md",
     "summary": "details/neos-4264598-oueme/summary.md",
     "archive": "details/neos-4264598-oueme/neos-4264598-oueme-findings.tar.gz",
-    "archiveBytes": 1996,
-    "archiveSha256": "c7c100dc8811d969c4f71b2bcceb445c301fabec924245a579965adaa28b547a",
-    "includedFiles": 4
+    "archiveBytes": 2150,
+    "archiveSha256": "212fd21ca772bec42a087fe6e165597274b973ea1e2e94968f195089680c5031",
+    "includedFiles": 5,
+    "evidence": "details/neos-4264598-oueme/EVIDENCE.md"
   },
   {
     "instance": "neos-4285819-pedja",
@@ -3415,9 +3528,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-4285819-pedja/source.md",
     "summary": "details/neos-4285819-pedja/summary.md",
     "archive": "details/neos-4285819-pedja/neos-4285819-pedja-findings.tar.gz",
-    "archiveBytes": 3507,
-    "archiveSha256": "9ca289bbe084a67a5404d6fb340ccd7ec9c663e0122d91dcdb41487dc83054db",
-    "includedFiles": 4
+    "archiveBytes": 3874,
+    "archiveSha256": "3f49c6f39ce4567fc3eed94bbeed0646da60f8befdbb5d30dc12bf62bfa78e53",
+    "includedFiles": 5,
+    "evidence": "details/neos-4285819-pedja/EVIDENCE.md"
   },
   {
     "instance": "neos-4290317-perth",
@@ -3445,9 +3559,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-4290317-perth/source.md",
     "summary": "details/neos-4290317-perth/summary.md",
     "archive": "details/neos-4290317-perth/neos-4290317-perth-findings.tar.gz",
-    "archiveBytes": 4302,
-    "archiveSha256": "486ce064513fc1a5b1718efdf32d7c0ebf8660c8f73f17e6950b0057933c9224",
-    "includedFiles": 4
+    "archiveBytes": 4642,
+    "archiveSha256": "a7364e682f40cc940f7af12c56b531ab0d6f91af25f454252012099961891eb6",
+    "includedFiles": 5,
+    "evidence": "details/neos-4290317-perth/EVIDENCE.md"
   },
   {
     "instance": "neos-4292145-piako",
@@ -3475,9 +3590,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-4292145-piako/source.md",
     "summary": "details/neos-4292145-piako/summary.md",
     "archive": "details/neos-4292145-piako/neos-4292145-piako-findings.tar.gz",
-    "archiveBytes": 1982,
-    "archiveSha256": "d187c886cab9882faca2b7fe7c83f99a37daeaf43d1adb6d356b1de39537280f",
-    "includedFiles": 4
+    "archiveBytes": 2136,
+    "archiveSha256": "17f73f88fc35f59b912be916c1fffa3bdbe2a6148bf1f061c77956ff31a2c986",
+    "includedFiles": 5,
+    "evidence": "details/neos-4292145-piako/EVIDENCE.md"
   },
   {
     "instance": "neos-4355351-swalm",
@@ -3505,9 +3621,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-4355351-swalm/source.md",
     "summary": "details/neos-4355351-swalm/summary.md",
     "archive": "details/neos-4355351-swalm/neos-4355351-swalm-findings.tar.gz",
-    "archiveBytes": 4130,
-    "archiveSha256": "16e6b0dde4bd753d2e048601dd2aacb96d253aad6c2acfee0b484a3b91a9837a",
-    "includedFiles": 4
+    "archiveBytes": 4494,
+    "archiveSha256": "1933a8e562e42b0e64ecee0a1812b6876eed7aba494574e706d67a1ec11c9a23",
+    "includedFiles": 5,
+    "evidence": "details/neos-4355351-swalm/EVIDENCE.md"
   },
   {
     "instance": "neos-4358725-tagus",
@@ -3535,9 +3652,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-4358725-tagus/source.md",
     "summary": "details/neos-4358725-tagus/summary.md",
     "archive": "details/neos-4358725-tagus/neos-4358725-tagus-findings.tar.gz",
-    "archiveBytes": 3299,
-    "archiveSha256": "4340df4df4495753bc3868c2233e19b299d478325065c2ec9539b6e73230e3ff",
-    "includedFiles": 4
+    "archiveBytes": 3719,
+    "archiveSha256": "89fc9d5dcd8c06c055746ae6127ee94ec7b4a46cd1de249aa5052a5600ec5c0f",
+    "includedFiles": 5,
+    "evidence": "details/neos-4358725-tagus/EVIDENCE.md"
   },
   {
     "instance": "neos-4360552-sangro",
@@ -3565,9 +3683,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-4360552-sangro/source.md",
     "summary": "details/neos-4360552-sangro/summary.md",
     "archive": "details/neos-4360552-sangro/neos-4360552-sangro-findings.tar.gz",
-    "archiveBytes": 3527,
-    "archiveSha256": "962b050aa7606ce1f1001c720700e32cf65905be2d50b795c0c8aa988bad5f78",
-    "includedFiles": 4
+    "archiveBytes": 3861,
+    "archiveSha256": "4d218e6751956aeb60e1c0f2d62fe82f5ebfc015e4ac7e58953bb45526a10603",
+    "includedFiles": 5,
+    "evidence": "details/neos-4360552-sangro/EVIDENCE.md"
   },
   {
     "instance": "neos-4531126-vouga",
@@ -3595,9 +3714,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-4531126-vouga/source.md",
     "summary": "details/neos-4531126-vouga/summary.md",
     "archive": "details/neos-4531126-vouga/neos-4531126-vouga-findings.tar.gz",
-    "archiveBytes": 2249,
-    "archiveSha256": "f9cb6cd30c6547724bc0be4e0dc91a8b52ebc0b3a8e30147c0d4a1e72ba3fa08",
-    "includedFiles": 4
+    "archiveBytes": 2341,
+    "archiveSha256": "355fa814f7fecafbed0084c01420ef40f1411b8da57501d7d85b177f33aaad3e",
+    "includedFiles": 5,
+    "evidence": "details/neos-4531126-vouga/EVIDENCE.md"
   },
   {
     "instance": "neos-4533806-waima",
@@ -3625,9 +3745,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-4533806-waima/source.md",
     "summary": "details/neos-4533806-waima/summary.md",
     "archive": "details/neos-4533806-waima/neos-4533806-waima-findings.tar.gz",
-    "archiveBytes": 3787,
-    "archiveSha256": "bf22136764f6e8909a2684c5149a90fcf09b4c4663afe2e2873b9eff5c879792",
-    "includedFiles": 4
+    "archiveBytes": 4147,
+    "archiveSha256": "700ad00b1883f0f2ce9a00b8df41342e23ea4b3dac54ddf718587c6cd64b8274",
+    "includedFiles": 5,
+    "evidence": "details/neos-4533806-waima/EVIDENCE.md"
   },
   {
     "instance": "neos-4535459-waipa",
@@ -3655,9 +3776,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-4535459-waipa/source.md",
     "summary": "details/neos-4535459-waipa/summary.md",
     "archive": "details/neos-4535459-waipa/neos-4535459-waipa-findings.tar.gz",
-    "archiveBytes": 3609,
-    "archiveSha256": "65349a1dd8dfa3254f3fac465a684a6471b4f541e9b9b4fee5b82a3829ed5c5c",
-    "includedFiles": 4
+    "archiveBytes": 3983,
+    "archiveSha256": "08f26290b134e80931b5dd6f0577cc1232a969a2cba06942f2ac8f33d7fc8ed4",
+    "includedFiles": 5,
+    "evidence": "details/neos-4535459-waipa/EVIDENCE.md"
   },
   {
     "instance": "neos-4545615-waita",
@@ -3685,9 +3807,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-4545615-waita/source.md",
     "summary": "details/neos-4545615-waita/summary.md",
     "archive": "details/neos-4545615-waita/neos-4545615-waita-findings.tar.gz",
-    "archiveBytes": 4208,
-    "archiveSha256": "e4df8fe4933e328a7ac5aed80386703696b025e4f80243f94d9b69d5af9e89ba",
-    "includedFiles": 4
+    "archiveBytes": 4536,
+    "archiveSha256": "2214622d6d7f004703d91a308e37a69b12d224a56d238247565a9f6190c3bb57",
+    "includedFiles": 5,
+    "evidence": "details/neos-4545615-waita/EVIDENCE.md"
   },
   {
     "instance": "neos-4555749-wards",
@@ -3715,9 +3838,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-4555749-wards/source.md",
     "summary": "details/neos-4555749-wards/summary.md",
     "archive": "details/neos-4555749-wards/neos-4555749-wards-findings.tar.gz",
-    "archiveBytes": 1929,
-    "archiveSha256": "ca036300684cc013c70a1dff24e5fdd618d28cec5cbbfb0fe0e402ece1fa54fa",
-    "includedFiles": 4
+    "archiveBytes": 2054,
+    "archiveSha256": "9c71e6298ac856c8a6d7e6eb6be46fa9a76da8ee43546c535aae508ae18af845",
+    "includedFiles": 5,
+    "evidence": "details/neos-4555749-wards/EVIDENCE.md"
   },
   {
     "instance": "neos-4562542-watut",
@@ -3745,9 +3869,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-4562542-watut/source.md",
     "summary": "details/neos-4562542-watut/summary.md",
     "archive": "details/neos-4562542-watut/neos-4562542-watut-findings.tar.gz",
-    "archiveBytes": 2091,
-    "archiveSha256": "01428bd5690b9ea7f69c15aca103055b40475f2d71d8772bdff08a3062b8d19f",
-    "includedFiles": 4
+    "archiveBytes": 2171,
+    "archiveSha256": "98fd52b08046c8b0191fb44c1eeb36dc043546ad281e128d54049c82efa9031c",
+    "includedFiles": 5,
+    "evidence": "details/neos-4562542-watut/EVIDENCE.md"
   },
   {
     "instance": "neos-4647032-veleka",
@@ -3775,9 +3900,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-4647032-veleka/source.md",
     "summary": "details/neos-4647032-veleka/summary.md",
     "archive": "details/neos-4647032-veleka/neos-4647032-veleka-findings.tar.gz",
-    "archiveBytes": 1896,
-    "archiveSha256": "bf57900c869458e0b371a6da725e83023e20936eee8dcd042d19ad6db8fc732e",
-    "includedFiles": 4
+    "archiveBytes": 2053,
+    "archiveSha256": "65b6dac9395125d3d110d887b24bce55b1df7cc9fda9a6c28fe50899a557bf92",
+    "includedFiles": 5,
+    "evidence": "details/neos-4647032-veleka/EVIDENCE.md"
   },
   {
     "instance": "neos-5041822-cockle",
@@ -3805,9 +3931,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-5041822-cockle/source.md",
     "summary": "details/neos-5041822-cockle/summary.md",
     "archive": "details/neos-5041822-cockle/neos-5041822-cockle-findings.tar.gz",
-    "archiveBytes": 2245,
-    "archiveSha256": "aca8fd774d4d33947694320e68790dfb1526e1b13a6e2f975d1fa70927a087cc",
-    "includedFiles": 4
+    "archiveBytes": 2337,
+    "archiveSha256": "2634526a284017b623b8580bbce3b243abff53e77e44fbdfa2283914bebc8985",
+    "includedFiles": 5,
+    "evidence": "details/neos-5041822-cockle/EVIDENCE.md"
   },
   {
     "instance": "neos-5044663-wairoa",
@@ -3835,9 +3962,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-5044663-wairoa/source.md",
     "summary": "details/neos-5044663-wairoa/summary.md",
     "archive": "details/neos-5044663-wairoa/neos-5044663-wairoa-findings.tar.gz",
-    "archiveBytes": 3482,
-    "archiveSha256": "2f980c73083dc78a14132c16348214162bfdf92c97efaa6faaf98c79ca01fdda",
-    "includedFiles": 4
+    "archiveBytes": 3810,
+    "archiveSha256": "a4feb182c4921aed1d0d0be0e06b104b13fd7fcbbbf24f6b74990bfa0cb618fd",
+    "includedFiles": 5,
+    "evidence": "details/neos-5044663-wairoa/EVIDENCE.md"
   },
   {
     "instance": "neos-5045105-creuse",
@@ -3865,9 +3993,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-5045105-creuse/source.md",
     "summary": "details/neos-5045105-creuse/summary.md",
     "archive": "details/neos-5045105-creuse/neos-5045105-creuse-findings.tar.gz",
-    "archiveBytes": 3406,
-    "archiveSha256": "7370b22a73a7370017a7cf90cb1d52dc6507eb6ddfa7fc7421c7d4500c6b6204",
-    "includedFiles": 4
+    "archiveBytes": 3597,
+    "archiveSha256": "5d5c66d5c576086d8905d32358f5fd9539b968339d536624bbc22c1507404ec8",
+    "includedFiles": 5,
+    "evidence": "details/neos-5045105-creuse/EVIDENCE.md"
   },
   {
     "instance": "neos-5151569-mologa",
@@ -3895,9 +4024,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-5151569-mologa/source.md",
     "summary": "details/neos-5151569-mologa/summary.md",
     "archive": "details/neos-5151569-mologa/neos-5151569-mologa-findings.tar.gz",
-    "archiveBytes": 2331,
-    "archiveSha256": "e7b3d44b4a2aa601d469a20ec728b74b9898ccda6dcd1aacb390b9b0314ff4c7",
-    "includedFiles": 4
+    "archiveBytes": 2706,
+    "archiveSha256": "63be5b7db923e0d7c483edd430e7efd456429f43aa2d9323a77947b6613b941c",
+    "includedFiles": 5,
+    "evidence": "details/neos-5151569-mologa/EVIDENCE.md"
   },
   {
     "instance": "neos-5189128-totara",
@@ -3925,9 +4055,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-5189128-totara/source.md",
     "summary": "details/neos-5189128-totara/summary.md",
     "archive": "details/neos-5189128-totara/neos-5189128-totara-findings.tar.gz",
-    "archiveBytes": 2031,
-    "archiveSha256": "e3b556293ef5f4876a775a6a75ac9119df9c98e1d129c58afae82c1c421a005f",
-    "includedFiles": 4
+    "archiveBytes": 2150,
+    "archiveSha256": "caf96b6ec7023d5eec9e56b9d45f8351c8729e43c48d9d39778a7770cb1c1543",
+    "includedFiles": 5,
+    "evidence": "details/neos-5189128-totara/EVIDENCE.md"
   },
   {
     "instance": "neos-5221106-oparau",
@@ -3955,9 +4086,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/neos-5221106-oparau/summary.md",
     "archive": "details/neos-5221106-oparau/neos-5221106-oparau-findings.tar.gz",
-    "archiveBytes": 15882,
-    "archiveSha256": "6c3e57df716af922aa8c09e958ff29c279d20a5ae9321471675c952b4cc75843",
-    "includedFiles": 4
+    "archiveBytes": 16114,
+    "archiveSha256": "b544bc21bcc53bbc995b466051e2934b7a74158fce6915b136749cb18c318d21",
+    "includedFiles": 5,
+    "evidence": "details/neos-5221106-oparau/EVIDENCE.md"
   },
   {
     "instance": "neos-5266653-tugela",
@@ -3985,9 +4117,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-5266653-tugela/source.md",
     "summary": "details/neos-5266653-tugela/summary.md",
     "archive": "details/neos-5266653-tugela/neos-5266653-tugela-findings.tar.gz",
-    "archiveBytes": 5083,
-    "archiveSha256": "7a0f76c8fc3fbf7a04f95793495bc37995f78b994bac6589d04cbb3754027093",
-    "includedFiles": 4
+    "archiveBytes": 5122,
+    "archiveSha256": "3ac15a39c126c51a0ac80e66588a15dc8f77ca21a7b06ad5bb30bf3d5b1475ea",
+    "includedFiles": 5,
+    "evidence": "details/neos-5266653-tugela/EVIDENCE.md"
   },
   {
     "instance": "neos-848198",
@@ -4015,9 +4148,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/neos-848198/source.md",
     "summary": "details/neos-848198/summary.md",
     "archive": "details/neos-848198/neos-848198-findings.tar.gz",
-    "archiveBytes": 3546,
-    "archiveSha256": "5354a53f92f34e15bc676a4fa98e4f75e1282b12dcc795e8612a4b2b6517dd77",
-    "includedFiles": 4
+    "archiveBytes": 3862,
+    "archiveSha256": "2c662b62dc23fd108e71de4ed3911189007981a94984936279d795589c594c65",
+    "includedFiles": 5,
+    "evidence": "details/neos-848198/EVIDENCE.md"
   },
   {
     "instance": "nj1",
@@ -4045,9 +4179,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/nj1/source.md",
     "summary": "details/nj1/summary.md",
     "archive": "details/nj1/nj1-findings.tar.gz",
-    "archiveBytes": 10638,
-    "archiveSha256": "4df5543c8bf9cfdbac361e4c3f14b0487bd779fbc01eabf668b3cd3e0ca97b24",
-    "includedFiles": 4
+    "archiveBytes": 11272,
+    "archiveSha256": "3198c31bb46cfec0780d848481f2450d0f3e2adfad6f09af7838823e3ab3ce7d",
+    "includedFiles": 5,
+    "evidence": "details/nj1/EVIDENCE.md"
   },
   {
     "instance": "nj2",
@@ -4075,9 +4210,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/nj2/source.md",
     "summary": "details/nj2/summary.md",
     "archive": "details/nj2/nj2-findings.tar.gz",
-    "archiveBytes": 6699,
-    "archiveSha256": "54b0d594521ba0a056ec9eadfd25aa5e410942fc5deb9e7a50c898c5a7fea5cd",
-    "includedFiles": 4
+    "archiveBytes": 7205,
+    "archiveSha256": "f14860ce06173bd844cb697cd2694b4c91a6f49ec0c308c319daa838bf65d110",
+    "includedFiles": 5,
+    "evidence": "details/nj2/EVIDENCE.md"
   },
   {
     "instance": "nj3",
@@ -4105,9 +4241,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/nj3/source.md",
     "summary": "details/nj3/summary.md",
     "archive": "details/nj3/nj3-findings.tar.gz",
-    "archiveBytes": 6447,
-    "archiveSha256": "d1fd54e030ac5cfec7e9dd2d5380801665efa17d691e45325543a5edafa6f1ea",
-    "includedFiles": 4
+    "archiveBytes": 7012,
+    "archiveSha256": "9512f628dca4526d39fcd21811de1d2697d0d770f05b29709bcd7edbbb31520b",
+    "includedFiles": 5,
+    "evidence": "details/nj3/EVIDENCE.md"
   },
   {
     "instance": "ns1456591",
@@ -4135,9 +4272,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/ns1456591/summary.md",
     "archive": "details/ns1456591/ns1456591-findings.tar.gz",
-    "archiveBytes": 15878,
-    "archiveSha256": "48d87547556fcd5078c758a98522d811b8e7bf38596fe924c39e1786c87f609c",
-    "includedFiles": 4
+    "archiveBytes": 16109,
+    "archiveSha256": "f5292d5ca547efb70a221e8860b72cca44aa4fdd48c5b64d5e61e27501f165f5",
+    "includedFiles": 5,
+    "evidence": "details/ns1456591/EVIDENCE.md"
   },
   {
     "instance": "ns1631475",
@@ -4165,9 +4303,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ns1631475/source.md",
     "summary": "details/ns1631475/summary.md",
     "archive": "details/ns1631475/ns1631475-findings.tar.gz",
-    "archiveBytes": 3167,
-    "archiveSha256": "d7a2cda028df75c1ca1f7d3e48d9cad34ee94f0df465271bd980863ff748d515",
-    "includedFiles": 4
+    "archiveBytes": 3501,
+    "archiveSha256": "b1c33c0c05e84ff297b4e6ebeea268acc1fac0501879feff11b97ee7ff9751a8",
+    "includedFiles": 5,
+    "evidence": "details/ns1631475/EVIDENCE.md"
   },
   {
     "instance": "ns1679495",
@@ -4195,9 +4334,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ns1679495/source.md",
     "summary": "details/ns1679495/summary.md",
     "archive": "details/ns1679495/ns1679495-findings.tar.gz",
-    "archiveBytes": 3360,
-    "archiveSha256": "13dd60260e6713e949355f58262e6da74440a855f78371f9597ea45a59da4510",
-    "includedFiles": 4
+    "archiveBytes": 3688,
+    "archiveSha256": "d0f280661453899daba8cb8f92927a1e9b8d18841dd546052435d0c48fb60ab1",
+    "includedFiles": 5,
+    "evidence": "details/ns1679495/EVIDENCE.md"
   },
   {
     "instance": "ns1690781",
@@ -4225,9 +4365,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ns1690781/source.md",
     "summary": "details/ns1690781/summary.md",
     "archive": "details/ns1690781/ns1690781-findings.tar.gz",
-    "archiveBytes": 3443,
-    "archiveSha256": "64c53395bdc02263604e3fec541fd755a572e6ce3911ca9cbf06d09442664dc1",
-    "includedFiles": 4
+    "archiveBytes": 3759,
+    "archiveSha256": "5e3af3450a76e8f814e25c379e007768c754859b2e171e790584bd55fe9b4f61",
+    "includedFiles": 5,
+    "evidence": "details/ns1690781/EVIDENCE.md"
   },
   {
     "instance": "ns1828997",
@@ -4255,9 +4396,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ns1828997/source.md",
     "summary": "details/ns1828997/summary.md",
     "archive": "details/ns1828997/ns1828997-findings.tar.gz",
-    "archiveBytes": 2955,
-    "archiveSha256": "4d6f257aff6e83b431cf3b8b4353e69d91f9f323a0b08ebc143b8fa2d1103bc6",
-    "includedFiles": 4
+    "archiveBytes": 3248,
+    "archiveSha256": "bc207408cf55c23e01762fc93ef74f56c888b31173140d3ac1bffde32a672fbb",
+    "includedFiles": 5,
+    "evidence": "details/ns1828997/EVIDENCE.md"
   },
   {
     "instance": "ns1849932",
@@ -4285,9 +4427,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ns1849932/source.md",
     "summary": "details/ns1849932/summary.md",
     "archive": "details/ns1849932/ns1849932-findings.tar.gz",
-    "archiveBytes": 2079,
-    "archiveSha256": "5b5ab22ddc37d95eba7ca82980da7513691cf95b1b2915f9f3e6a560621285da",
-    "includedFiles": 4
+    "archiveBytes": 2169,
+    "archiveSha256": "8dc5448355422ceee766df73cbb37a83a604af70bf3124b87436ed5dedc3620f",
+    "includedFiles": 5,
+    "evidence": "details/ns1849932/EVIDENCE.md"
   },
   {
     "instance": "ns1856153",
@@ -4315,9 +4458,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/ns1856153/summary.md",
     "archive": "details/ns1856153/ns1856153-findings.tar.gz",
-    "archiveBytes": 15912,
-    "archiveSha256": "9da3b65cd0369f82b12557fb7890de16cad758482ef06ec46c46dd8f81714550",
-    "includedFiles": 4
+    "archiveBytes": 16144,
+    "archiveSha256": "bd58c656364d29759ff514157f9f7d843605c1f442fa37dcf56251e3c008d9a5",
+    "includedFiles": 5,
+    "evidence": "details/ns1856153/EVIDENCE.md"
   },
   {
     "instance": "ns1904248",
@@ -4345,9 +4489,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ns1904248/source.md",
     "summary": "details/ns1904248/summary.md",
     "archive": "details/ns1904248/ns1904248-findings.tar.gz",
-    "archiveBytes": 3348,
-    "archiveSha256": "2e513dab308567b394ba31f1932c1850c465c0a602a86d7f2a3ccd1ddee7642a",
-    "includedFiles": 4
+    "archiveBytes": 3678,
+    "archiveSha256": "699f9b503e696b546451ccd29e81b3faafcc21c9435b9184ad997dccf487e83e",
+    "includedFiles": 5,
+    "evidence": "details/ns1904248/EVIDENCE.md"
   },
   {
     "instance": "ns1905797",
@@ -4375,9 +4520,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ns1905797/source.md",
     "summary": "details/ns1905797/summary.md",
     "archive": "details/ns1905797/ns1905797-findings.tar.gz",
-    "archiveBytes": 7952,
-    "archiveSha256": "0c94603ad15e8f0b953b936b644cf4afdd4db23ea2e2ee21a618461a0ea635e2",
-    "includedFiles": 4
+    "archiveBytes": 8459,
+    "archiveSha256": "ef260287ebbe03640c769433021983308b7ba0944db8d05fb6d486c93fc4429b",
+    "includedFiles": 5,
+    "evidence": "details/ns1905797/EVIDENCE.md"
   },
   {
     "instance": "ns2122698",
@@ -4405,9 +4551,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ns2122698/source.md",
     "summary": "details/ns2122698/summary.md",
     "archive": "details/ns2122698/ns2122698-findings.tar.gz",
-    "archiveBytes": 6740,
-    "archiveSha256": "6cb3bdbeb731d9c7026f48d42f9d4d827c09aa708a213765eda122ec5c877ef9",
-    "includedFiles": 4
+    "archiveBytes": 7243,
+    "archiveSha256": "d4eba8a71ce73443a05d531c24e562f0695618f4943a777f1c55afe513174f26",
+    "includedFiles": 5,
+    "evidence": "details/ns2122698/EVIDENCE.md"
   },
   {
     "instance": "ns2124243",
@@ -4435,9 +4582,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ns2124243/source.md",
     "summary": "details/ns2124243/summary.md",
     "archive": "details/ns2124243/ns2124243-findings.tar.gz",
-    "archiveBytes": 1907,
-    "archiveSha256": "f2f6fde43de752f7af7e456d9f7abd284a676dc728bc3e8615c8beb7f91c199c",
-    "includedFiles": 4
+    "archiveBytes": 2149,
+    "archiveSha256": "63275ade09729074ecc22bb9023b8d31f53aba4179f6add8b36de838aae4ec8f",
+    "includedFiles": 5,
+    "evidence": "details/ns2124243/EVIDENCE.md"
   },
   {
     "instance": "ns930473",
@@ -4465,9 +4613,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ns930473/source.md",
     "summary": "details/ns930473/summary.md",
     "archive": "details/ns930473/ns930473-findings.tar.gz",
-    "archiveBytes": 3169,
-    "archiveSha256": "54fe4b6673d12644bfe75bb98cacbeb643e2dc1bf447acb2554c883a53346e97",
-    "includedFiles": 4
+    "archiveBytes": 3490,
+    "archiveSha256": "506927930ab30bfc731f484a2fdc4ed714569ceff8368f7328bec7cf95c3c893",
+    "includedFiles": 5,
+    "evidence": "details/ns930473/EVIDENCE.md"
   },
   {
     "instance": "nsr8k",
@@ -4495,9 +4644,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/nsr8k/source.md",
     "summary": "details/nsr8k/summary.md",
     "archive": "details/nsr8k/nsr8k-findings.tar.gz",
-    "archiveBytes": 2006,
-    "archiveSha256": "13dfd9608b40f2dee0e960d400db05e1eddee2faad143477aa259b9f281f9869",
-    "includedFiles": 4
+    "archiveBytes": 2119,
+    "archiveSha256": "08ffcf53e59cdcd44852664512afe46e3715931a0e4fc3f6b74db252b5d3ef05",
+    "includedFiles": 5,
+    "evidence": "details/nsr8k/EVIDENCE.md"
   },
   {
     "instance": "nucorsav",
@@ -4525,9 +4675,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/nucorsav/source.md",
     "summary": "details/nucorsav/summary.md",
     "archive": "details/nucorsav/nucorsav-findings.tar.gz",
-    "archiveBytes": 1984,
-    "archiveSha256": "ea141095bd1c92bd32107eec86c4b6d370382195f7523ba946b09a965d387b34",
-    "includedFiles": 4
+    "archiveBytes": 2231,
+    "archiveSha256": "94e0d275c48a65c2aab3bc9b539226733042e92114b080eb657c567feb55460d",
+    "includedFiles": 5,
+    "evidence": "details/nucorsav/EVIDENCE.md"
   },
   {
     "instance": "pb-gfrd-pnc",
@@ -4555,9 +4706,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/pb-gfrd-pnc/source.md",
     "summary": "details/pb-gfrd-pnc/summary.md",
     "archive": "details/pb-gfrd-pnc/pb-gfrd-pnc-findings.tar.gz",
-    "archiveBytes": 2644,
-    "archiveSha256": "d01d04fe9374a1baa7c3f6afbb9883705b3f9d5fe1329437ae5215f88f5a7de5",
-    "includedFiles": 4
+    "archiveBytes": 2937,
+    "archiveSha256": "f5707b65597938a96926ca560149082fca213bf0e78f106523e0fecbb718ffc3",
+    "includedFiles": 5,
+    "evidence": "details/pb-gfrd-pnc/EVIDENCE.md"
   },
   {
     "instance": "pb-grow22",
@@ -4585,9 +4737,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/pb-grow22/source.md",
     "summary": "details/pb-grow22/summary.md",
     "archive": "details/pb-grow22/pb-grow22-findings.tar.gz",
-    "archiveBytes": 3067,
-    "archiveSha256": "9182af859f294e36a46e0134b9f7be24d6c4440931905e714e40ff967a828d1a",
-    "includedFiles": 4
+    "archiveBytes": 3449,
+    "archiveSha256": "2a6f438895326c7c52bc156ce2b71f8a30e77bcbeee5de76a5832906e88f5779",
+    "includedFiles": 5,
+    "evidence": "details/pb-grow22/EVIDENCE.md"
   },
   {
     "instance": "pizza27i",
@@ -4615,9 +4768,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/pizza27i/source.md",
     "summary": "details/pizza27i/summary.md",
     "archive": "details/pizza27i/pizza27i-findings.tar.gz",
-    "archiveBytes": 3678,
-    "archiveSha256": "a9dffb002b864460e5fde2336ca295d6f51ce73dc98dbe9b5b5da7f4568cd25b",
-    "includedFiles": 4
+    "archiveBytes": 4028,
+    "archiveSha256": "e143c7a868a04c11d5189c9532b329a14837c5ec104fcc019686767c539213ca",
+    "includedFiles": 5,
+    "evidence": "details/pizza27i/EVIDENCE.md"
   },
   {
     "instance": "pizza78i",
@@ -4645,9 +4799,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/pizza78i/source.md",
     "summary": "details/pizza78i/summary.md",
     "archive": "details/pizza78i/pizza78i-findings.tar.gz",
-    "archiveBytes": 3336,
-    "archiveSha256": "c2955e4fec2e499c35baa75f49f5722ce6d27fd40acebf2ceaec550368bf3076",
-    "includedFiles": 4
+    "archiveBytes": 3710,
+    "archiveSha256": "56811e1b7aa204f32c2823792b4ae46e4228afb99a131e414920d0055860f142",
+    "includedFiles": 5,
+    "evidence": "details/pizza78i/EVIDENCE.md"
   },
   {
     "instance": "polygonpack3-15",
@@ -4675,9 +4830,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/polygonpack3-15/source.md",
     "summary": "details/polygonpack3-15/summary.md",
     "archive": "details/polygonpack3-15/polygonpack3-15-findings.tar.gz",
-    "archiveBytes": 2031,
-    "archiveSha256": "de20a9b99a6cccf2aaa63c9efe035e1514a1eb80e73f7589fd881372443f296b",
-    "includedFiles": 4
+    "archiveBytes": 2148,
+    "archiveSha256": "f1f3edbff7137673c3393f530b0d642809e2440acb3254a33c2ba352a0e6c596",
+    "includedFiles": 5,
+    "evidence": "details/polygonpack3-15/EVIDENCE.md"
   },
   {
     "instance": "polygonpack4-10",
@@ -4705,9 +4861,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/polygonpack4-10/summary.md",
     "archive": "details/polygonpack4-10/polygonpack4-10-findings.tar.gz",
-    "archiveBytes": 16078,
-    "archiveSha256": "51d3e9875f4299c13c7824ab171a27611b4ea0382a94e268210f7631735f5590",
-    "includedFiles": 4
+    "archiveBytes": 16311,
+    "archiveSha256": "b066c07e8a621ca42d96ada4dd9624b7c15084252025a42c47df5b27c0337ba9",
+    "includedFiles": 5,
+    "evidence": "details/polygonpack4-10/EVIDENCE.md"
   },
   {
     "instance": "polygonpack4-15",
@@ -4735,9 +4892,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/polygonpack4-15/source.md",
     "summary": "details/polygonpack4-15/summary.md",
     "archive": "details/polygonpack4-15/polygonpack4-15-findings.tar.gz",
-    "archiveBytes": 7392,
-    "archiveSha256": "05761cbd8daa48b2baacbf308181ce68101ad7508f37dbb36441dcfc34570e11",
-    "includedFiles": 4
+    "archiveBytes": 7219,
+    "archiveSha256": "a5932d747540ca71ef42c5c1cf059eede07a80cbfff7cd5009e95d87c971a0fe",
+    "includedFiles": 5,
+    "evidence": "details/polygonpack4-15/EVIDENCE.md"
   },
   {
     "instance": "polygonpack4-7",
@@ -4765,9 +4923,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/polygonpack4-7/source.md",
     "summary": "details/polygonpack4-7/summary.md",
     "archive": "details/polygonpack4-7/polygonpack4-7-findings.tar.gz",
-    "archiveBytes": 8049,
-    "archiveSha256": "f6b3f4e0047734a4c680d804b18bcf8fd3f4317cc1f5efb2c81134c6c3b37306",
-    "includedFiles": 4
+    "archiveBytes": 8441,
+    "archiveSha256": "31829a3be4ae7a6831c984ce68c73f39cc92820ff7d47cd2deab5e319242c28b",
+    "includedFiles": 5,
+    "evidence": "details/polygonpack4-7/EVIDENCE.md"
   },
   {
     "instance": "polygonpack5-15",
@@ -4795,9 +4954,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/polygonpack5-15/source.md",
     "summary": "details/polygonpack5-15/summary.md",
     "archive": "details/polygonpack5-15/polygonpack5-15-findings.tar.gz",
-    "archiveBytes": 7396,
-    "archiveSha256": "4414b492303d208db9050d17b491a142d4fc8ab4515af74c7878fde06a880079",
-    "includedFiles": 4
+    "archiveBytes": 7219,
+    "archiveSha256": "92052c4bcd308d82a8e82310b326bbb672ed3281e714bff22eb8d87745a0f6c4",
+    "includedFiles": 5,
+    "evidence": "details/polygonpack5-15/EVIDENCE.md"
   },
   {
     "instance": "proteindesign121hz512p19",
@@ -4825,9 +4985,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/proteindesign121hz512p19/source.md",
     "summary": "details/proteindesign121hz512p19/summary.md",
     "archive": "details/proteindesign121hz512p19/proteindesign121hz512p19-findings.tar.gz",
-    "archiveBytes": 3486,
-    "archiveSha256": "1935cb8d8a99a0d8633cd07079aa555d852bf236f2d554c51aac24b871bf1a94",
-    "includedFiles": 4
+    "archiveBytes": 3814,
+    "archiveSha256": "fa2f2ad5dd15cc7d141a1f9403ba318f332200358a018f4243c9945c5dafab93",
+    "includedFiles": 5,
+    "evidence": "details/proteindesign121hz512p19/EVIDENCE.md"
   },
   {
     "instance": "pythago7825",
@@ -4855,9 +5016,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/pythago7825/source.md",
     "summary": "details/pythago7825/summary.md",
     "archive": "details/pythago7825/pythago7825-findings.tar.gz",
-    "archiveBytes": 4356,
-    "archiveSha256": "1cf092bbe3e0b923a2ef8a5ecd7e7bed3bea3ff109196a83439ef87433e63c59",
-    "includedFiles": 4
+    "archiveBytes": 4677,
+    "archiveSha256": "cdd5541c3a758f45ed42c3a1e1558104cd9782d53084d6d629b077f418ad07e0",
+    "includedFiles": 5,
+    "evidence": "details/pythago7825/EVIDENCE.md"
   },
   {
     "instance": "r4l4-02-tree-bounds-50",
@@ -4885,9 +5047,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/r4l4-02-tree-bounds-50/summary.md",
     "archive": "details/r4l4-02-tree-bounds-50/r4l4-02-tree-bounds-50-findings.tar.gz",
-    "archiveBytes": 15899,
-    "archiveSha256": "667f73cf0bb9b232290b54aa4b70beca071f68408b74558eff3b08bc5e72ace2",
-    "includedFiles": 4
+    "archiveBytes": 16130,
+    "archiveSha256": "0c17d5a4b7bbdf3e81cba1b88d1a66da912d38f63bc7cff4c755d1935ada7ace",
+    "includedFiles": 5,
+    "evidence": "details/r4l4-02-tree-bounds-50/EVIDENCE.md"
   },
   {
     "instance": "ramos3",
@@ -4915,9 +5078,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/ramos3/source.md",
     "summary": "details/ramos3/summary.md",
     "archive": "details/ramos3/ramos3-findings.tar.gz",
-    "archiveBytes": 4276,
-    "archiveSha256": "53023615a7bbd3d4deba13224e8435c2bcdae0b08e8ce8dceefcb22a323df1c9",
-    "includedFiles": 4
+    "archiveBytes": 4647,
+    "archiveSha256": "194fdbe5ca7694646cd78624326266a94d02bb4a5bfd4336cf5d7c17c7565d62",
+    "includedFiles": 5,
+    "evidence": "details/ramos3/EVIDENCE.md"
   },
   {
     "instance": "rfds-4-days",
@@ -4945,9 +5109,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/rfds-4-days/source.md",
     "summary": "details/rfds-4-days/summary.md",
     "archive": "details/rfds-4-days/rfds-4-days-findings.tar.gz",
-    "archiveBytes": 3460,
-    "archiveSha256": "974ff2225dbae22b47d0b322801086454694b0d98ccd7f9105190dd83f9554fd",
-    "includedFiles": 4
+    "archiveBytes": 3814,
+    "archiveSha256": "874a8d8a0907262bf931ce2e94e2c5e704ff1339e21339ce2f0583bfa2f39599",
+    "includedFiles": 5,
+    "evidence": "details/rfds-4-days/EVIDENCE.md"
   },
   {
     "instance": "rmine11",
@@ -4975,9 +5140,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/rmine11/source.md",
     "summary": "details/rmine11/summary.md",
     "archive": "details/rmine11/rmine11-findings.tar.gz",
-    "archiveBytes": 4264,
-    "archiveSha256": "8892d62e45859185386522f9fb2f5db76555c4b6fed20e653cbd5e8789f889de",
-    "includedFiles": 4
+    "archiveBytes": 4611,
+    "archiveSha256": "49c9cfdfe3e55a837247a4e8da51c89b9be6b4a0b253bb4466b89cbec78f2fe3",
+    "includedFiles": 5,
+    "evidence": "details/rmine11/EVIDENCE.md"
   },
   {
     "instance": "rmine13",
@@ -5005,9 +5171,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/rmine13/source.md",
     "summary": "details/rmine13/summary.md",
     "archive": "details/rmine13/rmine13-findings.tar.gz",
-    "archiveBytes": 6530,
-    "archiveSha256": "f3a79dd45511aca169b571ea24eeb055bf19750d8932370bff952459c13a0a4c",
-    "includedFiles": 4
+    "archiveBytes": 6329,
+    "archiveSha256": "feb023896abcd973edef619c22a15c859d99ea91b17ceeac6f6bf961185dd90a",
+    "includedFiles": 5,
+    "evidence": "details/rmine13/EVIDENCE.md"
   },
   {
     "instance": "rmine15",
@@ -5035,9 +5202,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/rmine15/source.md",
     "summary": "details/rmine15/summary.md",
     "archive": "details/rmine15/rmine15-findings.tar.gz",
-    "archiveBytes": 3876,
-    "archiveSha256": "ccedac03499e12f080f4dd121e8a8177f696cc8ee2c4052cea93c3126357ff52",
-    "includedFiles": 4
+    "archiveBytes": 4212,
+    "archiveSha256": "1b9f7914b765cfcc5936965badc68f03543973a46c7b37ec93375ef48c8160fc",
+    "includedFiles": 5,
+    "evidence": "details/rmine15/EVIDENCE.md"
   },
   {
     "instance": "rmine21",
@@ -5065,9 +5233,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/rmine21/source.md",
     "summary": "details/rmine21/summary.md",
     "archive": "details/rmine21/rmine21-findings.tar.gz",
-    "archiveBytes": 4163,
-    "archiveSha256": "7a3315d808bd2b87191347bee3f05131827f433f8bfc82e465a4437809131a82",
-    "includedFiles": 4
+    "archiveBytes": 4474,
+    "archiveSha256": "b0e43b4e776d6492cedae8838164a79ee0fb4f17de9adc9ad7c3dbf820b0b219",
+    "includedFiles": 5,
+    "evidence": "details/rmine21/EVIDENCE.md"
   },
   {
     "instance": "rmine25",
@@ -5095,9 +5264,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/rmine25/source.md",
     "summary": "details/rmine25/summary.md",
     "archive": "details/rmine25/rmine25-findings.tar.gz",
-    "archiveBytes": 4264,
-    "archiveSha256": "97c18b853248256fae9b3f3b0da253d2b7a8979ea1407749d6a994f8cea6583e",
-    "includedFiles": 4
+    "archiveBytes": 4577,
+    "archiveSha256": "d2df0d4508589f665e11b41c63aad0ac6593cca1aba162e75421afbbf506440c",
+    "includedFiles": 5,
+    "evidence": "details/rmine25/EVIDENCE.md"
   },
   {
     "instance": "rocII-10-11",
@@ -5125,9 +5295,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/rocII-10-11/source.md",
     "summary": "details/rocII-10-11/summary.md",
     "archive": "details/rocII-10-11/rocII-10-11-findings.tar.gz",
-    "archiveBytes": 2087,
-    "archiveSha256": "44ac30493ba1c3227ba364f72045909a0b6a0365b3876c4196009878783dfa39",
-    "includedFiles": 4
+    "archiveBytes": 2202,
+    "archiveSha256": "4021805d53b59079e5de87804085258ddaefa231132b48e52bc003b66f9fa40b",
+    "includedFiles": 5,
+    "evidence": "details/rocII-10-11/EVIDENCE.md"
   },
   {
     "instance": "rocII-8-11",
@@ -5155,9 +5326,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/rocII-8-11/summary.md",
     "archive": "details/rocII-8-11/rocII-8-11-findings.tar.gz",
-    "archiveBytes": 16016,
-    "archiveSha256": "1fd4ade97fa671339a11929f5d41a66fd426aec1efe8a2b0ca9bd910d8093d69",
-    "includedFiles": 4
+    "archiveBytes": 16245,
+    "archiveSha256": "95247eaa45a52fb132b5439a46fb38f706117fd65b33c2007e2c62d50a7dda9a",
+    "includedFiles": 5,
+    "evidence": "details/rocII-8-11/EVIDENCE.md"
   },
   {
     "instance": "rwth-timetable",
@@ -5185,9 +5357,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/rwth-timetable/source.md",
     "summary": "details/rwth-timetable/summary.md",
     "archive": "details/rwth-timetable/rwth-timetable-findings.tar.gz",
-    "archiveBytes": 3544,
-    "archiveSha256": "c9e4aeabecc0f713341f694e0b9d220285a4e092d5637b4e99b2d0327420a150",
-    "includedFiles": 4
+    "archiveBytes": 3873,
+    "archiveSha256": "382d7f663b01c485f2116f0421edb5cd3bab6cce76fa28fb4a8d28b4dfb9e225",
+    "includedFiles": 5,
+    "evidence": "details/rwth-timetable/EVIDENCE.md"
   },
   {
     "instance": "s82",
@@ -5215,9 +5388,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/s82/source.md",
     "summary": "details/s82/summary.md",
     "archive": "details/s82/s82-findings.tar.gz",
-    "archiveBytes": 3022,
-    "archiveSha256": "8c59b0f5e2da97e03503f7367e03adf4c99ccaf5fa2e8206f692d2cf87655f20",
-    "includedFiles": 4
+    "archiveBytes": 3399,
+    "archiveSha256": "9bec4a302f8d00de135a626a47374ca6b664e5863d8720ab568f32e53dbb1c00",
+    "includedFiles": 5,
+    "evidence": "details/s82/EVIDENCE.md"
   },
   {
     "instance": "scpj4scip",
@@ -5245,9 +5419,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/scpj4scip/source.md",
     "summary": "details/scpj4scip/summary.md",
     "archive": "details/scpj4scip/scpj4scip-findings.tar.gz",
-    "archiveBytes": 3251,
-    "archiveSha256": "ea966ffd11c221e8ceff0d5fb2a83269640a8827fd76c011c7de4806c354e6c4",
-    "includedFiles": 4
+    "archiveBytes": 3579,
+    "archiveSha256": "0b02c10d3164567877aa3ff911635c1d67782a58e52e6c6c277a00e5da3b5101",
+    "includedFiles": 5,
+    "evidence": "details/scpj4scip/EVIDENCE.md"
   },
   {
     "instance": "scpk4",
@@ -5275,9 +5450,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/scpk4/source.md",
     "summary": "details/scpk4/summary.md",
     "archive": "details/scpk4/scpk4-findings.tar.gz",
-    "archiveBytes": 3098,
-    "archiveSha256": "c26db23b645e77e6c81daae882dc70b2e0ea8c2468891861fffe6d66687ee1a2",
-    "includedFiles": 4
+    "archiveBytes": 3431,
+    "archiveSha256": "cb0d5ced1dbe620820662014d5e831ef65c5f77861993927df61757320f13ac3",
+    "includedFiles": 5,
+    "evidence": "details/scpk4/EVIDENCE.md"
   },
   {
     "instance": "scpl4",
@@ -5305,9 +5481,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/scpl4/source.md",
     "summary": "details/scpl4/summary.md",
     "archive": "details/scpl4/scpl4-findings.tar.gz",
-    "archiveBytes": 5251,
-    "archiveSha256": "985cd1d77488abd68c912f4c7a3728c1742f06e5600dc24e35bf0c67d639353c",
-    "includedFiles": 4
+    "archiveBytes": 5715,
+    "archiveSha256": "12be533fda53210d6a10935a3220b2a355639367ab77deca3c9d45e6efe0b2b8",
+    "includedFiles": 5,
+    "evidence": "details/scpl4/EVIDENCE.md"
   },
   {
     "instance": "scpm1",
@@ -5335,9 +5512,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/scpm1/summary.md",
     "archive": "details/scpm1/scpm1-findings.tar.gz",
-    "archiveBytes": 16106,
-    "archiveSha256": "01f1936db1e3aafdb2b93efc7864c89e3316034f28cd29f042f9bbbff02193fe",
-    "includedFiles": 4
+    "archiveBytes": 16338,
+    "archiveSha256": "e163723fdd50e2e53623d620c948db96befc9625f7a79e818342e52930b97ade",
+    "includedFiles": 5,
+    "evidence": "details/scpm1/EVIDENCE.md"
   },
   {
     "instance": "scpn2",
@@ -5365,9 +5543,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/scpn2/source.md",
     "summary": "details/scpn2/summary.md",
     "archive": "details/scpn2/scpn2-findings.tar.gz",
-    "archiveBytes": 3437,
-    "archiveSha256": "a052b3b318501807f3e545cf649bff01b4728785a65dec2e01b5b66fe97336dd",
-    "includedFiles": 4
+    "archiveBytes": 3817,
+    "archiveSha256": "dcc7bf4d71b08b3837b58b690e18239f24d8c322ac7a29bced20d6ef7d58675d",
+    "includedFiles": 5,
+    "evidence": "details/scpn2/EVIDENCE.md"
   },
   {
     "instance": "sct1",
@@ -5395,9 +5574,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/sct1/summary.md",
     "archive": "details/sct1/sct1-findings.tar.gz",
-    "archiveBytes": 16000,
-    "archiveSha256": "4e1cc2ed450da0617a73afd789661609961fd9b01139dab630202f97ad866c19",
-    "includedFiles": 4
+    "archiveBytes": 16229,
+    "archiveSha256": "b4d4a50ef457dd06bf9cd1ef587aeb155311cc79a840a8792ffdcc9ec56e4bc9",
+    "includedFiles": 5,
+    "evidence": "details/sct1/EVIDENCE.md"
   },
   {
     "instance": "sct5",
@@ -5425,9 +5605,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/sct5/source.md",
     "summary": "details/sct5/summary.md",
     "archive": "details/sct5/sct5-findings.tar.gz",
-    "archiveBytes": 2012,
-    "archiveSha256": "155ae7061fa45f78e4eb6b1ee88762a56bc2412bd67403941b340a8a6fb9e914",
-    "includedFiles": 4
+    "archiveBytes": 2129,
+    "archiveSha256": "de26a5ea510749b082cc47cbd561126e779eab9f6423c2f32f388e4365f54d65",
+    "includedFiles": 5,
+    "evidence": "details/sct5/EVIDENCE.md"
   },
   {
     "instance": "seqsolve1",
@@ -5455,9 +5636,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/seqsolve1/summary.md",
     "archive": "details/seqsolve1/seqsolve1-findings.tar.gz",
-    "archiveBytes": 15964,
-    "archiveSha256": "db9717caa8e4d8cf850625a15756cad79cdf7d0d51220187fde0e85fe9d07f45",
-    "includedFiles": 4
+    "archiveBytes": 16193,
+    "archiveSha256": "56ede069f2556ba1ba074152360d239de1e4b0f63261787629d4d62f8794a811",
+    "includedFiles": 5,
+    "evidence": "details/seqsolve1/EVIDENCE.md"
   },
   {
     "instance": "seqsolve2short4288",
@@ -5485,9 +5667,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/seqsolve2short4288/source.md",
     "summary": "details/seqsolve2short4288/summary.md",
     "archive": "details/seqsolve2short4288/seqsolve2short4288-findings.tar.gz",
-    "archiveBytes": 3544,
-    "archiveSha256": "76813280febbc8a17103288668173a665b3a92e6cd5f1bd62b8d0be167264d33",
-    "includedFiles": 4
+    "archiveBytes": 3917,
+    "archiveSha256": "79a194d5cc0299da902e8d165cc0bea3350ba875f0bd6c0d902cb985cd067322",
+    "includedFiles": 5,
+    "evidence": "details/seqsolve2short4288/EVIDENCE.md"
   },
   {
     "instance": "seqsolve3short4288excess384",
@@ -5515,9 +5698,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/seqsolve3short4288excess384/source.md",
     "summary": "details/seqsolve3short4288excess384/summary.md",
     "archive": "details/seqsolve3short4288excess384/seqsolve3short4288excess384-findings.tar.gz",
-    "archiveBytes": 3493,
-    "archiveSha256": "527c34d7f94f6e1b466f61587171c00ac48941c9760534152c361ea990698b16",
-    "includedFiles": 4
+    "archiveBytes": 3865,
+    "archiveSha256": "4d1b5af04e9ca12039871c943daef3daa6d5579b6d7ebeaa15e243350d1ebe59",
+    "includedFiles": 5,
+    "evidence": "details/seqsolve3short4288excess384/EVIDENCE.md"
   },
   {
     "instance": "set3-09",
@@ -5545,9 +5729,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/set3-09/source.md",
     "summary": "details/set3-09/summary.md",
     "archive": "details/set3-09/set3-09-findings.tar.gz",
-    "archiveBytes": 6360,
-    "archiveSha256": "3bee2513cd4533f9bfb9022b33c5dd51627adee20bb9e04faebd07ab9fe0fa07",
-    "includedFiles": 4
+    "archiveBytes": 6226,
+    "archiveSha256": "5ef9570feee8484ed208295c749985b62c21934f686e8bd5a2f41db11d30aaa8",
+    "includedFiles": 5,
+    "evidence": "details/set3-09/EVIDENCE.md"
   },
   {
     "instance": "set3-16",
@@ -5575,9 +5760,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/set3-16/source.md",
     "summary": "details/set3-16/summary.md",
     "archive": "details/set3-16/set3-16-findings.tar.gz",
-    "archiveBytes": 4193,
-    "archiveSha256": "d6181f237196faf60c0d247de805ba02e944440ab04a4a6881323e2980236ae2",
-    "includedFiles": 4
+    "archiveBytes": 4518,
+    "archiveSha256": "d3101c8372640438a791ba3eaf7bcd0a7ebe5f3fa24c0388277406ef128b7cf0",
+    "includedFiles": 5,
+    "evidence": "details/set3-16/EVIDENCE.md"
   },
   {
     "instance": "shipsched",
@@ -5605,9 +5791,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/shipsched/summary.md",
     "archive": "details/shipsched/shipsched-findings.tar.gz",
-    "archiveBytes": 16046,
-    "archiveSha256": "e1212880456f7b0cf74ad68a7466fd07bc71d63b03c42c5f158b0085df9fa5a8",
-    "includedFiles": 4
+    "archiveBytes": 16440,
+    "archiveSha256": "694a6214262bc38681a4f1d6993d2e91b50db001cf56bd38774c441bf53c2b96",
+    "includedFiles": 5,
+    "evidence": "details/shipsched/EVIDENCE.md"
   },
   {
     "instance": "shs1014",
@@ -5635,9 +5822,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/shs1014/source.md",
     "summary": "details/shs1014/summary.md",
     "archive": "details/shs1014/shs1014-findings.tar.gz",
-    "archiveBytes": 3593,
-    "archiveSha256": "75795996e695d9e2c2c686ebc90cd71ebd012175cf8cfb12cc077aee8a6b9d6a",
-    "includedFiles": 4
+    "archiveBytes": 3971,
+    "archiveSha256": "ca1c9b108b091dfd3afe073b863c0f32e5c08a3103c3fe4f6896297c2253a697",
+    "includedFiles": 5,
+    "evidence": "details/shs1014/EVIDENCE.md"
   },
   {
     "instance": "shs1042",
@@ -5665,9 +5853,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/shs1042/source.md",
     "summary": "details/shs1042/summary.md",
     "archive": "details/shs1042/shs1042-findings.tar.gz",
-    "archiveBytes": 6599,
-    "archiveSha256": "f5e7672465a2fbca0ea7772cd25b1a4aca8586a919ce0e6eef6616d0fa18175e",
-    "includedFiles": 4
+    "archiveBytes": 7108,
+    "archiveSha256": "247599e695afb0d7c3567d49651fadfc9708fb508920525dbf650d5f229a91fc",
+    "includedFiles": 5,
+    "evidence": "details/shs1042/EVIDENCE.md"
   },
   {
     "instance": "siena1",
@@ -5695,9 +5884,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/siena1/source.md",
     "summary": "details/siena1/summary.md",
     "archive": "details/siena1/siena1-findings.tar.gz",
-    "archiveBytes": 3369,
-    "archiveSha256": "c9919f2b0f3a7deee6e6b72703bc2254b35eb07793fdefea169a08f500ad4bd2",
-    "includedFiles": 4
+    "archiveBytes": 3563,
+    "archiveSha256": "61fa689b31c6ebbc68143e0eb0947a9a8366fe68345c3de0e135f7ef7eb40ff0",
+    "includedFiles": 5,
+    "evidence": "details/siena1/EVIDENCE.md"
   },
   {
     "instance": "sing11",
@@ -5725,9 +5915,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/sing11/source.md",
     "summary": "details/sing11/summary.md",
     "archive": "details/sing11/sing11-findings.tar.gz",
-    "archiveBytes": 4550,
-    "archiveSha256": "835ddbd147a4d92b342c91462dc6dcec5d3db9a2ad0e484e7d9b43212b356e36",
-    "includedFiles": 4
+    "archiveBytes": 4940,
+    "archiveSha256": "621c2d6128f67b1d06c02918b523e629598868bb8bfe8c459682a654ef6a9a0f",
+    "includedFiles": 5,
+    "evidence": "details/sing11/EVIDENCE.md"
   },
   {
     "instance": "sing17",
@@ -5755,9 +5946,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/sing17/source.md",
     "summary": "details/sing17/summary.md",
     "archive": "details/sing17/sing17-findings.tar.gz",
-    "archiveBytes": 4351,
-    "archiveSha256": "567654210fcaf1db981a40223c03a62828fe41883f320ac651f31be906d3e7b2",
-    "includedFiles": 4
+    "archiveBytes": 4686,
+    "archiveSha256": "ee057eff8bacc56f2f80f8c2d00471f3c65e53a85a0585e01a56216ee39c22cf",
+    "includedFiles": 5,
+    "evidence": "details/sing17/EVIDENCE.md"
   },
   {
     "instance": "sing5",
@@ -5785,9 +5977,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/sing5/source.md",
     "summary": "details/sing5/summary.md",
     "archive": "details/sing5/sing5-findings.tar.gz",
-    "archiveBytes": 5314,
-    "archiveSha256": "d43810c95f8209cef057a4adc3c054de55650404935daf556056e2ccd00bcf1d",
-    "includedFiles": 4
+    "archiveBytes": 5670,
+    "archiveSha256": "b4438e4a9f9a906a82ed5d257c0aef44231555c6ce0ba8d08a48804ec77f5225",
+    "includedFiles": 5,
+    "evidence": "details/sing5/EVIDENCE.md"
   },
   {
     "instance": "snp-04-052-052",
@@ -5815,9 +6008,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/snp-04-052-052/source.md",
     "summary": "details/snp-04-052-052/summary.md",
     "archive": "details/snp-04-052-052/snp-04-052-052-findings.tar.gz",
-    "archiveBytes": 3282,
-    "archiveSha256": "783b7b141501a97d6e88704b6749d5ecc77f2075a5d289d30d565a05c5ccfd39",
-    "includedFiles": 4
+    "archiveBytes": 3610,
+    "archiveSha256": "60227085a008351921c7db42fb0fe43f3be16e6e9a502e8f1c25e9280b61077f",
+    "includedFiles": 5,
+    "evidence": "details/snp-04-052-052/EVIDENCE.md"
   },
   {
     "instance": "snp-06-004-052",
@@ -5845,9 +6039,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/snp-06-004-052/source.md",
     "summary": "details/snp-06-004-052/summary.md",
     "archive": "details/snp-06-004-052/snp-06-004-052-findings.tar.gz",
-    "archiveBytes": 3725,
-    "archiveSha256": "253941139c165611f4197576474f675dde77136b7084b09be1ccbc4cb97ebe2f",
-    "includedFiles": 4
+    "archiveBytes": 4045,
+    "archiveSha256": "60c82a9b31faf1a395ee36084ce29604b51815c74aa995fd120812f0002f990a",
+    "includedFiles": 5,
+    "evidence": "details/snp-06-004-052/EVIDENCE.md"
   },
   {
     "instance": "snp-10-004-052",
@@ -5875,9 +6070,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/snp-10-004-052/source.md",
     "summary": "details/snp-10-004-052/summary.md",
     "archive": "details/snp-10-004-052/snp-10-004-052-findings.tar.gz",
-    "archiveBytes": 3606,
-    "archiveSha256": "7e0b78fd474af67719b51545f385c18bdcd67dc54a10d64b10b85cdcc99d096c",
-    "includedFiles": 4
+    "archiveBytes": 3930,
+    "archiveSha256": "39fd6c5f582690bc4d444cc8c7f5c1d92218d073586a656b334836f2c4ced7b0",
+    "includedFiles": 5,
+    "evidence": "details/snp-10-004-052/EVIDENCE.md"
   },
   {
     "instance": "snp-10-052-052",
@@ -5905,9 +6101,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/snp-10-052-052/source.md",
     "summary": "details/snp-10-052-052/summary.md",
     "archive": "details/snp-10-052-052/snp-10-052-052-findings.tar.gz",
-    "archiveBytes": 2363,
-    "archiveSha256": "af8e96566cc5ede832aa638f2159363fa45cff50619239b353a44ae9f25d0e53",
-    "includedFiles": 4
+    "archiveBytes": 2738,
+    "archiveSha256": "b3b9ff68ea04b5da05f8248f8de49cce67fc9223a8b1596a611723bd91a5158b",
+    "includedFiles": 5,
+    "evidence": "details/snp-10-052-052/EVIDENCE.md"
   },
   {
     "instance": "sorrell7",
@@ -5935,9 +6132,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/sorrell7/source.md",
     "summary": "details/sorrell7/summary.md",
     "archive": "details/sorrell7/sorrell7-findings.tar.gz",
-    "archiveBytes": 5262,
-    "archiveSha256": "94dddb11c753b333c4e6dac58900d02ba908dfb41f1bb1b30a772a7b584870ce",
-    "includedFiles": 4
+    "archiveBytes": 5637,
+    "archiveSha256": "7c77146cee1c603e0d33292958962d81f35638194efa40889ab8d6918ed1c2f1",
+    "includedFiles": 5,
+    "evidence": "details/sorrell7/EVIDENCE.md"
   },
   {
     "instance": "splan1",
@@ -5965,9 +6163,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/splan1/source.md",
     "summary": "details/splan1/summary.md",
     "archive": "details/splan1/splan1-findings.tar.gz",
-    "archiveBytes": 2132,
-    "archiveSha256": "64fd91a5d19bc51cb3e7edfcfac6666ad329955d0bcbc7cc26e620374aef3a51",
-    "includedFiles": 4
+    "archiveBytes": 2239,
+    "archiveSha256": "6f8c0b6520d6f217856fbd9020c2d87b8c3d0e13d717df6bd80e6d98e44642df",
+    "includedFiles": 5,
+    "evidence": "details/splan1/EVIDENCE.md"
   },
   {
     "instance": "stockholm",
@@ -5995,9 +6194,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/stockholm/summary.md",
     "archive": "details/stockholm/stockholm-findings.tar.gz",
-    "archiveBytes": 16022,
-    "archiveSha256": "c426a4326ec5e977183f063e95455922a9053ddb34b486bc4cdc73d51b4bb7c6",
-    "includedFiles": 4
+    "archiveBytes": 16251,
+    "archiveSha256": "74d4d792cf5af49f07a6aa01d20565e6ec4399567f3c49aec833981cc457271a",
+    "includedFiles": 5,
+    "evidence": "details/stockholm/EVIDENCE.md"
   },
   {
     "instance": "supportcase22",
@@ -6025,9 +6225,10 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/supportcase22/summary.md",
     "archive": "details/supportcase22/supportcase22-findings.tar.gz",
-    "archiveBytes": 15982,
-    "archiveSha256": "988345b3a831efe78aa4f850478524a2970d82be4a293f4eaeda4e752e371a7b",
-    "includedFiles": 4
+    "archiveBytes": 16212,
+    "archiveSha256": "1ee52154f8dbc8719290b9f34866f114ea380b74169803833401d17a60a64d2e",
+    "includedFiles": 5,
+    "evidence": "details/supportcase22/EVIDENCE.md"
   },
   {
     "instance": "supportcase23",
@@ -6055,9 +6256,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/supportcase23/source.md",
     "summary": "details/supportcase23/summary.md",
     "archive": "details/supportcase23/supportcase23-findings.tar.gz",
-    "archiveBytes": 3513,
-    "archiveSha256": "957e7212e382b4b745aca9728dc3c8481e28607847fb51bc4db0d217d8995dee",
-    "includedFiles": 4
+    "archiveBytes": 3835,
+    "archiveSha256": "ea0c59b1375ae47cfce04272bbfe352fecab3a303a6b42138aadd59acd9acb58",
+    "includedFiles": 5,
+    "evidence": "details/supportcase23/EVIDENCE.md"
   },
   {
     "instance": "supportcase30",
@@ -6085,9 +6287,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/supportcase30/source.md",
     "summary": "details/supportcase30/summary.md",
     "archive": "details/supportcase30/supportcase30-findings.tar.gz",
-    "archiveBytes": 3502,
-    "archiveSha256": "eb6f5b66368181412f920c43eafed763374c0c1a2c1b304eb9638c302d0b9921",
-    "includedFiles": 4
+    "archiveBytes": 3847,
+    "archiveSha256": "15e66185c667f15012f209a99312509344b4075e23978dfae61386f4a36fa3da",
+    "includedFiles": 5,
+    "evidence": "details/supportcase30/EVIDENCE.md"
   },
   {
     "instance": "supportcase31",
@@ -6115,9 +6318,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/supportcase31/source.md",
     "summary": "details/supportcase31/summary.md",
     "archive": "details/supportcase31/supportcase31-findings.tar.gz",
-    "archiveBytes": 3550,
-    "archiveSha256": "891ef86ab11632be11de9578cbaa3914997ccd6dc6983d06dd502279b8ffa53c",
-    "includedFiles": 4
+    "archiveBytes": 3877,
+    "archiveSha256": "174d8dc7737f056ee3ad31dd64f820f4074f80cefc1a0c12235f7bc79cf66756",
+    "includedFiles": 5,
+    "evidence": "details/supportcase31/EVIDENCE.md"
   },
   {
     "instance": "supportcase35",
@@ -6145,9 +6349,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/supportcase35/source.md",
     "summary": "details/supportcase35/summary.md",
     "archive": "details/supportcase35/supportcase35-findings.tar.gz",
-    "archiveBytes": 4784,
-    "archiveSha256": "a8fa89e265069649b6349ff5ce2c5b3e4459039f9c04431873549297d4ab5201",
-    "includedFiles": 4
+    "archiveBytes": 5132,
+    "archiveSha256": "f8fc17c55daf1f43e08ee760cbc7118635cdc04214c24bea1ad9cba215111cab",
+    "includedFiles": 5,
+    "evidence": "details/supportcase35/EVIDENCE.md"
   },
   {
     "instance": "supportcase38",
@@ -6175,9 +6380,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/supportcase38/source.md",
     "summary": "details/supportcase38/summary.md",
     "archive": "details/supportcase38/supportcase38-findings.tar.gz",
-    "archiveBytes": 4660,
-    "archiveSha256": "3efad31e98fd38dedf5bc848db4f56821107fa5ad1fe1d966f74242bb2dfefca",
-    "includedFiles": 4
+    "archiveBytes": 4972,
+    "archiveSha256": "5dbc442054269f8a57c71e88407d4a676b2d0c022f57b0d393035f0cc62762f1",
+    "includedFiles": 5,
+    "evidence": "details/supportcase38/EVIDENCE.md"
   },
   {
     "instance": "supportcase39",
@@ -6205,9 +6411,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/supportcase39/source.md",
     "summary": "details/supportcase39/summary.md",
     "archive": "details/supportcase39/supportcase39-findings.tar.gz",
-    "archiveBytes": 3049,
-    "archiveSha256": "d409668f57a91c02888c824508d55fbf43ffe7340a623b59d9230dfdb04010b2",
-    "includedFiles": 4
+    "archiveBytes": 3734,
+    "archiveSha256": "c6efd4061bc7468dac881b262745ebe514dc2ec6957e1ee2be2fe5cf6baa2de2",
+    "includedFiles": 5,
+    "evidence": "details/supportcase39/EVIDENCE.md"
   },
   {
     "instance": "supportcase41",
@@ -6235,9 +6442,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/supportcase41/source.md",
     "summary": "details/supportcase41/summary.md",
     "archive": "details/supportcase41/supportcase41-findings.tar.gz",
-    "archiveBytes": 3592,
-    "archiveSha256": "ab38a636b48da320ff846063926d21db1995acd10667cb1c8388ab661412e196",
-    "includedFiles": 4
+    "archiveBytes": 3913,
+    "archiveSha256": "299fab84d7387c35f9985903b067fab43a373ea25627b27ef2429d7f9c8aed02",
+    "includedFiles": 5,
+    "evidence": "details/supportcase41/EVIDENCE.md"
   },
   {
     "instance": "t1717",
@@ -6265,9 +6473,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/t1717/source.md",
     "summary": "details/t1717/summary.md",
     "archive": "details/t1717/t1717-findings.tar.gz",
-    "archiveBytes": 3334,
-    "archiveSha256": "eb8fde63384245120a9cd5f7d45ce13937b9062c25f63167504cfe90393e53f9",
-    "includedFiles": 4
+    "archiveBytes": 3658,
+    "archiveSha256": "3e8c988cef7349f8491acbeb3dafe4338ef7395fa529c76143de62b084b8c503",
+    "includedFiles": 5,
+    "evidence": "details/t1717/EVIDENCE.md"
   },
   {
     "instance": "t1722",
@@ -6295,9 +6504,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/t1722/source.md",
     "summary": "details/t1722/summary.md",
     "archive": "details/t1722/t1722-findings.tar.gz",
-    "archiveBytes": 2385,
-    "archiveSha256": "d4bc58ea51c3b4bbb16c871f1904336c6342f57d8490d026edf537dcf49935eb",
-    "includedFiles": 4
+    "archiveBytes": 2573,
+    "archiveSha256": "ef2975534691c1a3a55da9f93af39aaf171fa21a4ff2c621ef68f69fba981019",
+    "includedFiles": 5,
+    "evidence": "details/t1722/EVIDENCE.md"
   },
   {
     "instance": "tokyometro",
@@ -6325,9 +6535,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/tokyometro/source.md",
     "summary": "details/tokyometro/summary.md",
     "archive": "details/tokyometro/tokyometro-findings.tar.gz",
-    "archiveBytes": 3173,
-    "archiveSha256": "211efd52536d56ae3214b6d912ea96526d91831ad4cf7220eba79fbe28edaeae",
-    "includedFiles": 4
+    "archiveBytes": 3397,
+    "archiveSha256": "1591bdb69a9fde2ec0281183b7a74c019d03ee4c594bc51034a0b445f6122a15",
+    "includedFiles": 5,
+    "evidence": "details/tokyometro/EVIDENCE.md"
   },
   {
     "instance": "tpl-tub-ws1617",
@@ -6355,9 +6566,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/tpl-tub-ws1617/source.md",
     "summary": "details/tpl-tub-ws1617/summary.md",
     "archive": "details/tpl-tub-ws1617/tpl-tub-ws1617-findings.tar.gz",
-    "archiveBytes": 3571,
-    "archiveSha256": "976c591d1a052d86da17a82d5cbcc77b39fb32052475646a61b51998f8c06b92",
-    "includedFiles": 4
+    "archiveBytes": 3944,
+    "archiveSha256": "fb40c67e2bd830967335d2ecc5321c4d1545ce097f78194dac272673ab975978",
+    "includedFiles": 5,
+    "evidence": "details/tpl-tub-ws1617/EVIDENCE.md"
   },
   {
     "instance": "uccase10",
@@ -6385,9 +6597,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/uccase10/source.md",
     "summary": "details/uccase10/summary.md",
     "archive": "details/uccase10/uccase10-findings.tar.gz",
-    "archiveBytes": 1973,
-    "archiveSha256": "d9eee1ba7e8c064403b51bd24ed55a25987f37e96bcafc1febc1aebe4a66fd97",
-    "includedFiles": 4
+    "archiveBytes": 2127,
+    "archiveSha256": "4eb53528a38d0c255cca6fd1a1bb03c7e90c7772189fc7c9b8b036bc45efc5dc",
+    "includedFiles": 5,
+    "evidence": "details/uccase10/EVIDENCE.md"
   },
   {
     "instance": "xmas10",
@@ -6415,9 +6628,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/xmas10/source.md",
     "summary": "details/xmas10/summary.md",
     "archive": "details/xmas10/xmas10-findings.tar.gz",
-    "archiveBytes": 5574,
-    "archiveSha256": "19c243d087724455ab5ba91015cb930d7187345d12801f3b91a3ed7e05d56fb9",
-    "includedFiles": 4
+    "archiveBytes": 5931,
+    "archiveSha256": "d3dd4724be9b8e90ebc5e2ab351a06e9d85f87b2d436f202c80f21bdd15970e8",
+    "includedFiles": 5,
+    "evidence": "details/xmas10/EVIDENCE.md"
   },
   {
     "instance": "xmas10-2",
@@ -6445,9 +6659,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/xmas10-2/source.md",
     "summary": "details/xmas10-2/summary.md",
     "archive": "details/xmas10-2/xmas10-2-findings.tar.gz",
-    "archiveBytes": 3015,
-    "archiveSha256": "05fdbda8c2effbb9697127344d531bd7d9135088c8eb6001279d801eb52e166c",
-    "includedFiles": 4
+    "archiveBytes": 3297,
+    "archiveSha256": "daf76919e610114e5f02fdf42dff4cacf5fa32fae173b092985c8b7f0accb9db",
+    "includedFiles": 5,
+    "evidence": "details/xmas10-2/EVIDENCE.md"
   },
   {
     "instance": "z26",
@@ -6475,9 +6690,10 @@
     "sourceUrl": "https://llm4mip.github.io/instances/details/z26/source.md",
     "summary": "details/z26/summary.md",
     "archive": "details/z26/z26-findings.tar.gz",
-    "archiveBytes": 5192,
-    "archiveSha256": "1dadb7a8c0eda691c8a629fbf399966a56ba937c1835f5f2f2626011560a1993",
-    "includedFiles": 4
+    "archiveBytes": 5553,
+    "archiveSha256": "8df8241c6f32c652fe5fa0ed8154c622060a3d9a2f52c569addb9986326b7490",
+    "includedFiles": 5,
+    "evidence": "details/z26/EVIDENCE.md"
   },
   {
     "instance": "zeil",
@@ -6505,8 +6721,9 @@
     "sourceUrl": "https://llm4mip.github.io/data/research-evidence/per_instance_comparison.csv",
     "summary": "details/zeil/summary.md",
     "archive": "details/zeil/zeil-findings.tar.gz",
-    "archiveBytes": 15917,
-    "archiveSha256": "a2c3f1ff90b05346ec0aa6dac28deaf6cb7fc84ab15e37fc0f448bdd225e83af",
-    "includedFiles": 4
+    "archiveBytes": 16147,
+    "archiveSha256": "e9d61abda48588eb7229aeab2dc23d5ec8d1807cb11753a7e21f096b2844a138",
+    "includedFiles": 5,
+    "evidence": "details/zeil/EVIDENCE.md"
   }
 ]

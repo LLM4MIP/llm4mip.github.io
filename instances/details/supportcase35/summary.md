@@ -2,6 +2,8 @@
 
 Result snapshot: 2026-10-06.
 
+[Evidence and reproduction notes](EVIDENCE.md)
+
 ## Current result
 
 - Conclusion: Unbounded
@@ -34,3 +36,5 @@ The result bundle contains this summary, the result data, the source research re
 and the project license. Numerical and tolerance-based conclusions retain their
 stated qualifications. The source-model qualification for tagus is recorded in its
 own result. These are project results against fixed baselines.
+
+The bundle also includes the evidence and reproduction notes linked above.
