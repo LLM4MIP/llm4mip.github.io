@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An exact optimality certificate for allcolor58, using 42 covering rows and a shipment plan that attains the bound.">
+  <title>Parity-Based Covering Inequalities | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../assets/site.css?v=20261128-related-works-inline-arrows">
+  <link rel="stylesheet" href="../assets/case-study.css?v=20261201-listing-layout">
+</head>
+<body class="detail-page case-study-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../"><img class="brand-icon" src="../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../">Overview</a>
+        <a href="../instances/">Instances</a>
+        <a href="../skill/">Skill comparison</a>
+        <a href="./">Case study</a>
+        <a href="../related-works/">Recent works</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <div class="hero-inner">
+        <a class="case-study-back" href="./"><span class="case-back-arrow" aria-hidden="true"></span>Case study</a>
+        <h1 id="case-post-title">Parity-Based Covering Inequalities</h1>
+        <p class="dek">An exact optimality certificate for MIPLIB instance <code>allcolor58</code></p>
+        <p class="case-auditor">Auditor: Yicheng Huang <span aria-hidden="true">·</span> <time datetime="2026-12-09">Dec 9, 2026</time></p>
+        <div class="case-proof-downloads">
+          <a class="case-resource-link" href="https://miplib.zib.de/instance_details_allcolor58.html">MIPLIB instance record <span class="case-resource-arrow" aria-hidden="true">↗</span></a>
+          <a class="case-resource-link" href="../instances/details/allcolor58/allcolor58-findings.tar.gz" download>Instance findings <span class="case-resource-format">TAR.GZ</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page-shell" tabindex="-1">
+    <article class="case-post" aria-labelledby="case-post-title">
+      <section aria-labelledby="covering-heading">
+        <h2 id="covering-heading">The objective and the covering constraints</h2>
+        <p>The exact optimum is <strong>42</strong>. Adding 42 constraints from the original model gives the lower bound, and a complete shipment plan attains it.</p>
+        <p>The model ships 24 types of T-shirts to 58 stores using shared box configurations. Let <i>I</i> be the set of shirt types and <i>S</i> the set of stores. For each type <i>i</i> and store <i>j</i>, the original MPS columns <code>o(i,j)</code> and <code>u(i,j)</code> represent the nonnegative surplus and shortage. The objective charges 1 per extra shirt and 10 per missing shirt.</p>
+        <div class="case-equation">
+          <math display="block">
+            <mi>f</mi><mo>=</mo><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><mi>S</mi></mrow></munder><munder><mo>∑</mo><mrow><mi>i</mi><mo>∈</mo><mi>I</mi></mrow></munder>
+            <mo>(</mo><msub><mi>o</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>+</mo><mn>10</mn><msub><mi>u</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>)</mo><mo>.</mo>
+          </math>
+        </div>
+        <p>Every box holds an even number of shirts, so a shipment made up of whole boxes also has an even total. Exactly 42 stores have odd total demand. Each must therefore receive at least one shirt too many or too few. The original MPS encodes this requirement in rows <code>c1</code> through <code>c42</code>, one for each store in the set <i>J</i> of odd-demand stores.</p>
+        <div class="case-equation">
+          <math display="block">
+            <msub><mi>h</mi><mi>j</mi></msub><mo>=</mo><munder><mo>∑</mo><mrow><mi>i</mi><mo>∈</mo><mi>I</mi></mrow></munder><mo>(</mo><msub><mi>o</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>+</mo><msub><mi>u</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>)</mo>
+            <mo>≥</mo><mn>1</mn><mo>,</mo><mspace width="1em"/><mi>j</mi><mo>∈</mo><mi>J</mi><mo>.</mo>
+          </math>
+        </div>
+        <p>For example, <code>c5</code> is the covering row for store 6. <a href="https://www.dei.unipd.it/~salvagni/pdf/prepack.pdf#page=5">Prepack formulation, equation (18)</a></p>
+      </section>
+
+      <section aria-labelledby="lower-bound-heading">
+        <h2 id="lower-bound-heading">Adding the rows gives a global lower bound</h2>
+        <p>The 42 rows concern distinct stores, so adding them counts each deviation variable at most once. Subtracting their sum from the objective leaves</p>
+        <div class="case-equation">
+          <math display="block">
+            <mtable displaystyle="true">
+              <mtr>
+                <mtd><mi>f</mi><mo>−</mo><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><mi>J</mi></mrow></munder><msub><mi>h</mi><mi>j</mi></msub></mtd>
+                <mtd><mo>=</mo><mn>9</mn><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><mi>J</mi></mrow></munder><munder><mo>∑</mo><mrow><mi>i</mi><mo>∈</mo><mi>I</mi></mrow></munder><msub><mi>u</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub></mtd>
+              </mtr>
+              <mtr>
+                <mtd></mtd>
+                <mtd><mo>+</mo><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><mi>S</mi><mo>∖</mo><mi>J</mi></mrow></munder><munder><mo>∑</mo><mrow><mi>i</mi><mo>∈</mo><mi>I</mi></mrow></munder><mo>(</mo><msub><mi>o</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>+</mo><mn>10</mn><msub><mi>u</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>)</mo><mo>.</mo></mtd>
+              </mtr>
+            </mtable>
+          </math>
+        </div>
+        <p>Every term on the right is nonnegative, so <i>f</i> is at least the sum of the 42 covering rows, which is at least 42. This argument uses only the original rows and nonnegativity, so the bound also holds in the LP relaxation. Fischetti, Monaci, and Salvagnin previously reported the parity bound and a solution attaining it. <a href="https://www.dei.unipd.it/~salvagni/pdf/prepack.pdf#page=13">Earlier prepack study, §4.3</a></p>
+      </section>
+
+      <section aria-labelledby="construction-heading">
+        <h2 id="construction-heading">Constructing a shipment that attains the bound</h2>
+        <p>We set a target for each store. The 16 even-demand stores should receive exactly what they ordered. Each of the 42 odd-demand stores should receive one extra shirt of a type for which overstock is allowed, with demand met exactly for every other type.</p>
+        <p>We started with the 14 box configurations from a public optimal solution to <code>allcolor10</code>. The search held 13 configurations fixed at a time and used the remaining demand at each store to propose a replacement for the other configuration. It checked how many stores could reach their targets using whole boxes, shirt type by shirt type.</p>
+        <p>With box capacities fixed, the number of stores that could meet their targets rose from <strong>21 to 55</strong>. Allowing the replacement configuration to change capacity brought the count to <strong>58</strong>.</p>
+        <p>In the final shipment, 41 stores each receive one extra shirt of type 4. Store 6 receives one extra shirt of type 10. All other deviations are zero, so the objective is 41 + 1 = 42. <a href="https://arxiv.org/html/2611.38194#S3.T2">LLM4MIP technical report, Table 2</a></p>
+      </section>
+
+      <section aria-labelledby="verification-heading">
+        <h2 id="verification-heading">Exact verification and the MIPLIB result</h2>
+        <p>Exact arithmetic checks verified all <strong>197,154 original MPS constraints</strong>, along with every variable bound and integrality requirement. A Lean certificate establishes optimality for the normalized model.</p>
+        <p><strong>With the solution supplied as a warm start, Gurobi 12.0.3 proved optimality on the original MPS in 1.01 seconds using one thread.</strong> The incumbent and the best bound were both 42.</p>
+        <p>MIPLIB lists the LLM4MIP submission at an exact objective of <strong>42</strong>, compared with <strong>258</strong> for the previous best-listed solution. <a href="https://miplib.zib.de/instance_details_allcolor58.html#best-known-solutions">MIPLIB solution record</a></p>
+      </section>
+
+      <nav class="case-post-links" aria-label="Case studies">
+        <a href="./"><span aria-hidden="true">←</span> All case studies</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="footer"><div class="footer-inner"><span>LLM4MIP</span><span>Contact <a href="mailto:llm4mip@gmail.com">llm4mip@gmail.com</a> · <a href="../">Overview</a></span></div></footer>
+</body>
+</html>
