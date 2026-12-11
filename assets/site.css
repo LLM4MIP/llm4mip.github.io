@@ -48,7 +48,7 @@ p { margin: 0 0 1rem; text-align: justify; }
 .affiliation-marks img { display: block; flex-shrink: 0; width: 32px; height: 32px; object-fit: contain; }
 .affiliation-marks .affiliation-stanford { width: 42px; height: 42px; }
 .affiliation-marks .affiliation-copt { flex-shrink: 1; width: 90px; min-width: 0; }
-.nav-links { display: flex; flex-wrap: wrap; gap: 1.8rem; align-items: center; }
+.nav-links { display: flex; flex-wrap: wrap; gap: 0 clamp(0.85rem, 2vw, 1.8rem); align-items: center; }
 .nav-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); font-size: 0.85rem; text-decoration: none; }
 .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--ink); }
 .nav-links a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--cardinal); text-decoration-thickness: 2px; text-underline-offset: 0.7em; }
@@ -292,6 +292,14 @@ p { margin: 0 0 1rem; text-align: justify; }
 .data-list.has-explanations th:first-child { width: 32%; }
 .data-list.has-explanations th:nth-child(2) { width: 3.7rem; }
 .data-list.has-explanations td:nth-child(2), .data-list.has-explanations th:nth-child(2) { text-align: center; }
+.attribution-intro { max-width: 820px; text-align: left; }
+.data-list.attribution-table { table-layout: fixed; font-size: 0.9rem; }
+.attribution-table th:first-child { width: clamp(5.25rem, 17vw, 12.5rem); }
+.attribution-table .attribution-status { width: clamp(4.5rem, 12vw, 8rem); }
+.attribution-table th, .attribution-table td { overflow-wrap: anywhere; }
+.attribution-table tbody th { font-weight: 600; }
+.attribution-table td p { margin: 0; text-align: left; }
+.attribution-table td p + p { margin-top: 0.45rem; }
 .measure-explanation { color: var(--muted); }
 .skill-objective-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
 .skill-objective-grid h4 { margin: 0 0 0.8rem; font-size: 0.84rem; line-height: 1.5; }
@@ -494,7 +502,7 @@ details > div { padding: 0.8rem 0 0; color: var(--muted); }
   .miplib-update-toggle { min-height: 36px; padding-inline: 0.6rem; font-size: 0.72rem; }
   .research-takeaway { padding: 1rem; }
   .research-takeaway .finding-note { font-size: 0.95rem; }
-  .nav-links { gap: 1.4rem; }
+  .nav-links { column-gap: 1.15rem; }
   .nav-links a { min-height: 38px; font-size: 0.75rem; }
   .nav-links a[aria-current="page"] { text-underline-offset: 0.5em; }
   .hero { padding: 2rem 20px 2rem; }
