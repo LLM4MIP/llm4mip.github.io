@@ -104,7 +104,8 @@ def main():
             self.ids.update(v for k,v in attrs if k=='id')
     pages = (
         'index.html', 'instances/index.html', 'skill/index.html', 'solver-replacement/index.html',
-        'related-works/index.html', 'case-study/index.html', 'case-study/supportcase26.html', 'evidence/index.html',
+        'related-works/index.html', 'case-study/index.html', 'case-study/supportcase26.html',
+        'case-study/allcolor58.html', 'evidence/index.html',
     )
     instance_pages = {}
     for path in details.glob('*/index.html'):
