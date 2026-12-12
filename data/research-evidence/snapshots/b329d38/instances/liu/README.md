@@ -127,7 +127,7 @@ The derivation and exact checker output are summarized in
 | CP-SAT, all coordinates and rotations free | 8 | 900 s | `UNKNOWN`; 1,180,797 conflicts and 4,411,310 branches |
 | Gurobi indicator, all coordinates free, 1082 rotations fixed | 8 | 900 s | no feasible point; 4,658,131 nodes; time limit |
 
-All COPT and CP-SAT runs on `altman` were CPU-only.  **GPU0 was not used.**
+All COPT and CP-SAT runs were CPU-only.  **GPU 0 was not used.**
 The fixed-side CP-SAT response is `OPTIMAL` because it is a satisfaction model;
 the claim made here is feasibility at 1082, not optimality of the original
 minimization problem.  “No feasible point” means only that a particular run
@@ -166,7 +166,6 @@ python .\instances\liu\scripts\placement_to_mps_solution.py `
 ```
 
 The two CP-SAT scripts require OR-Tools.  See `scripts/`,
-`solutions/`, `artifacts/`, `logs/`, and
-the full Chinese report (source path: `instances/liu/reports/liu-study.md`).  The exact commands added for
+`solutions/`, `artifacts/`, `logs/`.  The exact commands added for
 the target-1080 follow-up are recorded in
 `experiments/critical-geometry-20260907/README.md`.

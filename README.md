@@ -30,7 +30,7 @@ and any cited verification scripts. The website hosts the scripts under
 `instances/references/`. The individual and aggregate downloads include
 the same materials with local links for offline reading.
 
-The evidence notes use the English source records on this site. The 20 skill
+The evidence notes use the source records on this site. The 20 skill
 study instances have individual Markdown records alongside the comparison
 CSV. Seven instances have separate certificate or reproduction notes.
 These supplements and the scripts come from research archive revision

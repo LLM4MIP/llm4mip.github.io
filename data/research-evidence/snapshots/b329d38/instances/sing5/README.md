@@ -161,7 +161,7 @@ python scripts/run_lagrangian_subgradient.py `
 Input and auxiliary-file hashes are recorded in
 `input/SHA256SUMS`. The cross-instance interpretation and
 comparison with `sing11`, `sing17`, `sing44`, and `sing326` are in the
-`sing` family report (source path: `docs/sing-family-2026-09-08.zh.md`).
+`sing` family report.
 
 ## Scope of the conclusion
 

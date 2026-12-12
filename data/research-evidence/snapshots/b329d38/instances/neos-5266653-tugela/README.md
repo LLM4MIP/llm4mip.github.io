@@ -34,7 +34,7 @@ MIPLIB describes the instance only as “seem to be VRP” and credits Gurobi 9.
 page's solution; it gives no bibliography. The study therefore uses the original
 coefficient-level model structure without guessing an unknown application.
 
-Gurobi 13.0.1 first read the original model **read-only** on `euler4`,
+Gurobi 13.0.1 first read the original model **read-only** on host-a,
 without calling `presolve()` or `optimize()`. See
 `analysis/gurobi-13.0.1-structure.json`
 and `logs/gurobi-13.0.1-structure.log`.

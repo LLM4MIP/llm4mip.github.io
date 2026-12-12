@@ -22,7 +22,7 @@ Every pair in this set has Hamming distance at least 4. Pairs of the same origin
 
 Let A(n,w) be the largest size of a length-n, weight-w set with pairwise Hamming distance at least 4. Then
 
-**a₂+a₃≤A(12,3)，a₄+a₅≤A(12,5)。**
+**a₂+a₃≤A(12,3), a₄+a₅≤A(12,5).**
 
 ## 4. Derive the two required constant-weight bounds from first principles
 
@@ -30,7 +30,7 @@ Weight-2 supports must be pairwise disjoint, since overlap would give distance 2
 
 For any constant-weight-w set, fix a coordinate, retain supports containing it, and delete it. This gives a length n−1, weight w−1 set with distance at least 4. Every original support is counted by exactly w coordinates, so
 
-**A(n,w)≤⌊n A(n−1,w−1)/w⌋。**
+**A(n,w)≤⌊n A(n−1,w−1)/w⌋.**
 
 Applying integer rounding repeatedly gives
 
@@ -49,11 +49,11 @@ These are counting upper bounds; no construction attaining them is required.
 
 Bitwise complementation preserves conflicts and maps weight j to 11−j. The two inequalities from Section 3 therefore also hold for the complementary layers, giving
 
-**a₂+a₃≤20；a₄+a₅≤84；a₆+a₇≤84；a₈+a₉≤20。**
+**a₂+a₃≤20; a₄+a₅≤84; a₆+a₇≤84; a₈+a₉≤20.**
 
 Each intermediate weight occurs exactly once, so
 
-**|C|=2+Σ(j=2…9)a_j≤2+20+84+84+20=210。**
+**|C|=2+Σ(j=2…9)a_j≤2+20+84+84+20=210.**
 
 Replacement never decreases set size, so this also bounds every original feasible set before replacement. The original objective is negative set size, giving **original-MPS global lower bound −210**.
 

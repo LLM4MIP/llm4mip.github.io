@@ -1,6 +1,6 @@
 # cvrpa-n64k9vrpi: OPT = 1401
 
-2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/cvrpa-n64k9vrpi.zh.md). Reviewed lower bound: **1401**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/cvrpa-n64k9vrpi.md). Reviewed lower bound: **1401**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 ## Result
 
@@ -26,7 +26,7 @@ The route-count argument and its precise logical boundaries are documented in
 
 ## Mandatory Gurobi structure read
 
-The original MPS was first loaded read-only with Gurobi 13.0.1 on `euler4`;
+The original MPS was first loaded read-only with Gurobi 13.0.1;
 `optimize()` was not called.  Gurobi's native indicator view reports:
 
 - 75,340 variables: 49,951 integer and 25,389 continuous;
@@ -36,7 +36,7 @@ The original MPS was first loaded read-only with Gurobi 13.0.1 on `euler4`;
 
 Among the indicators, 118,443 activate at one and enforce a two-term equality;
 500 activate at zero and enforce a one-term inequality.  The complete reports
-are `analysis/gurobi-structure-euler4.json`
+are `analysis/gurobi-structure-host-a.json`
 and `analysis/gurobi-structure.json`.  The
 former records Gurobi 13.0.1, Python 3.10.20, the Linux platform, the compressed
 MPS SHA-256, and `read_only_no_optimize=true`.

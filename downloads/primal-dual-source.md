@@ -1,6 +1,6 @@
 # Primal-skill and dual-skill comparison
 
-Source: Huangyc98/MIPLIB_openproblem, branch organize/complete-results-20260921,
+Source: MIPLIB research archive, branch organize/complete-results-20260921,
 commit b63b89634917ccde2f9e7dc7aefe1583a3eb55e8.
 
 The [source manifest](../data/skill-study/source-manifest.json) records source paths and SHA-256 hashes. The published tables and reports preserve the original numerical results and comparison criteria. The focused CSV is a derived view, not a renamed experiment.

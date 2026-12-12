@@ -50,9 +50,6 @@ zero gap with no improvement.  Lines 0, 1 and 2 were explored for 420, 180 and
 180 seconds; they did not improve the incumbent but did not close, so no local
 optimality claim is made for those lines.
 
-The detailed Chinese report is
-`deep-study-2026-09-08.zh.md`.
-
 ## Input provenance and reproduction
 
 The 47.17 MiB official MPS is not duplicated in this Git repository.  Download

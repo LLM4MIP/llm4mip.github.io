@@ -33,9 +33,7 @@ strengthening and several exact conditional/local results.
   in these neighborhoods.
 
 These are not a global lower-bound closure.  The full evidence is in
-`experiments/deep-20260908/` and the detailed
-Chinese report is
-`reports/deep-study-2026-09-08.zh.md`.
+`experiments/deep-20260908/`.
 The equivalent strengthened model is archived as
 `bley_xs1noM-tightM100.mps.gz`,
 SHA-256 `0ddad5c74a40b7ee301657f5691ce82ea3a5524cd9425589041b5219bfd8b66d`.

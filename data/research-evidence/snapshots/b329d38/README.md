@@ -4,13 +4,11 @@
 
 Reproducible experiments on difficult and open MIPLIB instances. Each directory under `instances/` contains one instance, its MPS input or verified download provenance, solver logs, feasible solutions or certificates, instance-specific scripts, and a concise statement of what has and has not been proved.
 
-Structure-driven research methodology: [deep review of how model structure led
-to reformulations, cuts, heuristics, decompositions, and proof routes
-(2026-09-11, Chinese)](docs/gpt-milp-structure-strategy-2026-09-11.zh.md) ·
+Structure-driven research methodology: review of reformulations, cuts, heuristics, decompositions and proof methods (2026-09-11) ·
 reusable `milp-structure-research` skill (source path: `skills/milp-structure-research`).
 
 Skill-effect audit: [controlled 20-instance historical comparison
-(2026-09-13, Chinese)](docs/comparisons/milp-structure-skill-effect-20260913/).
+(2026-09-13)](https://llm4mip.github.io/downloads/skill-comparison-report.md).
 At `1e-7`, the skill run has 11 better and 9 tied selected primals, closes two
 exact global optima, and records four strict improvements against its frozen
 public baselines. The no-skill run has stronger duals on 12 of 20 instances and
@@ -46,9 +44,9 @@ remain open or unresolved; their exact reductions, certified bounds, failed
 proof searches, and evidence boundaries are archived without promoting
 incomplete solver/SAT runs to proofs.
 
-Latest attachment review: screening, verification and import report for nine groups of instances (2026-09-08) (source path: `docs/nice-could-import-2026-09-08.zh.md`) ·
+Latest attachment review: screening, verification and import report for nine groups of instances (2026-09-08) ·
 Machine-readable summary (source path: `docs/nice-could-import-2026-09-08.json`). The attachments add
-`gmut-76-40`、`dws012-01`、`core2586-950`、`pb-gfrd-pnc`、
+`gmut-76-40`, `dws012-01`, `core2586-950`, `pb-gfrd-pnc`,
 `ger50-17-ptp-pop-3t` and `tokyometro`: six instances in total, all with independently verified feasible solutions,
 but all still open. Additional work on `sing5`, `rmine11` and `fhnw-schedule-paira100`
 provides numerical bounds, structural scripts or independent zero-gap checks; no new global optimality conclusion is added here.
@@ -65,42 +63,42 @@ optimization contributions are global lower bounds **84→93 / 84→90 / 84→90
 
 0906 group meeting presentation (2026-09-06): PDF slides (source path: `docs/latex/group-meeting-miplib-results-2026-09-06.pdf`) · LaTeX source (source path: `docs/latex/group-meeting-miplib-results-2026-09-06.tex`) · Compilation instructions (source path: `docs/latex/README.md`).
 
-Latest `sing` family study: complete report on three open instances (2026-09-08) (source path: `docs/sing-family-2026-09-08.zh.md`) ·
+Latest `sing` family study: complete report on three open instances (2026-09-08) ·
 Machine-readable summary (source path: `docs/sing-family-2026-09-08.json`). For `sing5/11/17`, **0/3 obtained a new
 global optimality proof**; `sing11` has a new reproducible lower bound, while `sing17` has only
 numerical-scale primal polishing from continuous-variable reoptimization. All three instances remain open.
-Complete audit of experimental results through 2026-09-06, with lessons from the study (source path: `docs/comprehensive-results-report-2026-09-06.zh.md`).
-Latest `fhnw-schedule-pair` family study: complete report on five formulations (2026-09-08) (source path: `docs/fhnw-schedule-pair-family-2026-09-08.zh.md`) · [Results, logs and optimality lessons](docs/fhnw-schedule-pair-results-and-log-analysis-2026-09-08.zh.md) · Machine-readable summary (source path: `docs/fhnw-schedule-pair-family-2026-09-08.json`).
+Complete audit of experimental results through 2026-09-06, with lessons from the study.
+Latest `fhnw-schedule-pair` family study: complete report on five formulations (2026-09-08) · [Results, logs and optimality lessons](docs/fhnw-schedule-pair-results-and-log-analysis-2026-09-08.md) · Machine-readable summary (source path: `docs/fhnw-schedule-pair-family-2026-09-08.json`).
 The family represents 3 underlying data sets; **5/5 MIPLIB instances have a solver-verified
 global optimum, and 4/5 strict primal values improve the official headline**. Each conclusion has
 an original-MPS substitution check and an independent rerun, but not a DRAT/LRAT or fully rational formal certificate; at the time of this
 audit, MIPLIB still marked all five instances as `open`.
-Latest `rmine` family study: structure, bounds and evidence audit for five currently open instances and historical calibration (source path: `docs/rmine-family-2026-09-08.zh.md`) ·
+Latest `rmine` family study: structure, bounds and evidence audit for five currently open instances and historical calibration ·
 Machine-readable summary (source path: `docs/rmine-family-2026-09-08.json`).
 For the current `rmine11/13/15/21/25`, **5/5 have no global optimum proof**; the repository separately retains
 strict feasible upper bounds, COPT numerical lower bounds and independently replayable rational flow=cut global lower bounds.
 `rmine11` retains the full pair/clique/triple-cover verification chain; `rmine15` retains
 the pair/clique verification chain and an archived 0-cut triple-cover screening. The historically open `rmine14` also gained
 a strictly feasible point and an exact closure certificate.
-Ten-instance report: research results and proof grades (source path: `docs/ten-instance-results-2026-09-06.zh.md`).
-Research on three additional candidates: results and proof grades (2026-09-07) (source path: `docs/selected-three-results-2026-09-07.zh.md`).
-Unified conclusions and evidence limits for this five-instance round: parallel research results and evidence grades (2026-09-08) (source path: `docs/five-instance-results-2026-09-08.zh.md`).
-Subsequent in-depth research: parallel in-depth report on five MIPLIB open instances (2026-09-08) (source path: `docs/five-instance-deep-research-2026-09-08.zh.md`).
+Ten-instance report: research results and proof grades.
+Research on three additional candidates: results and proof grades (2026-09-07).
+Unified conclusions and evidence limits for this five-instance round: parallel research results and evidence grades (2026-09-08).
+Subsequent in-depth research: parallel in-depth report on five MIPLIB open instances (2026-09-08).
 This batch newly established [`fhnw-schedule-pairb200`](instances/fhnw-schedule-pairb200/README.md)
 **OPT = -19.3699612046452058100 (solver-verified)**, and improved
 the strict primal for [`rmine15`](instances/rmine15/README.md) to
 **-5018.823005000000004879**; additional work on `s82`, `bley_xs1noM` and
 `cmflsp40-36-2-10` provides explicitly graded structural, conditional or local conclusions.
-Structure, background and solution evidence for the second five-instance group: nj/cvrpa parallel research results (2026-09-08) (source path: `docs/five-instance-results-2026-09-08-nj-cvrpa.zh.md`).
+Structure, background and solution evidence for the second five-instance group: nj/cvrpa parallel research results (2026-09-08).
 Further large-neighborhood research on `nj1`, `nj2` and the added `nj3`:
-NJ three-model continuation and strict new upper bounds (2026-09-08) (source path: `docs/nj1-nj2-nj3-continuation-2026-09-08.zh.md`).
+NJ three-model continuation and strict new upper bounds (2026-09-08).
 Structural recovery, strict feasibility audits and parallel experiments for six additional instances:
-polygonpack/rmine/NEOS six-instance research results (2026-09-08) (source path: `docs/six-instance-results-2026-09-08-polygon-rmine-neos.zh.md`).
+polygonpack/rmine/NEOS six-instance research results (2026-09-08).
 In this group, [`neos-5266653-tugela`](instances/neos-5266653-tugela/README.md) obtained a strict new upper bound of
 **65,257.573990387**, improving the MIPLIB incumbent by **247.6265848893**;
 [`rmine13`](instances/rmine13/README.md) obtained the portable exact interval
 **[-3504.689959073912780, -3495.3706609999999806509]**. Global optimality remains unproved for all six instances.
-The pre-import snapshot of the COPT 10-hour results contains two primal/dual-bound improvement tables for the then-studied 94 instances (source path: `docs/comparisons/copt-10h-vs-github-20260907/current-improvements-20260908.zh.md`)
+The pre-import snapshot of the COPT 10-hour results contains two primal/dual-bound improvement tables for the then-studied 94 instances
 and a machine-readable audit (source path: `docs/comparisons/copt-10h-vs-github-20260907/current-improvements-20260908.json`).
 The original classification of bounds for 62 instances (source path: `docs/comparisons/copt-10h-vs-github-20260907`) and the complete numerical table (source path: `docs/comparisons/copt-10h-vs-github-20260907/full-table.md`)
 retain the fixed early 62-instance comparison set. Their old fastxgemm values are frozen snapshots; current results
@@ -110,7 +108,7 @@ These include `graph40-80-1rand` **OPT = -7**, `bppc6-06` **OPT = 208**, and
 
 The latest research on 2026-09-07 proved [`ns1631475`](instances/ns1631475/README.md)
 **OPT = 11,100**, and used the complete original-MPS audit, CNF and DRAT/LRAT chain to prove
-[`graph40-40-1rand`](instances/graph40-40-1rand/README.md) **OPT = -9**。
+[`graph40-40-1rand`](instances/graph40-40-1rand/README.md) **OPT = -9**.
 On the same day, an exact structural reduction for [`neos-3594536-henty`](instances/neos-3594536-henty/README.md)
 gave the computational optimum **401,092**. The original-space solution was strictly verified; the optimality lower bound comes from numerical branch-and-bound with two solvers,
 which is not equivalent to a portable exact proof certificate.
@@ -134,7 +132,7 @@ A new interval partial-order certificate on the same day proved [`fhnw-binschedu
 [`fhnw-binschedule1`](instances/fhnw-binschedule1/README.md)
 **OPT = 55,158**, improving the public feasible value 55,198 by 40;
 [`supportcase39`](instances/supportcase39/README.md) obtained a new strict upper bound of
-**-1,085,083.856820570460**。
+**-1,085,083.856820570460**.
 
 An exact sibling-model audit for [`bley_xs1noM`](instances/bley_xs1noM/README.md) on the same day proved
 that its rows, columns, matrix, objective and integrality are identical to `bley_xs1`, except that the upper bounds of 883 general integer variables
@@ -147,7 +145,7 @@ obtained a new strict solution **751** and closed optimality using mixed evidenc
 Gurobi exclusion of six or more routes, establishing **OPT = 751**;
 [`ns1905797`](instances/ns1905797/README.md) was first archived and subsequently improved to the strict feasible solution **13.98258**, without an optimality proof.
 [`mining`](instances/mining/README.md) obtained the strict interval
-**[-835361895.5863052144840282387439, -833589149.2736538586882046]**，
+**[-835361895.5863052144840282387439, -833589149.2736538586882046]**,
 [`z26`](instances/z26/README.md) obtained the strict interval **[-1646, -1198]**;
 [`polygonpack4-7`](instances/polygonpack4-7/README.md) completed geometric-structure and numerical-tolerance audits;
 the strict repaired value is **-51837707.95034043267785954996**, without improving the public incumbent.
@@ -177,7 +175,7 @@ and exactly excluded improvement across 1,728 small-domain truck decisions at Ha
 These are structural and local-optimality conclusions; global optimality for `shs1042` remains open.
 
 Instance-by-instance structural research was completed for the top five ranked candidates on the same day; see
-Top-five ranked follow-up (source path: `docs/top-five-followup-results-2026-09-07.md`)。
+Top-five ranked follow-up (source path: `docs/top-five-followup-results-2026-09-07.md`).
 That document and its supplementary scripts record a separate initial research round: at that time,
 [`cvrpb-n45k5vrpi`](instances/cvrpb-n45k5vrpi/README.md) first obtained a complete feasible solution of 751,
 while the other four instances had not produced new bounds. The five-instance conclusions above are subsequent strengthened results; the initial report is retained as a historical and
@@ -187,7 +185,7 @@ Earlier structural research proved [`neos-4360552-sangro`](instances/neos-436055
 **OPT = -8**: after removing identically empty layers from the 48-layer model, the exact interval chain was infeasible in a stronger relaxation at A=9,
 while the expanded A=8 witness passed the Decimal audit of all 46,012 original constraints.
 
-Historical Chinese-language overview: experimental results summary (through 2026-09-02) (source path: `docs/current-results-zh.md`)
+Historical overview of the experimental results summary (through 2026-09-02)
 
 ## Verified global conclusions
 
@@ -396,7 +394,7 @@ This gives **41 evidence-backed lower-bound improvements** against the supplied 
 specialized exhaustive, or literature-dependent global; `M` mixed
 database/computational; `C` solver-closed computational; `N` global numerical solver
 bound without a proof trace; `T` tolerance-verified primal without an exact feasibility
-certificate. The 2026-09-08 comparison audit (source path: `docs/comparisons/copt-10h-vs-github-20260907/current-improvements-20260908.zh.md`)
+certificate. The 2026-09-08 comparison audit
 and its JSON (source path: `docs/comparisons/copt-10h-vs-github-20260907/current-improvements-20260908.json`)
 are a frozen 40-row snapshot; the independently proved R21 lower bound 93 imported
 on 2026-09-09 is documented in the family study (source path: `studies/fastxgemm-family-2026-09-09`).
@@ -404,7 +402,7 @@ on 2026-09-09 is documented in the family study (source path: `studies/fastxgemm
 ### Other bound/status improvements
 
 The comparison baseline varies by row and is stated explicitly in the full
-audit of experimental results (source path: `docs/comprehensive-results-report-2026-09-06.zh.md`).
+audit of experimental results.
 Exact/certificate-backed changes are not mixed with floating-point solver
 bounds or experiment-internal baseline improvements.
 
@@ -618,7 +616,7 @@ All minimization objectives use the signs present in the original MPS. For `cdc7
 
 ## Latest studies and full-framework trials
 
-The September 8 `sing` family study (source path: `docs/sing-family-2026-09-08.zh.md`)
+The September 8 `sing` family study
 covers all three currently open siblings. `sing11` raises the locally
 reproducible lower bound to **18,853,382.0323116**, about 76,817.9 above the
 archived COPT 10-hour PDF value. `sing5` closes all 68 one-block and six
@@ -728,7 +726,7 @@ original-MPS violation. The 2.65 GiB CNF/DRAT/LRAT files are retained outside
 Git with byte sizes and SHA-256 hashes; compact mappings, code, and replay
 results are archived in the instance directory.
 
-The ten-instance publication, 2026-09-06 (source path: `docs/ten-instance-results-2026-09-06.zh.md`)
+The ten-instance publication, 2026-09-06
 adds four previously unarchived instances and imports the latest results for six
 existing ones. Four of these ten now have global conclusions: `assign1-10-4` (422),
 `graph40-80-1rand` (-7), `bppc6-06` (208), and infeasible
@@ -780,7 +778,7 @@ while this trial's logs and results remain on `main`.
 `neos-5045105-creuse` was the first archived run of the 5.5-hour / 300k-token
 framework. Background search used 43,743 tokens, solving used 159,039, and
 reporting used 42,219 (245,001 total). Seven Gurobi configurations were run on
-`euler4`; the experiment improved its initial incumbent from 21.7142875688 to
+host-a; the experiment improved its initial incumbent from 21.7142875688 to
 **20.571410408673** and its observed dual bound from 19.0666684594 to
 **19.932229270717**. It did **not** prove optimality. COPT was not run in this trial.
 The incumbent is deliberately not listed as an official-result improvement:
@@ -827,7 +825,7 @@ Uncompressed `.mps` files are deliberately excluded: the compressed originals ar
 
 ## Solver environment
 
-Most recent experiments used Gurobi 13.0.1 on `euler4` and COPT 8.0.4 on `altman`, normally with 32 CPU threads. The recovered `neos-2629914-sudost` archive also contains Gurobi 13.0.2 macOS logs, while its exact certificate uses only the Python standard library. COPT runs on `altman` were CPU-only; GPU0 was not used. Solver licenses, SSH credentials, passwords, private keys, and machine-specific configuration are intentionally absent.
+Most recent experiments used Gurobi 13.0.1 and COPT 8.0.4, normally with 32 CPU threads. The recovered `neos-2629914-sudost` archive also contains Gurobi 13.0.2 macOS logs, while its exact certificate uses only the Python standard library. COPT runs were CPU-only; GPU 0 was not used. Solver licenses, SSH credentials, passwords, private keys, and machine-specific configuration are intentionally absent.
 
 Python certificate scripts that use only the standard library are identified in the corresponding instance README. Solver-based scripts require the matching Python API and a valid local license.
 

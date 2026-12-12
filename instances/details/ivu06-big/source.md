@@ -10,7 +10,7 @@ The selected 111-duty original 0/1 partition improves the frozen primal 140.7436
 
 ## Method, parameters and evidence
 
-Primal and dual research ran concurrently, each with at most eight physical CPU cores. The role budget was 3–3.5 hours, including construction, checks and sealing; two simultaneous instances used at most 32 cores. Solver: COPT 8.0.6 on GPU-6. Actual native parameters, seeds, scope, solver logs and original-model validations are preserved byte-for-byte under `artifacts/research-20261003`. Historical configs and deadline fields describe the completed run; they must not be reused as a live clock.
+Primal and dual research ran concurrently, each with at most eight physical CPU cores. The role budget was 3–3.5 hours, including construction, checks and sealing; two simultaneous instances used at most 32 cores. Solver: COPT 8.0.6. Actual native parameters, seeds, scope, solver logs and original-model validations are preserved byte-for-byte under `artifacts/research-20261003`. Historical configs and deadline fields describe the completed run; they must not be reused as a live clock.
 
 The result record (`reports/result-20261003.json`) contains source and selected solution hashes, residuals, scope and qualifications. The witness (`artifacts/research-20261003/primal/best.sol.gz`) is gzip-compressed without changing its represented point. The publication manifest (`artifacts/publication-manifest.json`) maps every retained file and byte-identical alias back to the campaign layout. Full logs are included, rather than only selected excerpts.
 
@@ -24,7 +24,7 @@ python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/replay.py materialize 
 python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/run_frozen.py --root ./replay-ivu06-big verify_original.py inputs/ivu06-big.mps.gz instances/ivu06-big/primal/best.sol fresh-primal-check.json
 ```
 
-The first command checks all published stored and decompressed hashes without a solver. The second restores unchanged code, certificate data, configs, reports and logs. Original/derived MPS and large regenerable arrays are omitted; their locations are explicitly listed. Generate those models/caches from the hash-matched original source using the archived builders before running the corresponding full export audit. The study reproduction guide (`../../studies/primal-dual15-r51-r65-20261003/REPRODUCE.md`) explains source paths, CPU portability, solver reruns and limitations. Mathematical dual replay starts from these original English method documents:
+The first command checks all published stored and decompressed hashes without a solver. The second restores unchanged code, certificate data, configs, reports and logs. Original/derived MPS and large regenerable arrays are omitted; their locations are explicitly listed. Generate those models/caches from the hash-matched original source using the archived builders before running the corresponding full export audit. The study reproduction guide (`../../studies/primal-dual15-r51-r65-20261003/REPRODUCE.md`) explains source paths, CPU portability, solver reruns and limitations. Mathematical dual replay starts from these method documents:
 
 - `artifacts/research-20261003/dual/PROOF.md`
 - `artifacts/research-20261003/dual/REPRODUCE.md`
@@ -33,6 +33,6 @@ The first command checks all published stored and decompressed hashes without a 
 - `artifacts/research-20261003/dual/sealed-final/REPRODUCE.md`
 - `../../studies/primal-dual15-r51-r65-20261003/shared/research host/PARTITION_REDUCED_COST_PROOF.md`
 
-The exact source implications and certificates specify obligations for later Lean translation. No compiled Lean proof is claimed. Numerical global COPT bounds and numerical optimality are accepted solver conclusions; restricted-model bounds enter the global result only with a complete, checked region cover.
+The exact source implications and certificates specify obligations for later formalization in Lean. No compiled Lean proof is claimed. Numerical global COPT bounds and numerical optimality are accepted solver conclusions; restricted-model bounds enter the global result only with a complete, checked region cover.
 
 The archived C++ sources and original helper executables are included. See native helper reproduction (`../../studies/primal-dual15-r51-r65-20261003/NATIVE_HELPERS.md`) for compiler flags, dependencies and historical executable-hash handling.

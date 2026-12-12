@@ -37,7 +37,7 @@ The intersection calculation verifies a structural signature; it is not by itsel
 | Quota-preserving tabu from 985 | 1 | 180 s | 985/1,024 |
 | Quota-preserving tabu from 986 | 1 | 180 s | 986/1,024 |
 
-All `altman` experiments used the COPT CPU solver only; GPU0 was not used. A time-limit result with no feasible point is not an infeasibility certificate, and a local-branching bound applies only to its stated Hamming ball.
+All host-b experiments used the COPT CPU solver only; GPU 0 was not used. A time-limit result with no feasible point is not an infeasibility certificate, and a local-branching bound applies only to its stated Hamming ball.
 
 ## Legacy workspace sync
 

@@ -5,7 +5,7 @@ Comparison date: 2026-09-13.
 ## Published input snapshots
 
 - `sources/no-skill-report.md`: Markdown source of the user-designated run without `milp-structure-research`.
-- `sources/skill-report.zh.md`: consolidated report of the user-designated skill run.
+- `sources/skill-report.md`: consolidated report of the user-designated skill run.
 - `sources/skill-summary.csv`: 20-row machine-readable summary of the skill run.
 - Historical skill: [frozen entrypoint](../../experiment-handoff-20260920/evidence/historical-SKILL.md); SHA-256 `f8a09b104f0af3786b2e702f60dde3de7fd54a1aac581dff9bdd8a3325c84b4f`. The live skill was changed to COPT-first on 2026-09-20; retrieve the full historical skill directory from commit `a5919b51192b4f4493e77ae0fefb71f085e0820d` when reproducing the old workflow.
 
@@ -32,13 +32,13 @@ Run from the repository root:
 python .\docs\comparisons\milp-structure-skill-effect-20260913\compare_skill_effect.py `
   --no-skill-report .\docs\comparisons\milp-structure-skill-effect-20260913\sources\no-skill-report.md `
   --skill-summary .\docs\comparisons\milp-structure-skill-effect-20260913\sources\skill-summary.csv `
-  --skill-report .\docs\comparisons\milp-structure-skill-effect-20260913\sources\skill-report.zh.md `
+  --skill-report .\docs\comparisons\milp-structure-skill-effect-20260913\sources\skill-report.md `
   --skill-file .\docs\experiment-handoff-20260920\evidence\historical-SKILL.md `
   --csv-out .\docs\comparisons\milp-structure-skill-effect-20260913\comparison.generated.csv `
   --audit-out .\docs\comparisons\milp-structure-skill-effect-20260913\audit.generated.json
 ```
 
-The generated CSV must have SHA-256 `18f14dc58129789881d26c44b01c5514cb6007d8c52a74c01a07d7fc58a746f2` and 20 data rows.
+The generated CSV must have SHA-256 `0566737a4c0fa579c8ced6ca5eecee528447e6ae365689f2d5b2d1d3ab72be4d` and 20 data rows.
 
 ## Scope
 

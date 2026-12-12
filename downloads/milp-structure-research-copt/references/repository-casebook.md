@@ -10,7 +10,7 @@ These cases come from the accompanying MIPLIB open-problem repository. They are 
 - **Reasoned route:** recover release/duration/latest-start semantics, then impose conflicts and interval energy directly on selections. Clustered deadlines supported a 200/400-binary release-suffix relaxation.
 - **Why it closed:** the relaxation lower bound met an independently reconstructed feasible schedule. The master did not need to schedule every selected set; it only needed to be a valid lower-bound relaxation.
 - **Critical counterexample:** an earlier version treated latest start as deadline and omitted processing time. A small original-MPS counterexample invalidated those cuts and all associated dual claims.
-- **Evidence:** `docs/fhnw-schedule-pair-results-and-log-analysis-2026-09-08.zh.md`.
+- **Evidence:** `docs/fhnw-schedule-pair-results-and-log-analysis-2026-09-08.md`.
 
 ### `fhnw-binschedule0/1/2`: endpoint interval order plus lattice
 
@@ -64,7 +64,7 @@ These cases come from the accompanying MIPLIB open-problem repository. They are 
 - **Signal:** nearly all local rows were two-variable precedence implications; only a small family of capacity rows coupled time/blocks. In `mining`, the block graph further reduced to directed paths with 21-state choices.
 - **Routes:** maximum-closure/min-cut or path DP subproblems, Lagrangian relaxation of capacities, conflict/clique/lifted-cover cuts, and rational certificate checks.
 - **Stopping evidence:** subgradient oscillation or bounds dominated by existing solver bounds motivated stabilized bundle or restricted-master work rather than more identical iterations.
-- **Evidence:** `docs/rmine-family-2026-09-08.zh.md`, `instances/rmine15/reports/deep-study-2026-09-08.zh.md`, and `instances/mining/README.md`.
+- **Evidence:** `docs/rmine-family-2026-09-08.md`, `instances/rmine15/reports/deep-study-2026-09-08.md`, and `instances/mining/README.md`.
 
 ### `dws012-02`: reject a false decomposition, then transfer a sibling
 
@@ -80,7 +80,7 @@ These cases come from the accompanying MIPLIB open-problem repository. They are 
 - **Routes tested:** exact single/multi-block LNS, fixed-integer continuous repair, root MIR/flow-cover cuts, and Lagrangian bundle searches.
 - **Negative conclusion:** many neighborhoods closed but the global gap remained; long sequences of null steps did not improve the Lagrangian bound.
 - **Next route:** stronger block convex hulls, column generation, and coupling-row cuts—not broader ordinary one-block LNS.
-- **Evidence:** `docs/sing-family-2026-09-08.zh.md`.
+- **Evidence:** `docs/sing-family-2026-09-08.md`.
 
 ### `gmut-76-50`: solution-difference topology sets neighborhood scale
 

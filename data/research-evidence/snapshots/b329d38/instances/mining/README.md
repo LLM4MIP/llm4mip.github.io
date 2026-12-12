@@ -46,11 +46,11 @@ standalone certificate replay.
 
 ## Exact structure recovered from the original MPS
 
-Gurobi 13.0.1 on `euler4` was used first and only for `gp.read()` plus
+Gurobi 13.0.1 was used first and only for `gp.read()` plus
 read-only matrix/attribute inspection; `optimize()` was never called.  The
 machine used `python`.  The resulting
 JSON (source path: `instances/mining/analysis/mining-gurobi-structure.json`) and
-log (source path: `instances/mining/analysis/gurobi-read-euler4.log`) record `optimize_called: false`,
+log (source path: `instances/mining/analysis/gurobi-read-host-a.log`) record `optimize_called: false`,
 661,133 rows, 348,921 columns, 3,844,879 stored nonzeros, 348,920 integer
 variables and one continuous variable.
 

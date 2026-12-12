@@ -1,6 +1,6 @@
 # `sorrell7`
 
-2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/sorrell7.zh.md). Reviewed lower bound: **-210**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/sorrell7.md). Reviewed lower bound: **-210**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 ## Result
 
@@ -112,7 +112,7 @@ pass the exact MPS checker.
 | COPT, target 199, remove at most 10 | 32 | 128.47 s | infeasible; 670 nodes |
 | COPT, target 199, remove at most 12 | 32 | 222.36 s | **infeasible**; 3,924 nodes |
 
-All COPT work on `altman` used CPU only; **GPU0 was not used**.  The Gurobi
+All COPT work used CPU only; **GPU 0 was not used**.  The Gurobi
 license identifier and private installation paths have been removed from the
 archived logs.
 
@@ -159,6 +159,4 @@ python .\instances\sorrell7\scripts\make_compact_model.py `
 ```
 
 Generate the compact or local model with
-`make_compact_model.py`.  See the
-Chinese study report (source path: `instances/sorrell7/reports/sorrell7-study-zh.md`),
-`artifacts/`, and `logs/`.
+`make_compact_model.py`.  See `artifacts/` and `logs/`.

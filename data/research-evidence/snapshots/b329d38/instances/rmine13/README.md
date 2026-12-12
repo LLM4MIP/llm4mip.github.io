@@ -187,9 +187,9 @@ This remains a valid strict global bound, but is strictly weaker than
 
 ### Solver environment and license correction
 
-Earlier formal optimization mainly used COPT 8.0.4 on altman.
-An older statement that euler4 had a size-limited Gurobi license was incorrect.
-On 2026-09-08, euler4 was verified to have a **full Gurobi 13.0.1 license**
+Earlier formal optimization mainly used COPT 8.0.4.
+An older statement that host-a had a size-limited Gurobi license was incorrect.
+On 2026-09-08, host-a was verified to have a **full Gurobi 13.0.1 license**
 capable of reading and optimizing this model size.
 The archive preserves the COPT runs that actually occurred;
 solver selection cannot be attributed to a Gurobi license size limit.

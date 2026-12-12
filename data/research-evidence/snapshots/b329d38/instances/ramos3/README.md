@@ -1,6 +1,6 @@
 # `ramos3`
 
-2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/ramos3.zh.md). Reviewed lower bound: **156**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/ramos3.md). Reviewed lower bound: **156**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 ## Result
 
@@ -77,7 +77,7 @@ center immediately breaks coverage.  The exact MPS audit reports objective
 | Gurobi local radius 7, target `<=185` | 16 | 47.53 s | **infeasible**, one node |
 | Gurobi local radius 9, target `<=185` | 16 | 300 s | no solution; 25 nodes; time limit |
 
-All COPT work on `altman` used CPU only; **GPU0 was not used**.
+All COPT work used CPU only; **GPU 0 was not used**.
 
 ## Interpretation and next algorithm
 
@@ -114,5 +114,4 @@ python .\common\exact_mps_solution_check.py `
 ```
 
 The Gurobi experiments are reproduced by `gurobi_experiment.py`.
-See the Chinese study report (source path: `instances/ramos3/reports/ramos3-study-zh.md`),
-`artifacts/`, and `logs/`.
+See `artifacts/` and `logs/`.

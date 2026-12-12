@@ -83,7 +83,7 @@
         "Optimal, exact geometry crosswalk + published theorem; theorem computation not replayed locally"
       ],
       "readme": "instances/a2864-99blp/README.md",
-      "readme_sha256": "026cc047947b8dba6f698553f3d7cb1cd2091930bdecef599df952258293af01",
+      "readme_sha256": "52f0262948a6bbe85fc89f463296c42e35ca23d483b591576cd5c706e6c67433",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/a2864-99blp/README.md",
       "reports": [
         "instances/a2864-99blp/reports/geometry-theorem-transfer.md"
@@ -216,11 +216,11 @@
         "Equivalent Big-M strengthening improves same-budget numerical bound by 554.6058; global optimum open"
       ],
       "readme": "instances/bley_xs1noM/README.md",
-      "readme_sha256": "5ccdf4673f965a8115db5c8dac4dffddfee3b7d646ed496e3bd894ef66f6fdd1",
+      "readme_sha256": "36721b18c2988c2dcec894f66a89427075005dfd9a29734c1dd29ac64f03b910",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/bley_xs1noM/README.md",
       "reports": [
         "instances/bley_xs1noM/reports/SOURCES-20260908.md",
-        "instances/bley_xs1noM/reports/deep-study-2026-09-08.zh.md"
+        "instances/bley_xs1noM/reports/deep-study-2026-09-08.md"
       ],
       "original_readme_sha256": "194597de34a0861657fc32db2585ceecc0b8ff9e3942b35947adab423f725d74"
     },
@@ -242,10 +242,10 @@
         "Optimal, tight-profile CNF/LRAT certificate and exact witness"
       ],
       "readme": "instances/bppc6-06/README.md",
-      "readme_sha256": "ebf6451da781cdb915fed981bd3436ec1a01b8874aa78d010101fa0005f28509",
+      "readme_sha256": "1a5e4d37c43fbf92850499dfb54cb1d1bb88cd99fd3a56d8a0c1cde2bf62894e",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/bppc6-06/README.md",
       "reports": [
-        "instances/bppc6-06/reports/optimality-proof.zh.md"
+        "instances/bppc6-06/reports/optimality-proof.md"
       ],
       "original_readme_sha256": "d26c9cd0a79ea5e9c86efa49b6e1477affec6262fd43d64caa9d845491cd2ffb"
     },
@@ -296,7 +296,7 @@
         "Optimal, exact MPS crosswalk + published exhaustive result"
       ],
       "readme": "instances/circ10-3/README.md",
-      "readme_sha256": "542e9097ca54053d67f59f99ffc8849873f3cdb5a9df87efb146bba325498930",
+      "readme_sha256": "a78ed2a2d34a1eb208160413fae938156d88a732f536770606530a81953cce18",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/circ10-3/README.md",
       "reports": [
         "instances/circ10-3/reports/exact-formulation-audit.md"
@@ -321,11 +321,11 @@
         "985 exact item/period neighborhoods closed; 0.7883% global gap; no strict primal improvement"
       ],
       "readme": "instances/cmflsp40-36-2-10/README.md",
-      "readme_sha256": "2079bc0cf7c2f0275fde88361bb8dce2e29baa89dbe8ce638aba2e2af4883169",
+      "readme_sha256": "c2f927aa60fb04b9db540697821a710a23e242dd43333e231d0b1ff6323a6293",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/cmflsp40-36-2-10/README.md",
       "reports": [
         "instances/cmflsp40-36-2-10/reports/SOURCES.md",
-        "instances/cmflsp40-36-2-10/reports/deep-study-2026-09-08.zh.md"
+        "instances/cmflsp40-36-2-10/reports/deep-study-2026-09-08.md"
       ],
       "original_readme_sha256": "3bf7b526c110ef6279a082a01400aa2124fcdf814206811adeddb1e829f6f1b4"
     },
@@ -347,7 +347,7 @@
         "Feasible; global optimum open; prior radius-10 local result retained"
       ],
       "readme": "instances/comp12-2idx/README.md",
-      "readme_sha256": "79235962ca9c31b51fe82b2e2bea9e7b3462eca5eda4ac8e11bc220653019bc7",
+      "readme_sha256": "41409aa887dad34fc6879a3c0af11a7abcdfde3b30e98b0f329f30ac93f1ad2d",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/comp12-2idx/README.md",
       "reports": [
         "instances/comp12-2idx/reports/comp12-continuation-study.md",
@@ -453,7 +453,7 @@
         "Optimal, mixed database/computational evidence; exact MPS projection and rational 17+ bound, but no portable complete lower-bound trace"
       ],
       "readme": "instances/cvrpa-n64k9vrpi/README.md",
-      "readme_sha256": "d81b0ae5ce271dc0d88433a581bdb649e6b314e46831121a92b764edb55afe1a",
+      "readme_sha256": "c8f0ddb00cf168f780ffc64c4675cde9df11447330f16a6daeaa0bdc09bf6018",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/cvrpa-n64k9vrpi/README.md",
       "reports": [],
       "original_readme_sha256": "0de5fe82b941d5b87f551f4ee72998faa572644d311bcd1c7bbd953dfac84d8c"
@@ -482,7 +482,7 @@
         "Optimal, mixed database/computational evidence; no portable exact lower-bound trace"
       ],
       "readme": "instances/cvrpb-n45k5vrpi/README.md",
-      "readme_sha256": "ce331bb12dcf0aac73a3aa5882066f31d9b658f8b0ca87b16595f8aa67cedfbb",
+      "readme_sha256": "6342625db139d4061cc660721ff864645c94c322fabf4f9232770cdc0f46d572",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/cvrpb-n45k5vrpi/README.md",
       "reports": [],
       "original_readme_sha256": "ef221375d4007d8412b94f151d249e6add9420d5179938fa5e9974783a972fbc"
@@ -528,7 +528,7 @@
         "Custom tree incomplete: 33 pending subtrees; no new bound"
       ],
       "readme": "instances/d20200/README.md",
-      "readme_sha256": "ebd309959c9e2b4f3851b98b57315d0a7d0b00340f132d4dccc226eb3c4b4cd0",
+      "readme_sha256": "f0e0b6a20f5818eaa4dd0e14b062688e271342fce420477318aa6f8b1cb6fda9",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/d20200/README.md",
       "reports": [],
       "original_readme_sha256": "4fa2e6515914e229ad2990b56f58afc0cee3a6f8f1fc1c7a31a4942c3889e42f"
@@ -675,7 +675,7 @@
         "Feasible; no 1e-6 improvement within bit radius 8; global optimum open"
       ],
       "readme": "instances/eva1aprime5x5opt/README.md",
-      "readme_sha256": "c956477b6a98847cc112095d39d40df6e4a1c0dbc19d5abab420423733cebea7",
+      "readme_sha256": "b95d8736c4b9019ef6ab6fc8aaf070e397a78a1fb5141d89afa54405281b9762",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/eva1aprime5x5opt/README.md",
       "reports": [
         "instances/eva1aprime5x5opt/reports/eva1aprime5x5opt-study.md"
@@ -700,7 +700,7 @@
         "Exact kernelization; global optimum open"
       ],
       "readme": "instances/ex1010-pi/README.md",
-      "readme_sha256": "8ee6db6f94ff5f615d52cb4d12faefc577b68ea0ee9c916e5a975b08fa1e489e",
+      "readme_sha256": "5b50b540f401b5c636b7d0c802a74c71976f3676a462bdeb2c072c9fd4237459",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/ex1010-pi/README.md",
       "reports": [
         "instances/ex1010-pi/reports/structural-investigation.md"
@@ -927,12 +927,12 @@
         "Computational optimum; official lower headline is nonintegral, so no numerical primal improvement is claimed"
       ],
       "readme": "instances/fhnw-schedule-paira100/README.md",
-      "readme_sha256": "a57428c4803ef6a4ff9fbc300f20ce965cb85cb197aff919639b577c406eac99",
+      "readme_sha256": "b32f0e654110f6714f53ca1f37464b9cd5a340df98337dd40a84a6773e97515e",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/fhnw-schedule-paira100/README.md",
       "reports": [
         "instances/fhnw-schedule-paira100/reports/SOURCES.md",
         "instances/fhnw-schedule-paira100/reports/common-deadline-sandwich-2026-09-08.md",
-        "instances/fhnw-schedule-paira100/reports/deep-study-2026-09-08.zh.md"
+        "instances/fhnw-schedule-paira100/reports/deep-study-2026-09-08.md"
       ],
       "original_readme_sha256": "2843e2c13cc2d03b0e9df8665f841c4673b13f69a858780d8c3005931fd8e7c8"
     },
@@ -960,10 +960,10 @@
         "Computational optimum; independent rerun and original-MPS audit"
       ],
       "readme": "instances/fhnw-schedule-paira200/README.md",
-      "readme_sha256": "61799053bc293ac82b869e44b65ce90cd8da7b7d452cb28cf6db16c5c00e4040",
+      "readme_sha256": "45f854730dd3f86075664c8dffeb71d9b00ee823cb525452b3f9e9c6e20a264b",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/fhnw-schedule-paira200/README.md",
       "reports": [
-        "instances/fhnw-schedule-paira200/reports/deep-study-2026-09-08.zh.md"
+        "instances/fhnw-schedule-paira200/reports/deep-study-2026-09-08.md"
       ],
       "original_readme_sha256": "09462db7cc705326686ce557fb4491e95cf1d722e21878d9e382914304f3c160"
     },
@@ -991,10 +991,10 @@
         "Computational optimum; two master runs and Pair-A/Pair-B full-row audits"
       ],
       "readme": "instances/fhnw-schedule-paira400/README.md",
-      "readme_sha256": "72bd6aa21b837a9bd9118d3475d23326497a459528f1c10843d04e93da138981",
+      "readme_sha256": "227256507e7174163b45532c82c82ae009571784c019b9a740b3465d090fd00e",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/fhnw-schedule-paira400/README.md",
       "reports": [
-        "instances/fhnw-schedule-paira400/reports/deep-study-2026-09-08.zh.md"
+        "instances/fhnw-schedule-paira400/reports/deep-study-2026-09-08.md"
       ],
       "original_readme_sha256": "5d689998ff8bb6e375fc800c21dd9646eedd0811526f47b40bdc72d1b0295360"
     },
@@ -1022,11 +1022,11 @@
         "Computational optimum; independent rerun and Pair-A cross-check, no portable formal lower-bound proof"
       ],
       "readme": "instances/fhnw-schedule-pairb200/README.md",
-      "readme_sha256": "978887a15f86d71f6aade40c2c5b0380e3b6465cd80c338c25e631c38a4b3ec9",
+      "readme_sha256": "a1d398a71e2f007c9c39de35a89fb1ba40a427523f94c6caa5a0227aad8a6053",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/fhnw-schedule-pairb200/README.md",
       "reports": [
         "instances/fhnw-schedule-pairb200/reports/SOURCES.md",
-        "instances/fhnw-schedule-pairb200/reports/deep-study-2026-09-08.zh.md"
+        "instances/fhnw-schedule-pairb200/reports/deep-study-2026-09-08.md"
       ],
       "original_readme_sha256": "f5d5841f8c250f510655fc1ba49f90f975c8ce453e06f8007c13641d1548ce19"
     },
@@ -1054,7 +1054,7 @@
         "Computational optimum; two safe runs, cross-formulation audit, invalid old cuts explicitly rejected"
       ],
       "readme": "instances/fhnw-schedule-pairb400/README.md",
-      "readme_sha256": "643692b6282f9bcc597af3b3ab8899fd5ff4c3fcea88433d053eb32a9e90a44a",
+      "readme_sha256": "dba91ba1faf310ce0b08075cb9004cbc764172562d629251e25ce8f2833fb019",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/fhnw-schedule-pairb400/README.md",
       "reports": [
         "instances/fhnw-schedule-pairb400/reports/REJECTED-PROOF-NOTICE.md"
@@ -1102,7 +1102,7 @@
         "Complete 44-face exclusion; 42-face target unresolved"
       ],
       "readme": "instances/genus-g61-25/README.md",
-      "readme_sha256": "6bc752beb20506d9133ed311d6cabce5996c7a4da6646b0c2fd10f3cb17fd9bf",
+      "readme_sha256": "deb1b220eb210a973bffd9361e25e8f4a6a53be80d5c6303379d6ada59842a10",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/genus-g61-25/README.md",
       "reports": [
         "instances/genus-g61-25/reports/structural-investigation.md"
@@ -1150,7 +1150,7 @@
         "Complete short-face catalogue and rational dual; optimum open"
       ],
       "readme": "instances/genus-sym-g62-2/README.md",
-      "readme_sha256": "c49935bae0723464b3386e0a97a681f80b28541e8c25a464a7dded517abe594f",
+      "readme_sha256": "9cd9d4f1569f8bd2f5300e5ec69a3f198eaaeb32c61429cca646f708a2cb5e4b",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/genus-sym-g62-2/README.md",
       "reports": [],
       "original_readme_sha256": "dcf1b97a2f705ccca209e54ee1003f449302cc7734005691f848bb03e1cedf0f"
@@ -1342,10 +1342,10 @@
         "New global geometric proof; historical six-rectangle local exclusion remains separate; global optimum open"
       ],
       "readme": "instances/graphdraw-mainerd/README.md",
-      "readme_sha256": "5e47bed8f520a520fde0e8548a042e3fe61efc7c659272b7d8d869ddbd0ae967",
+      "readme_sha256": "725ff8ff3c4261e00b23746c2b6aa0a73981d6cc075a8b99a22e7e9b3718d3fa",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/graphdraw-mainerd/README.md",
       "reports": [
-        "instances/graphdraw-mainerd/reports/graphdraw-mainerd-study-zh.md"
+        "instances/graphdraw-mainerd/reports/graphdraw-mainerd-study.md"
       ],
       "original_readme_sha256": "186808fdbda8bbc31d535011345dd7ed9812e9074068cf524f97799d07632629"
     },
@@ -1390,7 +1390,7 @@
         "Feasible; sparse-exchange prototypes tested; global optimum open"
       ],
       "readme": "instances/gsvm2rl11/README.md",
-      "readme_sha256": "5742ca884443c4b326898b3333be92857001750986ce7f5db8e57950b8bb8242",
+      "readme_sha256": "c3b426aa4f957b6b8e4105589d2f28b58cc584b55c956e38360257a09cc52695",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/gsvm2rl11/README.md",
       "reports": [],
       "original_readme_sha256": "f8f5ff6a9c04c97d0bcf6b9934678f243077a88e05f0a864971644bf9972a013"
@@ -1413,7 +1413,7 @@
         "Feasible; no official-target improvement within z radius 8; global optimum open"
       ],
       "readme": "instances/gsvm2rl9/README.md",
-      "readme_sha256": "4e3241155500653b4ada16da7869d0b166abd85c47fe96fb7b54e3bc657bee2a",
+      "readme_sha256": "6b63b64d3085001bc8cdcdd206fdd14bb6c208318b6d9a24502d432ea54d52a3",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/gsvm2rl9/README.md",
       "reports": [
         "instances/gsvm2rl9/reports/gsvm2rl9-study.md"
@@ -1471,7 +1471,7 @@
         "Feasible; target-1,080 critical-path study closes two restricted neighborhoods, but global optimum remains open"
       ],
       "readme": "instances/liu/README.md",
-      "readme_sha256": "ecca4a44e25b2c44e6836ddb9a33568278806b48d28e3b953245dcf5e4639e6a",
+      "readme_sha256": "4dba83efde4b0c4c09bf6123c21eab739554c5e637bacd948ca06cf13775b025",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/liu/README.md",
       "reports": [
         "instances/liu/reports/liu-study.md"
@@ -1541,7 +1541,7 @@
         "Same verified design; prior member-radius-7 result retained; global optimum open"
       ],
       "readme": "instances/milo-v13-4-3d-4-0/README.md",
-      "readme_sha256": "7f2b6e9b8466637aa72556bc38ff92e975e1901b4b80ce7fd82695e7595c2c36",
+      "readme_sha256": "32d89a7acdd76edb56ad6586e27e4e748a0e6097467af271ff0d2ef34bea0f08",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/milo-v13-4-3d-4-0/README.md",
       "reports": [
         "instances/milo-v13-4-3d-4-0/reports/milo-study.md"
@@ -1566,7 +1566,7 @@
         "Exact certified interval; 0.2126642740% gap; global optimum open"
       ],
       "readme": "instances/mining/README.md",
-      "readme_sha256": "c5558934e60773d403854b6fa9619562b7a9d4c90e441030a5e72bc57eaf1f37",
+      "readme_sha256": "222289ed4faaf90c6523cf8608f31a0de60366047eaca85342bcf5f16bef0954",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/mining/README.md",
       "reports": [],
       "original_readme_sha256": "fcc9fd581d1b5068cdd76bcc5840ab4e5267118ec88a82638691a62591361b51"
@@ -1589,10 +1589,10 @@
         "Repository computational closure; official page still open; strict primal audit, not yet incorporated into or confirmed by MIPLIB, and no portable exact lower-bound certificate"
       ],
       "readme": "instances/minutedispatchstrategy/README.md",
-      "readme_sha256": "4c29612cd63ce116386e7aac7c0001d3409855515b1b607d705c7c94fd0d9012",
+      "readme_sha256": "caf99cd8151a12544c07f9946065804bbdb60133300a4eb45b2631009a9fe37d",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/minutedispatchstrategy/README.md",
       "reports": [
-        "instances/minutedispatchstrategy/reports/computational-optimality.zh.md"
+        "instances/minutedispatchstrategy/reports/computational-optimality.md"
       ],
       "original_readme_sha256": "3b4631788c1dfee3bfe807c494e4dc5c244cb8828eab236a040a8a884e84d783"
     },
@@ -1642,9 +1642,10 @@
         "Feasible under the stated tolerance; global optimum open"
       ],
       "readme": "instances/nag/README.md",
-      "readme_sha256": "dca7ac0868439c8c36db5b944e52488316c3d80274ad675db7c54d4fb5978e45",
+      "readme_sha256": "b7fa0d47b52fb83489e39101ccda412922ecd69f06071c338c36023c9db47304",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/nag/README.md",
-      "reports": []
+      "reports": [],
+      "original_readme_sha256": "dca7ac0868439c8c36db5b944e52488316c3d80274ad675db7c54d4fb5978e45"
     },
     {
       "name": "neos-2629914-sudost",
@@ -1715,10 +1716,10 @@
         "Optimal, exact Hall/matching certificate"
       ],
       "readme": "instances/neos-3009394-lami/README.md",
-      "readme_sha256": "e407c3291be5133f1fb8637db336504f45f2e7d7ecfaa0e787f0aa1ccd7ffd07",
+      "readme_sha256": "ca8876f4f94570fbff2d5afd5bbbd2b38c7fe83c3841c2bc2e8913f1abce9ae0",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/neos-3009394-lami/README.md",
       "reports": [
-        "instances/neos-3009394-lami/reports/neos-3009394-lami-study-zh.md"
+        "instances/neos-3009394-lami/reports/neos-3009394-lami-study.md"
       ],
       "original_readme_sha256": "006aa5717c7578c8fab4e581710b38993394759a3bbedc4f137434472ab31bd5"
     },
@@ -1740,9 +1741,10 @@
         "Feasible; incumbent-centered binary exchange attempted; 0.1163% gap remains"
       ],
       "readme": "instances/neos-3355120-tarago/README.md",
-      "readme_sha256": "c81a31a6840a551a08b7b0d6ddf0304ccaf87b8a6ee05e3b63eea1bfd5f5f8f8",
+      "readme_sha256": "b4a9d6766a8ed4de178fd79135c5e56c60424ae8b72d8263f7feb567e3e458c9",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/neos-3355120-tarago/README.md",
-      "reports": []
+      "reports": [],
+      "original_readme_sha256": "c81a31a6840a551a08b7b0d6ddf0304ccaf87b8a6ee05e3b63eea1bfd5f5f8f8"
     },
     {
       "name": "neos-3355323-arnon",
@@ -1793,7 +1795,7 @@
         "Computational optimum; exact primal audit, no portable exact lower-bound certificate"
       ],
       "readme": "instances/neos-3594536-henty/README.md",
-      "readme_sha256": "1dcf4825789d7014f1e4840efab957c2666b4d9d9865a7729283d13cde3dbb68",
+      "readme_sha256": "4987e84e5d1231850e0d5bd8569badae7efa8dea60f83e714891dc84a03d481a",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/neos-3594536-henty/README.md",
       "reports": [],
       "original_readme_sha256": "852dc28839ef3674b391f65ebb5f7d09ff6de60c7124d362a0710f6f9bf7e5ac"
@@ -1816,7 +1818,7 @@
         "Global feasibility open; no UNSAT proof"
       ],
       "readme": "instances/neos-3603137-hoteo/README.md",
-      "readme_sha256": "377d0bd3d34886f9a2c858d0ef869d8f2da47d1a58a544ddc1f1ff801b0c6187",
+      "readme_sha256": "ff1a20520fd339cf6a2d176bc0c26a20ee675752f09a33b351784f3539850b6f",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/neos-3603137-hoteo/README.md",
       "reports": [],
       "original_readme_sha256": "3dd35ffc44ecd9c31436992750e9cdb80b02bb3bd5f16759866889a615999857"
@@ -1864,7 +1866,7 @@
         "Exact subset witnesses plus complete-hint CP-SAT; public lower-valued pattern fails zero-tolerance feasibility; global optimum open"
       ],
       "readme": "instances/neos-3691541-lonja/README.md",
-      "readme_sha256": "8e24aeeef32bf0d35d89f5e7b056cc9305b79ccfd1f482958e52e1a303b01075",
+      "readme_sha256": "04068e20b57a65a0d5ab626f199fed0ee25fa0cf73f9364a6ccacae058809262",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/neos-3691541-lonja/README.md",
       "reports": [],
       "original_readme_sha256": "4fd7bf7d9094ad370bbedaa4bd2c968fe3cd57cd5b9e2d43d941b7fabd8d4421"
@@ -1890,7 +1892,7 @@
       "readme_sha256": "b4cb883a890acbb099c74ec18f47f33679273e287914b18b2f2d75c1fa4aa4b8",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/neos-4355351-swalm/README.md",
       "reports": [
-        "instances/neos-4355351-swalm/reports/optimality-proof.zh.md"
+        "instances/neos-4355351-swalm/reports/optimality-proof.md"
       ],
       "original_readme_sha256": "e7e502188eabd31038087f68c51930bf8e78e0a670324419b1a33520a8f04c0f"
     },
@@ -1912,7 +1914,7 @@
         "Optimal, exact active-layer quotient and A=9 relaxed infeasibility"
       ],
       "readme": "instances/neos-4360552-sangro/README.md",
-      "readme_sha256": "8ab2ffa5852ee5aff9f2c082ea2cf8c5ab5c8a9cd82ca3f8607378cd25f9ff9d",
+      "readme_sha256": "bf4bb1679d548ae8f83c04f7d729d5bc0ef0ebc4e81bb740f1342b4e9b5a4d1a",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/neos-4360552-sangro/README.md",
       "reports": [],
       "original_readme_sha256": "2509bc198225fb3a51620948cb7c74a36aaa38d13b78b0124077fa2971187f06"
@@ -1957,7 +1959,7 @@
         "Feasible under solver tolerances; combined observed gap 3.1071%; strict verification and global optimum open"
       ],
       "readme": "instances/neos-5045105-creuse/README.md",
-      "readme_sha256": "30c80c3877e1d01f743bbfd1d5aff5b1bc00723080dd8fe487f1fee251532a78",
+      "readme_sha256": "c027a95063c4dfc691603c9b7eb5ba399352520fbb614b5034232456b5753d4e",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/neos-5045105-creuse/README.md",
       "reports": [],
       "original_readme_sha256": "255861c0cfc4e7e3d7a3dd1100fc660b95d30482b7ecd14fd6cb95fe650a83a9"
@@ -1986,7 +1988,7 @@
         "Three-vehicle-block LNS and two exact original-MPS audits; improves MIPLIB by 247.6265848893; global optimum open"
       ],
       "readme": "instances/neos-5266653-tugela/README.md",
-      "readme_sha256": "e7f4bd4ee81bd76d077cd46283a0ea9a535d2fddfc2fe547104059e2f8bbf358",
+      "readme_sha256": "ede7918a7689ef2fde88fdf2a340751032c854be7893650887e71310ecba9248",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/neos-5266653-tugela/README.md",
       "reports": [],
       "original_readme_sha256": "a59ca8a64efaaf99c5cddd3ceebd2abefac8f99f5dc8dc062c34c5320b78735b"
@@ -2015,7 +2017,7 @@
         "Tree/compound search, 21 pair, 39 anchor-fixed triple, and 67 anchor-fixed quad closures, plus a zero-tolerance audit; global optimum open"
       ],
       "readme": "instances/nj1/README.md",
-      "readme_sha256": "91b69d89b1630f364b13642d7022e4f135271a54efc56c9c8e47881eb1f63cc4",
+      "readme_sha256": "62e38562aafebc19aca92e8ef15f40d6867fa7c77fd846cb5b2be57e008a4eb6",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/nj1/README.md",
       "reports": [],
       "original_readme_sha256": "fe6728f2e5919ccba557d8107403b49bc36f84c625852293707001bc3d8f39c5"
@@ -2044,7 +2046,7 @@
         "Exact lift, local-neighborhood closures, and zero-tolerance audit; global optimum open"
       ],
       "readme": "instances/nj2/README.md",
-      "readme_sha256": "82721bd8a8a0f267987ee064eaf214be42f56ba304da0ad3c8d92027531e6340",
+      "readme_sha256": "af0e59151eb592bc473dad4282cf026b952e139e077c28cd7fa96c06ff1be32f",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/nj2/README.md",
       "reports": [],
       "original_readme_sha256": "aa1431ead426ac5df198c3e04f359aa6774a0208a81156da4c9f07ab98a40a18"
@@ -2096,7 +2098,7 @@
         "Optimal, exact cyclic-cutwidth enumeration and audited witness"
       ],
       "readme": "instances/ns1631475/README.md",
-      "readme_sha256": "689b4d0701abf3543c897981c015a73702baf50b1f8abcaccf02c83ef1cf485a",
+      "readme_sha256": "e5a4ec2bdba0a365893d693f4a248d6a472f61a57cb15713ea0ad69d2fb3c858",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/ns1631475/README.md",
       "reports": [],
       "original_readme_sha256": "f8958945309e05e68ae5be71e5a28edc40f5a6a31f77f52e0e982f99d50e5e27"
@@ -2150,9 +2152,10 @@
         "Serialized file passes zero-tolerance Fraction audit; 11.40% numerical gap; global optimum open"
       ],
       "readme": "instances/ns1905797/README.md",
-      "readme_sha256": "ec90588d30305bdbd4d86950e9d5ee723978f62a8ab17ba22fd9a21244e4edc3",
+      "readme_sha256": "bc8b2ebcc97d604185529720a63ee33c111dac41d49f07c67e263784a85a5da9",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/ns1905797/README.md",
-      "reports": []
+      "reports": [],
+      "original_readme_sha256": "ec90588d30305bdbd4d86950e9d5ee723978f62a8ab17ba22fd9a21244e4edc3"
     },
     {
       "name": "ns2122698",
@@ -2172,7 +2175,7 @@
         "Exact primal/dual interval; global optimum open"
       ],
       "readme": "instances/ns2122698/README.md",
-      "readme_sha256": "4b5d1d9c0b15127c4d3c65ba812aaa9d2b00b5499a6e2dd31b32a23126298a50",
+      "readme_sha256": "022b18c8a37735e70aa352acdea259467bc7a4cb26d9c4f4bb71a2d708e44309",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/ns2122698/README.md",
       "reports": [],
       "original_readme_sha256": "74da4970cfe94af5418323baeeadf3ceff317ed5b1ecb2831ba1c8870220d41e"
@@ -2244,7 +2247,7 @@
         "Exact recovered geometry, radius/object neighborhoods and mask screening; no MIPLIB headline improvement; global optimum open"
       ],
       "readme": "instances/polygonpack4-15/README.md",
-      "readme_sha256": "21085ee2d3e9519c500dac1f096ebe43ccb1beaafa3d02f64017732a0bdc9b87",
+      "readme_sha256": "c717fb650ecc9fd26e0d462309173e4c5e1f1afa533c47805376300c98da315b",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/polygonpack4-15/README.md",
       "reports": [],
       "original_readme_sha256": "0a2f010d09a1a8fd9011fdee3e976a64e7d5ad86b022432c3c5c1a6cf6ee7976"
@@ -2267,7 +2270,7 @@
         "Full submitted-MPS geometry audit; no strict incumbent improvement; global optimum open"
       ],
       "readme": "instances/polygonpack4-7/README.md",
-      "readme_sha256": "fb4dcc5220f598423b5326ef78133adbbe9775a89dcfe97438f0238ce20f5f92",
+      "readme_sha256": "0d0486d282d6919552e35be41e3a005219c8f018f2555899ada474fa612426a8",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/polygonpack4-7/README.md",
       "reports": [],
       "original_readme_sha256": "118a70b1bc0c2c6c85f9b57c375b39c8060dc4b75e204669c9bb6e975db52be9"
@@ -2290,7 +2293,7 @@
         "Improves the only audited official literal-zero solution but not the MIPLIB tolerance headline; global optimum open"
       ],
       "readme": "instances/polygonpack5-15/README.md",
-      "readme_sha256": "fa4d5984d1c5b0a06ec3311703e1345c7ae4fba089dac0aab0101ab1428f3dfe",
+      "readme_sha256": "b85f2dd800d9d085aa15672fb9c801363499d6ae3a6c1b66869d1887adc98906",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/polygonpack5-15/README.md",
       "reports": [],
       "original_readme_sha256": "8ef27da1f430907eac6188b940efabcfa02860383ae149c3b4594548f548ceab"
@@ -2336,10 +2339,10 @@
         "Feasible; strict local optimality proved to bit radius 7; global optimum open"
       ],
       "readme": "instances/ramos3/README.md",
-      "readme_sha256": "e96a686d86dfceb9308e956f7227907e0fc7227d50e7d908c661f27b54d73f3f",
+      "readme_sha256": "b930581928d5b6bdc1e09df37e8886c6256e9785fd40705f834d8b9b76e3b443",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/ramos3/README.md",
       "reports": [
-        "instances/ramos3/reports/ramos3-study-zh.md"
+        "instances/ramos3/reports/ramos3-study.md"
       ],
       "original_readme_sha256": "d14440ffc094cd4605826a3cc0edf517d9fc2291c3608df52dd2a5d390527976"
     },
@@ -2388,7 +2391,7 @@
         "Rounded public tolerance vector and closure flow=cut certificate; structured neighborhoods tested; global optimum open"
       ],
       "readme": "instances/rmine13/README.md",
-      "readme_sha256": "04d0eb1e214a69bd14de927b0410c709f847025f2e640700343a472376c01b7e",
+      "readme_sha256": "3d4abd28a69aa711915d4b566cf39b1e5300c0c0a2f80cab7c656c388638813f",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/rmine13/README.md",
       "reports": [
         "instances/rmine13/reports/structured-search.md"
@@ -2419,11 +2422,11 @@
         "34-block exchange; 121 pair and 61 clique cuts; exact primal and flow=cut audits; global optimum open"
       ],
       "readme": "instances/rmine15/README.md",
-      "readme_sha256": "f64a6cb1509fa8c5e0effa2675eabbea8fb9c4315917bdc50c57c1cc44725867",
+      "readme_sha256": "c7ee2d3ad1984f1267f11c335d7902b53e30f4f561b80141e0753f4130750f55",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/rmine15/README.md",
       "reports": [
         "instances/rmine15/reports/SOURCES.md",
-        "instances/rmine15/reports/deep-study-2026-09-08.zh.md",
+        "instances/rmine15/reports/deep-study-2026-09-08.md",
         "instances/rmine15/reports/exact-pair-clique-bound.md",
         "instances/rmine15/reports/triple-cover-screen.md"
       ],
@@ -2470,7 +2473,7 @@
         "Exact 2,953,849-row primal replay and cross-host closure certificate verification; global optimum open"
       ],
       "readme": "instances/rmine25/README.md",
-      "readme_sha256": "af9976f5f2b19c2e6b2f10640fc06c77f130949306f9da8e9fc4056f84d9bad4",
+      "readme_sha256": "fd5d23abb500e18302f3696c67c46f71523308b5717343bbb54a2b2a3b4c189e",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/rmine25/README.md",
       "reports": [],
       "original_readme_sha256": "e6cd0e5cfafd7ae96b2dc0920ca4e725a3148a6e8ca91537d161964e5a413c21"
@@ -2493,11 +2496,11 @@
         "Full objective open; high-level acceptance count globally optimal and line 4 conditionally optimal"
       ],
       "readme": "instances/s82/README.md",
-      "readme_sha256": "1ec5bd4cfbb84cb9d5fb8ebce8dc8a9d7ed10808dbef2ade1e73acc3c5ccd23f",
+      "readme_sha256": "2dc12cc1936ff9b0c6896414c71ecd5fa18becd7e68d693664aeee20f2e3fb24",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/s82/README.md",
       "reports": [
         "instances/s82/reports/SOURCES.md",
-        "instances/s82/reports/deep-study-2026-09-08.zh.md"
+        "instances/s82/reports/deep-study-2026-09-08.md"
       ],
       "original_readme_sha256": "ffcf0dc75f21c61d0d1f4553344e80c01a273a60090b41511a33ec6a717aa65b"
     },
@@ -2519,7 +2522,7 @@
         "Exact branch/dual certificates improved the lower bound; global optimum open; experiments paused"
       ],
       "readme": "instances/scpj4scip/README.md",
-      "readme_sha256": "ac9c8e3eff2af0fd2e7f00a879e16a5618a5c4f85812c77a890a803d2d6f6856",
+      "readme_sha256": "82612b39c8366d0fbb3eefeb61cbf36634eecbf0bee7b7cd01f67bed73168f09",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/scpj4scip/README.md",
       "reports": [],
       "original_readme_sha256": "93ef9937bf5d030a549888848042c00c664cd13f4c43b1166be6c681a4f13c1f"
@@ -2565,7 +2568,7 @@
         "Complete target-213 exact branch/dual replay; COPT terminal exclusion corroborates; global optimum open"
       ],
       "readme": "instances/scpl4/README.md",
-      "readme_sha256": "e28f0dc5984ac4240b3e7c063c4894e7817885f590fd59373d98edd1fcc577cb",
+      "readme_sha256": "de5e4caad1386b11d373f5f5e3cde68bccde0cf617b9cf6153b3f0e71b2a2306",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/scpl4/README.md",
       "reports": [],
       "original_readme_sha256": "586ab132dae61d35b5d82ddb84fa92767ee74110113b0de7d60d9b4c7aeca996"
@@ -2588,7 +2591,7 @@
         "BOM-aware Decimal reconstruction and period/item/Hamming neighborhoods; global optimum open"
       ],
       "readme": "instances/set3-09/README.md",
-      "readme_sha256": "a6cbc99dfdf6d444377b765466bdb668b44ee50c8f334f109d04d42c389bbe29",
+      "readme_sha256": "db345a006ef19039eadcb631393061b45312db388def7e6bd43ad1118d9830ce",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/set3-09/README.md",
       "reports": [],
       "original_readme_sha256": "84a4440791a384ace38b7ef3a7f5ca0b5ea445efd414dcd3878f7517e291e81d"
@@ -2633,7 +2636,7 @@
         "Feasible; structure-specific decomposition attempts tested; global optimum open"
       ],
       "readme": "instances/siena1/README.md",
-      "readme_sha256": "932365111fa5b9836359749a71a89df06c3b586b7e1cb1dd16bbf92369595036",
+      "readme_sha256": "70a3e25c276f61d7760807995428a4022a3c417a800f3d428f440466d1820f10",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/siena1/README.md",
       "reports": [],
       "original_readme_sha256": "8fde93a32d9bdc0bddc1b00f388f2c43ea71f0cf056224cedc4eeaca268e22d1"
@@ -2656,7 +2659,7 @@
         "1,200 s root-cut LB improves archived PDF-only LB by about 76,817.9; 74/74 blocks and 6 selected groups closed conditionally; global optimum open"
       ],
       "readme": "instances/sing11/README.md",
-      "readme_sha256": "d69456bb50b96709039ed4a85f222586d89dee80d990447fa6753afdd0521c0c",
+      "readme_sha256": "932a23b23b9cb408289edb048220bb0993ac40d0d659b0738bf9873c0701780f",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/sing11/README.md",
       "reports": [],
       "original_readme_sha256": "a94c6b37fbd0cc1fb338b2ccb41b69ed2c3458c96d8bb0e1baa9049480a8c895"
@@ -2685,10 +2688,10 @@
         "Same integer pattern and only 0.000893823 lower; 50/50 blocks closed conditionally; archived PDF-only LB 35,599,182.4 is stronger; global optimum open"
       ],
       "readme": "instances/sing17/README.md",
-      "readme_sha256": "68e9eb412789c8884d436d0a4be2cf3f68862fe7ba4639666501ea20d7399bd3",
+      "readme_sha256": "b2e8114fd438d75281e4a0f27d876a16eed065f1918f30ad3b1b0878888e4630",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/sing17/README.md",
       "reports": [
-        "instances/sing17/reports/deep-study-2026-09-08.zh.md"
+        "instances/sing17/reports/deep-study-2026-09-08.md"
       ],
       "original_readme_sha256": "4d2c2fdbd31e96eb50ecb6728de8e6a6118e3f063dc632253192ba81743cd149"
     },
@@ -2710,7 +2713,7 @@
         "Imported run improves the prior local LB by 19,778.272826703; archived PDF-only LB 18,605,207.3 remains stronger; runtime metadata is inconsistent; global optimum open"
       ],
       "readme": "instances/sing5/README.md",
-      "readme_sha256": "8592c1a193bf82854b92bedd2bc6e103ef2786a5b2d0f330fea35c5f11e3b2d8",
+      "readme_sha256": "ff3e9bae287377c836213a9e511a2642da58a19495c456d6576581ba71037b14",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/sing5/README.md",
       "reports": [
         "instances/sing5/reports/imported-baseline-2026-09-08.md"
@@ -2735,10 +2738,10 @@
         "Feasible; any improvement must change at least 27 bits; global optimum open"
       ],
       "readme": "instances/sorrell7/README.md",
-      "readme_sha256": "727beb497f6b24a5d716d9d01863062e3e31cabb7a4ea722b0d523962509ae13",
+      "readme_sha256": "ade2c3837f657c415391a7b79b30b75b26141262b9d7298e4506ce33b59500c4",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/sorrell7/README.md",
       "reports": [
-        "instances/sorrell7/reports/sorrell7-study-zh.md"
+        "instances/sorrell7/reports/sorrell7-study.md"
       ],
       "original_readme_sha256": "079caabde45111f8b2c93454d030bad11e4f44d664da4a649179475f13705831"
     },
@@ -2760,7 +2763,7 @@
         "Global feasibility open"
       ],
       "readme": "instances/supportcase30/README.md",
-      "readme_sha256": "acb42fb192c60b7dd8fff881e6d8ad12d22b33f8e424bb162e80fcfefd724b2c",
+      "readme_sha256": "0d9bd2a934bf8a1e0b7bb698ef2e50f6562b5bad70d2453c2ea19acab9de6205",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/supportcase30/README.md",
       "reports": [
         "instances/supportcase30/reports/supportcase30-study.md"
@@ -2883,7 +2886,7 @@
         "Exact MPS-to-MIS interval; global optimum open"
       ],
       "readme": "instances/z26/README.md",
-      "readme_sha256": "bef93dfc4ed9c61a91ddad4c98db02070b592ea558ec4bc1acbf528e1bc4102e",
+      "readme_sha256": "af99d664e00750f113dce7fe472a3e264dc42684ad8f644f9519058bbe75e6ed",
       "source_url": "https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/z26/README.md",
       "reports": [],
       "original_readme_sha256": "317cb257add2f694388835fd046c3b84d6da586bd3adf197f5e36630eec1c0cf"

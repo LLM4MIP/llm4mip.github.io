@@ -24,4 +24,4 @@ Solve the original MPS directly and use its global ObjBound; recompute the exist
 - Global terminal log (source path: `instances/minutedispatchstrategy/experiments/baseline-gurobi/gurobi.log`)
 - API values (source path: `instances/minutedispatchstrategy/experiments/baseline-gurobi/summary.json`)
 - Independent full checks of six original-model points (source path: `docs/dual-bound-audit-2026-09-14/evidence/completion/two_case_recheck/solution_audit.json`)
-- Latest complete recheck (source path: `docs/dual-bound-audit-2026-09-14/evidence/completion/two_case_recheck/RECHECK.zh.md`)
+- Latest complete recheck

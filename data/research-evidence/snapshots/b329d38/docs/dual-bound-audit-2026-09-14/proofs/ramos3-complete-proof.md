@@ -16,11 +16,11 @@ Assign each point outside C a covering codeword and partition these assignments 
 
 Move these three coordinates to the end. Points sharing the first four coordinates form a fiber of size 27. Index fibers by v∈F₃⁴, let a(v) count their codewords, and let k_i count fibers with a(v)=i. A fiber's own codewords cover at most min(6i,27−i) non-codewords inside it. The three largest groups are contained in these internally covered non-codewords, so
 
-872 ≤ 6×155 − k₄ − Σ(i≥5)(7i−27)k_i，
+872 ≤ 6×155 − k₄ − Σ(i≥5)(7i−27)k_i,
 
 equivalently,
 
-**k₄ + Σ(i≥5)(7i−27)k_i ≤ 58。 (1)**
+**k₄ + Σ(i≥5)(7i−27)k_i ≤ 58. (1)**
 
 Consequently every a(v)≤12. Define w(i)=0 for i≤4, w(5)=1, w(6)=2 and w(i)=3 for i≥7, and W=Σ_v w(a(v)). Since 22w(i)≤3(7i−27) for i≥5, we obtain **W≤7**.
 
@@ -28,7 +28,7 @@ Consequently every a(v)≤12. Define w(i)=0 for i≤4, w(5)=1, w(6)=2 and w(i)=3
 
 F₃⁴ has 108 coordinate lines, four through each point. Write g(L)=Σ(v∈L)a(v)−6. A fiber's 27 points can be covered only from itself and its eight neighboring fibers; each internal codeword covers seven points and each neighboring-fiber codeword covers one. Thus
 
-7a(v)+Σ(u:d(u,v)=1)a(u)≥27，
+7a(v)+Σ(u:d(u,v)=1)a(u)≥27,
 
 equivalently, **S(v):=Σ(L containing v)g(L)≥3−3a(v)**.
 
@@ -36,7 +36,7 @@ Let B={v:a(v)≤1}, and let K_j be the lines containing exactly j points of B. F
 
 T(v)=S(v)+Σ(L containing v and L∈K₁)g(L),
 
-H(v)=Σ(u:d(u,v)=1)w(a(u))。
+H(v)=Σ(u:d(u,v)=1)w(a(u)).
 
 Complete finite enumeration gives **T(v)+H(v)≥0**. This is not sampling: the center takes 0 or 1; the other two values on each line range over every unordered pair from 0…12; all unordered combinations of four lines are then examined. Each line retains three integers (g, contribution to T, contribution to H); states merge only when all three agree. Swapping positions within a line and permuting coordinates preserve every checked expression, so nothing is omitted. The only filter is the preceding condition S≥3−3a.
 
@@ -46,11 +46,11 @@ The center-0 check covers 534,100 admissible states, and the center-1 check 517,
 
 Counting by the number of B points on each line gives the identity
 
-Σ_L g(L)=½Σ(v∈B)T(v)+Σ(L∈K₀)g(L)−½Σ(L∈K₃)g(L)。
+Σ_L g(L)=½Σ(v∈B)T(v)+Σ(L∈K₀)g(L)−½Σ(L∈K₃)g(L).
 
 On K₀ all three values are at least 2, so g≥0; on K₃ all three are at most 1, so g≤−3. Also Σ(v∈B)H(v)≤8W, since each large fiber has at most eight B neighbors. Hence
 
-**−28=4×155−6×108=Σ_L g(L)≥−½Σ(v∈B)H(v)≥−4W≥−28。**
+**−28=4×155−6×108=Σ_L g(L)≥−½Σ(v∈B)H(v)≥−4W≥−28.**
 
 Every inequality is therefore tight: W=7; g=0 on K₀; T+H=0 at every B point; all eight neighbors of each a≥5 fiber belong to B. Since center 0 admits no equality, all B points have value 1.
 
@@ -73,7 +73,7 @@ If a codeword in ρ has last three coordinates κ with d(κ,κ₁)≤1, its proj
 
 Repeat the count in Section 2 with the internal non-codeword coverage bound 25−i for each large fiber, obtaining
 
-**k₄+10k₅+17k₆+24k₇≤58。 (2)**
+**k₄+10k₅+17k₆+24k₇≤58. (2)**
 
 Together with k₅+2k₆+3k₇=7, the only nonnegative integer solutions are
 

@@ -2,7 +2,7 @@
 
 ## Verification scope
 
-Uchoa et al. list the fixed-five-route optimum of 751 for Augerat’s `B-n45-k5`. The project translated the known CVRPLIB routes to the original MPS and verified a feasible objective of 751, improving the v36 value of 775. Demand and capacity require at least five routes. An archived solver run excluded solutions costing 750 or less with 6–44 routes. A later check reached its time limit on that cutoff.
+Uchoa et al. list the fixed-five-route optimum of 751 for Augerat’s `B-n45-k5`. The project mapped the published CVRPLIB routes to the original MPS and verified a feasible objective of 751, improving the v36 value of 775. Demand and capacity require at least five routes. An archived solver run excluded solutions costing 750 or less with 6–44 routes. A later check reached its time limit on that cutoff.
 
 [Uchoa et al. (2017), Table 5](https://optimization-online.org/wp-content/uploads/2014/10/4597.pdf#page=9)
 

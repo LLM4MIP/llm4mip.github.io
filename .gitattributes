@@ -1,7 +1,8 @@
 # Pinned evidence must retain byte-identical line endings for recorded hashes.
-data/skill-study/source/** -text
-data/skill-study/packages/** -text
-data/research-evidence/** -text
+data/skill-study/source/** -text whitespace=cr-at-eol
+data/skill-study/source-manifest.json -text whitespace=cr-at-eol
+data/skill-study/packages/** -text whitespace=cr-at-eol
+data/research-evidence/** -text whitespace=cr-at-eol
 instances/details/*/source.md -text
 instances/references/** -text
 instances/details/*/logs/*.log -text

@@ -12,11 +12,11 @@ q_(r,j)−q_(r,i)≥s_(r,i)+s_(r,j); the reverse direction; and both directions 
 
 For each relation edge e={i,j} with objective cost, define d_(a,e)=2 dist_(a,e). The checker verifies that the two original absolute-value rows have RHS values equal to plus and minus half the size difference, implying
 
-**d_(a,e)≥|q_(a,i)−q_(a,j)|。**
+**d_(a,e)≥|q_(a,i)−q_(a,j)|.**
 
 The original DistSumLB row additionally gives d_(r,e)+d_(c,e)≥b_e, where b_e is twice the original RHS. The objective is exactly
 
-**F=K Σ_e[d_(r,e)+d_(c,e)]+Σ center_dist。**
+**F=K Σ_e[d_(r,e)+d_(c,e)]+Σ center_dist.**
 
 mainerd has K=63 and opmanager has K=83. Their original CenterDistSumLB rows bound the final term below by 67 and 103 respectively. Other constraints may be omitted because a relaxation to necessary conditions still covers the original feasible set.
 
@@ -34,7 +34,7 @@ Each certificate starts at a root with no separation directions preselected. Whe
 
 After fixing some separation directions, the remaining model is a bounded linear relaxation min cᵀz, Az≤b, l≤z≤u. A leaf stores only rational multipliers y≤0. Let r=c−Aᵀy; for any feasible z in that leaf,
 
-**cᵀz=yᵀAz+rᵀz≥yᵀb+Σ_j min(r_j l_j,r_j u_j)。**
+**cᵀz=yᵀAz+rᵀz≥yᵀb+Σ_j min(r_j l_j,r_j u_j).**
 
 The checker evaluates the right-hand side term by term with Fraction. This is a rigorous lower bound without floating-point tolerance. Taking the minimum of all leaf bounds for a group, together with complete branch coverage, gives a globally necessary inequality for that group.
 
@@ -52,7 +52,7 @@ All leaves in the eight final certificates use this dual argument, without relyi
 
 The five groups cover 16 distinct relation edges; the other 17 edges retain their original bounds. The doubled-distance lower bounds over all original relation edges sum to 483, so
 
-**F≥63×(483+4+4+9+2+3)+67=31,882≥31,769。**
+**F≥63×(483+4+4+9+2+3)+67=31,882≥31,769.**
 
 The five certificates have 1,629 nodes in total and all pass verification.
 
@@ -66,7 +66,7 @@ The five certificates have 1,629 nodes in total and all pass verification.
 
 The three groups cover 11 distinct relation edges; the other 43 edges retain their original bounds. The doubled-distance lower bounds over all original relation edges sum to 658, so
 
-**F≥83×(658+10+18+23)+103=58,950≥58,625.5。**
+**F≥83×(658+10+18+23)+103=58,950≥58,625.5.**
 
 The three certificates have 2,219 nodes in total and all pass verification. This proof does not require the previously missing global log for 58,625.5.
 

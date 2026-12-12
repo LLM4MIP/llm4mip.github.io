@@ -77,8 +77,8 @@ checker results are in `exact-check-summary.txt`.
 | Gurobi strict local radius 10 | 32 | 900 s | no solution; 69,002 nodes; time limit |
 
 The global lower bound remains extremely weak relative to the incumbent, so no
-global optimality claim is made.  All COPT work on `altman` used CPU only;
-**GPU0 was not used**.
+global optimality claim is made.  All COPT work used CPU only;
+**GPU 0 was not used**.
 
 ## Method
 
@@ -107,5 +107,4 @@ python .\instances\eva1aprime5x5opt\scripts\make_local_branch_model.py `
   --cutoff=-17.94807660443689
 ```
 
-See the Chinese report (source path: `instances/eva1aprime5x5opt/reports/eva1aprime5x5opt-study.md`),
-`scripts/`, `solutions/`, and `logs/`.
+See `scripts/`, `solutions/`, and `logs/`.

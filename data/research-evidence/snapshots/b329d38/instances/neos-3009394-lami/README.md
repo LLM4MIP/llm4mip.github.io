@@ -89,7 +89,7 @@ machine; the proof does not require a commercial solver.
 | exact bottleneck matching + Hall witness | 1 | 0.15 s | **proved `OPT=5.5`** |
 
 Both generic MIP runs timed out with gaps above 68%.  All COPT work on
-`altman` used CPU only; **GPU0 was not used**.
+host-b used CPU only; **GPU 0 was not used**.
 
 ## Reproduction
 
@@ -112,5 +112,4 @@ python .\common\exact_mps_solution_check.py `
   .\instances\neos-3009394-lami\solutions\matching-optimal.sol --tolerance 0
 ```
 
-See the Chinese study report (source path: `instances/neos-3009394-lami/reports/neos-3009394-lami-study-zh.md`),
-`artifacts/`, and `logs/`.
+See `artifacts/` and `logs/`.

@@ -27,4 +27,4 @@ A 15-block integer count relaxation permits any combination of these classes sub
 
 To turn the structural part into Lean, parse the original MPS coefficients as rationals and prove: (i) every original feasible point projects to the audited block model; (ii) the displayed objective identity; (iii) all 16 classes cover every admissible private block in the strict-improvement region; and (iv) the finite count model has integer minimum at least 33. The stored solver `INFEASIBLE` or `OPTIMAL` statuses alone are not Lean terms. An exact finite certificate for the two CP/Gurobi claims would have to be generated or the finite searches reimplemented and proved in Lean.
 
-The full frozen dual archive contains the projection ledgers, solver runs, replay scripts and a file-hash manifest. The case README identifies the accepted result and supporting price-tree log. The original Chinese investigation remains in WARDS_NOTES.zh.md.
+The full frozen dual archive contains the projection ledgers, solver runs, replay scripts and a file-hash manifest. The case README identifies the accepted result and supporting price-tree log.

@@ -124,7 +124,7 @@ Ten-instance results, solutions, proofs and replay · [Complete catalogue](https
 
 Published fifteen previous cases: **1 exact optimum (`pizza78i`) and 4 substantive primal improvements** (`dlr2`, `waipa`, `ivu06-big`, `ivu59`). That dated catalogue covered **177 instances, 40 optimal conclusions and 2 infeasible conclusions**. RFDS's strongest dual retains its numerical qualification; DLR2 retains its late-delivery record. That historical snapshot excluded ranks 11–20; they are included in the current catalogue above.
 
-English results, logs, proofs and reproduction · [Complete catalogue](https://llm4mip.github.io/data/research-evidence/snapshots/933fcc1/results/ALL_RESULTS.md)
+Results, logs, proofs and reproduction · [Complete catalogue](https://llm4mip.github.io/data/research-evidence/snapshots/933fcc1/results/ALL_RESULTS.md)
 
 ## 2026-09-28: instances 41–50 completed
 
@@ -186,8 +186,7 @@ Which problems and results shaped the skills? / Skill source instances and resul
 - Dual skill yields stronger final global bounds on **16/20 instances versus general** within the Gurobi family (2 ties, 2 losses), and **15/20 versus a separate original-MPS Gurobi 150-minute run** (1 tie, 4 losses).
 - A **Gurobi-only primal + dual post-hoc portfolio** reduces symmetric gap by **19.2762 percentage points on average** versus that pure Gurobi run across 19 finite pairs: 16 wins, 1 tie and 2 losses; one missing baseline primal is excluded. This supports complementary search, not a measured equal-budget online parallel speedup. Historical resource and validation differences remain explicit.
 
-[Full skill comparison report](https://llm4mip.github.io/data/research-evidence/snapshots/8779d86/skills-research/comparisons/SKILL_COMPARISON_REPORT_ZH.md) · Pure Gurobi baseline supplement · Install the skills · Recompute
-
+[Full skill comparison report](https://llm4mip.github.io/data/research-evidence/snapshots/8779d86/skills-research/comparisons/SKILL_COMPARISON_REPORT.md) · Pure Gurobi baseline supplement · Install the skills · Recompute
 
 2026-09-20: complete MIPLIB20 experiment handoff and entry point for subsequent primal/dual skill comparisons. Includes the original request, actual protocol, 20 per-instance reports, historical result limitations and requirements for adding new experiments; the current structure skill now defaults to COPT.
 
@@ -205,13 +204,11 @@ The package reconciles the published baseline with the two dated local reviews
 and preserves the distinction between exact, numerical, literature-dependent,
 and mixed evidence.
 
-Structure-driven research methodology: [deep review of how model structure led
-to reformulations, cuts, heuristics, decompositions, and proof routes
-(2026-09-11, Chinese)](docs/gpt-milp-structure-strategy-2026-09-11.zh.md) ·
+Structure-driven research methodology: review of reformulations, cuts, heuristics, decompositions and proof methods (2026-09-11) ·
 reusable `milp-structure-research` skill.
 
 Skill-effect audit: [controlled 20-instance historical comparison
-(2026-09-13, Chinese)](docs/comparisons/milp-structure-skill-effect-20260913/).
+(2026-09-13)](https://llm4mip.github.io/downloads/skill-comparison-report.md).
 At `1e-7`, the skill run has 11 better and 9 tied selected primals, closes two
 exact global optima, and records four strict improvements against its frozen
 public baselines. The no-skill run has stronger duals on 12 of 20 instances and
@@ -251,7 +248,7 @@ incomplete solver/SAT runs to proofs.
 
 Latest attachment review: screening, verification and import report for nine groups of instances (2026-09-08) ·
 Machine-readable summary . The attachments add
-`gmut-76-40`、`dws012-01`、`core2586-950`、`pb-gfrd-pnc`、
+`gmut-76-40`, `dws012-01`, `core2586-950`, `pb-gfrd-pnc`,
 `ger50-17-ptp-pop-3t` and `tokyometro`: six instances in total, all with independently verified feasible solutions,
 but all still open. Additional work on `sing5`, `rmine11` and `fhnw-schedule-paira100`
 provides numerical bounds, structural scripts or independent zero-gap checks; no new global optimality conclusion is added here.
@@ -315,7 +312,7 @@ These include `graph40-80-1rand` **OPT = -7**, `bppc6-06` **OPT = 208**, and
 
 The latest research on 2026-09-07 proved [`ns1631475`](https://llm4mip.github.io/instances/details/ns1631475/source.md)
 **OPT = 11,100**, and used the complete original-MPS audit, CNF and DRAT/LRAT chain to prove
-[`graph40-40-1rand`](https://llm4mip.github.io/instances/details/graph40-40-1rand/source.md) **OPT = -9**。
+[`graph40-40-1rand`](https://llm4mip.github.io/instances/details/graph40-40-1rand/source.md) **OPT = -9**.
 On the same day, an exact structural reduction for [`neos-3594536-henty`](https://llm4mip.github.io/instances/details/neos-3594536-henty/source.md)
 gave the computational optimum **401,092**. The original-space solution was strictly verified; the optimality lower bound comes from numerical branch-and-bound with two solvers,
 which is not equivalent to a portable exact proof certificate.
@@ -339,7 +336,7 @@ A new interval partial-order certificate on the same day proved [`fhnw-binschedu
 [`fhnw-binschedule1`](https://llm4mip.github.io/instances/details/fhnw-binschedule1/source.md)
 **OPT = 55,158**, improving the public feasible value 55,198 by 40;
 [`supportcase39`](https://llm4mip.github.io/instances/details/supportcase39/source.md) obtained a new strict upper bound of
-**-1,085,083.856820570460**。
+**-1,085,083.856820570460**.
 
 An exact sibling-model audit for [`bley_xs1noM`](https://llm4mip.github.io/instances/details/bley_xs1noM/source.md) on the same day proved
 that its rows, columns, matrix, objective and integrality are identical to `bley_xs1`, except that the upper bounds of 883 general integer variables
@@ -352,7 +349,7 @@ obtained a new strict solution **751** and closed optimality using mixed evidenc
 Gurobi exclusion of six or more routes, establishing **OPT = 751**;
 [`ns1905797`](https://llm4mip.github.io/instances/details/ns1905797/source.md) was first archived and subsequently improved to the strict feasible solution **13.98258**, without an optimality proof.
 [`mining`](https://llm4mip.github.io/instances/details/mining/source.md) obtained the strict interval
-**[-835361895.5863052144840282387439, -833589149.2736538586882046]**，
+**[-835361895.5863052144840282387439, -833589149.2736538586882046]**,
 [`z26`](https://llm4mip.github.io/instances/details/z26/source.md) obtained the strict interval **[-1646, -1198]**;
 [`polygonpack4-7`](https://llm4mip.github.io/instances/details/polygonpack4-7/source.md) completed geometric-structure and numerical-tolerance audits;
 the strict repaired value is **-51837707.95034043267785954996**, without improving the public incumbent.
@@ -382,7 +379,7 @@ and exactly excluded improvement across 1,728 small-domain truck decisions at Ha
 These are structural and local-optimality conclusions; global optimality for `shs1042` remains open.
 
 Instance-by-instance structural research was completed for the top five ranked candidates on the same day; see
-Top-five ranked follow-up。
+Top-five ranked follow-up.
 That document and its supplementary scripts record a separate initial research round: at that time,
 [`cvrpb-n45k5vrpi`](https://llm4mip.github.io/instances/details/cvrpb-n45k5vrpi/source.md) first obtained a complete feasible solution of 751,
 while the other four instances had not produced new bounds. The five-instance conclusions above are subsequent strengthened results; the initial report is retained as a historical and
@@ -392,7 +389,7 @@ Earlier structural research proved [`neos-4360552-sangro`](https://llm4mip.githu
 **OPT = -8**: after removing identically empty layers from the 48-layer model, the exact interval chain was infeasible in a stronger relaxation at A=9,
 while the expanded A=8 witness passed the Decimal audit of all 46,012 original constraints.
 
-Historical Chinese-language overview: experimental results summary (through 2026-09-02)
+Historical overview of the experimental results summary (through 2026-09-02)
 
 ## Verified global conclusions
 
@@ -1004,7 +1001,7 @@ while this trial's logs and results remain on `main`.
 `neos-5045105-creuse` was the first archived run of the 5.5-hour / 300k-token
 framework. Background search used 43,743 tokens, solving used 159,039, and
 reporting used 42,219 (245,001 total). Seven Gurobi configurations were run on
-`euler4`; the experiment improved its initial incumbent from 21.7142875688 to
+host-a; the experiment improved its initial incumbent from 21.7142875688 to
 **20.571410408673** and its observed dual bound from 19.0666684594 to
 **19.932229270717**. It did **not** prove optimality. COPT was not run in this trial.
 The incumbent is deliberately not listed as an official-result improvement:
@@ -1057,7 +1054,7 @@ should follow the documented layout rather than mass-moving old archives.
 
 ## Solver environment
 
-Most recent experiments used Gurobi 13.0.1 on `euler4` and COPT 8.0.4 on `altman`, normally with 32 CPU threads. The recovered `neos-2629914-sudost` archive also contains Gurobi 13.0.2 macOS logs, while its exact certificate uses only the Python standard library. COPT runs on `altman` were CPU-only; GPU0 was not used. Solver licenses, SSH credentials, passwords, private keys, and machine-specific configuration are intentionally absent.
+Most recent experiments used Gurobi 13.0.1 and COPT 8.0.4, normally with 32 CPU threads. The recovered `neos-2629914-sudost` archive also contains Gurobi 13.0.2 macOS logs, while its exact certificate uses only the Python standard library. COPT runs were CPU-only; GPU 0 was not used. Solver licenses, SSH credentials, passwords, private keys, and machine-specific configuration are intentionally absent.
 
 Python certificate scripts that use only the standard library are identified in the corresponding instance README. Solver-based scripts require the matching Python API and a valid local license.
 

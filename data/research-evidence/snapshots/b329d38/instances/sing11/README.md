@@ -1,6 +1,6 @@
 # `sing11` — stronger root bound; global optimum still open
 
-2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/sing11.zh.md). Reviewed lower bound: **approximately 18853382.0323116**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/sing11.md). Reviewed lower bound: **approximately 18853382.0323116**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 Official MIPLIB page: <https://miplib.zib.de/instance_details_sing11.html>
 
@@ -110,7 +110,7 @@ python scripts/sing17_experiment.py `
 The filename `sing17_experiment.py` is historical; the runner is instance
 agnostic. Input hashes are in `input/SHA256SUMS`, and the
 cross-instance interpretation is in the
-`sing` family report (source path: `docs/sing-family-2026-09-08.zh.md`).
+`sing` family report.
 
 ## Scope of the conclusion
 

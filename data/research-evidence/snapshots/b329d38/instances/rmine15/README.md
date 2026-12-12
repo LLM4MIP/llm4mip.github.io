@@ -69,7 +69,7 @@ and changed 35 cumulative binaries.  Period extraction counts changed from
   10 were not covered, so this is only a bounded negative result.
 
 The complete derivation and claim boundaries are in
-`deep-study-2026-09-08.zh.md`.
+`deep-study-2026-09-08.md`.
 The exact pair/clique bound and triple-cover screen are documented in
 `exact-pair-clique-bound.md` and
 `triple-cover-screen.md`.

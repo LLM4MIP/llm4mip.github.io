@@ -6,8 +6,7 @@ The best verified feasible objective remains **277**; the latest global lower
 bound is **165** (2026-09-05, original model plus 1,852 conflict-clique cuts).
 This is a floating-point solver bound, not an independently checked exact tree.
 It improves the earlier repository bound 131. Global optimality remains open.
-See the latest report (source path: `docs/ten-instance-results-2026-09-06.zh.md`)
-and run evidence (source path: `studies/ten-instance-2026-09-06/hour-pass/runs/20260905-2h/comp12-2idx`).
+See the run evidence (source path: `studies/ten-instance-2026-09-06/hour-pass/runs/20260905-2h/comp12-2idx`).
 
 ## Earlier local certificates
 

@@ -34,7 +34,7 @@ Background sources are:
 - [Paper PDF](https://optimization-online.org/wp-content/uploads/2007/05/1668.pdf)
 - [Earlier heuristic paper PDF](https://optimization-online.org/wp-content/uploads/2006/10/1482.pdf)
 
-Gurobi 13.0.1 performed a read-only audit of the original MPS on euler4,
+Gurobi 13.0.1 performed a read-only audit of the original MPS,
 without invoking optimization. See `analysis/gurobi-13.0.1-structure.json`.
 
 | Item | Value |
@@ -104,8 +104,8 @@ The reconstruction report and independent audit are
 
 ## Solver experiments
 
-Formal solves used COPT 8.0.4 on altman.
-The Gurobi 13.0.1 license on euler4 was described as size-limited at this stage:
+Formal solves used COPT 8.0.4.
+The Gurobi 13.0.1 license was described as size-limited at this stage:
 it could read and analyze the model but could not optimize this instance size.
 
 ### Full model

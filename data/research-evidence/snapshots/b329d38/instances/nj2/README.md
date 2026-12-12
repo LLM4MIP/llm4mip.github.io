@@ -84,7 +84,7 @@ selected subgraphs are connected.
 
 ## Gurobi 13 read-only structure audit
 
-The original MPS was first read on `euler4` with Gurobi 13.0.1. The run did
+The original MPS was first read with Gurobi 13.0.1. The run did
 not call `optimize()` or `presolve()`; the complete snapshot is
 `analysis/nj2-gurobi13-structure.json`
 and the reader is

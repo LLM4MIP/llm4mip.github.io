@@ -22,6 +22,6 @@ The original MPS corresponds to standard CIRC10; its published optimum 242 is th
 
 - Row-by-row original-MPS correspondence (source path: `instances/circ10-3/reports/exact-formulation-audit.md`)
 - Executed model-verification log (source path: `docs/dual-bound-audit-2026-09-14/evidence/prior-review/circ-formulation-current.log`)
-- Literature and objective-242 source chain (source path: `docs/dual-bound-audit-2026-09-14/evidence/completion/circ_sources/CIRC10_242_SOURCE_CHAIN.zh.md`)
+- Literature and objective-242 source chain
 - [Authors’ published PDF](https://cdn.aaai.org/ojs/13576/13576-40-17094-1-2-20201228.pdf)
 - Authors’ CIRC10 result (source path: `docs/dual-bound-audit-2026-09-14/evidence/completion/circ_sources/TTPOptimalSolutions_http.txt`)

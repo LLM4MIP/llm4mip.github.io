@@ -60,7 +60,7 @@ Do not treat "fix 90% of the variables" as a universal rule. Releasing one compl
 
 For a binary core, local branching may use
 
-`sum_{i:xbar_i=0} x_i + sum_{i:xbar_i=1}(1-x_i) <= k`。
+`sum_{i:xbar_i=0} x_i + sum_{i:xbar_i=1}(1-x_i) <= k`.
 
 Do not apply this binary expression directly to general integer variables. Use an exact encoding of `d_i = [x_i != xbar_i]` to count category changes, or use an explicitly defined L1 distance. Moving from one option to another in a one-hot encoding changes two bits; reports must record both semantic moves and bit changes.
 

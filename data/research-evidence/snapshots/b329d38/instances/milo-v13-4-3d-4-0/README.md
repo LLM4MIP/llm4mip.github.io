@@ -10,8 +10,7 @@ run (gap approximately 38.23%). It supersedes the earlier COPT bound
 217809.698264445. This is a floating-point solver bound, not an independently
 checked exact proof tree. The nominally smaller saved objective is a numerical
 tolerance effect: all 80 member choices are unchanged, so it is **not a new
-design or an improved upper bound**. See the latest report (source path: `docs/ten-instance-results-2026-09-06.zh.md`)
-and run evidence (source path: `studies/ten-instance-2026-09-06/hour-pass/runs/20260905-2h/milo-v13-4-3d-4-0`).
+design or an improved upper bound**. See the run evidence (source path: `studies/ten-instance-2026-09-06/hour-pass/runs/20260905-2h/milo-v13-4-3d-4-0`).
 
 A strict local certificate was obtained around the incumbent design: **no better feasible solution can differ in at most seven of the 80 member choices**. Radius 8 and radius 16 searches found no improving solution, but reached their time limits, so they are not certificates.
 
@@ -56,7 +55,7 @@ so the 160 original integer variables encode 80 binary member decisions. The obj
 | COPT strict-improvement ball, radius 8 | 32 | 600 s | no solution; time limit; bound `301544.837795842`; 763,482 nodes |
 | Gurobi strict-improvement ball, radius 16 | 16 | 600 s | no solution; time limit; bound `214491.5201490`; 1,095,671 nodes |
 
-All COPT experiments on `altman` were CPU-only; GPU0 was not used.
+All COPT experiments were CPU-only; GPU 0 was not used.
 
 ## Why the local cutoff is strict and safe
 
@@ -89,4 +88,4 @@ python .\instances\milo-v13-4-3d-4-0\scripts\make_local_branch_lp.py `
   7 358152.26219370891 local-radius7.lp
 ```
 
-See the full Chinese study (source path: `instances/milo-v13-4-3d-4-0/reports/milo-study.md`), exact checker (source path: `instances/milo-v13-4-3d-4-0/scripts/analyze_and_check.py`), local-branch generator (source path: `instances/milo-v13-4-3d-4-0/scripts/make_local_branch_lp.py`), official incumbent (source path: `instances/milo-v13-4-3d-4-0/solutions/official-incumbent.sol`), and `logs/`.
+See exact checker (source path: `instances/milo-v13-4-3d-4-0/scripts/analyze_and_check.py`), local-branch generator (source path: `instances/milo-v13-4-3d-4-0/scripts/make_local_branch_lp.py`), official incumbent (source path: `instances/milo-v13-4-3d-4-0/solutions/official-incumbent.sol`), and `logs/`.

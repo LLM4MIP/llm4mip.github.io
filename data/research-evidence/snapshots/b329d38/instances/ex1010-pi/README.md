@@ -47,7 +47,7 @@ the private-row decision OPB,
 tests the packing-certificate family, and
 `scripts/roundingsat-gcc10.patch` records the
 small source-compatibility patch needed to build the PB24 proof logger on
-Euler4. No incomplete multi-gigabyte proof trace is checked into Git.
+host-a. No incomplete multi-gigabyte proof trace is checked into Git.
 
 See the full structural report (source path: `instances/ex1010-pi/reports/structural-investigation.md`). The
 solver bound is recorded separately from exact preprocessing and witness

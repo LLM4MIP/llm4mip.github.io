@@ -1,6 +1,6 @@
 # fhnw-schedule-paira400 — solver-verified OPT = -36.27696674236886
 
-2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/fhnw-schedule-paira400.zh.md). Reviewed lower bound: **-36.276966742368865136**. Use this exact certified decimal; superseded floating-point headline digits below are historical. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/fhnw-schedule-paira400.md). Reviewed lower bound: **-36.276966742368865136**. Use this exact certified decimal; superseded floating-point headline digits below are historical. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 Official MIPLIB page: <https://miplib.zib.de/instance_details_fhnw-schedule-paira400.html>
 
@@ -64,8 +64,6 @@ and the detailed report for the audit trail.
 - `independent-cross-audit.json`
   records the Pair-A/Pair-B structure, mappings and original-MPS audits.
 - `global-optimal.sol` is the final Pair-A witness.
-- `deep-study-2026-09-08.zh.md` is the
-  detailed Chinese report.
 
 The independent Pair-B safe-master build and portable generation/audit scripts
 are archived under [`../fhnw-schedule-pairb400/`](../fhnw-schedule-pairb400/README.md).

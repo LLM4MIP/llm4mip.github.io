@@ -8,13 +8,13 @@ The original variables include binary selections z_i, start times s_i and binary
 
 For each pair of jobs, PairA has
 
-s_i−s_j−n y_ij≤−p_i^(ij)，−s_i+s_j+n y_ij≤n−p_j^(ij)。
+s_i−s_j−n y_ij≤−p_i^(ij), −s_i+s_j+n y_ij≤n−p_j^(ij).
 
 When y=0, the second job follows the first; when y=1, the order is reversed. Selected jobs also satisfy s_i≤b_i−n, derived from n z_i+s_i≤b_i, and the original start-time upper bound. Explicitly fixed z_i=0 jobs are excluded.
 
 The three PairB AND rows force a_ij=1 when both jobs are selected. The other two rows then reduce to
 
-s_i−s_j−2y_ij≤−p_i^(ij)，−s_i+s_j+2y_ij≤2−p_j^(ij)。
+s_i−s_j−2y_ij≤−p_i^(ij), −s_i+s_j+2y_ij≤2−p_j^(ij).
 
 The binary ordering variable still separates selected jobs pairwise. The start-time lower bound is release r_i and the upper bound is latest start ℓ_i; ℓ_i must not be interpreted as a completion deadline.
 
@@ -24,7 +24,7 @@ Because literal decimal exports differ in their final digits, define each job du
 
 Set D=max_i(ℓ_i+p_i), taking the maximum only over jobs not explicitly fixed to zero. Every selected shortened interval finishes by D. For each observed release value t, selected shortened intervals with r_i≥t lie in [t,D] and are disjoint, hence
 
-**Σ(i:r_i≥t)p_i z_i≤D−t。**
+**Σ(i:r_i≥t)p_i z_i≤D−t.**
 
 These are the release-suffix inequalities used by the certificates. D, p, r and the RHS are constructed directly from the literal rational values in the original MPS, without historical proof MPS files, old energy cuts or floating-point D_safe. They relax the original problem and cover every original feasible solution, rather than restricting a neighborhood.
 
@@ -42,11 +42,11 @@ At a leaf, let O be the set fixed to 1 and F the free set. The original suffix m
 
 Every other leaf records nonnegative rational row multipliers y. The checker independently defines each free variable's upper-bound multiplier as
 
-u_j=max(0,q_j−Σ_r y_r A_rj)。
+u_j=max(0,q_j−Σ_r y_r A_rj).
 
 Then yᵀA_j+u_j≥q_j and u_j≥0. Using A_F z_F≤b′ and 0≤z_j≤1 gives
 
-Σ(j∈F)q_j z_j≤yᵀb′+Σ(j∈F)u_j。
+Σ(j∈F)q_j z_j≤yᵀb′+Σ(j∈F)u_j.
 
 Adding fixed profit Σ(j∈O)q_j gives the leaf profit bound U_leaf. Every addition, multiplication and comparison uses Fraction rational arithmetic. The reliability of the multiplier generator is irrelevant to this inequality, and negative multipliers are rejected.
 

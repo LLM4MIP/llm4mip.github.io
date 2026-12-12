@@ -48,7 +48,7 @@ not independently checking collisions in unknown geometric data predating the MP
 
 ## Required read-only Gurobi structure check
 
-Gurobi 13.0.1 first read the original compressed MPS on `euler4`
+Gurobi 13.0.1 first read the original compressed MPS
 without invoking `presolve()` or `optimize()`. The complete records are
 `analysis/gurobi-13.0.1-structure.json`
 and `logs/gurobi-13.0.1-structure.log`.

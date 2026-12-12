@@ -10,7 +10,7 @@ Read this reference only when reproducing, comparing, or extending the controlle
 - Workflow: 300-second reproducible baseline, structural diagnosis, exact/equivalent projections or valid relaxations, globally valid cuts, decomposition and cutoff exclusion, continuous checkpointing, separate numerical and solver-independent certified series, per-route mapping validation, batch barriers, and final artifact audits.
 - Outcome: all 20 instances achieved a strict numerical dual improvement over their reproducible baseline; 9 improved the certified-value series; 109 numerical and 51 certified improvements were accepted. `ns1456591` and `neos-3682128-sandon` were closed exactly.
 - Canonical source: `summary.csv` SHA-256 `6a10c08ae5287a4f5758d095c0bb2cbd23b4b5d637aedd7cef01457e42612848`; `report.md` SHA-256 `28025a5f3fbb7680274024eb003a8e926846dfb574bd34c447634f8ca2f49bdc`; final audit passed 20/20 and 5/5 batches.
-- Warning: the source directory's top-level `report_zh.md` belongs to an earlier controlled/general experiment and is not a canonical result of this campaign.
+- Warning: the source directory's top-level `report.md` belongs to an earlier controlled/general experiment and is not a canonical result of this campaign.
 
 ## COPT terminal-backend replay
 

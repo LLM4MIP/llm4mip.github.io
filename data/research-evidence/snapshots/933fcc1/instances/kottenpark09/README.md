@@ -10,7 +10,7 @@ Two raw-source auditors prove integrality-preserving relaxation of 2734670 assig
 
 ## Method, parameters and evidence
 
-Primal and dual research ran concurrently, each with at most eight physical CPU cores. The role budget was 3–3.5 hours, including construction, checks and sealing; two simultaneous instances used at most 32 cores. Solver: COPT 8.0.6 on GPU-6. Actual native parameters, seeds, scope, solver logs and original-model validations are preserved byte-for-byte under artifacts/research-20261003. Historical configs and deadline fields describe the completed run; they must not be reused as a live clock.
+Primal and dual research ran concurrently, each with at most eight physical CPU cores. The role budget was 3–3.5 hours, including construction, checks and sealing; two simultaneous instances used at most 32 cores. Solver: COPT 8.0.6. Actual native parameters, seeds, scope, solver logs and original-model validations are preserved byte-for-byte under artifacts/research-20261003. Historical configs and deadline fields describe the completed run; they must not be reused as a live clock.
 
 The result record contains source and selected solution hashes, residuals, scope and qualifications. The witness is gzip-compressed without changing its represented point. The publication manifest maps every retained file and byte-identical alias back to the campaign layout. Full logs are included, rather than only selected excerpts.
 
@@ -20,11 +20,11 @@ Use a Linux server with Python 3 and NumPy/SciPy where imported by the frozen bu
 
 ```bash
 python3 studies/primal-dual15-r51-r65-20261003/replay.py verify --instance kottenpark09
-python3 studies/primal-dual15-r51-r65-20261003/replay.py materialize --instance kottenpark09 --root /large-disk/replay-kottenpark09 --download-source
-python3 studies/primal-dual15-r51-r65-20261003/run_frozen.py --root /large-disk/replay-kottenpark09 verify_original.py inputs/kottenpark09.mps.gz instances/kottenpark09/primal/best.sol fresh-primal-check.json
+python3 studies/primal-dual15-r51-r65-20261003/replay.py materialize --instance kottenpark09 --root ./replay-kottenpark09 --download-source
+python3 studies/primal-dual15-r51-r65-20261003/run_frozen.py --root ./replay-kottenpark09 verify_original.py inputs/kottenpark09.mps.gz instances/kottenpark09/primal/best.sol fresh-primal-check.json
 ```
 
-The first command checks all published stored and decompressed hashes without a solver. The second restores unchanged code, certificate data, configs, reports and logs. Original/derived MPS and large regenerable arrays are omitted; their locations are explicitly listed. Generate those models/caches from the hash-matched original source using the archived builders before running the corresponding full export audit. The study reproduction guide explains source paths, CPU portability, solver reruns and limitations. Mathematical dual replay starts from these original English method documents:
+The first command checks all published stored and decompressed hashes without a solver. The second restores unchanged code, certificate data, configs, reports and logs. Original/derived MPS and large regenerable arrays are omitted; their locations are explicitly listed. Generate those models/caches from the hash-matched original source using the archived builders before running the corresponding full export audit. The study reproduction guide explains source paths, CPU portability, solver reruns and limitations. Mathematical dual replay starts from these method documents:
 
 - PROOF.md
 - REPRODUCE.md
@@ -35,4 +35,4 @@ The first command checks all published stored and decompressed hashes without a 
 - gated-dual-focused/REPRODUCE.md
 - gated-conditional-f175/REPRODUCE.md
 
-The exact source implications and certificates specify obligations for later Lean translation. No compiled Lean proof is claimed. Numerical global COPT bounds and numerical optimality are accepted solver conclusions; restricted-model bounds enter the global result only with a complete, checked region cover.
+The exact source implications and certificates specify obligations for later formalization in Lean. No compiled Lean proof is claimed. Numerical global COPT bounds and numerical optimality are accepted solver conclusions; restricted-model bounds enter the global result only with a complete, checked region cover.

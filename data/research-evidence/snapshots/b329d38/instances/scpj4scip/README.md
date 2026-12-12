@@ -13,7 +13,7 @@ still open.
 - A denominator-`10^9` feasible LP dual gives the exact bound
   `104.083795408`, hence the initial integer lower bound 105.
 - Complete branch/dual certificates rule out objective at most 105 and at most
-  106.  Independent integer-only replay on both the local machine and `altman`
+  106.  Independent integer-only replay on both the local machine and host-b
   raises the strict lower bound to 107.
 
 The target-107 searches did not finish, so no claim of lower bound 108 is made.
@@ -63,10 +63,7 @@ python scripts/verify_setcover_bnb.py \
 The COPT baseline on the exact reduced model retained objective 128 and ended
 with floating-point solver bound `108.43649202518031`; that is diagnostic only.
 Three CaDiCaL routes ended `UNKNOWN`, and their partial DRAT files are not
-proofs.  The first exact target-107 tree on `euler4` stopped after 261 processed
+proofs.  The first exact target-107 tree stopped after 261 processed
 nodes with 262 open nodes.  A local repeat was paused by the user after 120
 processed nodes with 121 open nodes.  Both are archived as partial exploration
 only.  There are currently no active experiments for this instance.
-
-See `report.zh.md` for the full Chinese summary and precise
-evidence boundary.

@@ -37,7 +37,7 @@ downloaded decimal serialization.
 
 ## Gurobi 13 read-only structure audit
 
-Gurobi 13.0.1 on `euler4` read the original compressed MPS before any solve
+Gurobi 13.0.1 read the original compressed MPS before any solve
 experiment.  The audit calls no optimization method.  Its deterministic JSON
 is `analysis/gurobi-13.0.1-structure.json`,
 the captured transcript is
@@ -152,7 +152,7 @@ for the integer optimum.
 
 ## COPT and neighbourhood experiments
 
-COPT 8.0.4 on `altman` accepted the complete `68750` warm start.  Three
+COPT 8.0.4 accepted the complete `68750` warm start.  Three
 parallel 600-second global searches all retained the same incumbent:
 
 | mode | numerical lower bound | numerical gap | nodes |
@@ -212,7 +212,7 @@ result JSON is used in the numerical claims.
 
 ## Reproduce
 
-Gurobi 13 read-only audit on `euler4`:
+Gurobi 13 read-only audit on host-a:
 
 ```bash
 LD_LIBRARY_PATH=lib \
@@ -242,6 +242,6 @@ python instances/ns2122698/experiments/verify_exact_lp_dual.py \
 
 COPT search entry points are
 `experiments/run_copt_search.py` and
-`experiments/launch_altman_parallel.sh`.
+`experiments/launch_parallel.sh`.
 The compressed input hash and official solution-archive hash are in
 `input/SHA256SUMS`.

@@ -1,6 +1,6 @@
 # fhnw-schedule-paira100 — solver-verified OPT = -15.113116512593402
 
-2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/fhnw-schedule-paira100.zh.md). Reviewed lower bound: **-15.113116512593401992**. Use this exact certified decimal; superseded floating-point headline digits below are historical. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/fhnw-schedule-paira100.md). Reviewed lower bound: **-15.113116512593401992**. Use this exact certified decimal; superseded floating-point headline digits below are historical. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 Official MIPLIB page: <https://miplib.zib.de/instance_details_fhnw-schedule-paira100.html>
 
@@ -85,8 +85,6 @@ and its machine-readable result (source path: `instances/fhnw-schedule-paira100/
   is the full exact-decimal witness from the alternative sandwich proof.
 - `common-deadline/` (source path: `instances/fhnw-schedule-paira100/artifacts/common-deadline`) contains the compact
   solutions, coefficient map and machine-readable alternative result.
-- `deep-study-2026-09-08.zh.md` is the
-  detailed Chinese report.
 
 The strengthening and independent audit require Gurobi:
 

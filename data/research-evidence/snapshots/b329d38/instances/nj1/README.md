@@ -114,7 +114,7 @@ also lifted to a strict `nj2` incumbent with the identical objective; see
 
 ## Gurobi 13 read-only structure audit
 
-The original MPS was read on `euler4` by Gurobi 13.0.1 before any solve was
+The original MPS was read by Gurobi 13.0.1 before any solve was
 attempted. `analysis/nj1-gurobi13-structure.json`
 and `experiments/gurobi13_structure.py`
 record that `optimize()` and `presolve()` were not called.

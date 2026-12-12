@@ -8,18 +8,16 @@ The available evidence supports these main conclusions: general skill improved s
 
 All main comparisons use historical **Gurobi** results, without selecting per-instance maxima across COPT and Gurobi. This aligns solver families, but historical Gurobi minor versions, thread counts and budgets still differ. The comparison is an auditable historical description, not a randomized controlled causal experiment changing only the skill. Existing COPT data are compared separately.
 
-
 | Comparison (first arm versus second) | Metric | Wins / ties / losses | Explanation |
 | --- | --- | --- | --- |
 | general vs no research skill | Selected P; absolute threshold 1e-7 | 11 / 9 / 0 | 20 cases; includes 6 general tolerance-tier points |
 | general vs no research skill | Original-global D | 8 / 0 / 12 | 20 cases; larger D is better |
 | general vs no research skill | Common symmetric gap | 9 / 0 / 11 | 20 cases; smaller gap is better |
 | primal vs general | Selected P; absolute threshold 1e-7 | 3 / 12 / 5 | Raw numerical counts over 20 cases; not directly a valid feasible-solution ranking |
-| dual（Gurobi）vs general | Strongest accepted global D | 16 / 2 / 2 | 20 cases; numerical and independent-certificate evidence marked separately |
+| dual (Gurobi) vs general | Strongest accepted global D | 16 / 2 / 2 | 20 cases; numerical and independent-certificate evidence marked separately |
 | dual (Gurobi) vs no research skill | Strongest accepted global D | 17 / 1 / 2 | Historical comparison over 20 cases |
 | dual COPT terminal vs original Gurobi | Exact stored numerical D | 2 / 3 / 13 | 18 cases; same selected final routes replayed, with different hosts and some parameter meanings |
 | dual COPT vs original COPT (10h) | Final D within the COPT family | 10 / 0 / 7 | 17 valid pairs; 1 original COPT abort; models and budgets not fully matched |
-
 
 The clearest individual primal findings are: primal improves on general by 5 on graphdraw and 35,658 on r4l4; general improves on primal by approximately 0.6 on oparau. Both groups close the same instances, ns1456591 and sandon, with exact certificates: “2 + 2” does not mean 4 distinct solved problems.
 
@@ -29,8 +27,7 @@ This report gives no overall champion score combining P, D, evidence strength an
 
 “No skill” means AI research without this dedicated structure-research skill. It still includes structural analysis, targeted experiments and general tools; it is not a default solver run on the original MPS. General was historically named milp-structure-research. Primal and Dual are mip-primal-improve and mip-dual-improve, respectively.
 
-The supplied read-first Markdown file had a broken relative link from the current root. The complete corresponding release was found under worktrees/publish-primal-skill-20260920. The original dual experiment’s top-level report_zh.md belonged to the older general experiment and was explicitly excluded as a dual result source.
-
+The original dual experiment’s top-level report.md belonged to the older general experiment and was explicitly excluded as a dual result source.
 
 | Arm | Run ID / authoritative result | Historical solver | Scope and objective |
 | --- | --- | --- | --- |
@@ -40,7 +37,6 @@ The supplied read-first Markdown file had a broken relative link from the curren
 | Dual main experiment | miplib20_dual_skill_20260917T0231CST | Gurobi 13.0.2 | Global lower-bound improvement on 20 cases |
 | Dual COPT replay | copt_replay_core/comparison.csv | COPT 8.0.4 | 18 selected final routes; terminal replay only |
 | External COPT10h | Transcribed screenshot values retained in the replay package | Version unconfirmed | 18-case subset used here, with 17 valid D values; matched by name |
-
 
 Model identity checks passed: compressed-model digests match instance by instance across all 20 general, primal and dual cases. The no-skill batches mix compressed and decompressed model digests; each matches the corresponding digest retained by primal. This checks stored SHA-256 chains and source files, without freshly decompressing and hashing every original MPS. External COPT10h lacks model SHA-256 values and cannot receive the same identity check. See model_identity_audit.csv.
 
@@ -61,7 +57,6 @@ Primal validity depends on the original-MPS witness, row residuals, bound and in
 ### 4.1 Per-instance results
 
 P and D below come from each arm’s historical final records. “G tolerance point” means the selected general P belongs to a tolerance tier and cannot be treated as an incumbent accepted under a uniform strict policy.
-
 
 | Instance | No-skill P | General P | G tolerance point | No-skill D | General D |
 | --- | --- | --- | --- | --- | --- |
@@ -86,7 +81,6 @@ P and D below come from each arm’s historical final records. “G tolerance po
 | supportcase22 | 110 | 110 | No | 1.4000000000000001 | 6.0 |
 | neos-3682128-sandon | 34666770 | 34666770 | No | 21672926.242906883 | 34666770 |
 
-
 ### 4.2 Interpretation
 
 Historical numerical counts for selected P are 11 general wins, 9 ties and 0 losses. Removing the 6 general tolerance-tier instances leaves 14 cases with 7 wins, 7 ties and 0 losses. This excludes sensitive instances; it is not a new strict ranking with uniform witness validation. The 6 cases are polygonpack4-10, eva1aprime6x6opt, cmflsp60-36-2-6, sct1, shipsched and rocII-8-11.
@@ -100,7 +94,6 @@ For global D, however, general has 8 wins and 12 losses; for common gap it has 9
 ### 5.1 Per-instance P and raw numerical comparisons
 
 Wins and losses describe primal relative to general at threshold 1e-7. The raw comparison displays the numbers faithfully; the explanation determines whether they support a valid improvement claim.
-
 
 | Instance | General P | Primal P | Raw numerical result | Evidence interpretation |
 | --- | --- | --- | --- | --- |
@@ -125,7 +118,6 @@ Wins and losses describe primal relative to general at threshold 1e-7. The raw c
 | supportcase22 | 110 | 110.0 | Tie | Both are 110. |
 | neos-3682128-sandon | 34666770 | 34666770.0 | Tie | Same value 34666770; this primal run did not search for an exact proof. |
 
-
 ### 5.2 Supported conclusions
 
 Raw counts are 3 primal wins, 12 ties and 5 losses. The scale-sensitive threshold gives 3 wins, 13 ties and 4 losses, with only cdma changing to a tie. Both retain the smaller numerical ns1456591 point, so neither is a strict feasible-solution ranking.
@@ -141,7 +133,6 @@ The ns1456591 anomaly must remain visible: general/dual prove original-model opt
 ### 6.1 Final global Gurobi bounds
 
 The table uses dual’s strongest_accepted_dual. Complete CSV fields separately retain the numerical best and independently certified best. The last column is independently checkable without the original solver search tree; it may be weaker than the numerical bound. Empty entries mean no evidence at that level. For ns1856153, the exact certified value is 7936/707; the source summary’s decimal is display only.
-
 
 | Instance | General D | Dual Gurobi D | Dual versus General | Independently certified D |
 | --- | --- | --- | --- | --- |
@@ -166,7 +157,6 @@ The table uses dual’s strongest_accepted_dual. Complete CSV fields separately 
 | supportcase22 | 6.0 | 6.4 | Win | 6.0 |
 | neos-3682128-sandon | 34666770 | 34666770 | Tie | 34666770 |
 
-
 ### 6.2 Results and mechanisms
 
 Dual has 16 stronger bounds, 2 ties and 2 weaker bounds versus general. The ties are the exact closures ns1456591 and sandon; weaker bounds are oparau (24.71937119987213 vs 42.54) and zeil (817.284526478749 vs 833.8312541332446). Versus no research skill, dual is stronger on 17, tied on 1 and weaker on 2: stockholm ties, while cmflsp60-36-2-6 and dc1l are weaker. Dedicated dual research does not dominate historical general research on every case.
@@ -182,7 +172,6 @@ Gurobi contributes substantially to the strongest numerical bounds. However, the
 ## 7. Gap and complementary primal/dual bounds
 
 The next table shows the gaps of the no-skill and general runs, plus the post-hoc combination of final primal P with final dual-Gurobi D. The combination is neither an individual arm’s result nor a single 150-minute experiment. Search comes from two runs of approximately 150 minutes per instance, with model design and evidence consolidation counted separately. Rows containing tolerance points are numerical diagnostics, not uniformly strict feasible gaps.
-
 
 | Instance | No-skill gap % | General gap % | Post-hoc Primal + Dual gap % | Combination status |
 | --- | --- | --- | --- | --- |
@@ -207,7 +196,6 @@ The next table shows the gaps of the no-skill and general runs, plus the post-ho
 | supportcase22 | 98.727273 | 94.545455 | 94.181818 | Post-hoc combination, not an independent run |
 | neos-3682128-sandon | 37.482130 | 0.000000 | 0.000000 | Post-hoc combination, not an independent run |
 
-
 Reported P/D yield nonnegative combined numerical gaps for 19 cases; ns1456591 is excluded because P < D. Replacing P with the existing exact feasible value 988.14128344 gives exact zero gap, but explicitly changes its source and cannot be presented as a proof obtained by this primal run. Sandon matches an existing exact closure and does not add another solved instance.
 
 General has stronger D for oparau and zeil, suggesting value in retaining general structural routes in future portfolios. This report does not substitute those bounds and relabel them as independent dual-skill results; every arm retains its original final values.
@@ -219,7 +207,6 @@ General has stronger D for oparau and zeil, suggesting value in retaining genera
 “Original COPT” is the previously supplied, transcribed and checked 10-hour baseline table. “Dual COPT” is the terminal replay of 18 final structural models in COPT 8.0.4. This differs from the no-research-skill AI + Gurobi arm. The original COPT version is unconfirmed; only the solver family is aligned.
 
 **Across 18 replays, Dual COPT is stronger on 10, tied on 0, weaker on 7, and unpaired on 1: the paired win rate is 10/17 = 58.82%.** Original COPT aborted on cdma after 0.1 seconds without a valid lower bound, so it is not counted as a Dual COPT win. The two exact closures had no COPT terminal runs and are excluded from this denominator.
-
 
 | Instance | Original COPT D | Dual COPT D | D improvement (second minus first) | Dual COPT comparison | Terminal time limit, seconds |
 | --- | --- | --- | --- | --- | --- |
@@ -242,11 +229,9 @@ General has stronger D for oparau and zeil, suggesting value in retaining genera
 | stockholm | 93.5364881 | 94 | 0.4635119 | Stronger | 900 |
 | supportcase22 | 0.88353308 | 6.4 | 5.51646692 | Stronger | 600 |
 
-
 The 10 stronger cases are graphdraw-grafo2, polygonpack4-10, scpm1, cmflsp60-36-2-6, r4l4-02-tree-bounds-50, rocII-8-11, ns1856153, neos-5221106-oparau, stockholm and supportcase22.
 
 The 7 weaker cases are ger50-17-trans-dfn-3t, eva1aprime6x6opt, sct1, shipsched, dc1l, zeil and seqsolve1.
-
 
 Differences use original objective units; positive values strengthen the global lower bound. Every non-aborted original COPT pair records 36000 seconds. Dual COPT gives the terminal-arm limit, not the complete skill research time. Instance scales differ, so absolute improvements cannot be summed as total benefit. Exact values and pairing status are in dual_copt_vs_original_copt.csv.
 
@@ -255,7 +240,6 @@ Differences use original objective units; positive values strengthen the global 
 No complete historical general-COPT or primal-COPT main experiment exists for all 20 cases. A three-arm general/primal/dual comparison within COPT is therefore unavailable. The supported same-family comparison is the frozen dual route’s COPT terminal against external COPT10h displayed bounds. It is an auxiliary comparison with weaker provenance: the screenshot lacks version, hardware, model hashes and complete logs, and budgets differ.
 
 The first two backend-result columns address changing only the final solver. COPT10h supplies the historical same-family display comparison. The replay protocol excludes the two exact closures; they are not inserted into the COPT arm.
-
 
 | Instance | Terminal time limit, seconds | Original Gurobi D | COPT terminal D | COPT vs Gurobi (exact stored comparison) | COPT10h D |
 | --- | --- | --- | --- | --- | --- |
@@ -278,7 +262,6 @@ The first two backend-result columns address changing only the final solver. COP
 | stockholm | 900 | 106 | 94 | Weaker | 93.5364881 |
 | supportcase22 | 600 | 6.4 | 6.4 | Tie | 0.88353308 |
 
-
 At exact stored precision, COPT versus the original strongest Gurobi bound gives 2 stronger, 3 tied and 13 weaker results. At the main absolute threshold 1e-7, this becomes 2 stronger, 4 tied and 12 weaker. The difference is rocII-8-11, whose binary64 cutoff differs from decimal -11.82 by approximately 2.84e-16. These threshold-specific counts must remain separate.
 
 Across 18 cases, COPT terminal versus external COPT10h gives 10 stronger, 7 weaker and 1 unavailable. The cdma abort and ±1e20 sentinels are excluded. Better displayed bounds from shorter terminal runs do not establish a speedup: terminal models came from earlier Gurobi research, and historical model/resource identity is incomplete. Earlier model-search costs are not free.
@@ -287,7 +270,7 @@ None of the 12 retained independently certified fallbacks exceeds its COPT termi
 
 Graphdraw has a particular numerical sensitivity: COPT’s raw 53513.00000000001 rounds upward on a 0.5 lattice to 53513.5. The raw value is only marginally above a lattice point, so this final 0.5 step depends on the numerical bound’s reliability. The historical accepted value, raw number and rule are retained without upgrading them to an independent exact proof. Even raw approximately 53513 exceeds Gurobi’s 53510.5, but a strict guarantee requires error control or a checkable certificate.
 
-The replay fixes final models, per-instance terminal-arm limits, 8 threads and bound recovery. The main host changes from euler4 (Xeon 8358 / Ubuntu 20.04) to altman (Xeon 8469C / Ubuntu 22.04); solver and some parameter meanings also change, and Gurobi guided route selection. This supports neither a general claim that Gurobi is stronger than COPT nor a same-machine symmetrically tuned benchmark.
+The replay fixes final models, per-instance terminal-arm limits, 8 threads and bound recovery. The two runs used different hosts, solvers and parameter conventions. Gurobi guided route selection. This supports neither a general claim that Gurobi is stronger than COPT nor a same-machine symmetrically tuned benchmark.
 
 ## 8A. Added: best skill portfolios versus Gurobi and COPT gaps
 
@@ -298,7 +281,6 @@ Primal skill did not search D; missing values are not zero. Both exact dual clos
 The Gurobi baseline remains the 20-instance no-research-skill AI + Gurobi results, **not new fixed-time pure-Gurobi original-MPS runs**. COPT uses its original 10-hour table and recalculates gap from each P/D pair. ±1e20 and aborts are missing values, not numbers. Win/tie/loss uses gap-fraction difference 1e-9, equal to 1e-7 percentage points. Mean improvements use only the shared subset with both gaps available; missing cases are not zero.
 
 ### 8A.1 Summary
-
 
 | Portfolio | Candidate scope | Baseline | Smaller / equal / larger gap | Unavailable comparison | Mean gap reduction (percentage points) |
 | --- | --- | --- | --- | --- | --- |
@@ -311,11 +293,9 @@ The Gurobi baseline remains the 20-instance no-research-skill AI + Gurobi result
 | Best primal + dual portfolio | Gurobi and independent certificates only | No research skill / Gurobi | 18 / 0 / 2 | 0 | 15.807893 |
 | Best primal + dual portfolio | Gurobi and independent certificates only | Original COPT 10h | 16 / 0 / 1 | 3 | 24.181571 |
 
-
 ### 8A.2 Best three-skill portfolio: per-instance results
 
 All percentages use (P−D)/max(1,|P|,|D|). Sources are listed as P source, then D source. Large-number abbreviations affect display only.
-
 
 | Instance | Portfolio P | Portfolio D | P / D sources | Portfolio gap % | Gurobi baseline gap % | Original COPT gap % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -340,11 +320,9 @@ All percentages use (P−D)/max(1,|P|,|D|). Sources are listed as P source, then
 | supportcase22 | 110.0 | 6.4 | primal skill; general skill / dual skill Gurobi; dual skill COPT terminal | 94.181818 | 98.727273 | — |
 | neos-3682128-sandon | 34666770.0 | 34666770 | primal skill; general skill; dual skill exact feasible lift / dual skill Gurobi; general skill Gurobi | 0.000000 | 37.482130 | 37.890750 |
 
-
 ### 8A.3 Best primal + dual portfolio: per-instance results
 
 All percentages use (P−D)/max(1,|P|,|D|). Sources are listed as P source, then D source. Large-number abbreviations affect display only.
-
 
 | Instance | Portfolio P | Portfolio D | P / D sources | Portfolio gap % | Gurobi baseline gap % | Original COPT gap % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -369,11 +347,9 @@ All percentages use (P−D)/max(1,|P|,|D|). Sources are listed as P source, then
 | supportcase22 | 110.0 | 6.4 | primal skill / dual skill Gurobi; dual skill COPT terminal | 94.181818 | 98.727273 | — |
 | neos-3682128-sandon | 34666770.0 | 34666770 | primal skill; dual skill exact feasible lift / dual skill Gurobi | 0.000000 | 37.482130 | 37.890750 |
 
-
 The original COPT data provide no finite gap for neos-5221106-oparau, cdma and supportcase22. Those cells remain empty; portfolio wins are not assumed.
 
 Both portfolios have larger gaps than the Gurobi baseline on cmflsp60-36-2-6 and dc1l, and larger gaps than original COPT on dc1l. Equal win/loss counts do not make the portfolios identical: instance gaps and mean improvements differ.
-
 
 ### 8A.4 Interpretation and recalculation
 
@@ -383,9 +359,7 @@ The Gurobi-only comparisons retain the main report’s common-solver-family scop
 
 skill_portfolio_gap_comparison.csv contains all 80 rows (two portfolios × two backend scopes × 20 cases), excluded raw candidates, each bound’s source and per-instance percentage-point changes against both baselines. skill_portfolio_gap_summary.json contains the 8 summary rows. No new optimization run was started.
 
-
 ## 9. Budgets, resources and protocol differences
-
 
 | Arm | Per-instance budget/resources | Total active minutes | Total solver minutes |
 | --- | --- | --- | --- |
@@ -394,7 +368,6 @@ skill_portfolio_gap_comparison.csv contains all 80 rows (two portfolios × two b
 | primal | 150 wall minutes per case; 12 threads/SoftMemLimit=80; process address space 80 GiB | 2627.1180 | 2559.1227 |
 | dual | Planned 150 wall minutes per case; 8 threads/SoftMemLimit=56 | 2148.0705 known for 15 cases; 5 cases unknown | 1986.3834 |
 | COPT terminal | 60–3600 seconds per case; 8 threads; selected terminal replay only | Not the complete skill research time | See per-instance time limits; limits are not actual elapsed time |
-
 
 SoftMemLimit retains its parameter values. Some historical documents label them GiB, but unit labels are inconsistent; they are not interpreted as one shared operating-system hard memory cap. Primal’s 80 GiB address-space cap is a separate control.
 
@@ -424,229 +397,207 @@ Record P/D trajectories at 30/60/90/120/150 minutes, freezing witness tolerances
 
 The following method labels are retained verbatim from original result tables so later AI analyses can match logs. Detailed successful and unsuccessful routes require the corresponding instance records.
 
-
 ### graphdraw-grafo2
 
-General：objective-graph degree and disconnected-component restricted LNS with original-MPS replay
+General: objective-graph degree and disconnected-component restricted LNS with original-MPS replay
 
-Primal：center-free;center-free:compact-order-release;center-free:cost-connected;center-free:order-release;coordinate-aux-completion;geometry-VNS;local-branching;local-branching:pair-hamming;norel;norel:compact-geometry;primal-baseline;primal-baseline:component-placement
+Primal: center-free;center-free:compact-order-release;center-free:cost-connected;center-free:order-release;coordinate-aux-completion;geometry-VNS;local-branching;local-branching:pair-hamming;norel;norel:compact-geometry;primal-baseline;primal-baseline:component-placement
 
-Dual：edge-disjoint star projections; exact per-component 61Z lattices; complete component-support accounting; globally valid component cuts in the full model; bound-focused branch-and-cut
+Dual: edge-disjoint star projections; exact per-component 61Z lattices; complete component-support accounting; globally valid component cuts in the full model; bound-focused branch-and-cut
 
 Dual strongest-bound evidence: completed floating-point Gurobi global bound on a replay-validated global strengthening, followed by separately proved exact 0.5 objective-lattice rounding
 
-
 ### polygonpack4-10
 
-General：projection-equivalent canonical slice links plus core local branching
+General: projection-equivalent canonical slice links plus core local branching
 
-Primal：['untouched-model incumbent transfer and primal warm start', 'matrix-backed minimal pair-slice representation', 'integer-fixed continuous recourse', 'fixed rotation core with free slice completion', 'constructed polygon insertion/drop rotation designs', 'constructed polygon selection envelopes with all candidate rotations free', 'connected geometry neighborhoods enlarged from 2 to 8 objects', 'binary-domain local branching', 'unrestricted NoRel primal restarts', 'bounded public-layout current kick and rotation-core crossover']
+Primal: ['untouched-model incumbent transfer and primal warm start', 'matrix-backed minimal pair-slice representation', 'integer-fixed continuous recourse', 'fixed rotation core with free slice completion', 'constructed polygon insertion/drop rotation designs', 'constructed polygon selection envelopes with all candidate rotations free', 'connected geometry neighborhoods enlarged from 2 to 8 objects', 'binary-domain local branching', 'unrestricted NoRel primal restarts', 'bounded public-layout current kick and rotation-core crossover']
 
-Dual：canonical one-hot slices; exhaustive triple conflicts; validated four-, five-, and six-polygon conflict-master separation
+Dual: canonical one-hot slices; exhaustive triple conflicts; validated four-, five-, and six-polygon conflict-master separation
 
 Dual strongest-bound evidence: replay-validated numerical global lower bound from a valid conflict relaxation
 
-
 ### scpm1
 
-General：exact rational LP-dual replay plus deterministic cost-1 RWLS
+General: exact rational LP-dual replay plus deterministic cost-1 RWLS
 
-Primal：['diversification', 'local-branching', 'mixed_cost_compound_pivot', 'norel', 'primal-baseline', 'rins', 'row_weighted_cost_one']
+Primal: ['diversification', 'local-branching', 'mixed_cost_compound_pivot', 'norel', 'primal-baseline', 'rins', 'row_weighted_cost_one']
 
-Dual：exact nonnegative row aggregation and integer DP; exact rational LP-dual reduced-cost filtering; verified cutoff equivalence; complete bound-focused cutoff infeasibility
+Dual: exact nonnegative row aggregation and integer DP; exact rational LP-dual reduced-cost filtering; verified cutoff equivalence; complete bound-focused cutoff infeasibility
 
 Dual strongest-bound evidence: numerical complete Gurobi cutoff infeasibility transferred through an independently verified exact reduced-cost cutoff map; exact 414 certificate tracked separately
 
-
 ### ger50-17-trans-dfn-3t
 
-General：audited rounded logical cutset strengthening
+General: audited rounded logical cutset strengthening
 
-Primal：LP_guided_primal_dictionary_selection;diversification;norel;semantic_capacity_LNS:LP_guided_global_dictionary;semantic_capacity_LNS:compact_global_dictionary;semantic_capacity_LNS:diverse_capacity;semantic_capacity_LNS:fixed_integer_continuous_recourse;semantic_capacity_LNS:high_cost;semantic_capacity_LNS:physical_coupling;semantic_capacity_LNS:recombination
+Primal: LP_guided_primal_dictionary_selection;diversification;norel;semantic_capacity_LNS:LP_guided_global_dictionary;semantic_capacity_LNS:compact_global_dictionary;semantic_capacity_LNS:diverse_capacity;semantic_capacity_LNS:fixed_integer_continuous_recourse;semantic_capacity_LNS:high_cost;semantic_capacity_LNS:physical_coupling;semantic_capacity_LNS:recombination
 
-Dual：rounded multicommodity balance/capacity cuts; full-model branch-and-cut; exact 1/5000 objective lattice; public feasible cutoff after validation
+Dual: rounded multicommodity balance/capacity cuts; full-model branch-and-cut; exact 1/5000 objective lattice; public feasible cutoff after validation
 
 Dual strongest-bound evidence: global numerical Gurobi bound on replay-validated strengthening with exact objective-lattice rounding
 
-
 ### eva1aprime6x6opt
 
-General：material-choice structure recovery, strict fixed-pattern recourse, conflict cliques, symmetry-aware exact/local neighborhoods, redundant indicators, cardinality shell, and strict untouched-original control
+General: material-choice structure recovery, strict fixed-pattern recourse, conflict cliques, symmetry-aware exact/local neighborhoods, redundant indicators, cardinality shell, and strict untouched-original control
 
-Primal：active_core_exchange;component_insert_eject_recourse;equilibrium_connected;fixed_integer_recourse;packing_connected;parent_union_equilibrium_extension;parent_union_recombination;public_design_crossover;public_pattern_lp_completion;public_pattern_lp_completion_1;public_pattern_lp_completion_2;public_pattern_lp_completion_3;recourse_connected;warm_primal_baseline;whole_core_norel;whole_core_primal
+Primal: active_core_exchange;component_insert_eject_recourse;equilibrium_connected;fixed_integer_recourse;packing_connected;parent_union_equilibrium_extension;parent_union_recombination;public_design_crossover;public_pattern_lp_completion;public_pattern_lp_completion_1;public_pattern_lp_completion_2;public_pattern_lp_completion_3;recourse_connected;warm_primal_baseline;whole_core_norel;whole_core_primal
 
-Dual：exact binary-alias extraction; integral set-packing conflict graph; 6676 maximal-clique cuts; generic-cut suppression; objective-support priority branching; targeted indicator diagnostics
+Dual: exact binary-alias extraction; integral set-packing conflict graph; 6676 maximal-clique cuts; generic-cut suppression; objective-support priority branching; targeted indicator diagnostics
 
 Dual strongest-bound evidence: global numerical Gurobi bound on a replay-validated clique-cut strengthening with objective-priority branching
 
-
 ### cmflsp60-36-2-6
 
-General：exact fixed-pattern LP recourse plus declared Y/Z neighborhoods and untouched-original confirmation
+General: exact fixed-pattern LP recourse plus declared Y/Z neighborhoods and untouched-original confirmation
 
-Primal：DP_partial_core_repair;continuous_interval_path_column_master;coupled_period_setup_window;full_interval_arc_difference_flow_reformulation;integer_fixed_continuous_recourse;integer_fixed_continuous_recourse_gap0;unrestricted_primal_NoRel_restart;verified_setup_design_crossover;verified_transfer_primal_pilot;whole_family_horizon_release
+Primal: DP_partial_core_repair;continuous_interval_path_column_master;coupled_period_setup_window;full_interval_arc_difference_flow_reformulation;integer_fixed_continuous_recourse;integer_fixed_continuous_recourse_gap0;unrestricted_primal_NoRel_restart;verified_setup_design_crossover;verified_transfer_primal_pilot;whole_family_horizon_release
 
-Dual：original-model branch-and-cut; capacity Lagrangian probe; exact activation-prefix, family-activation, and active-period OR extensions
+Dual: original-model branch-and-cut; capacity Lagrangian probe; exact activation-prefix, family-activation, and active-period OR extensions
 
 Dual strongest-bound evidence: replay-validated numerical global lower bound on an exact active-period extension
 
-
 ### r4l4-02-tree-bounds-50
 
-General：five independently audited BFS fundamental-cycle inequalities plus Gurobi 13.0.1
+General: five independently audited BFS fundamental-cycle inequalities plus Gurobi 13.0.1
 
-Primal：accepted_new_integer_pattern_full_continuous_recourse;all_original_chord_L1_period_deviation_with_continuous_recourse;coefficient_proved_phase_propagation_with_tree_lift;finite_choice_all_event_binary_selection_with_original_tree_lift;fixed_shift_all_event_binary_selection_with_original_tree_lift;full_original_diversification;full_original_norel;full_original_rins;integer_pattern_continuous_recourse;native_integer_row_graph_joint_lns;new_pattern_incumbent_transfer_full_original_rins;pesp_connected_event_incident_chord_lns;pesp_verified_chord_pattern_recombination;precise_fixed_period_pattern_continuous_recourse;warm_original_primal_baseline
+Primal: accepted_new_integer_pattern_full_continuous_recourse;all_original_chord_L1_period_deviation_with_continuous_recourse;coefficient_proved_phase_propagation_with_tree_lift;finite_choice_all_event_binary_selection_with_original_tree_lift;fixed_shift_all_event_binary_selection_with_original_tree_lift;full_original_diversification;full_original_norel;full_original_rins;integer_pattern_continuous_recourse;native_integer_row_graph_joint_lns;new_pattern_incumbent_transfer_full_original_rins;pesp_connected_event_incident_chord_lns;pesp_verified_chord_pattern_recombination;precise_fixed_period_pattern_continuous_recourse;warm_original_primal_baseline
 
-Dual：exact spanning-tree elimination of PESP potentials; bound-focused branch-and-cut on the exact projection; exact edge-disjoint cycle-congruence packing with independent integer replay
+Dual: exact spanning-tree elimination of PESP potentials; bound-focused branch-and-cut on the exact projection; exact edge-disjoint cycle-congruence packing with independent integer replay
 
 Dual strongest-bound evidence: numerical Gurobi bound on an independently verified exact-equivalent fixed-tree PESP projection; exact cycle-congruence certificate tracked separately
 
-
 ### sct1
 
-General：structure-guided exact fixed-outside neighborhoods, local branching, exact LP dual certification, and an original-model global control
+General: structure-guided exact fixed-outside neighborhoods, local branching, exact LP dual certification, and an original-model global control
 
-Primal：LP_selected_group_repair;bounded_original_primal_baseline;bounded_worsening_diverse_center;coupled_resource_groups;distinct_verified_pattern_coherent_crossover;enlarged_selector_bridge_groups;fixed_integer_recourse;full_original_primal_diversification;high_degree_gate_and_assignment_groups;objective_penalty_completion_groups;original_active_choice_alternation_exchange;original_binary_hamming_local_branching_repair;original_reward_choice_insertion_exchange;penalty_gate_ejection;tight_resource_groups;verified_solution_crossover;verified_solution_crossover__full_core_fallback
+Primal: LP_selected_group_repair;bounded_original_primal_baseline;bounded_worsening_diverse_center;coupled_resource_groups;distinct_verified_pattern_coherent_crossover;enlarged_selector_bridge_groups;fixed_integer_recourse;full_original_primal_diversification;high_degree_gate_and_assignment_groups;objective_penalty_completion_groups;original_active_choice_alternation_exchange;original_binary_hamming_local_branching_repair;original_reward_choice_insertion_exchange;penalty_gate_ejection;tight_resource_groups;verified_solution_crossover;verified_solution_crossover__full_core_fallback
 
-Dual：exact activation-integrality strengthening for 818 variables; full-model branch-and-cut; validated public start/cutoff; group-OR diagnostic
+Dual: exact activation-integrality strengthening for 818 variables; full-model branch-and-cut; validated public start/cutoff; group-OR diagnostic
 
 Dual strongest-bound evidence: global numerical Gurobi bound on an independently replayed optimal-value-preserving strengthening
 
-
 ### shipsched
 
-General：precedence-pattern recourse, paper-motivated scheduling neighborhoods, independently verified directed-cycle inequalities, and matched global branch-and-cut controls
+General: precedence-pattern recourse, paper-motivated scheduling neighborhoods, independently verified directed-cycle inequalities, and matched global branch-and-cut controls
 
-Primal：canal_event_corridor;checked_parent_whole_pair_recombination;multi_ship_expanded_order_star;multi_ship_order_star;pair_state_anchor_recourse;post_pilot_full_core_norel;public_pattern_original_recourse_1;public_pattern_original_recourse_2;public_pattern_original_recourse_4;temporal_pair_conflict_search;warm_primal_baseline;whole_core_norel
+Primal: canal_event_corridor;checked_parent_whole_pair_recombination;multi_ship_expanded_order_star;multi_ship_order_star;pair_state_anchor_recourse;post_pilot_full_core_norel;public_pattern_original_recourse_1;public_pattern_original_recourse_2;public_pattern_original_recourse_4;temporal_pair_conflict_search;warm_primal_baseline;whole_core_norel
 
-Dual：exact event-chain tight-M reformulation; triangle and fixing cuts; indicator representation; exact zero-offset core projection; measured full-model branch-and-cut fallback; validated public cutoff/start diagnostic
+Dual: exact event-chain tight-M reformulation; triangle and fixing cuts; indicator representation; exact zero-offset core projection; measured full-model branch-and-cut fallback; validated public cutoff/start diagnostic
 
 Dual strongest-bound evidence: global numerical Gurobi bound on the untouched original model, kept separate from an exact objective-domain floor
 
-
 ### rocII-8-11
 
-General：strict public-pattern repair, audited temporal restrictions, and final untouched-original control
+General: strict public-pattern repair, audited temporal restrictions, and final untouched-original control
 
-Primal：configuration_marginal_extension;control_beam_fixed_configuration_original_recourse;coupled_confidence_period_configuration_window;public_ID2_integer_core_continuous_repair;unrestricted_confidence_control_NoRel_restart;unrestricted_primal_NoRel_waiting_structure;verified_public_transfer_primal_pilot
+Primal: configuration_marginal_extension;control_beam_fixed_configuration_original_recourse;coupled_confidence_period_configuration_window;public_ID2_integer_core_continuous_repair;unrestricted_confidence_control_NoRel_restart;unrestricted_primal_NoRel_waiting_structure;verified_public_transfer_primal_pilot
 
-Dual：exact objective-cardinality certificate; exhaustive P#0#10 split; ordered confidence-endpoint hull; successive cutoff exclusion
+Dual: exact objective-cardinality certificate; exhaustive P#0#10 split; ordered confidence-endpoint hull; successive cutoff exclusion
 
 Dual strongest-bound evidence: replay-validated numerical global lower bound over an exhaustive binary split
 
-
 ### ns1856153
 
-General：exact connectivity projection; transpose/tree optimum-value equivalence; incumbent-cutoff interval big-M tightening
+General: exact connectivity projection; transpose/tree optimum-value equivalence; incumbent-cutoff interval big-M tightening
 
-Primal：coupled_flow_tree_placement_master;dependency_closed_multi_coordinate_LNS;full_original_RINS_diversification;integer_pattern_continuous_recourse;matrix_proved_compact_gate_core;perspective_forest_tree_placement_master;spanning_tree_exchange_original_LP;warm_original_primal_baseline
+Primal: coupled_flow_tree_placement_master;dependency_closed_multi_coordinate_LNS;full_original_RINS_diversification;integer_pattern_continuous_recourse;matrix_proved_compact_gate_core;perspective_forest_tree_placement_master;spanning_tree_exchange_original_LP;warm_original_primal_baseline
 
-Dual：exact projection from staged Boolean connectivity to undirected cutsets; branch-and-cut on the all-cutset model; exact cluster contraction, spanning-tree enumeration, and matching certificate
+Dual: exact projection from staged Boolean connectivity to undirected cutsets; branch-and-cut on the all-cutset model; exact cluster contraction, spanning-tree enumeration, and matching certificate
 
 Dual strongest-bound evidence: numerical Gurobi bound on an independently verified exact-equivalent all-cutset connectivity projection; exact 7936/707 combinatorial certificate tracked separately
 
-
 ### dc1l
 
-General：exact structural quotient and rational certificate chain, audited restricted neighborhoods, and matched untouched-original control
+General: exact structural quotient and rational certificate chain, audited restricted neighborhoods, and matched untouched-original control
 
-Primal：bounded_full_original_primal_baseline;crew_cover_connected_replacement;fixed_crew_original_continuous_recourse;forced_crew_cover_original_repair;original_full_norel_crew_diversification;original_full_rins_crew_recombination
+Primal: bounded_full_original_primal_baseline;crew_cover_connected_replacement;fixed_crew_original_continuous_recourse;forced_crew_cover_original_repair;original_full_norel_crew_diversification;original_full_rins_crew_recombination
 
-Dual：exact slack-substitution cover projection; duplicate-column aggregation; sign-valid Lagrangian relaxation; exact 1/100000 objective lattice; validated public cutoff/start
+Dual: exact slack-substitution cover projection; duplicate-column aggregation; sign-valid Lagrangian relaxation; exact 1/100000 objective lattice; validated public cutoff/start
 
 Dual strongest-bound evidence: numerical Gurobi bound on replayed Lagrangian relaxation with exact original-objective lattice rounding
 
-
 ### neos-5221106-oparau
 
-General：incumbent-capped exact mode-4 projection plus exact route exchange and assignment-radius search
+General: incumbent-capped exact mode-4 projection plus exact route exchange and assignment-radius search
 
-Primal：bottleneck_complete_route_refit;bottleneck_pair_route_exchange;diverse_verified_pool_whole_core_norel;initial_whole_core_norel;whole_core_norel_route_escape;whole_core_primal;whole_core_rins
+Primal: bottleneck_complete_route_refit;bottleneck_pair_route_exchange;diverse_verified_pool_whole_core_norel;initial_whole_core_norel;whole_core_norel_route_escape;whole_core_primal;whole_core_rins
 
-Dual：exact tight-M/service equivalence; route-cost projection; size-2/3/4 subtour cuts; customer-count and demand flows; cheapest-mode aggregation; exact assignment dual; strengthened full-model branch-and-cut
+Dual: exact tight-M/service equivalence; route-cost projection; size-2/3/4 subtour cuts; customer-count and demand flows; cheapest-mode aggregation; exact assignment dual; strengthened full-model branch-and-cut
 
 Dual strongest-bound evidence: global numerical Gurobi bound on an original-equivalent replayed full formulation, kept separate from an exact assignment-dual/lattice certificate
 
-
 ### zeil
 
-General：exact w projection with support cuts
+General: exact w projection with support cuts
 
-Primal：fixed_initial_best_integer_continuous_recourse;matrix_exact_positive_part_projection_benders;matrix_exact_positive_part_projection_benders_feasible_incumbent_search;original_NoRel_fallback;original_NoRel_primal_pilot;public_timetable_integer_crossover_difference;public_timetable_recombination_union;semantic_timetable_choice_group_destroy;tight_peak_interval_precedence_connected_LNS;unrestricted_original_NoRel_diversification
+Primal: fixed_initial_best_integer_continuous_recourse;matrix_exact_positive_part_projection_benders;matrix_exact_positive_part_projection_benders_feasible_incumbent_search;original_NoRel_fallback;original_NoRel_primal_pilot;public_timetable_integer_crossover_difference;public_timetable_recombination_union;semantic_timetable_choice_group_destroy;tight_peak_interval_precedence_connected_LNS;unrestricted_original_NoRel_diversification
 
-Dual：cumulative-chain SOS equivalence; continuous and explicit-binary representation probes; exact LP-dual certificates; exact weighted-window closure/min-cut relaxation; bound-focused branch-and-cut
+Dual: cumulative-chain SOS equivalence; continuous and explicit-binary representation probes; exact LP-dual certificates; exact weighted-window closure/min-cut relaxation; bound-focused branch-and-cut
 
 Dual strongest-bound evidence: replay-validated numerical global lower bound on an equivalent chain-SOS formulation
 
-
 ### cdma
 
-General：public-pattern repair plus OR-hull bounded-box Lagrangian certificate and bounded structural falsification
+General: public-pattern repair plus OR-hull bounded-box Lagrangian certificate and bounded structural falsification
 
-Primal：all_original_binary_local_branching_radius_2;all_original_binary_local_branching_radius_32;all_original_binary_local_branching_radius_8;all_original_binary_local_branching_radius_96;cold_original_NoRel_and_primal_search;cold_original_feasibility;external_ID4_rounded_integer_pattern_original_continuous_recourse;full_original_diversification_seed_route;full_original_norel_seed_route;objective_guided_row_closure_LNS_width_1800;objective_guided_row_closure_LNS_width_800;original_row_coupled_binary_LNS;public_diff_closure1000;public_diff_closure2500;public_diff_closure400;public_diff_exact;public_lb16;public_lb192;public_lb64;unrestricted_original_RINS_diversification;unrestricted_original_partition_12_buckets;verified_diverse_253a3665c1b5_181c54207732_closure2000;verified_diverse_253a3665c1b5_181c54207732_closure800;verified_diverse_253a3665c1b5_181c54207732_diff;verified_diverse_253a3665c1b5_181c54207732_lb24;verified_diverse_253a3665c1b5_181c54207732_lb96;verified_diverse_cdaecf089b46_181c54207732_closure2000;verified_diverse_cdaecf089b46_181c54207732_closure800;verified_diverse_cdaecf089b46_181c54207732_diff;verified_diverse_cdaecf089b46_181c54207732_lb24;verified_diverse_cdaecf089b46_181c54207732_lb96;verified_diverse_cfab57f2018e_181c54207732_closure2000;verified_diverse_cfab57f2018e_181c54207732_closure800;verified_diverse_cfab57f2018e_181c54207732_diff;verified_diverse_cfab57f2018e_181c54207732_lb24;verified_diverse_cfab57f2018e_181c54207732_lb96
+Primal: all_original_binary_local_branching_radius_2;all_original_binary_local_branching_radius_32;all_original_binary_local_branching_radius_8;all_original_binary_local_branching_radius_96;cold_original_NoRel_and_primal_search;cold_original_feasibility;external_ID4_rounded_integer_pattern_original_continuous_recourse;full_original_diversification_seed_route;full_original_norel_seed_route;objective_guided_row_closure_LNS_width_1800;objective_guided_row_closure_LNS_width_800;original_row_coupled_binary_LNS;public_diff_closure1000;public_diff_closure2500;public_diff_closure400;public_diff_exact;public_lb16;public_lb192;public_lb64;unrestricted_original_RINS_diversification;unrestricted_original_partition_12_buckets;verified_diverse_253a3665c1b5_181c54207732_closure2000;verified_diverse_253a3665c1b5_181c54207732_closure800;verified_diverse_253a3665c1b5_181c54207732_diff;verified_diverse_253a3665c1b5_181c54207732_lb24;verified_diverse_253a3665c1b5_181c54207732_lb96;verified_diverse_cdaecf089b46_181c54207732_closure2000;verified_diverse_cdaecf089b46_181c54207732_closure800;verified_diverse_cdaecf089b46_181c54207732_diff;verified_diverse_cdaecf089b46_181c54207732_lb24;verified_diverse_cdaecf089b46_181c54207732_lb96;verified_diverse_cfab57f2018e_181c54207732_closure2000;verified_diverse_cfab57f2018e_181c54207732_closure800;verified_diverse_cfab57f2018e_181c54207732_diff;verified_diverse_cfab57f2018e_181c54207732_lb24;verified_diverse_cfab57f2018e_181c54207732_lb96
 
-Dual：full original-model baseline; binary and normalized continuous projections; full-feasible-set conservative objective scaling; bound-focused Gurobi trees; exact rational LP-Lagrangian certificate
+Dual: full original-model baseline; binary and normalized continuous projections; full-feasible-set conservative objective scaling; bound-focused Gurobi trees; exact rational LP-Lagrangian certificate
 
 Dual strongest-bound evidence: numerical Gurobi global bound transferred through an independently verified pointwise objective lower estimator on the identical full feasible set; exact LP-Lagrangian certificate tracked separately
 
-
 ### ns1456591
 
-General：exact route quotient; Held-Karp/set-partition DP; rational complete-master dual; original-MPS lift
+General: exact route quotient; Held-Karp/set-partition DP; rational complete-master dual; original-MPS lift
 
-Primal：clean_fixed_integer_original_continuous_recourse;initial_original_primal_baseline;matrix_proved_multi_route_block_exchange;unrestricted_original_norel_diversification;unrestricted_original_rins_transfer
+Primal: clean_fixed_integer_original_continuous_recourse;initial_original_primal_baseline;matrix_proved_multi_route_block_exchange;unrestricted_original_norel_diversification;unrestricted_original_rins_transfer
 
-Dual：exact 20-layer symmetry canonicalization; metric route projection; exact reverse/forward Held-Karp route enumeration; exact set-partition DP; integer route-master dual; exact lift to untouched MPS
+Dual: exact 20-layer symmetry canonicalization; metric route projection; exact reverse/forward Held-Karp route enumeration; exact set-partition DP; integer route-master dual; exact lift to untouched MPS
 
 Dual strongest-bound evidence: exact scaled-integer route-projection dual certificate with matching route partition lifted to the untouched original MPS
 
-
 ### seqsolve1
 
-General：structure-audited activation/rounding/Hall strengthenings with untouched-MPS baseline and exact witness replay
+General: structure-audited activation/rounding/Hall strengthenings with untouched-MPS baseline and exact witness replay
 
-Primal：active_pairday_integer_hour_recourse;fixed_z_active_pair_weekday_recourse;mapping_failed_whole_core_diversification;mapping_failed_whole_core_rins;shortage_site_complete_person_block_11;shortage_site_complete_person_block_13;shortage_site_complete_person_block_14;shortage_site_complete_person_block_15;shortage_site_complete_person_block_16;shortage_site_complete_person_block_17;shortage_site_complete_person_block_2;shortage_site_complete_person_block_24;shortage_site_complete_person_block_27;shortage_site_complete_person_block_3;shortage_site_complete_person_block_32;shortage_site_complete_person_block_4;shortage_site_complete_person_block_8;verified_public_integer_difference_crossover;whole_core_diversification;whole_core_norel;whole_core_norel_between_person_blocks;whole_core_primal_baseline;whole_core_rins
+Primal: active_pairday_integer_hour_recourse;fixed_z_active_pair_weekday_recourse;mapping_failed_whole_core_diversification;mapping_failed_whole_core_rins;shortage_site_complete_person_block_11;shortage_site_complete_person_block_13;shortage_site_complete_person_block_14;shortage_site_complete_person_block_15;shortage_site_complete_person_block_16;shortage_site_complete_person_block_17;shortage_site_complete_person_block_2;shortage_site_complete_person_block_24;shortage_site_complete_person_block_27;shortage_site_complete_person_block_3;shortage_site_complete_person_block_32;shortage_site_complete_person_block_4;shortage_site_complete_person_block_8;verified_public_integer_difference_crossover;whole_core_diversification;whole_core_norel;whole_core_norel_between_person_blocks;whole_core_primal_baseline;whole_core_rins
 
-Dual：fixed original baseline; exact capacity max-flow/min-cut relaxation; person-z packing; odd-capacity pairday CG and tight-M; person/site day-subset Hall packing; integer-target cutoff exclusion
+Dual: fixed original baseline; exact capacity max-flow/min-cut relaxation; person-z packing; odd-capacity pairday CG and tight-M; person/site day-subset Hall packing; integer-target cutoff exclusion
 
 Dual strongest-bound evidence: numerical_solver_dual_plus_independently_replayed_exact_equivalence_mapping_and_exact_objective_lattice_rounding
 
-
 ### stockholm
 
-General：untouched-original audit plus exact-recourse monotone combinatorial Benders
+General: untouched-original audit plus exact-recourse monotone combinatorial Benders
 
-Primal：active_toll_incident_cluster_destroy;all_public_signature_union;incident_expansion_of_public_differences;matrix_backed_toll_support_combinatorial_benders;matrix_backed_toll_support_local_benders_continuation;official4_positive_support_fixed_continuous_recourse;official4_rounded_binary_fixed_continuous_recourse;original_NoRel_fallback;original_NoRel_primal_pilot;public1_signature_difference;public2_signature_difference;public3_signature_difference;public4_signature_difference;unrestricted_original_NoRel_diversification
+Primal: active_toll_incident_cluster_destroy;all_public_signature_union;incident_expansion_of_public_differences;matrix_backed_toll_support_combinatorial_benders;matrix_backed_toll_support_local_benders_continuation;official4_positive_support_fixed_continuous_recourse;official4_rounded_binary_fixed_continuous_recourse;original_NoRel_fallback;original_NoRel_primal_pilot;public1_signature_difference;public2_signature_difference;public3_signature_difference;public4_signature_difference;unrestricted_original_NoRel_diversification
 
-Dual：original-model cut-focused branch-and-cut; exact same-OD path-cover replay; disjoint packing; iterative integer/fractional cover separation; exact rational cover-LP dual weighting; equivalent full-model strengthening
+Dual: original-model cut-focused branch-and-cut; exact same-OD path-cover replay; disjoint packing; iterative integer/fractional cover separation; exact rational cover-LP dual weighting; equivalent full-model strengthening
 
 Dual strongest-bound evidence: replay-validated numerical global lower bound on an untouched/equivalent full model
 
-
 ### supportcase22
 
-General：DEC-master violated-original-row generation with independent subset audit and exact 1/5 objective lattice; exact alias/support quotient; scoped neighborhoods
+General: DEC-master violated-original-row generation with independent subset audit and exact 1/5 objective lattice; exact alias/support quotient; scoped neighborhoods
 
-Primal：degree_completion_high12p5;degree_completion_high25;degree_completion_high50;degree_completion_high75;full_original_NoRel;full_original_RINS;full_original_diversification;full_original_primal_baseline;majority_defect_closure_d10;majority_defect_closure_d100;majority_defect_closure_d1000;majority_defect_closure_d25;majority_defect_closure_d50;majority_repair_full_dictionary;majority_repair_public_varying274;majority_repair_varying_plus_violation337;post_degree_full_original_NoRel;post_degree_full_original_RINS;post_repair_full_original_NoRel;post_repair_full_original_RINS;post_repair_full_original_diversification;weighted_boolean_repair_seed0;weighted_boolean_repair_seed1;weighted_boolean_repair_seed2;weighted_boolean_repair_seed3;weighted_boolean_repair_seed4;weighted_boolean_repair_seed5;weighted_boolean_repair_seed6;weighted_boolean_repair_seed7
+Primal: degree_completion_high12p5;degree_completion_high25;degree_completion_high50;degree_completion_high75;full_original_NoRel;full_original_RINS;full_original_diversification;full_original_primal_baseline;majority_defect_closure_d10;majority_defect_closure_d100;majority_defect_closure_d1000;majority_defect_closure_d25;majority_defect_closure_d50;majority_repair_full_dictionary;majority_repair_public_varying274;majority_repair_varying_plus_violation337;post_degree_full_original_NoRel;post_degree_full_original_RINS;post_repair_full_original_NoRel;post_repair_full_original_RINS;post_repair_full_original_diversification;weighted_boolean_repair_seed0;weighted_boolean_repair_seed1;weighted_boolean_repair_seed2;weighted_boolean_repair_seed3;weighted_boolean_repair_seed4;weighted_boolean_repair_seed5;weighted_boolean_repair_seed6;weighted_boolean_repair_seed7
 
-Dual：fixed original baseline; objective-support lattice lifting; complete objective cutoffs; exact interval propagation with equality substitution; exhaustive 140-way 27/5-cost branch certificate; exact objective-support pattern shells
+Dual: fixed original baseline; objective-support lattice lifting; complete objective cutoffs; exact interval propagation with equality substitution; exhaustive 140-way 27/5-cost branch certificate; exact objective-support pattern shells
 
 Dual strongest-bound evidence: global_numerical_solver_cutoff_exclusion_plus_exact_objective_support
 
-
 ### neos-3682128-sandon
 
-General：complete machine-configuration enumeration with exact rational duals and an exact original-MPS lift
+General: complete machine-configuration enumeration with exact rational duals and an exact original-MPS lift
 
-Primal：sandon_active_penalty_two_hop;sandon_anonymous_block_00_one_hop;sandon_anonymous_block_01_one_hop;sandon_anonymous_block_02_one_hop;sandon_anonymous_block_03_one_hop;sandon_anonymous_block_04_one_hop;sandon_anonymous_block_05_one_hop;sandon_anonymous_block_06_one_hop;sandon_anonymous_block_07_one_hop;sandon_anonymous_block_08_one_hop;sandon_changed_y_two_hop;sandon_named_core_one_hop;sandon_public_difference_one_hop;sandon_public_equal_objective_difference;sandon_y_block_00_one_hop;sandon_y_block_01_one_hop;sandon_y_block_02_one_hop;sandon_y_block_03_one_hop;sandon_y_block_04_one_hop;sandon_y_block_05_one_hop;sandon_y_block_06_one_hop;sandon_y_block_07_one_hop;whole_core_diversification;whole_core_diversification_escape;whole_core_norel;whole_core_primal_baseline;whole_core_primal_escape;whole_core_rins;whole_core_rins_escape
+Primal: sandon_active_penalty_two_hop;sandon_anonymous_block_00_one_hop;sandon_anonymous_block_01_one_hop;sandon_anonymous_block_02_one_hop;sandon_anonymous_block_03_one_hop;sandon_anonymous_block_04_one_hop;sandon_anonymous_block_05_one_hop;sandon_anonymous_block_06_one_hop;sandon_anonymous_block_07_one_hop;sandon_anonymous_block_08_one_hop;sandon_changed_y_two_hop;sandon_named_core_one_hop;sandon_public_difference_one_hop;sandon_public_equal_objective_difference;sandon_y_block_00_one_hop;sandon_y_block_01_one_hop;sandon_y_block_02_one_hop;sandon_y_block_03_one_hop;sandon_y_block_04_one_hop;sandon_y_block_05_one_hop;sandon_y_block_06_one_hop;sandon_y_block_07_one_hop;whole_core_diversification;whole_core_diversification_escape;whole_core_norel;whole_core_primal_baseline;whole_core_primal_escape;whole_core_rins;whole_core_rins_escape
 
-Dual：objective-lattice rounding; exact setup and assignment relaxations; deadline/machine finite-state DP; sequence decomposition; forced machine-4 prefix; fixed-sequence aggregate start cuts
+Dual: objective-lattice rounding; exact setup and assignment relaxations; deadline/machine finite-state DP; sequence decomposition; forced machine-4 prefix; fixed-sequence aggregate start cuts
 
 Dual strongest-bound evidence: exact rational structural certificate and exhaustive finite-state DP with an independently exact-checked feasible original-MPS solution
 
-
 ## Appendix B: authoritative sources and recalculation files
-
 
 - Existing general versus no-skill comparison and source notes
 - General experiment report
@@ -655,7 +606,5 @@ Dual strongest-bound evidence: exact rational structural certificate and exhaust
 - Dual entry point
 - Authoritative Dual Gurobi report
 - COPT terminal replay report
-
-
 
 per_instance_comparison.csv retains all exact objective strings, differences, decisions, residuals, times, methods and paths. model_identity_audit.csv records per-instance identity chains; metrics.json gives recalculated summaries; source_manifest.json freezes input SHA-256. build_report.py regenerates tables and this report from local authoritative sources. Missing values remain empty or unavailable, never 0. Neither source files nor report outputs overwrite historical frozen records.

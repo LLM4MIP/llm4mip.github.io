@@ -420,10 +420,7 @@ bits, spread across all 64 groups.  Fixing the complete sibling pattern in
 incumbent are individually infeasible.  The comparison and crossover results
 are <code>analysis/sibling-pattern-comparison.json</code>
 and <code>results/sibling-crossover.json</code>.</p>
-<p>All global and paired-neighborhood runs described above completed in the
-isolated remote directory
-<code>LOCAL_ARTIFACT/AI4MIP_ns2122698_20260908</code>; only completed, downloaded
-result JSON is used in the numerical claims.</p>
+<p>All global and paired-neighborhood runs described above finished. The numerical claims use only the JSON results from completed runs.</p>
 <h3 id="reproduce">Reproduce</h3>
 <p>Gurobi 13 read-only audit on <code>research host</code>:</p>
 <pre><code class="language-bash">LD_LIBRARY_PATH=LOCAL_ARTIFACT/lib \
@@ -446,7 +443,7 @@ result JSON is used in the numerical claims.</p>
 </code></pre>
 <p>COPT search entry points are
 <code>experiments/run_copt_search.py</code> and
-<code>experiments/launch_altman_parallel.sh</code>.
+<code>experiments/launch_parallel.sh</code>.
 The compressed input hash and official solution-archive hash are in
 <code>input/SHA256SUMS</code>.</p>
 </section>

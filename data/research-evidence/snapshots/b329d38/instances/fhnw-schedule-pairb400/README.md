@@ -1,6 +1,6 @@
 # fhnw-schedule-pairb400 — solver-verified OPT = -36.27696674236886
 
-2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/fhnw-schedule-pairb400.zh.md). Reviewed lower bound: **-36.276966742368865136**. Use this exact certified decimal; superseded floating-point headline digits below are historical. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/fhnw-schedule-pairb400.md). Reviewed lower bound: **-36.276966742368865136**. Use this exact certified decimal; superseded floating-point headline digits below are historical. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 Official MIPLIB page: <https://miplib.zib.de/instance_details_fhnw-schedule-pairb400.html>
 
@@ -77,4 +77,4 @@ python scripts/audit_common_deadline_master.py \
 ```
 
 Hashes are in `input/SHA256SUMS`. The shared family report
-is `../../docs/fhnw-schedule-pair-family-2026-09-08.zh.md`.
+is `../../docs/fhnw-schedule-pair-family-2026-09-08.md`.

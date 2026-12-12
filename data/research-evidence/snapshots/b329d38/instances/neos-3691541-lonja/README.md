@@ -31,7 +31,7 @@ MIPLIB classifies the instance as `neos-pseudoapplication-13` without a bibliogr
 The study reconstructs the model directly from the original coefficients rather than
 guessing its unknown application.
 
-Gurobi 13.0.1 first loaded the original MPS read-only on `euler4`, without calling
+Gurobi 13.0.1 first loaded the original MPS read-only, without calling
 `presolve()` or `optimize()`. The records are
 `analysis/gurobi-13.0.1-structure.json`
 and `logs/gurobi-13.0.1-structure.log`.

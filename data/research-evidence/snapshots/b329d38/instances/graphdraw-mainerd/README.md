@@ -103,7 +103,7 @@ this correspondence.
 | same, at most 6 moved rectangles | 48 | 300 s | **infeasible in 250.83 s** |
 | same, at most 7 moved rectangles | 64 | 300 s | no improving layout found; time limit, no certificate |
 
-All work on `altman` used CPU only; **GPU0 was not used**.
+All work used CPU only; **GPU 0 was not used**.
 
 ## Interpretation and next algorithm
 
@@ -148,5 +148,4 @@ python .\instances\graphdraw-mainerd\scripts\solve_compact_cpsat.py `
   --solution .\instances\graphdraw-mainerd\solutions\compact.sol
 ```
 
-See the Chinese study report (source path: `instances/graphdraw-mainerd/reports/graphdraw-mainerd-study-zh.md`),
-`artifacts/`, and `logs/`.
+See `artifacts/` and `logs/`.

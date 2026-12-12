@@ -24,7 +24,7 @@ Normalize the free integer pairs, eliminate free flow, and reduce to a component
 
 **Key sources:**
 
-- Complete reduction proof and execution scope (source path: `docs/dual-bound-audit-2026-09-14/evidence/completion/HENTY_REDUCTION_FINAL.zh.md`)
+- Complete reduction proof and execution scope
 - Independent reduction checker (source path: `docs/dual-bound-audit-2026-09-14/evidence/completion/henty_reduction_audit.py`)
 - Executed check results (source path: `docs/dual-bound-audit-2026-09-14/evidence/completion/henty_reduction_audit.json`)
 - Global Gurobi terminal log (source path: `instances/neos-3594536-henty/experiments/component-parity-optimal-20260907/solver.log`)

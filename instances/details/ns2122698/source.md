@@ -205,10 +205,7 @@ incumbent are individually infeasible.  The comparison and crossover results
 are `analysis/sibling-pattern-comparison.json`
 and `results/sibling-crossover.json`.
 
-All global and paired-neighborhood runs described above completed in the
-isolated remote directory
-`LOCAL_ARTIFACT/AI4MIP_ns2122698_20260908`; only completed, downloaded
-result JSON is used in the numerical claims.
+All global and paired-neighborhood runs described above finished. The numerical claims use only the JSON results from completed runs.
 
 ## Reproduce
 
@@ -242,6 +239,6 @@ python instances/ns2122698/experiments/verify_exact_lp_dual.py \
 
 COPT search entry points are
 `experiments/run_copt_search.py` and
-`experiments/launch_altman_parallel.sh`.
+`experiments/launch_parallel.sh`.
 The compressed input hash and official solution-archive hash are in
 `input/SHA256SUMS`.

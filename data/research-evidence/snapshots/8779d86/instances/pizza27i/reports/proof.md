@@ -56,7 +56,7 @@ Total price919183 minus maximum saving217301 gives the exact global lower bound7
 
 ## Checks and reproduction
 
-`python verify.py` verifies this draft and safely extracts `artifacts/research_dual.zip`, whose `scripts/pizza27_dual_replay.py` recomputes both source implication audits and checks the complete primal vector using Python standard-library exact arithmetic. It requires no solver license. The original MPS, full vector, both auditors and source hashes are in the portable package.
+`python verify.py` verifies this result and safely extracts `artifacts/research_dual.zip`, whose `scripts/pizza27_dual_replay.py` recomputes both source implication audits and checks the complete primal vector using Python standard-library exact arithmetic. It requires no solver license. The original MPS, full vector, both auditors and source hashes are in the portable package.
 
 The indicator checker has six native fixed-point crosschecks, nine malformed/unsupported-input tests and31 pre-existing regression cases. Each interval engine is also compared with exhaustive enumeration on400 small integer conditional systems. Actual compressed-MPS mutation tests accept the new source hash intentionally: changing a required purchase coefficient or flipping a paid-indicator gate is rejected by the semantic proof, while increasing the highest paid price by1 changes the computed bound to701883. These tests are stronger than merely rejecting a source-hash mismatch.
 

@@ -24,9 +24,9 @@ python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/replay.py materialize 
 python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/run_frozen.py --root ./replay-rfds-4-days verify_original.py inputs/rfds-4-days.mps.gz instances/rfds-4-days/primal/best.sol fresh-primal-check.json
 ```
 
-The first command checks all published stored and decompressed hashes without a solver. The second restores unchanged code, certificate data, configs, reports and logs. Original/derived MPS and large regenerable arrays are omitted; their locations are explicitly listed. Generate those models/caches from the hash-matched original source using the archived builders before running the corresponding full export audit. The study reproduction guide (`../../studies/primal-dual15-r51-r65-20261003/REPRODUCE.md`) explains source paths, CPU portability, solver reruns and limitations. Mathematical dual replay starts from these original English method documents:
+The first command checks all published stored and decompressed hashes without a solver. The second restores unchanged code, certificate data, configs, reports and logs. Original/derived MPS and large regenerable arrays are omitted; their locations are explicitly listed. Generate those models/caches from the hash-matched original source using the archived builders before running the corresponding full export audit. The study reproduction guide (`../../studies/primal-dual15-r51-r65-20261003/REPRODUCE.md`) explains source paths, CPU portability, solver reruns and limitations. Mathematical dual replay starts from these method documents:
 
 - `artifacts/research-20261003/dual/README.md`
 - `artifacts/research-20261003/dual/REPRODUCE.md`
 
-The exact source implications and certificates specify obligations for later Lean translation. No compiled Lean proof is claimed. Numerical global COPT bounds and numerical optimality are accepted solver conclusions; restricted-model bounds enter the global result only with a complete, checked region cover.
+The exact source implications and certificates specify obligations for later formalization in Lean. No compiled Lean proof is claimed. Numerical global COPT bounds and numerical optimality are accepted solver conclusions; restricted-model bounds enter the global result only with a complete, checked region cover.

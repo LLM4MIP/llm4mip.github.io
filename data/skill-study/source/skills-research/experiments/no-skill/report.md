@@ -367,8 +367,8 @@ Both are mirror proofs:Batch 3 mirror proof  (local artifact)];Batch 4 mirror pr
 
 Source results table SHA-256 (not changed before and after this reading):
 
-- summary.interim.csv (local artifact)：`9fa44e9ef31602d9c3d456b6ded606b6efd806a6c6c11567b4fc32229dd34346`。
-- summary.csv (local artifact)：`2dfcce4b5b5cdb0a8e77c251655dac9aa0cdc766c52ff11601cf7fbff2e882cd`。
+- summary.interim.csv (local artifact): `9fa44e9ef31602d9c3d456b6ded606b6efd806a6c6c11567b4fc32229dd34346`.
+- summary.csv (local artifact): `2dfcce4b5b5cdb0a8e77c251655dac9aa0cdc766c52ff11601cf7fbff2e882cd`.
 
 Per-instance final-report and check-file paths and current SHA-256 values are recorded in the independent summary validation record (local artifact). The script only reads existing evidence and generates this report; it neither imports nor calls Gurobi/COPT.
 
@@ -379,4 +379,4 @@ Official instance-detail links appear in the individual sections; the download U
 The spreadsheet skill supported read-only CSV analysis, preserving original observations/provenance, distinguishing missing duals from 0, and independently recomputing gaps and aggregates. No workbook was created, edited or exported, and no other skill was read for this audit. Historical experiments retain their own skill audits; those are not represented as newly read here.
 
 -  The path is absolute: `LOCAL_ARTIFACT`
-- SHA-256：`8815ade7bd0544d1c03deefd2627c9b0ba888ddf24d13a2d0bb3490f0c5505be`
+- SHA-256: `8815ade7bd0544d1c03deefd2627c9b0ba888ddf24d13a2d0bb3490f0c5505be`

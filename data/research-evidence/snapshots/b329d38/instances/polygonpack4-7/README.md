@@ -62,7 +62,7 @@ no-fit disjunctions, but is not a reconstruction of unknown pre-MPS vertices.
 
 ## Required Gurobi structure read
 
-The original compressed MPS was first read on `euler4` with
+The original compressed MPS was first read with
 `python` and Gurobi 13.0.1.  The license
 is the bundled restricted non-production license, expiring 2027-11-29.  No GPU
 was used and no optimization was attempted in this step.
@@ -180,7 +180,7 @@ independent polygon-intersection test without source vertices.
 ## Solver experiments and finite next search
 
 Fixing the rounded cuOpt discrete layout and reoptimizing all 14 coordinates
-with COPT 8.0.4 on `altman` returns `-51837707.950340435` in 0.03 seconds.  Its
+with COPT 8.0.4 returns `-51837707.950340435` in 0.03 seconds.  Its
 floating point has one `1.76e-17` Decimal violation, while the explicit repair
 above is zero-violation.  Thus the fixed-layout experiment independently
 confirms that the apparent cuOpt gain is not retained by its integral layout.
@@ -327,4 +327,4 @@ python instances/polygonpack4-7/experiments/certify_copy_symmetry.py \
   --screen instances/polygonpack4-7/analysis/objective-layer-screen.json
 ```
 
-All optimization runs here were CPU-only.  GPU0 was not used.
+All optimization runs here were CPU-only.  GPU 0 was not used.

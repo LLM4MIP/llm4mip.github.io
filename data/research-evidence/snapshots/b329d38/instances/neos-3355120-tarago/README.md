@@ -1,6 +1,6 @@
 # neos-3355120-tarago Experiment Archive
 
-2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/neos-3355120-tarago.zh.md). Reviewed lower bound: **approximately -11123832.676970437**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/neos-3355120-tarago.md). Reviewed lower bound: **approximately -11123832.676970437**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 ## Result at a glance
 

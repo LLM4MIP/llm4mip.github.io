@@ -49,7 +49,7 @@ therefore address the historical constraint matrix exactly.
 
 ## Gurobi read-only structure audit
 
-Gurobi 13.0.1 on `euler4` read the original compressed MPS without modifying
+Gurobi 13.0.1 read the original compressed MPS without modifying
 it.  The host's size-limited license permits this audit but not optimization of
 the full model.
 
@@ -166,8 +166,8 @@ self-loops are not MPS variables.
 
 ## Experiments
 
-All full solves ran CPU-only on `altman`; `CUDA_VISIBLE_DEVICES` was empty.
-Gurobi was used for structure on `euler4`, while COPT 8.0.4 and OR-Tools CP-SAT
+All full solves ran CPU-only; `CUDA_VISIBLE_DEVICES` was empty.
+Gurobi was used for structure, while COPT 8.0.4 and OR-Tools CP-SAT
 9.15.6755 performed the optimization experiments.
 
 The principal negative full-model runs were:

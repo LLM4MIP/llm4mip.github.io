@@ -51,7 +51,7 @@ Per-instance sources and original objective fields are stored in [instances.json
 - [rmine15 three-period window](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/rmine15/README.md), [supportcase39 boundary window](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/supportcase39/README.md), and [tugela joint-vehicle source](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/neos-5266653-tugela/experiments/copt_interleaved_block_lns.py).
 - [liu representations and lattice structure](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/liu/README.md) and [henty quotient/lift](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/neos-3594536-henty/README.md).
 - [latest nj3 local scopes and transfer record](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/nj3/README.md): 21 pairs, 39 anchored triples, and 67 anchored quadruples have already been closed locally; the next search must not repeat those fixed scopes.
-- [nag run sequence](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/nag/final_report.md) and [FHNW family log analysis](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/docs/fhnw-schedule-pair-results-and-log-analysis-2026-09-08.zh.md).
+- [nag run sequence](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/instances/nag/final_report.md) and [FHNW family log analysis](https://llm4mip.github.io/data/research-evidence/snapshots/b329d38/docs/fhnw-schedule-pair-results-and-log-analysis-2026-09-08.md).
 
 ## Boundaries Learned from Cases Without Improvement
 

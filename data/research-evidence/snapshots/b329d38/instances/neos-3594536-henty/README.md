@@ -1,6 +1,6 @@
 # neos-3594536-henty
 
-2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/neos-3594536-henty.zh.md). Reviewed lower bound: **approximately 401092**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/neos-3594536-henty.md). Reviewed lower bound: **approximately 401092**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 Status: **computationally solved at 401,092** by an exact structural reduction
 and a zero-gap MILP run. The full original-space solution is independently

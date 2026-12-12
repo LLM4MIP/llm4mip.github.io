@@ -2,7 +2,7 @@
 
 ## Verification scope
 
-Langford’s 2005 schedule gives a feasible value of 242. The project translated the schedule, verified feasibility, and checked that the tournament instance corresponds to the MIPLIB formulation. The feasible value improved the v36 record of 256. The lower bound relies on the exhaustive search published by Uthus, Riddle, and Guesgen.
+Langford’s 2005 schedule gives a feasible value of 242. The project mapped the schedule to the model, verified feasibility, and checked that the tournament instance corresponds to the MIPLIB formulation. The feasible value improved the v36 record of 256. The lower bound relies on the exhaustive search published by Uthus, Riddle, and Guesgen.
 
 [Uthus, Riddle, and Guesgen](https://doi.org/10.1007/s10951-011-0237-x) · [Authors’ account of the CIRC10 result](https://cdn.aaai.org/ojs/13576/13576-40-17094-1-2-20201228.pdf)
 

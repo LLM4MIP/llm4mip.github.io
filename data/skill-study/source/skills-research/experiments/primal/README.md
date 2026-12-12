@@ -123,4 +123,4 @@ LOCAL_ARTIFACT
 
 Local snapshot statistics for 29,868 files, 4,210,303,507 bytes. Git packs only retain core evidence of about 4.8 MiB, machine tables and compressed final solution; original logs, MPS, solution pools and intermediate files are positioned by path, size and SHA-256 index.
 
-The `report_zh.md` in the experimental directory is not included in this package because it actually belongs to the general/structure experiment `controlled_miplib20_20260911_1451`. The general authority report for this primal experiment is [`sources/report.md` ](sources/report.md)].
+The `report.md` in the experimental directory is not included in this package because it actually belongs to the general/structure experiment `controlled_miplib20_20260911_1451`. The general authority report for this primal experiment is [`sources/report.md` ](sources/report.md)].

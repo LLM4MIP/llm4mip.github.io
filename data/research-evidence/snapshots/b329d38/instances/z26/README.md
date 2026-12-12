@@ -41,11 +41,11 @@ fully checkable clique-cover upper bound on `alpha`.
 
 ## First-stage Gurobi inspection
 
-Gurobi 13.0.1 on `euler4` read the original compressed MPS with
+Gurobi 13.0.1 read the original compressed MPS with
 `python`.  Only `gp.read()` and model
 attribute/matrix inspection were used; `optimize()` was never called.  The
 JSON (source path: `instances/z26/analysis/z26-gurobi-structure.json`) and
-log (source path: `instances/z26/analysis/gurobi-read-euler4.log`) explicitly record
+log (source path: `instances/z26/analysis/gurobi-read-host-a.log`) explicitly record
 `optimize_called: false`, 850,513 rows, 17,937 integer variables, 1,715,613
 stored nonzeros, unit matrix coefficients, and only `<=` rows.
 
@@ -116,7 +116,7 @@ bound_violations=0 integrality_violations=0
 
 ## Bounded solver experiments (no new incumbent)
 
-All optimization experiments on `altman` were CPU-only; GPU 0 and all other
+All optimization experiments were CPU-only; GPU 0 and all other
 GPUs were unused.
 
 - COPT 8.0.4, 32 threads, 30 seconds accepted the public `-1198` start but
@@ -126,7 +126,7 @@ GPUs were unused.
 - KaMIS ReduMIS ran three 75-second seeds in parallel.  The independently
   checked cardinalities were 1,186, 1,184 and 1,189, all below the official
   1,198.  Logs and one-zero vectors are in
-  altman-kamis.
+  host-b-kamis.
 - The KaMIS weighted exact branch-and-reduce code was given a METIS graph with
   every vertex weight exactly one.  `graphchecker` accepted the graph.  The
   90-second run explicitly ended with `%timeout` and returned a valid set of
@@ -155,10 +155,10 @@ python instances/z26/experiments/check_graph_certificates_from_mps.py \
   instances/z26/analysis/dominance-reduction.json \
   instances/z26/analysis/clique-cover-after-dominance.json \
   instances/z26/analysis/certificate-replay.rebuilt.json \
-  --kamis-output instances/z26/experiments/altman-kamis/redumis-s1.is \
-  --kamis-output instances/z26/experiments/altman-kamis/redumis-s7.is \
-  --kamis-output instances/z26/experiments/altman-kamis/redumis-s19.is \
-  --kamis-output instances/z26/experiments/altman-kamis/exact-unit-90.is
+  --kamis-output instances/z26/experiments/host-b-kamis/redumis-s1.is \
+  --kamis-output instances/z26/experiments/host-b-kamis/redumis-s7.is \
+  --kamis-output instances/z26/experiments/host-b-kamis/redumis-s19.is \
+  --kamis-output instances/z26/experiments/host-b-kamis/exact-unit-90.is
 
 python common/exact_mps_solution_check.py \
   instances/z26/input/z26.mps.gz \

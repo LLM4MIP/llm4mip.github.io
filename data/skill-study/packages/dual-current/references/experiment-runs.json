@@ -1,7 +1,7 @@
 {
   "schema": "mip-dual-improve-controlled-experiment-index-v1",
   "updated_at": "2026-09-20T20:00:00+08:00",
-  "handoff_root_altman": "LOCAL_ARTIFACT",
+  "handoff_root": "LOCAL_ARTIFACT",
   "experiments": [
     {
       "experiment_id": "miplib20_dual_skill_20260917T0231CST",
@@ -24,7 +24,7 @@
       "canonical_summary_sha256": "6a10c08ae5287a4f5758d095c0bb2cbd23b4b5d637aedd7cef01457e42612848",
       "canonical_report_sha256": "28025a5f3fbb7680274024eb003a8e926846dfb574bd34c447634f8ca2f49bdc",
       "final_audit_passed": true,
-      "noncanonical_artifact": "report_zh.md"
+      "noncanonical_artifact": "report.md"
     },
     {
       "experiment_id": "miplib20_dual_skill_copt_replay_20260920T0212CST",

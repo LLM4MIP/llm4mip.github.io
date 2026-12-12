@@ -274,7 +274,6 @@ The precise statement is:
 These are not DRAT/LRAT or fully rational formal certificates. The strict primal is independently checked in the original
 MPS, but the lower bound still relies on Gurobi floating-point branch-and-cut for the frozen strengthened model or 0-1 master.
 
-
 ## 10. Original logs and evidence entry points
 
 - Pair-A100: `Initial-run log` (source path: `instances/fhnw-schedule-paira100/experiments/energy-proof.log`),
@@ -293,4 +292,4 @@ MPS, but the lower bound still relies on Gurobi floating-point branch-and-cut fo
 - Pair-B400: `Master initial run` (source path: `instances/fhnw-schedule-pairb400/experiments/common-deadline-master-safe.log`),
   `Independent rerun` (source path: `instances/fhnw-schedule-pairb400/experiments/common-deadline-master-safe-rerun.log`),
   `Old-proof rejection notice` (source path: `instances/fhnw-schedule-pairb400/reports/REJECTED-PROOF-NOTICE.md`)
-- Complete family research report: `fhnw-schedule-pair-family-2026-09-08.zh.md`
+- Complete family research report: `fhnw-schedule-pair-family-2026-09-08.md`

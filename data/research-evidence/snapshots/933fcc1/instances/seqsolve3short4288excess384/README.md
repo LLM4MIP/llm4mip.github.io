@@ -10,7 +10,7 @@ The accepted global numerical lower bound -41168.198039877134 rounds to -41168 o
 
 ## Method, parameters and evidence
 
-Primal and dual research ran concurrently, each with at most eight physical CPU cores. The role budget was 2–2.5 hours, including construction, checks and sealing; two simultaneous instances used at most 32 cores. Solver: COPT 8.0.6 on GPU-6. Actual native parameters, seeds, scope, solver logs and original-model validations are preserved byte-for-byte under artifacts/research-20261003. Historical configs and deadline fields describe the completed run; they must not be reused as a live clock.
+Primal and dual research ran concurrently, each with at most eight physical CPU cores. The role budget was 2–2.5 hours, including construction, checks and sealing; two simultaneous instances used at most 32 cores. Solver: COPT 8.0.6. Actual native parameters, seeds, scope, solver logs and original-model validations are preserved byte-for-byte under artifacts/research-20261003. Historical configs and deadline fields describe the completed run; they must not be reused as a live clock.
 
 The result record contains source and selected solution hashes, residuals, scope and qualifications. The witness is gzip-compressed without changing its represented point. The publication manifest maps every retained file and byte-identical alias back to the campaign layout. Full logs are included, rather than only selected excerpts.
 
@@ -20,14 +20,14 @@ Use a Linux server with Python 3 and NumPy/SciPy where imported by the frozen bu
 
 ```bash
 python3 studies/primal-dual15-r51-r65-20261003/replay.py verify --instance seqsolve3short4288excess384
-python3 studies/primal-dual15-r51-r65-20261003/replay.py materialize --instance seqsolve3short4288excess384 --root /large-disk/replay-seqsolve3short4288excess384 --download-source
-python3 studies/primal-dual15-r51-r65-20261003/run_frozen.py --root /large-disk/replay-seqsolve3short4288excess384 verify_original.py inputs/seqsolve3short4288excess384.mps.gz instances/seqsolve3short4288excess384/primal/best.sol fresh-primal-check.json
+python3 studies/primal-dual15-r51-r65-20261003/replay.py materialize --instance seqsolve3short4288excess384 --root ./replay-seqsolve3short4288excess384 --download-source
+python3 studies/primal-dual15-r51-r65-20261003/run_frozen.py --root ./replay-seqsolve3short4288excess384 verify_original.py inputs/seqsolve3short4288excess384.mps.gz instances/seqsolve3short4288excess384/primal/best.sol fresh-primal-check.json
 ```
 
-The first command checks all published stored and decompressed hashes without a solver. The second restores unchanged code, certificate data, configs, reports and logs. Original/derived MPS and large regenerable arrays are omitted; their locations are explicitly listed. Generate those models/caches from the hash-matched original source using the archived builders before running the corresponding full export audit. The study reproduction guide explains source paths, CPU portability, solver reruns and limitations. Mathematical dual replay starts from these original English method documents:
+The first command checks all published stored and decompressed hashes without a solver. The second restores unchanged code, certificate data, configs, reports and logs. Original/derived MPS and large regenerable arrays are omitted; their locations are explicitly listed. Generate those models/caches from the hash-matched original source using the archived builders before running the corresponding full export audit. The study reproduction guide explains source paths, CPU portability, solver reruns and limitations. Mathematical dual replay starts from these method documents:
 
 - LEAN_TRANSLATION.md
 - sealed-final/README.md
 - sealed-final/REPRODUCE.md
 
-The exact source implications and certificates specify obligations for later Lean translation. No compiled Lean proof is claimed. Numerical global COPT bounds and numerical optimality are accepted solver conclusions; restricted-model bounds enter the global result only with a complete, checked region cover.
+The exact source implications and certificates specify obligations for later formalization in Lean. No compiled Lean proof is claimed. Numerical global COPT bounds and numerical optimality are accepted solver conclusions; restricted-model bounds enter the global result only with a complete, checked region cover.

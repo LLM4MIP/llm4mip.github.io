@@ -1,4 +1,4 @@
-> Subsequent execution update (2026-09-14): the CVRPB projection and original 751-witness checks passed again. An additional 60-second local Gurobi replay ended with TIME_LIMIT and did not reproduce the historical INFEASIBLE status. The earlier “not rerun” statement describes the execution scope when the report was compiled. See the latest reproduction record (source path: `docs/dual-bound-audit-2026-09-14/evidence/cvrpb-reproduction/REPRODUCTION.zh.md`).
+> Subsequent execution update (2026-09-14): the CVRPB projection and original 751-witness checks passed again. An additional 60-second local Gurobi replay ended with TIME_LIMIT and did not reproduce the historical INFEASIBLE status. The earlier “not rerun” statement describes the execution scope when the report was compiled. See the latest reproduction record.
 
 # 5. cvrpb-n45k5vrpi
 
@@ -20,7 +20,7 @@ Cover every route count: use the external 751 result for K=5 and the successful 
 
 **Checks actually performed:** The portable cvrpb_projection and cvrpb_primal replays both exited with code 0. Checked the compiled-MPS alias equalities and 176 selector structures. Reviewed the actual proof script and cut validity and read the successful Gurobi terminal log: 12347 nodes, approximately 25.58 seconds. The complete 751 original-MPS point was also checked exactly.
 
-**Scope and qualifications:** Accepted under the standard allowing external results and reasonable solver logs. Neither the external fixed-5-vehicle computation nor the K≥6 commercial search was reoptimized in this review. Altman’s time-limited original-MPS COPT log is not a successful exclusion; objective 0 in a cutoff-feasibility model is not a route lower bound.
+**Scope and qualifications:** Accepted under the standard allowing external results and reasonable solver logs. Neither the external fixed-5-vehicle computation nor the K≥6 commercial search was reoptimized in this review. The time-limited original-MPS COPT log is not a successful exclusion; objective 0 in a cutoff-feasibility model is not a route lower bound.
 
 **Key sources:**
 

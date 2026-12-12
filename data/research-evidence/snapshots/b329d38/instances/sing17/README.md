@@ -104,9 +104,9 @@ python scripts/sing17_experiment.py `
 ```
 
 Input hashes are in `input/SHA256SUMS`. The detailed study
-is in `reports/deep-study-2026-09-08.zh.md`,
+is in `reports/deep-study-2026-09-08.md`,
 and the cross-instance interpretation is in the
-`sing` family report (source path: `docs/sing-family-2026-09-08.zh.md`).
+`sing` family report.
 
 ## Scope of the conclusion
 

@@ -16,8 +16,7 @@ and even face parity transfer this to the original formulation.
 The remaining interval is **[-42, -40]**; the subsequent 42-face search is
 incomplete. The -40 original-MPS witness is checked at tolerance `1e-6` because
 of rounded thirds; no zero-tolerance rational witness claim is made here.
-See the latest report (source path: `docs/ten-instance-results-2026-09-06.zh.md`),
-complete compressed proof (source path: `studies/ten-instance-2026-09-06/genus-priority/certificates/g61-44-exclusion.tar.gz`),
+See the compressed proof (source path: `studies/ten-instance-2026-09-06/genus-priority/certificates/g61-44-exclusion.tar.gz`),
 and replay instructions (source path: `studies/ten-instance-2026-09-06/README.md`).
 
 The older PAGE/search report below is retained as historical evidence, not the

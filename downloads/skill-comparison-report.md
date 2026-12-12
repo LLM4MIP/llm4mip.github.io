@@ -46,7 +46,7 @@ For each minimization instance:
 
 Primal and dual numerical outcomes use absolute tolerance `1e-7`. The consistent gap serves cross-report comparison, not instance-level strict feasibility or optimality acceptance. In particular, 6 selected skill-run `P` values are **tolerance-indexed results**: accepted at a stated tolerance but not automatically new incumbents under stricter tolerances. These 6 instances are:
 
-`polygonpack4-10`、`eva1aprime6x6opt`、`cmflsp60-36-2-6`、`sct1`、`shipsched`、`rocII-8-11`。
+`polygonpack4-10`, `eva1aprime6x6opt`, `cmflsp60-36-2-6`, `sct1`, `shipsched`, `rocII-8-11`.
 
 Thus "11 primal-bound wins and 9 ties for skill" describes the consistent numerical comparison; "4 versus 2 strict new public-baseline improvements" is the stricter statistic for public contributions.
 
@@ -156,10 +156,10 @@ Exact mode-4 projection, route exchange and assignment-radius neighborhoods impr
 
 Using the skill run's frozen public baselines and strict acceptance rules, the 4 improvements are:
 
-- `graphdraw-grafo2`：`68595.5`；
-- `r4l4-02-tree-bounds-50`：`499097063`；
-- `ns1856153`：`34.01697312588408`；
-- `neos-5221106-oparau`：`52.07`。
+- `graphdraw-grafo2`: `68595.5`;
+- `r4l4-02-tree-bounds-50`: `499097063`;
+- `ns1856153`: `34.01697312588408`;
+- `neos-5221106-oparau`: `52.07`.
 
 The no-skill run records 2 contributions under the same definition: `graphdraw-grafo2` and `r4l4-02-tree-bounds-50`. Its separate discussion of the `shipsched` reference improvement does not enter its frozen-public-baseline contribution count. These definitions are kept distinct.
 
@@ -251,16 +251,16 @@ An immediately actionable workflow for the current results is:
 - [`skill-gate-inventory.csv`](skill-gate-inventory.csv): prerequisite skill-gate artifact paths and hashes for 20 instances.
 - [`SOURCE.md`](SOURCE.md): input snapshots, PDF visual checks and recomputation notes.
 
-Main input snapshots:
+The table lists the original experiment inputs and the CSV regenerated from the public snapshots. The audit file also records the sizes and hashes of the public input copies.
 
 | Input | Bytes |  SHA-256  |
 |---|---:|---|
 | No-skill `report.md` |  58,162  |  `528d544ac95193213eeb3cfd6bdf98804f123c34e7fbe417ad7c8e374c185134`  |
 | No-skill PDF |  189,424  |  `c8dfe7590ce5723a81bbca1a5aa2ebf9912c033b86a1ad83f8cef5331522d0b9`  |
 | skill `summary.csv` | 14,799 | `7b1df6d2b6a9441cf16f2a82d2b7b77e782cb7ab73ea73b72c556718dd7934e7` |
-| skill `report_zh.md` | 28,284 | `a1d728d332dd963bcea1cbd24cfe1253f995a6c4d540fb58962d074197ee07dd` |
+| skill `report.md` | 28,284 | `a1d728d332dd963bcea1cbd24cfe1253f995a6c4d540fb58962d074197ee07dd` |
 | `milp-structure-research/SKILL.md` | 4,966 | `f8a09b104f0af3786b2e702f60dde3de7fd54a1aac581dff9bdd8a3325c84b4f` |
-| Comparison CSV |  11,838  |  `18f14dc58129789881d26c44b01c5514cb6007d8c52a74c01a07d7fc58a746f2`  |
+| Published comparison CSV |  11,877  |  `0566737a4c0fa579c8ced6ca5eecee528447e6ae365689f2d5b2d1d3ab72be4d`  |
 
 The 21-page no-skill PDF was rendered and checked page by page. Its title, 20-instance tables, conclusions and appendices agree with the Markdown report, with no observed table truncation or obvious layout omissions.
 

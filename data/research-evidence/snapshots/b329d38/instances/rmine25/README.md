@@ -100,7 +100,7 @@ This claim does not depend on COPT or Gurobi tolerances.  The verifier checks th
 MPS hash, multiplier signs, reconstructed network capacities, flow capacity and
 conservation, flow/cut equality, and the final rational bound.  The archived
 verification result has `verified: true`; the same certificate was replayed on
-both `euler4` and Windows.
+both host-a and Windows.
 
 Evidence files:
 

@@ -140,7 +140,7 @@ own result. These are project results against fixed baselines.</p>
 </table></div>
 <p>Completed full-original COPT lower bound 351.0207653022212 gives 352 on the exact integer objective lattice. A separate complete-source rational price certificate proves 351 exactly. Restricted covering/repair masters do not give global bounds. Original validated primal remains 485.</p>
 <h3 id="method-parameters-and-evidence">Method, parameters and evidence</h3>
-<p>Primal and dual research ran concurrently, each with at most eight physical CPU cores. The role budget was 3–3.5 hours, including construction, checks and sealing; two simultaneous instances used at most 32 cores. Solver: COPT 8.0.6 on GPU-6. Actual native parameters, seeds, scope, solver logs and original-model validations are preserved byte-for-byte under <code>artifacts/research-20261003</code>. Historical configs and deadline fields describe the completed run; they must not be reused as a live clock.</p>
+<p>Primal and dual research ran concurrently, each with at most eight physical CPU cores. The role budget was 3–3.5 hours, including construction, checks and sealing; two simultaneous instances used at most 32 cores. Solver: COPT 8.0.6. Actual native parameters, seeds, scope, solver logs and original-model validations are preserved byte-for-byte under <code>artifacts/research-20261003</code>. Historical configs and deadline fields describe the completed run; they must not be reused as a live clock.</p>
 <p>The result record (<code>reports/result-20261003.json</code>) contains source and selected solution hashes, residuals, scope and qualifications. The witness (<code>artifacts/research-20261003/primal/best.sol.gz</code>) is gzip-compressed without changing its represented point. The publication manifest (<code>artifacts/publication-manifest.json</code>) maps every retained file and byte-identical alias back to the campaign layout. Full logs are included, rather than only selected excerpts.</p>
 <h3 id="reproduce">Reproduce</h3>
 <p>Use a Linux server with Python 3 and NumPy/SciPy where imported by the frozen builders. Numerical reruns require a licensed matching COPT version. Download the original model and require SHA-256 <code>4dd5529879b2bde7051913d61968c9e731e226d3cf6e84eedb4ef0de735fbc69</code>.</p>
@@ -148,7 +148,7 @@ own result. These are project results against fixed baselines.</p>
 python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/replay.py materialize --instance scpn2 --root ./replay-scpn2 --download-source
 python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/run_frozen.py --root ./replay-scpn2 verify_original.py inputs/scpn2.mps.gz instances/scpn2/primal/best.sol fresh-primal-check.json
 </code></pre>
-<p>The first command checks all published stored and decompressed hashes without a solver. The second restores unchanged code, certificate data, configs, reports and logs. Original/derived MPS and large regenerable arrays are omitted; their locations are explicitly listed. Generate those models/caches from the hash-matched original source using the archived builders before running the corresponding full export audit. The study reproduction guide (<code>../../studies/primal-dual15-r51-r65-20261003/REPRODUCE.md</code>) explains source paths, CPU portability, solver reruns and limitations. Mathematical dual replay starts from these original English method documents:</p>
+<p>The first command checks all published stored and decompressed hashes without a solver. The second restores unchanged code, certificate data, configs, reports and logs. Original/derived MPS and large regenerable arrays are omitted; their locations are explicitly listed. Generate those models/caches from the hash-matched original source using the archived builders before running the corresponding full export audit. The study reproduction guide (<code>../../studies/primal-dual15-r51-r65-20261003/REPRODUCE.md</code>) explains source paths, CPU portability, solver reruns and limitations. Mathematical dual replay starts from these method documents:</p>
 <ul>
 <li><code>artifacts/research-20261003/dual/PROOF.md</code></li>
 <li><code>../ivu06-big/artifacts/research-20261003/dual/sealed-final/README.md</code></li>
@@ -157,7 +157,7 @@ python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/run_frozen.py --root .
 <li><code>artifacts/research-20261003/dual/reduced-cost-exclusion/PROOF.md</code></li>
 <li>reduced-cost-exclusion/REPRODUCE.md (<code>artifacts/research-20261003/dual/reduced-cost-exclusion/PROOF.md</code>)</li>
 </ul>
-<p>The exact source implications and certificates specify obligations for later Lean translation. No compiled Lean proof is claimed. Numerical global COPT bounds and numerical optimality are accepted solver conclusions; restricted-model bounds enter the global result only with a complete, checked region cover.</p>
+<p>The exact source implications and certificates specify obligations for later formalization in Lean. No compiled Lean proof is claimed. Numerical global COPT bounds and numerical optimality are accepted solver conclusions; restricted-model bounds enter the global result only with a complete, checked region cover.</p>
 </section>
     <a href="#main">Back to top ↑</a>
   </main>

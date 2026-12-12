@@ -846,7 +846,7 @@
     "dual_source": "751",
     "evidence_note": "Optimal, mixed database/computational evidence; no portable exact lower-bound trace",
     "audit_evidence": "Exact original-MPS projection, external fixed-fleet result, and historical numerical exclusion",
-    "audit_limits": "Accepted under the historical policy for external results and solver logs. The audit did not rerun the external fixed-five computation or the commercial search for K >= 6. The original-MPS COPT log for altman reached its time limit. The objective of 0 in a cutoff feasibility model is not a bound on route cost.",
+    "audit_limits": "Accepted under the historical policy for external results and solver logs. The audit did not rerun the external fixed-five computation or the commercial search for K >= 6. The original-MPS COPT run reached its time limit. The objective of 0 in a cutoff feasibility model is not a bound on route cost.",
     "source_path": "instances/cvrpb-n45k5vrpi/README.md",
     "miplib_status": "=best=",
     "miplib_primal": "775",

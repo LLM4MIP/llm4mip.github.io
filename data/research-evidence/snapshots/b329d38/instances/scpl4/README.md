@@ -18,9 +18,9 @@ is retained as corroborating computational evidence.
 
 ## Gurobi-first structure audit
 
-Gurobi 13.0.1 on `euler4` read the original compressed MPS without presolve or
+Gurobi 13.0.1 read the original compressed MPS without presolve or
 optimization. `gurobi-structure.json` and the
-read log (source path: `instances/scpl4/logs/gurobi-read-euler4.log`) record:
+read log (source path: `instances/scpl4/logs/gurobi-read-host-a.log`) record:
 
 - 2,000 linear rows, 200,000 `[0,1]` integer variables and 2,000,000 nonzeros;
 - all rows are `>= 1`, and every matrix coefficient is exactly 1;
@@ -102,7 +102,7 @@ above. The run log and frozen hashes are in
 `proof-target213.log` and
 `exact-target213-12h-archive.json`.
 
-Three COPT 8.0.4 runs on `altman` had finished:
+Three COPT 8.0.4 runs had finished:
 
 | Run | Time / nodes | Incumbent | Numerical bound | Outcome |
 |---|---:|---:|---:|---|

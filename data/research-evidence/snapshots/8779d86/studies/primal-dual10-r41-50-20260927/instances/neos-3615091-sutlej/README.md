@@ -33,7 +33,7 @@ The role record compares against `baseline_automatic_mip_bound` = -1397506.29601
 - Additional proof/replay material: seed-integer-recourse.sol (SHA-256 `a378760a0b980cb29b672cdfe3247d03e77347c61a7fef7b12bf2ec7ee8e94c9`).
 - Additional proof/replay material: independent-strict.validation.json (SHA-256 `62e22010e09185e21c42a6ee86820f0b900167405a44698a9f50b3d6e48ebe58`).
 - Additional proof/replay material: [SUTLEJ_PROOF.md](https://llm4mip.github.io/data/research-evidence/snapshots/8779d86/studies/primal-dual10-r41-50-20260927/SUTLEJ_PROOF.md) (SHA-256 `e49926699ebc06596f04059f33da7b91b1faf6a66546fd804712acea5d932155`).
-- Lean translation plan: LEAN_TRANSLATION.md.
+- Lean formalization plan: LEAN_TRANSLATION.md.
 
 ## Formalization status
 

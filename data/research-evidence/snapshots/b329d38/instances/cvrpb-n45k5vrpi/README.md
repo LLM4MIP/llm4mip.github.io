@@ -1,6 +1,6 @@
 # cvrpb-n45k5vrpi: incumbent 751 and a closed optimality argument
 
-2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/cvrpb-n45k5vrpi.zh.md). Reviewed lower bound: **751**. Historical K>=6 exclusion remains INFEASIBLE; the later 60-second local replay was TIME_LIMIT, not a second successful exclusion. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: [adopted bound, proof chain, checks, and limitations](../../docs/dual-bound-audit-2026-09-14/cases/cvrpb-n45k5vrpi.md). Reviewed lower bound: **751**. Historical K>=6 exclusion remains INFEASIBLE; the later 60-second local replay was TIME_LIMIT, not a second successful exclusion. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 ## Result
 
@@ -41,7 +41,7 @@ computational certificate, is in
 
 ## Mandatory native-MPS structure read
 
-The first operation on the instance was a read-only load on `euler4` with
+The first operation on the instance was a read-only load with
 Gurobi 13.0.1 using
 `python`.  In the native indicator view it
 reported:
@@ -136,7 +136,7 @@ most 100 and their recomputed integer distance is
 the 132-element `successor`, `predecessor`, `vehicle`, `load`, and
 `arrivalTime` arrays.  It fixes all 397 source-level variables that remain in
 the compiled MPS, including `objective=751`; source variables eliminated by
-the compiler are listed in the summary.  On `altman`, COPT 8.0.4 with
+the compiler are listed in the summary.  On host-b, COPT 8.0.4 with
 `GPUMode=0` completed the auxiliary variables in presolve in 0.26 seconds.
 This fixed-model completion is a feasibility construction, not the global
 lower bound.
@@ -182,7 +182,7 @@ python instances/cvrpb-n45k5vrpi/experiments/check_indicator_mps_solution.py \
   --json instances/cvrpb-n45k5vrpi/solutions/cvrpb-751-full.validation.json
 ```
 
-The route-count exclusion was run on `euler4` with the exact environment
+The route-count exclusion was run with the exact environment
 requested for this investigation:
 
 ```bash

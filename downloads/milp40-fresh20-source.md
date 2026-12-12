@@ -1,21 +1,21 @@
 # MILP40 Fresh20 Solver Comparison
 
-This report summarizes the 20 MILP instances run on Altman on November 27, 2026. It gives the final relative gap and elapsed wall-clock time for each custom run alongside the corresponding historical COPT runtime.
+This report summarizes the 20 MILP instances studied on November 27, 2026. It gives the final relative gap and elapsed wall-clock time for each custom run alongside the corresponding historical COPT runtime.
 
 ## Results and mean runtime
 
 | Method | Instances | Proven optimal | Sum of per-instance times (s) | Mean per-instance time (s) |
 |---|---:|---:|---:|---:|
-| Altman custom algorithms | 20 | 9 | 95559.77 | **4777.99** |
+| Custom algorithms | 20 | 9 | 95559.77 | **4777.99** |
 | Historical COPT benchmark | 20 | 20 | 29830.00 | **1491.50** |
 
-All 20 Altman runs produced a feasible solution verified exactly against the original model and a valid global bound. Nine instances were proven optimal, and 11 reached the 7200 s time limit. The mean uses the unrounded elapsed times for all 20 instances.
+All 20 custom runs produced a feasible solution verified exactly against the original model and a valid global bound. Nine instances were proven optimal, and 11 reached the 7200 s time limit. The mean uses the unrounded elapsed times for all 20 instances.
 
 ## Per-instance results
 
-Instances are sorted by final Altman gap in ascending order, with ties ordered by instance ID. The gap is `abs(P − D) / max(1, abs(P), abs(D))`, where `P` is the verified feasible objective and `D` is the verified global bound.
+Instances are sorted by final gap in ascending order, with ties ordered by instance ID. The gap is `abs(P − D) / max(1, abs(P), abs(D))`, where `P` is the verified feasible objective and `D` is the verified global bound.
 
-| ID | Instance | Final Altman gap | Altman time (s) | Historical COPT time (s) | Altman status |
+| ID | Instance | Final gap | Custom time (s) | Historical COPT time (s) | Custom status |
 |---:|---|---:|---:|---:|---|
 | 14 | `supportcase26` | 0% | 150.7 | 2063 | Proven optimal |
 | 17 | `glass4` | 0% | 1165.0 | 76 | Proven optimal |
@@ -40,7 +40,7 @@ Instances are sorted by final Altman gap in ascending order, with ties ordered b
 
 ## Timing and verification
 
-- **Altman** ran custom algorithms. Per-instance wall-clock time includes model analysis, code development, search, and validation. The four batches ran in sequence, with five instances running concurrently in each batch. Wall-clock time from the first batch start to the last batch finish was 28804.58 s, including transitions and cleanup.
+- **Custom algorithms.** Per-instance wall-clock time includes model analysis, code development, search, and validation. The four batches ran in sequence, with five instances running concurrently in each batch. Wall-clock time from the first batch start to the last batch finish was 28804.58 s, including transitions and cleanup.
 - **COPT** runtimes come from the Hans 12-thread benchmark records archived on October 7, 2026. The benchmark used COPT 8.0.3, different hardware, and a different model preprocessing workflow. The SHA-256 hashes of all 20 anonymous input files matched the corresponding files in the archived record. [Hans COPT benchmark results](https://plato.asu.edu/ftp/milp_res12/modified.copt.12threads.7200s.res)
 - **Verification** checked the original constraints, variable bounds, and integrality for each reported solution, recomputed its objective, and replayed the global bound certificate. A numerical candidate with a lower objective for instance 1 failed the exact original-model check. Its reported gap uses the best verified feasible objective.
 

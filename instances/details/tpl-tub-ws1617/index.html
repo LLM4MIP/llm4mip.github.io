@@ -141,7 +141,7 @@ own result. These are project results against fixed baselines.</p>
 </table></div>
 <p>The completed full-original COPT API lower bound 120884.16551379114 rounds to 120885 through an independently audited optimum-equivalent integer-objective projection. The source proof covers the necessary continuous-variable rounding without deleting costs or constraints. Frozen public baseline is 121065, not the historical headline 121066.</p>
 <h3 id="method-parameters-and-evidence">Method, parameters and evidence</h3>
-<p>Primal and dual research ran concurrently, each with at most eight physical CPU cores. The role budget was 3–3.5 hours, including construction, checks and sealing; two simultaneous instances used at most 32 cores. Solver: COPT 8.0.6 on GPU-6. Actual native parameters, seeds, scope, solver logs and original-model validations are preserved byte-for-byte under <code>artifacts/research-20261003</code>. Historical configs and deadline fields describe the completed run; they must not be reused as a live clock.</p>
+<p>Primal and dual research ran concurrently, each with at most eight physical CPU cores. The role budget was 3–3.5 hours, including construction, checks and sealing; two simultaneous instances used at most 32 cores. Solver: COPT 8.0.6. Actual native parameters, seeds, scope, solver logs and original-model validations are preserved byte-for-byte under <code>artifacts/research-20261003</code>. Historical configs and deadline fields describe the completed run; they must not be reused as a live clock.</p>
 <p>The result record (<code>reports/result-20261003.json</code>) contains source and selected solution hashes, residuals, scope and qualifications. The witness (<code>artifacts/research-20261003/primal/best.sol.gz</code>) is gzip-compressed without changing its represented point. The publication manifest (<code>artifacts/publication-manifest.json</code>) maps every retained file and byte-identical alias back to the campaign layout. Full logs are included, rather than only selected excerpts.</p>
 <h3 id="reproduce">Reproduce</h3>
 <p>Use a Linux server with Python 3 and NumPy/SciPy where imported by the frozen builders. Numerical reruns require a licensed matching COPT version. Download the original model and require SHA-256 <code>b1364d3147834de324008686b08508b915e702096141c469b952f9b659691c97</code>.</p>
@@ -149,7 +149,7 @@ own result. These are project results against fixed baselines.</p>
 python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/replay.py materialize --instance tpl-tub-ws1617 --root ./replay-tpl-tub-ws1617 --download-source
 python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/run_frozen.py --root ./replay-tpl-tub-ws1617 verify_original.py inputs/tpl-tub-ws1617.mps.gz instances/tpl-tub-ws1617/primal/best.sol fresh-primal-check.json
 </code></pre>
-<p>The first command checks all published stored and decompressed hashes without a solver. The second restores unchanged code, certificate data, configs, reports and logs. Original/derived MPS and large regenerable arrays are omitted; their locations are explicitly listed. Generate those models/caches from the hash-matched original source using the archived builders before running the corresponding full export audit. The study reproduction guide (<code>../../studies/primal-dual15-r51-r65-20261003/REPRODUCE.md</code>) explains source paths, CPU portability, solver reruns and limitations. Mathematical dual replay starts from these original English method documents:</p>
+<p>The first command checks all published stored and decompressed hashes without a solver. The second restores unchanged code, certificate data, configs, reports and logs. Original/derived MPS and large regenerable arrays are omitted; their locations are explicitly listed. Generate those models/caches from the hash-matched original source using the archived builders before running the corresponding full export audit. The study reproduction guide (<code>../../studies/primal-dual15-r51-r65-20261003/REPRODUCE.md</code>) explains source paths, CPU portability, solver reruns and limitations. Mathematical dual replay starts from these method documents:</p>
 <ul>
 <li><code>artifacts/research-20261003/dual/RESEARCH.md</code></li>
 <li><code>artifacts/research-20261003/dual/REPRODUCE.md</code></li>
@@ -163,7 +163,7 @@ python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/run_frozen.py --root .
 <li><code>artifacts/research-20261003/dual/weighted-student-cliques/PROOF.md</code></li>
 <li><code>artifacts/research-20261003/dual/weighted-student-cliques-round2/PROOF.md</code></li>
 </ul>
-<p>The exact source implications and certificates specify obligations for later Lean translation. No compiled Lean proof is claimed. Numerical global COPT bounds and numerical optimality are accepted solver conclusions; restricted-model bounds enter the global result only with a complete, checked region cover.</p>
+<p>The exact source implications and certificates specify obligations for later formalization in Lean. No compiled Lean proof is claimed. Numerical global COPT bounds and numerical optimality are accepted solver conclusions; restricted-model bounds enter the global result only with a complete, checked region cover.</p>
 </section>
     <a href="#main">Back to top ↑</a>
   </main>

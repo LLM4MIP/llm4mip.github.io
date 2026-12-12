@@ -43,7 +43,7 @@ solving tokens, and 45k reporting tokens. Actual use was:
 | Reporting | 42,219 | 175 s |
 | **Total** | **245,001** | **15,144 s (about 4 h 12 min)** |
 
-Seven Gurobi 13.0.1 runs were executed on `euler4` with 32 CPU threads. The
+Seven Gurobi 13.0.1 runs were executed with 32 CPU threads. The
 experiments compared root-only probing, default search, MIP-focus settings,
 stronger cuts, symmetry handling, and reuse of the incumbent as a MIP start.
 The last run explored 2,129,342 nodes in 180 seconds and ended at the time
@@ -63,7 +63,7 @@ file.
   `e97c1d05f8d41bcebd795035b657d9e841e3db82b88a02e8e252d75f488e87c0`
 - Uncompressed MPS SHA-256 recorded by the remote structure reader:
   `b3d146ba1c192759be79d81e3590cf03187eeaf200325c0238fa784893acbe63`
-- Solver: Gurobi 13.0.1 on `euler4`; CPU only
+- Solver: Gurobi 13.0.1; CPU only
 
 ## Claim boundary
 
@@ -71,4 +71,4 @@ The archived logs establish what the configured floating-point solver reported.
 They do not provide an exact feasibility certificate, an optimality proof, or
 an infeasibility proof. A next study should independently check the incumbent
 with tighter tolerances or exact row arithmetic and should test COPT on
-`altman` CPU before comparing solver behavior.
+host-b CPU before comparing solver behavior.

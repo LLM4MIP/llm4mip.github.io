@@ -98,7 +98,7 @@ objective components are `2.599991625488` from `s`, `487.529228090520` from
 | Gurobi strict-target local ball, radius 8 | 32 | 219.40 s | **infeasible**; 408,054 nodes |
 | COPT strict-target local ball, radius 8 | 32 | 275.37 s | **infeasible**; 293,992 nodes |
 
-All COPT experiments on `altman` were CPU-only; GPU0 was not used.
+All COPT experiments were CPU-only; GPU 0 was not used.
 
 ## Reformulations that did not help
 
@@ -125,5 +125,4 @@ python .\instances\gsvm2rl9\scripts\analyze_structure.py `
 
 The generators themselves use only the Python standard library.  The LP
 enumeration, Benders experiment, and count screening require the COPT Python
-API.  See the full Chinese study (source path: `instances/gsvm2rl9/reports/gsvm2rl9-study.md`),
-`scripts/`, `solutions/`, and `logs/`.
+API.  See `scripts/`, `solutions/`, and `logs/`.
