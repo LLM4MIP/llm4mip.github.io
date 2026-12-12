@@ -8,14 +8,14 @@ Ballard, Ikenmeyer, Landsberg, and Ryder published the rank-23 construction used
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `build_and_probe_lb90.py` | [`MIPLIB2017/instances/fastxgemm-n3r22s4t6/scripts/build_and_probe_lb90.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/fastxgemm-n3r22s4t6/scripts/build_and_probe_lb90.py) (access required) |
-| `probe_exact_k30.py` | [`MIPLIB2017/instances/fastxgemm-n3r22s4t6/scripts/probe_exact_k30.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/fastxgemm-n3r22s4t6/scripts/probe_exact_k30.py) (access required) |
-| `verify_lb90_combinatorics.py` | [`MIPLIB2017/instances/fastxgemm-n3r22s4t6/scripts/verify_lb90_combinatorics.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/fastxgemm-n3r22s4t6/scripts/verify_lb90_combinatorics.py) (access required) |
+| `build_and_probe_lb90.py` | [View code](https://llm4mip.github.io/instances/references/fastxgemm-n3r22s4t6/build_and_probe_lb90.py) |
+| `probe_exact_k30.py` | [View code](https://llm4mip.github.io/instances/references/fastxgemm-n3r22s4t6/probe_exact_k30.py) |
+| `verify_lb90_combinatorics.py` | [View code](https://llm4mip.github.io/instances/references/fastxgemm-n3r22s4t6/verify_lb90_combinatorics.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/fastxgemm-n3r22s4t6/README.md) (access required).
+[Instance research record](source.md)

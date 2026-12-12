@@ -2,15 +2,15 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `replay.py` | [`MIPLIB2017/studies/primal-dual15-r51-r65-20261003/replay.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/studies/primal-dual15-r51-r65-20261003/replay.py) (access required) |
-| `run_frozen.py` | [`MIPLIB2017/studies/primal-dual15-r51-r65-20261003/run_frozen.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/studies/primal-dual15-r51-r65-20261003/run_frozen.py) (access required) |
-| `verify_original.py` | [`MIPLIB2017/instances/ivu06-big/artifacts/research-20261003/dual/verify_original.frozen.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ivu06-big/artifacts/research-20261003/dual/verify_original.frozen.py) (access required) |
-| `verify_original.py` | [`MIPLIB2017/studies/primal-dual15-r51-r65-20261003/shared/altman/verify_original.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/studies/primal-dual15-r51-r65-20261003/shared/altman/verify_original.py) (access required) |
+| `replay.py` | [View code](https://llm4mip.github.io/instances/references/primal-dual15-r51-r65-20261003/replay.py) |
+| `run_frozen.py` | [View code](https://llm4mip.github.io/instances/references/primal-dual15-r51-r65-20261003/run_frozen.py) |
+| `verify_original.py` | [Dual script](https://llm4mip.github.io/instances/references/ivu06-big/verify_original.frozen.py) |
+| `verify_original.py` | [shared version](https://llm4mip.github.io/instances/references/primal-dual15-r51-r65-20261003/verify_original.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/kottenpark09/README.md) (access required).
+[Instance research record](source.md)

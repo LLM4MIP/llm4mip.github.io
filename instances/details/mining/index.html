@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mining | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="mining-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>mining</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: -833589149.2736538586882046</li>
+<li>Dual bound: -835361895.5863052144840282387439</li>
+<li>Normalized gap: 0.00212212972846593639540200154691997643190612613</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: -833589149.2736579</li>
+<li>Primal difference (baseline minus result): -0.0000040413117954</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: -933493233</li>
+<li>Dual difference (result minus baseline): 98131337.4136947855159717612561</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Exact certified interval; 0.2126642740% gap; global optimum open</p>
+<p><strong>Source credit.</strong> The strict feasible upper bound is obtained by evaluating <a href="https://miplib.zib.de/instance_details_mining.html">the published MIPLIB solution</a> against the original decimal model.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: -835,361,895.5863052144840282387439 (strict)</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>check_lagrangian_from_mps.py</code></td>
+<td><a href="../../references/mining/check_lagrangian_from_mps.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>exact_mps_solution_check.py</code></td>
+<td><a href="../../references/common/exact_mps_solution_check.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>reconstruct_threshold_dag.py</code></td>
+<td><a href="../../references/mining/reconstruct_threshold_dag.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="mining--certified-lower-bound-from-a-40-row-lagrangian-relaxation"><code>mining</code> — certified lower bound from a 40-row Lagrangian relaxation</h3>
+<h3 id="result-2026-09-07">Result (2026-09-07)</h3>
+<p>This is a minimization instance.  The strongest bounds established in this
+directory are</p>
+<pre><code class="language-text">strict global lower bound  LB = -835361895.5863052144840282387439
+exact feasible upper bound UB = -833589149.2736538586882046
+</code></pre>
+<p>Thus</p>
+<pre><code class="language-text">LB &lt;= optimum &lt;= UB.
+</code></pre>
+<p>For a negative minimization objective, improving the lower bound means making
+it <em>larger</em> (less negative).  Using the requested definition</p>
+<pre><code class="language-text">(UB - LB) / max(1, |UB|)
+</code></pre>
+<p>the certified relative gap is
+<code>0.002126642740246840477890906013...</code>, or <strong>0.2126642740%</strong>.  The
+absolute gap is <code>1772746.3126513557958236387439</code>.</p>
+<p>The current <a href="https://miplib.zib.de/instance_details_mining.html">MIPLIB instance page</a>
+labels the problem open and publishes the incumbent (rounded on the page), but
+does not publish a current dual bound.  The older
+<a href="https://miplib2010.zib.de/miplib2010/mining.php">MIPLIB 2010 page</a> publishes
+the historical LP value <code>-949724584.696851</code>.  The new certified bound is
+<code>114362689.1105457855159717612561</code> higher than that historical value and
+closes 98.4735526% of the interval from that LP value to the exact incumbent.
+This is specifically a comparison with the <strong>historical MIPLIB 2010 LP
+value</strong>, not a claim to beat an unpublished current MIPLIB dual bound.</p>
+<p>The user supplied the earlier result that the 20-level threshold DAG and
+maximum-closure/min-cut route had already been tried without a bound
+improvement.  That result is treated as prior work.  The new contribution here
+is the exact original-MPS audit, the discovery that the audited block graph is
+a disjoint union of paths, the 40-capacity Lagrangian optimization, and its
+standalone certificate replay.</p>
+<h3 id="exact-structure-recovered-from-the-original-mps">Exact structure recovered from the original MPS</h3>
+<p>Gurobi 13.0.1 on <code>research host</code> was used first and only for <code>gp.read()</code> plus
+read-only matrix/attribute inspection; <code>optimize()</code> was never called.  The
+machine used <code>LOCAL_ARTIFACT/python</code>.  The resulting
+JSON (<code>analysis/mining-gurobi-structure.json</code>) and
+log (<code>analysis/gurobi-read-research host.log</code>) record <code>optimize_called: false</code>,
+661,133 rows, 348,921 columns, 3,844,879 stored nonzeros, 348,920 integer
+variables and one continuous variable.</p>
+<p>The independent parser then checked every coefficient needed by the reduction:</p>
+<ul>
+<li>The 348,920 binaries form 17,446 blocks of 20.  The 331,474 vertical rows
+force each block to be a binary suffix, represented exactly by one of 21
+threshold states (first selected period 0--19, or 20 for never).</li>
+<li>All 329,580 horizontal rows form 16,479 audited 20-row implication gadgets.
+On suffix states, each gadget is exactly <code>threshold[u] &lt;= threshold[v]</code>.</li>
+<li>The resulting graph has 967 weak components, 16,479 distinct edges, no
+cycle, duplicate or self edge, maximum in/out-degree one, and no transitive
+edge.  It is therefore 967 disjoint directed paths, not a general DAG.</li>
+<li>Of the 78 mixed rows, 38 difference rows have nonpositive activity for every
+block state and zero RHS, so they are redundant on the exact threshold
+domain.  The other 40 are two resources times 20 periods and are the only
+rows relaxed.</li>
+<li><code>x348921</code> has objective coefficient <code>948653737.393142</code> and is fixed to one
+by the final equality.  The checker derives this constant from the MPS; it
+is not a checker-side magic number.</li>
+</ul>
+<p>The full audit is in <code>analysis/structure.json</code>, with the
+reconstructor in <code>experiments/reconstruct_threshold_dag.py</code>.</p>
+<h3 id="why-the-lower-bound-is-global">Why the lower bound is global</h3>
+<p>For the 40 original capacity inequalities <code>Ax &lt;= b</code>, choose the nonnegative
+finite-decimal multipliers in
+<code>experiments/lagrangian-refine2-6000.json</code>.
+For every original feasible integer solution,</p>
+<pre><code class="language-text">c(x) + lambda * (A x - b) &lt;= c(x).
+</code></pre>
+<p>After relaxing those 40 rows, all retained constraints are exactly the 967
+monotone paths described above.  Their Lagrangian inner minimum is computed by
+an exhaustive 21-state dynamic program on each path.  Consequently that inner
+minimum is a valid global lower bound on the original minimization model.  A
+finite decimal is a rational number, so the stored multipliers and all MPS
+coefficients are replayed with 80-digit <code>Decimal</code> arithmetic, not floating
+point.</p>
+<p><code>experiments/lagrangian-refine2-6000-trace.jsonl.gz</code>
+stores every one of the final refinement's 6,001 evaluations: both 20-vectors
+of multipliers, both 20-vectors of subgradients, the current bound, and the
+best-so-far bound.  Its SHA-256 is
+<code>787532f419d30e164edbc31418cd7e1c5dea47e9633151b5c17cda9320084318</code>,
+also frozen inside the certificate.</p>
+<p>Most importantly,
+<code>experiments/check_lagrangian_from_mps.py</code> reads
+only the original MPS and the final certificate.  It does <strong>not</strong> trust the
+generated threshold model or edge file.  It independently reconstructs the
+reduction and exact DP.  The saved
+replay report (<code>experiments/lagrangian-refine2-6000-from-mps-replay.json</code>) has
+<strong>21/21 checks true</strong>.  Those 21 checks cover: source hash; row layout/senses;
+absence of ranges; column presence; integrality and bounds; exact vertical
+rows; mixed-column support; difference-row RHS and statewise redundancy;
+capacity senses and period pattern; horizontal gadgets; path-forest coverage;
+the fixed continuous constant; the exact list of dualized rows; multiplier
+finiteness/nonnegativity; witness monotonicity; witness equality with the DP;
+resource-usage equality; and final stored-bound equality.</p>
+<p>The official solution was separately evaluated against all original rows with
+exact decimals and tolerance zero:</p>
+<pre><code class="language-text">objective=-833589149.2736538586882046
+rows=661133 exact_row_violations=0
+bound_violations=0 integrality_violations=0
+</code></pre>
+<p>No new feasible solution was found and optimality is not proved.</p>
+<h3 id="reproduction">Reproduction</h3>
+<p>Run from the repository root:</p>
+<pre><code class="language-sh">python instances/mining/experiments/reconstruct_threshold_dag.py \
+  instances/mining/input/mining.mps.gz \
+  instances/mining/analysis/structure.rebuilt.json \
+  --solution instances/mining/solutions/official-best.sol.gz \
+  --threshold-model instances/mining/analysis/threshold-model.rebuilt.jsonl.gz \
+  --edges instances/mining/analysis/threshold-dag-edges.rebuilt.json
+
+python instances/mining/experiments/check_lagrangian_from_mps.py \
+  instances/mining/input/mining.mps.gz \
+  instances/mining/experiments/lagrangian-refine2-6000.json \
+  instances/mining/experiments/lagrangian-refine2-6000-from-mps-replay.rebuilt.json
+
+python common/exact_mps_solution_check.py \
+  instances/mining/input/mining.mps.gz \
+  instances/mining/solutions/official-best.sol.gz --tolerance 0
+</code></pre>
+<p>The original compressed MPS SHA-256 is
+<code>b460c0f02b2bd0262d2a53c677705cdceffca77db61623730c5260e703b76a57</code>.</p>
+<h3 id="background-sources">Background sources</h3>
+<ul>
+<li><a href="https://miplib.zib.de/instance_details_mining.html">Current MIPLIB <code>mining</code> page</a>:
+open status, current incumbent, dimensions, and the documented 20-variable
+implication tightening.</li>
+<li><a href="https://miplib2010.zib.de/miplib2010/mining.php">MIPLIB 2010 <code>mining</code> page</a>:
+historical LP value and original application note.</li>
+<li><a href="https://arxiv.org/abs/1607.01104">Muñoz et al., <em>A study of the Bienstock-Zuckerberg algorithm</em></a>:
+general background on Lagrangian/decomposition methods for mining and
+resource-constrained project scheduling.  MIPLIB itself calls this exact
+instance an unspecified mining application, so the paper is context rather
+than a claimed provenance match.</li>
+</ul>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

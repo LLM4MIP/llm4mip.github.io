@@ -103,10 +103,7 @@ python scripts/sing17_experiment.py `
   --cuts 3 --symmetry 2 --heuristics 0 --presolve 2 --node-limit 1
 ```
 
-Input hashes are in `input/SHA256SUMS`. The detailed study
-is in `reports/deep-study-2026-09-08.zh.md`,
-and the cross-instance interpretation is in the
-`sing` family report (`../../docs/sing-family-2026-09-08.zh.md`).
+Input hashes are in `input/SHA256SUMS`.
 
 ## Scope of the conclusion
 

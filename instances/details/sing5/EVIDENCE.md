@@ -2,15 +2,15 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `run_block_lns.py` | [`MIPLIB2017/instances/sing5/scripts/run_block_lns.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/sing5/scripts/run_block_lns.py) (access required) |
-| `run_group_lns.py` | [`MIPLIB2017/instances/sing5/scripts/run_group_lns.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/sing5/scripts/run_group_lns.py) (access required) |
-| `run_gurobi.py` | [`MIPLIB2017/instances/sing5/scripts/run_gurobi.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/sing5/scripts/run_gurobi.py) (access required) |
-| `run_lagrangian_subgradient.py` | [`MIPLIB2017/instances/sing5/scripts/run_lagrangian_subgradient.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/sing5/scripts/run_lagrangian_subgradient.py) (access required) |
+| `run_block_lns.py` | [View code](https://llm4mip.github.io/instances/references/sing5/run_block_lns.py) |
+| `run_group_lns.py` | [View code](https://llm4mip.github.io/instances/references/sing5/run_group_lns.py) |
+| `run_gurobi.py` | [View code](https://llm4mip.github.io/instances/references/sing5/run_gurobi.py) |
+| `run_lagrangian_subgradient.py` | [View code](https://llm4mip.github.io/instances/references/sing5/run_lagrangian_subgradient.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/sing5/README.md) (access required).
+[Instance research record](source.md)

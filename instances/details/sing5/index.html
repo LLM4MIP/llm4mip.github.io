@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>sing5 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="sing5-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>sing5</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 18778435.60767737</li>
+<li>Dual bound: 18462676.77864</li>
+<li>Normalized gap: 0.0168149698747149765091698842473222000333263097</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 18778435.60767737</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 18605207.3</li>
+<li>Dual difference (result minus baseline): -142530.52136</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Imported run improves the prior local LB by 19,778.272826703; archived PDF-only LB 18,605,207.3 remains stronger; runtime metadata is inconsistent; global optimum open</p>
+<p><strong>Source credit.</strong> The reported primal is the checked incumbent from <a href="https://miplib.zib.de/instance_details_sing5.html">the published MIPLIB solution</a>.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 18,462,676.77864 (locally reproducible solver LB; 1.6815% gap)</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>run_block_lns.py</code></td>
+<td><a href="../../references/sing5/run_block_lns.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>run_group_lns.py</code></td>
+<td><a href="../../references/sing5/run_group_lns.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>run_gurobi.py</code></td>
+<td><a href="../../references/sing5/run_gurobi.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>run_lagrangian_subgradient.py</code></td>
+<td><a href="../../references/sing5/run_lagrangian_subgradient.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="sing5--complete-open-instance-study-2026-09-08"><code>sing5</code> — complete open-instance study (2026-09-08)</h3>
+<p>Official MIPLIB page: <a href="https://miplib.zib.de/instance_details_sing5.html">https://miplib.zib.de/instance_details_sing5.html</a></p>
+<h3 id="result">Result</h3>
+<p><code>sing5</code> remains <strong>globally open</strong>. The public incumbent is strictly feasible,
+but none of the full-MIP, block-neighborhood, or Lagrangian experiments in this
+study found a better primal solution or closed the global gap.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th style="text-align:right">Value</th>
+<th>Evidence boundary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Strict feasible upper bound</td>
+<td style="text-align:right"><strong>18,778,435.60767737</strong></td>
+<td>Direct evaluation on the original MPS; zero bound/integrality violation and maximum row violation <code>4.55e-13</code></td>
+</tr>
+<tr>
+<td>Best local reproducible lower bound</td>
+<td style="text-align:right"><strong>18,462,676.77864</strong></td>
+<td>Full-precision final <code>BestBd</code> in an imported, normally terminated Gurobi 13.0.2 original-MIP log</td>
+</tr>
+<tr>
+<td>Reproducible relative gap</td>
+<td style="text-align:right"><strong>1.681497%</strong></td>
+<td>Computed from the two values above</td>
+</tr>
+<tr>
+<td>Historical COPT 10-hour lower bound</td>
+<td style="text-align:right"><strong>18,605,207.3</strong></td>
+<td>Finite-precision value extracted from an archived PDF; no matching raw log or solution is available here</td>
+</tr>
+<tr>
+<td>Gap implied by the historical PDF value</td>
+<td style="text-align:right"><strong>0.922485%</strong></td>
+<td>Context only; not counted as a result reproduced by this repository</td>
+</tr>
+</tbody>
+</table></div>
+<p>The incumbent is the MIPLIB public solution, not a new primal improvement. Its
+independent audit is archived in
+<code>artifacts/sing5-public-audit.json</code>. The exact
+published input file was reread once more during publication; that replay is
+<code>artifacts/published-solution-replay.json</code>.</p>
+<h3 id="model-and-official-decomposition">Model and official decomposition</h3>
+<p>The original model has 154,463 variables (146,210 integer and 8,253
+continuous), 92,183 rows, and 408,715 nonzeros. The official MIPLIB <code>.dec</code>
+file partitions 91,847 rows into 68 blocks and leaves 336 master rows. There are
+16,529 linking variables and 168 variables appearing only in the master layer.
+The audited decomposition is recorded in
+<code>artifacts/sing5-decomposition.json</code>.
+An independent coefficient-by-coefficient audit also finds an exact ordered
+isomorphism between blocks 7 and 8; the incumbent is fixed by that swap. See
+<code>artifacts/block7-8-isomorphism-audit.txt</code>.</p>
+<h3 id="full-mip-lower-bound-experiments">Full-MIP lower-bound experiments</h3>
+<p>Every full-model run retained all original variables and constraints and used a
+complete version of the strict incumbent as its MIP start.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Configuration</th>
+<th style="text-align:right">Time / stopping condition</th>
+<th style="text-align:right">Best lower bound</th>
+<th>Outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LP relaxation</td>
+<td style="text-align:right">root LP</td>
+<td style="text-align:right">18,418,516.01313750</td>
+<td>1.9167% below the incumbent</td>
+</tr>
+<tr>
+<td>Aggressive root cuts</td>
+<td style="text-align:right">300 s, one-node limit</td>
+<td style="text-align:right">18,436,733.37867603</td>
+<td>no primal improvement</td>
+</tr>
+<tr>
+<td>Dual-focused branch-and-bound</td>
+<td style="text-align:right">600 s, 357 nodes</td>
+<td style="text-align:right">18,437,529.54560198</td>
+<td>no primal improvement</td>
+</tr>
+<tr>
+<td><code>ConcurrentMIP=2</code></td>
+<td style="text-align:right">1,200 s, 1,833 nodes</td>
+<td style="text-align:right">18,442,898.50581330</td>
+<td>time limit; controlled repository run</td>
+</tr>
+<tr>
+<td>Imported one-thread baseline</td>
+<td style="text-align:right">configured <code>TimeLimit=30</code>; log reports 945.67 s</td>
+<td style="text-align:right"><strong>18,462,676.77864</strong></td>
+<td>normal final summary; no primal improvement; elapsed-time anomaly</td>
+</tr>
+</tbody>
+</table></div>
+<p>The imported log's parameter block says <code>TimeLimit=30</code>, while its final summary
+says 945.67 seconds and the attachment did not retain an independent wrapper.
+The bound is therefore usable because the solver printed a normal full-
+precision final summary, but its runtime is not trustworthy and must not be
+compared with controlled wall times. Details are in the
+import report (<code>reports/imported-baseline-2026-09-08.md</code>),
+result JSON (<code>artifacts/imported-baseline-result.json</code>), and
+sanitized log (<code>logs/imported-baseline-2026-09-08.log</code>).</p>
+<p>All lower bounds above are floating-point solver evidence, not independently
+checked rational certificates. The stronger COPT value quoted above remains
+useful historical evidence and exceeds the imported bound by <code>142,530.52136</code>,
+but its PDF-only provenance prevents an exact replay or parameter audit.</p>
+<h3 id="conditional-block-neighborhood-conclusions">Conditional block-neighborhood conclusions</h3>
+<p>Two LNS experiments used the official 68-block decomposition. For each tested
+neighborhood, variables belonging to the selected block or blocks and all 168
+master-only variables were released; every other variable was fixed to the
+strict incumbent. All original constraints remained in the subproblem. Gurobi
+was required to return <code>OPTIMAL</code> with both <code>MIPGap=0</code> and <code>MIPGapAbs=0</code>.</p>
+<ul>
+<li><strong>68/68 single-block neighborhoods closed:</strong> every official block was tested,
+all 68 subproblems returned zero solver gap, and none improved the incumbent.</li>
+<li><strong>6/6 selected multi-block neighborhoods closed:</strong> <code>(10,11,12)</code>, <code>(7,8)</code>,
+<code>(13,14)</code>, <code>(66,67,68)</code>, <code>(4,5,6)</code>, and <code>(1,2,3)</code> all returned zero solver
+gap without improvement. The largest released neighborhood contained 32,433
+variables.</li>
+<li>The <code>(13,14)</code> test also covers the two-block direction in which the 2018 and
+2019 public solutions differ: their integer patterns are identical, while 32
+continuous changes in those two blocks have nearly offsetting objective
+effects.</li>
+</ul>
+<p>The complete summaries are
+<code>artifacts/block-lns-all68-gap0.json</code> and
+<code>artifacts/group-lns-structural-gap0.json</code>;
+the corresponding raw logs are under
+<code>logs/block-lns-all68-gap0/</code> and
+<code>logs/group-lns-structural-gap0/</code>.</p>
+<p>These are <strong>conditional coordinate-optimality results</strong>. They prove only that
+the incumbent cannot be improved while the complement of each listed
+neighborhood is fixed. They do not cover arbitrary combinations of blocks and
+do not prove global optimality of <code>sing5</code>.</p>
+<h3 id="lagrangian-experiment">Lagrangian experiment</h3>
+<p>The 336 official master constraints were dualized while block integrality was
+retained. At the full-LP dual multipliers, the integer Lagrangian subproblem was
+solved to zero gap at <strong>18,418,516.01313751</strong>, numerically equal to the original
+LP relaxation. Projected subgradient trials did not raise this value. The
+assembly and multiplier signs were checked by reproducing the full LP value to
+about <code>2.35e-7</code>.</p>
+<p>For this minimization problem, each correctly signed and fully solved
+Lagrangian subproblem supplies a valid global lower bound. Nevertheless, the
+reported value is weaker than the best full-MIP bound, is floating-point
+solver evidence, and does not show that the maximum of the Lagrangian dual has
+been found. See
+<code>artifacts/lagrangian-lpdual-300s.json</code> and
+<code>artifacts/lagrangian-subgradient-15.json</code>.</p>
+<h3 id="reproduction">Reproduction</h3>
+<p>Commands below are run from this instance directory and require Gurobi 13.x
+with a valid license. They write replay output below <code>replay/</code> and do not alter
+the archived evidence.</p>
+<p>Earlier controlled full-MIP run retained by this repository:</p>
+<pre><code class="language-powershell">python scripts/run_gurobi.py `
+  input/sing5.mps.gz input/sing5-public.sol.gz `
+  replay/concurrent2-balanced-1200s.json replay/concurrent2-balanced-1200s.log `
+  --time-limit 1200 --threads 4 --seed 530 --mip-focus 0 `
+  --presolve 2 --aggregate 2 --agg-fill 200 --pre-sparsify 2 `
+  --pre-dep-row 1 --numeric-focus 1 --mip-gap 0 --concurrent-mip 2
+</code></pre>
+<p>All 68 single-block neighborhoods:</p>
+<pre><code class="language-powershell">python scripts/run_block_lns.py `
+  input/sing5.mps.gz input/sing5-public.sol.gz input/sing5.dec `
+  replay/block-lns-all68-gap0.json replay/block-lns-all68-gap0 `
+  replay/sing5-block-lns-best.sol `
+  --time-per-block 20 --threads 2 --seed 5600 `
+  --max-blocks 68 --min-block-rows 1
+</code></pre>
+<p>The six selected multi-block neighborhoods:</p>
+<pre><code class="language-powershell">python scripts/run_group_lns.py `
+  input/sing5.mps.gz input/sing5-public.sol.gz input/sing5.dec `
+  replay/group-lns-structural-gap0.json replay/group-lns-structural-gap0 `
+  replay/sing5-group-lns-best.sol `
+  --groups &quot;10,11,12;7,8;13,14;66,67,68;4,5,6;1,2,3&quot; `
+  --time-per-group 60 --threads 2 --seed 5700
+</code></pre>
+<p>Projected-subgradient Lagrangian trial:</p>
+<pre><code class="language-powershell">python scripts/run_lagrangian_subgradient.py `
+  input/sing5.mps.gz input/sing5-public.sol.gz input/sing5.dec `
+  replay/lagrangian-subgradient-15.json replay/lagrangian-subgradient-15.log `
+  --iterations 15 --time-per-block 30 --threads-lp 2 `
+  --seed 5910 --theta 1.5 --stagnation 4
+</code></pre>
+<p>Input and auxiliary-file hashes are recorded in
+<code>input/SHA256SUMS</code>.</p>
+<h3 id="scope-of-the-conclusion">Scope of the conclusion</h3>
+<p>This study establishes a strict feasible upper bound, a reproducible numerical
+global lower bound, and extensive conditional neighborhood optimality. The
+strict UB and best reproduced LB still differ by 315,758.82903737. No portable
+global proof trace closes that interval, so <strong><code>sing5</code> remains open</strong>.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

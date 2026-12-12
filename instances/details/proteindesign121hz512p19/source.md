@@ -8,7 +8,7 @@ Primal work tested COPT adaptive dictionaries, position neighborhoods, complete 
 
 The original COPT 300-second baseline returned numerical lower bound **3216.3519470641572** with feasible objective 3382. It did not prove optimality. The exact 3382 lower bound comes from the independent combinatorial certificate. Result fields (`reports/result-20261005.json`) keep these claims separate.
 
-Run `python verify.py --out /path/outside/package/receipt.json`, optionally with `--tmp-dir /path/to/scratch`. Verification needs only Python's standard library. It checks every published hash and both inner archive manifests, validates the complete original point, safely extracts the dual archive, and reruns the original-source audit and both integer proof engines. No solver, solver license, NumPy or network access is needed.
+Run `python verify.py --out ../receipt.json`, optionally with `--tmp-dir ./scratch`. Verification needs only Python's standard library. It checks every published hash and both inner archive manifests, validates the complete original point, safely extracts the dual archive, and reruns the original-source audit and both integer proof engines. No solver, solver license, NumPy or network access is needed.
 
 - Original model (`input/proteindesign121hz512p19.mps.gz`), provenance (`input/provenance.json`), and complete canonical solution (`solution/best.sol.gz`)
 - Primal research archive (`artifacts/research_primal.zip`) and dual research archive (`artifacts/research_dual.zip`)

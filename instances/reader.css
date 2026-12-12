@@ -1,0 +1,38 @@
+.reader { padding-block: 1.5rem 4rem; overflow-wrap: anywhere; }
+.reader > * { max-width: 880px; margin-inline: auto; }
+.reader-top, .reader-heading, .reader-title, .reader-nav {
+  display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1.3rem;
+}
+.reader-top, .reader-heading { justify-content: space-between; font-size: .85rem; }
+.reader-title { margin-block: 2rem 1.25rem; }
+.reader-title h1 { margin: 0; font-size: clamp(1.7rem, 4vw, 2.8rem); letter-spacing: -.035em; }
+.reader-nav { font-size: .92rem; font-weight: 600; }
+.reader section { margin-block: 2rem; border-top: 1px solid var(--line); padding-top: 1.5rem; }
+.reader h2, .reader h3, .reader h4 { line-height: 1.35; }
+.reader h2 { font-size: 1.6rem; letter-spacing: -.02em; margin: 0; }
+.reader h3 { font-size: 1.16rem; margin: 1.65rem 0 .6rem; }
+.reader-heading { margin-bottom: 1.2rem; }
+.reader p { text-align: start; }
+.reader ul, .reader ol { padding-left: 1.5em; }
+.reader blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 3px solid var(--cardinal); color: var(--muted); }
+.reader code { font: .88em/1.65 var(--mono); }
+.reader pre, dialog pre {
+  padding: 1rem; max-width: 100%; overflow: auto; background: var(--wash); border: 1px solid var(--line);
+  font: .86rem/1.65 var(--mono); tab-size: 4; white-space: pre; text-align: left;
+}
+.reader pre code { font-size: inherit; }
+.reader-scroll { overflow-x: auto; margin-block: 1rem; }
+.reader table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.reader th, .reader td { padding: .65rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.reader th { background: var(--wash); }
+.reader td:first-child { min-width: 6em; }
+.reader > a { display: block; font-size: .9rem; }
+dialog { width: min(94vw, 1080px); padding: 1.2rem; color: var(--ink); border: 1px solid var(--line); }
+dialog::backdrop { background: rgb(0 0 0 / 45%); }
+dialog h2 { margin: 0 auto 0 0; font-size: 1.1rem; overflow-wrap: anywhere; }
+dialog pre { max-height: 65vh; margin: 0; }
+@media (max-width: 600px) {
+  .reader { font-size: .94rem; padding-inline: 1rem; }
+  .reader-heading { gap: .4rem; }
+  .reader td, .reader th { padding: .45rem; }
+}

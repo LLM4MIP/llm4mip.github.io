@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ns1631475 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="ns1631475-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>ns1631475</h1><span class="badge optimal">Optimal</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Optimal</li>
+<li>Primal bound: 11100</li>
+<li>Dual bound: 11100</li>
+<li>Normalized gap: 0</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 11100</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 1659</li>
+<li>Dual difference (result minus baseline): 9441</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Optimal, exact cyclic-cutwidth enumeration and audited witness</p>
+<p><strong>Source credit.</strong> The upper bound of 11,100 comes from <a href="https://miplib.zib.de/instance_details_ns1631475.html">the published MIPLIB solution</a>. LLM4MIP checked that solution and separately proved the matching lower bound.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 11,100</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>prove_cyclic_cutwidth.py</code></td>
+<td><a href="../../references/ns1631475/prove_cyclic_cutwidth.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>verify_ring_optimality.py</code></td>
+<td><a href="../../references/ns1631475/verify_ring_optimality.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="ns1631475--opt--11100">ns1631475 — OPT = 11,100</h3>
+<p>This directory archives a structure-specific global optimum proof for the
+MIPLIB open instance <code>ns1631475</code>.</p>
+<h3 id="result">Result</h3>
+<p><strong>The global optimum is 11,100.</strong></p>
+<ul>
+<li>Upper bound: the public solution has objective 11,100.  Direct evaluation of
+all original bounds, integer variables, and rows reports maximum row
+violation <code>7.958e-13</code>.</li>
+<li>Lower bound: the original matrix is verified to be a 15-node Hamiltonian
+ring carrying 105 all-pairs binary commodity flows.  Exact enumeration proves
+that every cyclic order has a contiguous interval whose demand cut is at
+least 22,050.  The interval has two boundary ring edges, and every edge load
+is a multiple of 150; therefore at least one boundary load is at least
+11,100.</li>
+</ul>
+<p>The upper and lower bounds coincide.</p>
+<h3 id="what-is-checked">What is checked</h3>
+<p><code>scripts/verify_ring_optimality.py</code> checks the
+original MPS structure rather than trusting a reformulated model: 30 assignment
+rows, 210 tour-edge equations, 1,575 flow-balance rows, 22,050 flow/link rows,
+210 load equations, and 210 objective-domination rows.  It then audits the
+public solution and reruns the exact cyclic-order enumeration.  The verifier
+uses Gurobi only to read the MPS matrix and does not call optimization.</p>
+<p>The DFS fixes node 0 to remove rotations and visits 218,831 prefixes.  It
+proves that no cyclic order can keep every interval cut at or below 21,900.
+All 62 positive demands are multiples of 150, so the next possible cut value
+is 22,050.</p>
+<h3 id="reproduction">Reproduction</h3>
+<p>Python 3 and <code>gurobipy</code> are required for the full original-MPS audit.</p>
+<pre><code class="language-sh">python scripts/verify_ring_optimality.py \
+  input/ns1631475.mps.gz artifacts/recovered-tsp-layers.json \
+  solutions/official-best.sol.gz --output optimality-replay.json
+
+python scripts/prove_cyclic_cutwidth.py \
+  artifacts/recovered-tsp-layers.json --threshold 21900 \
+  --output cutwidth-replay.json
+</code></pre>
+<p>The second command is solver-free and uses exact integer arithmetic.  The
+3,600-second Gurobi run in <code>logs/</code> is retained only as baseline evidence; its
+floating-point bound is not used in the proof.</p>
+<h3 id="key-sha-256-values">Key SHA-256 values</h3>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>original MPS</td>
+<td><code>a8a42c5213f52fefb8c33ec451860378969b3e86dad261f9ba72df3769411e47</code></td>
+</tr>
+<tr>
+<td>public solution</td>
+<td><code>4800e65a4062d59c7f10d721ae5ce32214c0111057db1ddd28a14f05952fb5dc</code></td>
+</tr>
+<tr>
+<td>full verifier</td>
+<td><code>5f30c63107a131366de0e60cbf54a3d3c8ae66682c1bb92071b026262512115b</code></td>
+</tr>
+<tr>
+<td>verification record</td>
+<td><code>fc3ca85dca8fb8696dac9eff9b37da08c66ef380471d315767726c44c06a399c</code></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

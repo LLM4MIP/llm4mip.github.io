@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>set3-09 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="set3-09-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>set3-09</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 176497.152425682499961401493852... (strict repair)</li>
+<li>Dual bound: no new certified global bound</li>
+<li>Normalized gap: Not applicable</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 176497.15</li>
+<li>Primal difference (baseline minus result): Not applicable</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 134902.999</li>
+<li>Dual difference (result minus baseline): Not applicable</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>BOM-aware Decimal reconstruction and period/item/Hamming neighborhoods; global optimum open</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: no new certified global bound</li>
+<li>Primal comparison: No finite primal archived</li>
+<li>Dual comparison: No final dual archived</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>exact_mps_solution_check.py</code></td>
+<td><a href="../../references/set3-09/exact_mps_solution_check.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>fixed_rhs_exact_wrapper.py</code></td>
+<td><a href="../../references/set3-09/fixed_rhs_exact_wrapper.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>set3_exactify.py</code></td>
+<td><a href="../../references/set3-09/set3_exactify.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="set3-09-multilevel-lot-sizing-strict-reconstruction-and-neighborhood-experiments">set3-09: multilevel lot sizing, strict reconstruction and neighborhood experiments</h3>
+<p>Research date: 2026-09-08.</p>
+<p>Official MIPLIB page: <a href="https://miplib.zib.de/instance_details_set3-09.html">https://miplib.zib.de/instance_details_set3-09.html</a></p>
+<h3 id="conclusion">Conclusion</h3>
+<p>This study neither improved MIPLIB's known tolerance-feasible objective nor proved optimality.</p>
+<ul>
+<li>MIPLIB ID3 has objective <code>176497.15242401615</code> and is feasible at normal MIP tolerances,
+but direct Decimal replay finds 163 nonzero residuals, up to <code>1.42985145e-11</code>.</li>
+<li>Fixing the official 1,424-bit setup pattern and exactly reconstructing the continuous variables yields
+Decimal-zero objective <code>176497.15242568319286826271237029052439100</code>.</li>
+<li>Item group <code>1--6</code> produced a degenerate setup pattern at Hamming distance 2.
+Its strictly reconstructed objective, <code>176497.15242568249996140149385244688396511988701605000</code>,
+is this study's best Decimal-zero candidate, but remains approximately <code>1.66635e-6</code> worse than MIPLIB ID3.</li>
+<li>Full-model runs, period windows, BOM groups, Hamming local branching and sibling-pattern transfer
+found no new solution improving MIPLIB.</li>
+</ul>
+<p>Solver objective differences of approximately <code>1e-6</code> must be assessed using both the
+1,424-bit integer signature and a Decimal audit of the original MPS.
+Floating-point reoptimization is not treated as a strict improvement,
+and neighborhood closure is not treated as a global optimality proof.</p>
+<h3 id="background-and-structure">Background and structure</h3>
+<p>This instance belongs to the Akartunali--Miller multilevel big-bucket lot-sizing family,
+with backlogging, bill-of-materials dependencies and joint family setups.
+Background sources are:</p>
+<ul>
+<li><a href="https://miplib.zib.de/instance_details_set3-09.html">MIPLIB set3-09 page</a></li>
+<li><a href="https://optimization-online.org/2007/05/1668/">Akartunali--Miller lower-bound paper</a></li>
+<li><a href="https://optimization-online.org/wp-content/uploads/2007/05/1668.pdf">Paper PDF</a></li>
+<li><a href="https://optimization-online.org/wp-content/uploads/2006/10/1482.pdf">Earlier heuristic paper PDF</a></li>
+</ul>
+<p>Gurobi 13.0.1 performed a read-only audit of the original MPS on research host,
+without invoking optimization. See <code>analysis/gurobi-13.0.1-structure.json</code>.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th style="text-align:right">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total variables</td>
+<td style="text-align:right">4,019</td>
+</tr>
+<tr>
+<td>binary setup</td>
+<td style="text-align:right">1,424</td>
+</tr>
+<tr>
+<td>continuous</td>
+<td style="text-align:right">2,595</td>
+</tr>
+<tr>
+<td>Linear constraints</td>
+<td style="text-align:right">3,747</td>
+</tr>
+<tr>
+<td>Nonzeros</td>
+<td style="text-align:right">13,747</td>
+</tr>
+<tr>
+<td>items</td>
+<td style="text-align:right">78</td>
+</tr>
+<tr>
+<td>periods</td>
+<td style="text-align:right">16</td>
+</tr>
+</tbody>
+</table></div>
+<p>The variable names give the complete partition:</p>
+<ul>
+<li>production <code>x</code>: 1,248 = 78 × 16;</li>
+<li>inventory <code>s</code>: 1,248;</li>
+<li>item setup <code>y</code>: 1,248;</li>
+<li>joint-family setup <code>w</code>: 176 = 11 × 16;</li>
+<li>finished-product backlog <code>b</code>: 96 = 6 × 16;</li>
+<li><code>cost</code>, <code>costinv</code>, <code>costb</code>: 3.</li>
+</ul>
+<p>Constraints comprise 1,248 BOM/inventory balances, 1,248 production--setup links,
+576 rows <code>y &lt;= w</code>, 96 capacity rows (6 resource groups × 16 periods)
+and 3 cost identities. The natural BOM/item groups are
+<code>1--6</code>, <code>7--12</code>, <code>13--18</code>, <code>19--30</code>, <code>31--54</code>, <code>55--78</code>.</p>
+<h3 id="official-solution-and-strict-reconstruction">Official solution and strict reconstruction</h3>
+<p>The official ID3 solution is <code>input/set3-09-public.sol.gz</code>.
+<code>logs/public-solution-exact.log</code> reports:</p>
+<pre><code class="language-text">objective                         176497.15242401615
+exact nonzero row residuals       163 / 3747
+maximum residual                  1.42985145e-11
+bound violations                  0
+integrality violations            0
+</code></pre>
+<p>The original MPS has the valid RHS-vector name <code>*RHS*</code>.
+An MPS comment requires <code>*</code> in the first column.
+Skipping every line whose first token starts with <code>*</code> would incorrectly replace the RHS by 0.
+The reproduction commands use <code>scripts/fixed_rhs_exact_wrapper.py</code> to correct this parser detail.</p>
+<p>Strict reconstruction proceeds as follows:</p>
+<ol>
+<li>Fix and round the official 1,424 setup binaries;</li>
+<li>contract upstream production by finite-decimal gradients along the triangular BOM order;</li>
+<li>propagate inventory/backlog exactly through the 16 period balances;</li>
+<li>recompute the three cost auxiliaries exactly;</li>
+<li>audit the original MPS at tolerance 0.</li>
+</ol>
+<p>The strict solution for the official pattern is
+<code>solutions/set3-09-strict-official-pattern.sol</code>:</p>
+<pre><code class="language-text">objective                         176497.15242568319286826271237029052439100
+exact row violations             0 / 3747
+exact bound violations           0
+exact integrality violations     0
+SHA256                            df1a05b7b14f297c8346aa92df23f3fdc9d2639f3761a975160867d96824ac27
+</code></pre>
+<p>The reconstruction report and independent audit are
+<code>analysis/strict-reconstruction.json</code> and
+<code>logs/strict-official-pattern-exact.log</code>.</p>
+<h3 id="solver-experiments">Solver experiments</h3>
+<p>Formal solves used COPT 8.0.4 on research host.
+The Gurobi 13.0.1 license on research host was described as size-limited at this stage:
+it could read and analyze the model but could not optimize this instance size.</p>
+<h4 id="full-model">Full model</h4>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Run</th>
+<th style="text-align:right">Time limit</th>
+<th>Status</th>
+<th style="text-align:right">incumbent</th>
+<th style="text-align:right">numerical bound</th>
+<th style="text-align:right">nodes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Coordinated cold start without a start</td>
+<td style="text-align:right">600 s</td>
+<td>TIME_LIMIT</td>
+<td style="text-align:right"><code>415953.5421</code></td>
+<td style="text-align:right"><code>100003.1907</code></td>
+<td style="text-align:right">23,453</td>
+</tr>
+<tr>
+<td>Official ID3 start</td>
+<td style="text-align:right">600 s</td>
+<td>TIME_LIMIT</td>
+<td style="text-align:right"><code>176497.15242401595</code></td>
+<td style="text-align:right"><code>96465.19511549911</code></td>
+<td style="text-align:right">3,262</td>
+</tr>
+<tr>
+<td>Decimal-zero start</td>
+<td style="text-align:right">600 s</td>
+<td>TIME_LIMIT</td>
+<td style="text-align:right"><code>176497.15242401432</code></td>
+<td style="text-align:right"><code>95928.04286978129</code></td>
+<td style="text-align:right">3,582</td>
+</tr>
+</tbody>
+</table></div>
+<p>The latter two runs are archived in <code>experiments/full-official-start</code> and
+<code>experiments/full-strict-start</code>.
+The first row summarizes a coordinated run from the same study;
+its original run directory is absent from this instance archive.
+These floating-point incumbents preserve the setup signature,
+so last-digit differences do not establish a new solution.</p>
+<h4 id="consecutive-four-period-windows">Consecutive four-period windows</h4>
+<p>COPT numerically closed all windows <code>[1,4]</code>, <code>[3,6]</code>, <code>[5,8]</code>, <code>[7,10]</code>,
+<code>[9,12]</code>, <code>[11,14]</code>, <code>[13,16]</code> in approximately 6.2--29.9 seconds.
+All seven outputs retain the official setup signature, with no strict objective improvement.
+Complete results are in <code>experiments/period-window-*</code>.</p>
+<h4 id="bomitem-groups">BOM/item groups</h4>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Free items</th>
+<th>Status</th>
+<th style="text-align:right">Solver objective</th>
+<th style="text-align:right">Hamming distance from official signature</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>1--6</code></td>
+<td>Numerically locally optimal</td>
+<td style="text-align:right"><code>176497.15242401572</code></td>
+<td style="text-align:right">2</td>
+</tr>
+<tr>
+<td><code>7--12</code></td>
+<td>Numerically locally optimal</td>
+<td style="text-align:right"><code>176497.15242401612</code></td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td><code>13--18</code></td>
+<td>Numerically locally optimal</td>
+<td style="text-align:right"><code>176497.15242401604</code></td>
+<td style="text-align:right">4</td>
+</tr>
+<tr>
+<td><code>19--30</code></td>
+<td>Numerically locally optimal</td>
+<td style="text-align:right"><code>176497.15242401604</code></td>
+<td style="text-align:right">8</td>
+</tr>
+<tr>
+<td><code>31--54</code></td>
+<td>120 s TIME_LIMIT</td>
+<td style="text-align:right"><code>176497.1524240095</code></td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td><code>55--78</code></td>
+<td>Numerically locally optimal</td>
+<td style="text-align:right"><code>176497.15242401604</code></td>
+<td style="text-align:right">0</td>
+</tr>
+</tbody>
+</table></div>
+<p>The apparently best floating-point objective for <code>31--54</code> still comes from
+continuous-variable reoptimization of the same integer pattern within tolerance.
+All original results are in <code>experiments/item-group-*</code>.</p>
+<h4 id="hamming-local-branching">Hamming local branching</h4>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th style="text-align:right">Radius</th>
+<th>Status</th>
+<th style="text-align:right">Time</th>
+<th>Setup pattern</th>
+<th>Conclusion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">5</td>
+<td>COPT Numerically locally optimal</td>
+<td style="text-align:right">130.7 s</td>
+<td>Official signature</td>
+<td>No improvement</td>
+</tr>
+<tr>
+<td style="text-align:right">15</td>
+<td>TIME_LIMIT</td>
+<td style="text-align:right">240 s</td>
+<td>Official signature</td>
+<td>No improvement</td>
+</tr>
+<tr>
+<td style="text-align:right">40</td>
+<td>TIME_LIMIT</td>
+<td style="text-align:right">240 s</td>
+<td>Official signature</td>
+<td>No improvement</td>
+</tr>
+<tr>
+<td style="text-align:right">100</td>
+<td>TIME_LIMIT</td>
+<td style="text-align:right">240 s</td>
+<td>Official signature</td>
+<td>No improvement</td>
+</tr>
+</tbody>
+</table></div>
+<p>The radius 5 result closes only a neighborhood in the current numerical model.
+It is neither a portable proof nor a global proof for the original MIP.
+See <code>experiments/lb-r*</code>.</p>
+<h4 id="sibling-pattern-transfer">Sibling-pattern transfer</h4>
+<p>Fixing or warm-starting with setup patterns from <code>set3-10</code>, <code>set3-16</code> and
+<code>set3-20</code> on <code>set3-09</code> gave substantially worse objectives:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Pattern source</th>
+<th style="text-align:right">Fixed-pattern objective</th>
+<th style="text-align:right">Best objective from a 180 s warm-start search</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>set3-10</td>
+<td style="text-align:right"><code>178276.65493374655</code></td>
+<td style="text-align:right"><code>178276.65493374612</code></td>
+</tr>
+<tr>
+<td>set3-16</td>
+<td style="text-align:right"><code>196095.5079224431</code></td>
+<td style="text-align:right"><code>196095.50792244283</code></td>
+</tr>
+<tr>
+<td>set3-20</td>
+<td style="text-align:right"><code>194987.9730363245</code></td>
+<td style="text-align:right"><code>189649.07909143745</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Sibling input solutions are in <code>input</code>; run evidence is in <code>experiments/sibling*</code>.</p>
+<h3 id="integer-signatures-and-exactifying-distinct-patterns">Integer signatures and exactifying distinct patterns</h3>
+<p>The official pattern's 1,424-bit signature has SHA256:</p>
+<pre><code class="language-text">3f836016368c554d0af1d0cc988756ab91c72fa9058c6e39e397ea0812445216
+</code></pre>
+<p>It covers the official/strict full starts, seven period windows, four local-branching
+outputs and item groups <code>7--12</code>, <code>31--54</code>, <code>55--78</code>.
+Objective differences near <code>1e-6</code> among these outputs therefore do not improve
+the integer assignment. See <code>analysis/pattern-comparison.json</code>.</p>
+<p>Every genuinely distinct pattern was exactified separately and passed the original MPS
+check at tolerance 0:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source pattern</th>
+<th style="text-align:right">Hamming distance</th>
+<th style="text-align:right">Decimal-zero objective</th>
+<th>solution SHA256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>item <code>1--6</code></td>
+<td style="text-align:right">2</td>
+<td style="text-align:right"><code>176497.15242568249996140149385244688396511988701605000</code></td>
+<td><code>f2b6dc7b8ae238d7bdf29bc9f856fc935ec7e277bb892f0e813d43006caea0c9</code></td>
+</tr>
+<tr>
+<td>item <code>13--18</code></td>
+<td style="text-align:right">4</td>
+<td style="text-align:right"><code>176497.15242568344943845549562497735873075</code></td>
+<td><code>9eb1110be9d6a487556d5e806b8aa3ff3c0eb633641ab1f1e7ec63e98c57fa5d</code></td>
+</tr>
+<tr>
+<td>item <code>19--30</code></td>
+<td style="text-align:right">8</td>
+<td style="text-align:right"><code>176497.15242568344943845549562497735873075</code></td>
+<td><code>4844655316ac23105aa88bf1bc674a5bf1ba4b60f8646f006520da6ae79fe74a</code></td>
+</tr>
+<tr>
+<td>sibling10 fixed</td>
+<td style="text-align:right">44</td>
+<td style="text-align:right"><code>178276.6549354508895314841973938144357950</code></td>
+<td><code>f3a955711cc628678642f61020bcec94151436040022b52cbe01fdd612f01a89</code></td>
+</tr>
+<tr>
+<td>sibling16 fixed</td>
+<td style="text-align:right">127</td>
+<td style="text-align:right"><code>196095.50792401337005126464600578471897125</code></td>
+<td><code>2e573533bad261f8167d4ef4add3b1fc4de8b35fd59452548d875badc113c0f3</code></td>
+</tr>
+<tr>
+<td>sibling20 fixed</td>
+<td style="text-align:right">283</td>
+<td style="text-align:right"><code>194987.9730379513897137943030283800542600</code></td>
+<td><code>76d7408e7e360b72d44ae0059401f4d292c51dc54047b2139716da513aee47b9</code></td>
+</tr>
+<tr>
+<td>sibling20 start</td>
+<td style="text-align:right">333</td>
+<td style="text-align:right"><code>189649.0790931343978391824269366201746865846409577400</code></td>
+<td><code>1bbccc92ca6441af4627629e070abe41161e62055eb84bb46287ebf3f3af45b4</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Solutions are in <code>solutions</code>, reconstruction reports in <code>analysis/exactified-patterns</code>,
+and row-by-row audits in <code>logs/exactified-patterns</code>.
+The raw <code>sibling20 start</code> output retained approximately <code>2.2e-12</code> production when <code>y=0</code>;
+strict reconstruction first sets that production to 0 and then propagates all balances.</p>
+<h3 id="reproduction">Reproduction</h3>
+<p>Check input and key-evidence hashes:</p>
+<pre><code class="language-sh">sha256sum -c SHA256SUMS
+</code></pre>
+<p>Recheck the strict official-pattern solution:</p>
+<pre><code class="language-sh">python scripts/fixed_rhs_exact_wrapper.py \
+  scripts/exact_mps_solution_check.py \
+  input/set3-09.mps.gz \
+  solutions/set3-09-strict-official-pattern.sol \
+  --tolerance 0
+</code></pre>
+<p>Reconstruct this study's best Decimal-zero candidate from the solver point for item group <code>1--6</code>:</p>
+<pre><code class="language-sh">python scripts/set3_exactify.py \
+  --mps input/set3-09.mps.gz \
+  --source experiments/item-group-1_6/incumbent.sol \
+  --out reproduced-item-group-1_6.sol \
+  --report reproduced-item-group-1_6.json \
+  --alphas 0.99999999999999
+
+python scripts/fixed_rhs_exact_wrapper.py \
+  scripts/exact_mps_solution_check.py \
+  input/set3-09.mps.gz \
+  reproduced-item-group-1_6.sol \
+  --tolerance 0
+</code></pre>
+<p>The expected objective is <code>176497.15242568249996140149385244688396511988701605000</code>,
+with 0 violations of rows, bounds and integrality.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

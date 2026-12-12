@@ -1,6 +1,6 @@
 # `ramos3`
 
-2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations (`../../docs/dual-bound-audit-2026-09-14/cases/ramos3.zh.md`). Reviewed lower bound: **156**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations. Reviewed lower bound: **156**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 ## Result
 
@@ -114,5 +114,4 @@ python .\common\exact_mps_solution_check.py `
 ```
 
 The Gurobi experiments are reproduced by `scripts/gurobi_experiment.py`.
-See the Chinese study report (`reports/ramos3-study-zh.md`),
-`artifacts/`, and `logs/`.
+See `artifacts/` and `logs/`.

@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>neos-5266653-tugela | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="neos-5266653-tugela-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>neos-5266653-tugela</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#record">Reproduction notes</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 65257.573990387</li>
+<li>Dual bound: no new certified global bound</li>
+<li>Normalized gap: Not applicable</li>
+<li>Primal improvement vs MIPLIB v36: True</li>
+<li>MIPLIB v36 primal: 65505.2005752763</li>
+<li>Primal difference (baseline minus result): 247.6265848893</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 40074.8618</li>
+<li>Dual difference (result minus baseline): Not applicable</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Three-vehicle-block LNS and two exact original-MPS audits; improves MIPLIB by 247.6265848893; global optimum open</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: no new certified global bound</li>
+<li>Primal comparison: Attributed improvement</li>
+<li>Dual comparison: No final dual archived</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>copt_interleaved_block_lns.py</code></td>
+<td><a href="../../../data/research-evidence/snapshots/b329d38/instances/neos-5266653-tugela/experiments/copt_interleaved_block_lns.py" data-preview="">Public copy</a></td>
+</tr>
+<tr>
+<td><code>exact_mps_solution_check.py</code></td>
+<td><a href="../../references/common/exact_mps_solution_check.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#record">Reproduction notes</a></p>
+</section>
+<section id="record" aria-labelledby="record-title">
+<div class="reader-heading"><h2 id="record-title">Reproduction notes</h2>
+<a href="record.md" download>Download Markdown</a></div>
+<h3 id="current-repository-commands-neos-5266653-tugela">Current repository commands: neos-5266653-tugela</h3>
+<blockquote>
+<p>These instructions refer to the original research archive. The <a href="#evidence">public evidence notes</a> list the available scripts. Reproduction may also require separate inputs, solver installations and historical artifacts.</p>
+</blockquote>
+<p>Run these commands from the repository root. They use the current <code>MIPLIB2017/instances/</code> layout. The archive retains the original <code>README.md</code> and <code>SHA256SUMS</code>. The commands below update paths only and retain the original model, solution, parameters and verification scope.</p>
+<pre><code class="language-bash">python MIPLIB2017/instances/neos-5266653-tugela/experiments/copt_interleaved_block_lns.py \
+  --model MIPLIB2017/instances/neos-5266653-tugela/input/neos-5266653-tugela.mps.gz \
+  --solution MIPLIB2017/instances/neos-5266653-tugela/solutions/tugela-65505.241756227-strict.sol \
+  --blocks 3,11,12 --output-dir ./tugela-triple-3-11-12 \
+  --time-limit 600 --threads 8
+</code></pre>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="neos-5266653-tugela-vehicle-block-reoptimization-and-a-new-strict-upper-bound">neos-5266653-tugela: vehicle-block reoptimization and a new strict upper bound</h3>
+<h3 id="current-conclusion">Current conclusion</h3>
+<p>As of 2026-09-08, the <a href="https://miplib.zib.de/instance_details_neos-5266653-tugela.html">MIPLIB instance page</a>
+still marked this instance <code>open</code> and displayed the starred tolerance-based objective
+<code>65505.2005752763*</code>.</p>
+<p>This directory obtained a new solution that is <strong>feasible at zero tolerance on the original MPS</strong>:</p>
+<pre><code class="language-text">65257.573990387 = 65257573990387 / 1000000000
+</code></pre>
+<p>It improves the page headline by <code>247.6265848893</code>. The final solution is
+<code>solutions/tugela-65257.573990387-strict.sol</code>.
+The exact difference-constraint repair report and the second Fraction-based parse are
+<code>analysis/triple-3-11-12-exact-repair.json</code>
+and
+<code>analysis/triple-3-11-12-independent-validation.json</code>:
+all bounds on 23,310 variables, all 22,662 integer domains and all 23,458 constraints
+have zero violations; the maximum exact row violation is zero.
+The common repository checker's additional replay is in
+<code>solutions/tugela-65257.573990387-strict.validation.log</code>.</p>
+<p>This establishes a strictly feasible upper bound, not optimality. The final full-model
+COPT run found no further improvement within 600 seconds and reported floating-point
+<code>best_bound=33589.17979976425</code>. That numerical bound has no portable exact proof replay
+here and cannot justify calling the instance <code>optimal</code>.</p>
+<h3 id="background-and-structure">Background and structure</h3>
+<p>MIPLIB describes the instance only as “seem to be VRP” and credits Gurobi 9.0 for the
+page's solution; it gives no bibliography. The study therefore uses the original
+coefficient-level model structure without guessing an unknown application.</p>
+<p>Gurobi 13.0.1 first read the original model <strong>read-only</strong> on <code>research host</code>,
+without calling <code>presolve()</code> or <code>optimize()</code>. See
+<code>analysis/gurobi-13.0.1-structure.json</code>
+and <code>logs/gurobi-13.0.1-structure.log</code>.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Property</th>
+<th style="text-align:right">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Variables</td>
+<td style="text-align:right">23,310</td>
+</tr>
+<tr>
+<td>Constraints</td>
+<td style="text-align:right">23,458</td>
+</tr>
+<tr>
+<td>Nonzeros</td>
+<td style="text-align:right">171,534</td>
+</tr>
+<tr>
+<td>Binary/integer variables</td>
+<td style="text-align:right">22,662</td>
+</tr>
+<tr>
+<td>Continuous variables</td>
+<td style="text-align:right">648</td>
+</tr>
+<tr>
+<td>Nonzero objective columns</td>
+<td style="text-align:right">22,644</td>
+</tr>
+<tr>
+<td>Objective sense</td>
+<td style="text-align:right">Minimize</td>
+</tr>
+</tbody>
+</table></div>
+<p>The DEC file and column-by-column coefficient analysis recover 18 identical vehicle blocks.
+Each contains exactly 1,295 variables: 1,259 binaries and 36 continuous potential variables.
+Row templates encode path flow, unique customer assignment, capacity and precedence,
+consistent with the VRP interpretation. Only blocks 3, 10, 11, 12 are nonempty in the
+strict seed; their costs and active columns are in
+<code>analysis/vehicle-block-profile.json</code>.</p>
+<p>The original input is <code>input/neos-5266653-tugela.mps.gz</code>,
+with SHA-256
+<code>f363a7804415c5bc60952b4a2c8ee73e47d41d21ab9122e6e4595cb521ef9ec7</code>.
+The DEC file and MIPLIB official revision 3 are also in <code>input/</code>.</p>
+<h3 id="zero-tolerance-audit-of-the-official-solution">Zero-tolerance audit of the official solution</h3>
+<p>Official revision 3 has literal objective
+<code>65505.200575276310617654960302300</code> but is not feasible at zero tolerance:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th style="text-align:right">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exact row violations</td>
+<td style="text-align:right">227</td>
+</tr>
+<tr>
+<td>Integrality violations</td>
+<td style="text-align:right">23</td>
+</tr>
+<tr>
+<td>Bound violations</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td>Maximum violation</td>
+<td style="text-align:right"><code>8.5960924212e-7</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The complete audit is in
+<code>analysis/official-3-strict-validation.json</code>
+and <code>logs/official-3-common-checker.log</code>.
+This explains the headline's asterisk. The new solution is compared numerically with
+that headline, while the new vector itself has passed strict validation.</p>
+<h3 id="search-process">Search process</h3>
+<h4 id="1-rounding-the-official-pattern-and-exactly-repairing-the-potentials">1. Rounding the official pattern and exactly repairing the potentials</h4>
+<p>First round and fix all binaries in the official point, then let COPT recompute the
+continuous part. Express the 648 continuous potential variables as a difference-logic
+system and construct feasible rational potentials with Bellman–Ford. This gives the
+first strict seed,
+<code>solutions/tugela-65505.241756227-strict.sol</code>,
+with objective <code>65505.241756227</code>. Repair and independent replay records are
+<code>analysis/rounded-official-strict-repair.json</code>
+and
+<code>analysis/rounded-official-independent-validation.json</code>.</p>
+<p>A full-model COPT warm start from that seed used 1,200 seconds and 12 threads
+without improvement, reporting floating-point bound
+<code>33980.59039023698</code>; see
+<code>experiments/warm-from-65505/result.json</code>.</p>
+<h4 id="2-two-vehicle-and-three-vehicle-block-lns">2. Two-vehicle and three-vehicle block LNS</h4>
+<p>For each of the six pairs among the four nonempty blocks, release the corresponding
+binaries while leaving every continuous potential variable free; fix the other binaries.
+Status 1 indicates numerical closure only of the corresponding <strong>restricted COPT subproblem</strong>.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Released blocks</th>
+<th style="text-align:right">Final time limit</th>
+<th style="text-align:right">COPT Status</th>
+<th style="text-align:right">incumbent</th>
+<th style="text-align:right">bound</th>
+<th>Conclusion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3,10</td>
+<td style="text-align:right">120s</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right"><code>65505.241756227</code></td>
+<td style="text-align:right">Same as incumbent</td>
+<td>No improvement; restricted subproblem closed</td>
+</tr>
+<tr>
+<td>3,11</td>
+<td style="text-align:right">120s</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right"><code>65505.241756227</code></td>
+<td style="text-align:right">Same as incumbent</td>
+<td>No improvement; restricted subproblem closed</td>
+</tr>
+<tr>
+<td>3,12</td>
+<td style="text-align:right">300s retry</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right"><code>65505.241756227</code></td>
+<td style="text-align:right">Same as incumbent</td>
+<td>No improvement; restricted subproblem closed</td>
+</tr>
+<tr>
+<td>10,12</td>
+<td style="text-align:right">120s</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right"><code>65505.241756227</code></td>
+<td style="text-align:right">Same as incumbent</td>
+<td>No improvement; restricted subproblem closed</td>
+</tr>
+<tr>
+<td>10,11</td>
+<td style="text-align:right">300s retry</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right"><code>65505.241756227</code></td>
+<td style="text-align:right"><code>63986.42577094592</code></td>
+<td>Time limit; no improvement</td>
+</tr>
+<tr>
+<td>11,12</td>
+<td style="text-align:right">300s retry</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right"><code>65505.241756227</code></td>
+<td style="text-align:right"><code>54811.28698719349</code></td>
+<td>Time limit; no improvement</td>
+</tr>
+</tbody>
+</table></div>
+<p>All results and logs are in <code>experiments/block-lns/</code>
+and <code>logs/block-lns/</code>.</p>
+<p>Next release blocks 3, 11, 12 together. A 600-second, 8-thread run found the numerical
+candidate <code>65257.573990387</code> but ended at status 8, with local floating-point bound
+<code>59149.21891422553</code>. Exactly rebuilding difference potentials for its binary pattern
+and independently replaying every row with Fraction arithmetic produced the current
+strict solution. The three-block run did not close, so neighborhood optimality is not claimed.</p>
+<h4 id="3-full-model-check-from-the-new-strict-point">3. Full-model check from the new strict point</h4>
+<p>A further full-model COPT run from <code>65257.573990387</code> used 600 seconds and 8 threads,
+explored 2,189 nodes, found no new incumbent and ended at status 8 with floating-point
+bound <code>33589.17979976425</code>. See
+<code>experiments/warm-from-65257/result.json</code>
+and <code>logs/warm-from-65257/</code>.</p>
+<h3 id="evidence-scope">Evidence scope</h3>
+<ul>
+<li><code>65257.573990387</code> is a strictly feasible upper bound on the original decimal MPS.</li>
+<li>The full-model COPT <code>best_bound</code> is numerical, not a strict lower-bound certificate supplied here.</li>
+<li>Pair/triple bounds apply only to neighborhoods with the other vehicle blocks fixed, not globally.</li>
+<li>Status 8 indicates a time limit, not optimality, infeasibility or neighborhood closure.</li>
+<li>The four status 1 pairs are also solver-backed restricted closures, without portable proof files.</li>
+<li>There is no global optimality proof; the instance remains <code>open</code>.</li>
+</ul>
+<h3 id="reproduction">Reproduction</h3>
+<p>Run zero-tolerance checks from the repository root:</p>
+<pre><code class="language-bash">python common/exact_mps_solution_check.py \
+  instances/neos-5266653-tugela/input/neos-5266653-tugela.mps.gz \
+  instances/neos-5266653-tugela/solutions/tugela-65257.573990387-strict.sol \
+  --tolerance 0
+
+python common/exact_mps_solution_check.py \
+  instances/neos-5266653-tugela/input/neos-5266653-tugela.mps.gz \
+  instances/neos-5266653-tugela/input/neos-5266653-tugela-official-3.sol.gz \
+  --tolerance 0
+</code></pre>
+<p>Replaying the restricted three-vehicle search requires COPT 8:</p>
+<pre><code class="language-bash">python instances/neos-5266653-tugela/experiments/copt_interleaved_block_lns.py \
+  --model instances/neos-5266653-tugela/input/neos-5266653-tugela.mps.gz \
+  --solution instances/neos-5266653-tugela/solutions/tugela-65505.241756227-strict.sol \
+  --blocks 3,11,12 --output-dir LOCAL_ARTIFACT/tugela-triple-3-11-12 \
+  --time-limit 600 --threads 8
+</code></pre>
+<p>Check the archive hashes:</p>
+<pre><code class="language-bash">(cd instances/neos-5266653-tugela &amp;&amp; sha256sum -c SHA256SUMS)
+</code></pre>
+<p><code>SHA256SUMS</code> covers every archived file in this directory except the checksum list itself.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

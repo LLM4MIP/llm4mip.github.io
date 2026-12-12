@@ -2,13 +2,13 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `analyze_structure.py` | [`MIPLIB2017/instances/graphdraw-opmanager/scripts/analyze_structure.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/graphdraw-opmanager/scripts/analyze_structure.py) (access required) |
-| `solve_compact_cpsat.py` | [`MIPLIB2017/instances/graphdraw-opmanager/scripts/solve_compact_cpsat.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/graphdraw-opmanager/scripts/solve_compact_cpsat.py) (access required) |
+| `analyze_structure.py` | [View code](https://llm4mip.github.io/instances/references/graphdraw-opmanager/analyze_structure.py) |
+| `solve_compact_cpsat.py` | [View code](https://llm4mip.github.io/instances/references/graphdraw-opmanager/solve_compact_cpsat.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/graphdraw-opmanager/README.md) (access required).
+[Instance research record](source.md)

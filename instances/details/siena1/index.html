@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>siena1 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="siena1-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>siena1</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 10449008.9</li>
+<li>Dual bound: 10219502.195349596</li>
+<li>Normalized gap: 0.0219644472357951575675277681120551060110590967</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 10341586.2</li>
+<li>Primal difference (baseline minus result): -107422.7</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 10214130.1</li>
+<li>Dual difference (result minus baseline): 5372.095349596</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Feasible; structure-specific decomposition attempts tested; global optimum open</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 10,219,502.195349596</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="siena1-experiment-archive"><code>siena1</code> experiment archive</h3>
+<p>2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations. Reviewed lower bound: <strong>approximately 10219502.195349596</strong>. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.</p>
+<h3 id="result">Result</h3>
+<p>The final outcome is a <strong>partial feasible result</strong>, not a proof of optimality or infeasibility.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Measure</th>
+<th style="text-align:right">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objective sense</td>
+<td style="text-align:right">minimize</td>
+</tr>
+<tr>
+<td>Best tolerance-verified primal bound</td>
+<td style="text-align:right"><strong>10,449,008.9</strong></td>
+</tr>
+<tr>
+<td>Best dual bound</td>
+<td style="text-align:right"><strong>10,219,502.195349596</strong></td>
+</tr>
+<tr>
+<td>Relative gap</td>
+<td style="text-align:right"><strong>0.021964447235794975</strong> (about <strong>2.19644%</strong>)</td>
+</tr>
+<tr>
+<td>Feasibility check</td>
+<td style="text-align:right">passed at tolerance <code>1e-9</code></td>
+</tr>
+<tr>
+<td>Optimality proved</td>
+<td style="text-align:right">no</td>
+</tr>
+<tr>
+<td>Infeasibility proved</td>
+<td style="text-align:right">no</td>
+</tr>
+</tbody>
+</table></div>
+<p>The best result came from Gurobi run <code>gurobi-20260903-173713-7765ec0a</code>, which stopped at a time limit after approximately 7,200 seconds. A later 6,000-second Gurobi run reproduced the same incumbent but did not improve the best dual bound.</p>
+<h3 id="experiment-overview">Experiment overview</h3>
+<p>The short generic-solver baseline used Gurobi and COPT. It ended with node-limit or time-limit statuses and produced feasible, tolerance-verified incumbents, but no proof. The research phase also attempted two custom Python methods: one completed without a checked bound or solution, and one ended with an error. Extended Gurobi runs then reduced the gap to approximately 2.19644%.</p>
+<p>All seven outcomes are retained in <code>experiments.md</code> and <code>experiments.json</code>. In particular:</p>
+<ul>
+<li><code>NODE_LIMIT</code>, <code>TIMEOUT</code>, and <code>TIME_LIMIT</code> are not optimality or infeasibility statuses.</li>
+<li>All ledgered exact-solver incumbents passed the controller check at <code>1e-9</code>.</li>
+<li>Neither custom run produced a checked incumbent in the experiment ledger.</li>
+<li>There were no strict optimal or strict infeasible runs.</li>
+</ul>
+<h3 id="reproducibility-notes">Reproducibility notes</h3>
+<p>The run stacks were Gurobi, COPT, and custom Python. Custom execution was CPU-only in a network-isolated bubblewrap sandbox with controller-enforced time, memory, file-size, and thread limits. CaDiCaL and DRAT-trim were configured capabilities but are not documented as used in the reported runs.</p>
+<p>The compressed reporting artifacts do not provide the machine/CPU identifier, solver or Python versions, exact sandbox-limit values, complete solver parameter dictionaries, custom source filenames, or random seeds. This archive leaves those fields explicitly unreported rather than guessing them. Known run limits and runtimes are documented in <code>final_report.md</code>; thread counts and log paths were controller-managed.</p>
+<h3 id="files">Files</h3>
+<ul>
+<li><code>final_report.md</code>: full outcome, run-by-run status review, methods, limitations, and recommendation</li>
+<li><code>experiments.md</code>: controller-generated experiment table</li>
+<li><code>experiments.json</code>: controller-generated machine-readable experiment ledger</li>
+<li><code>reporting_bundle.json</code>: compressed reporting metadata</li>
+<li><code>result.json</code>: controller-managed final result</li>
+</ul>
+<h3 id="recommended-continuation">Recommended continuation</h3>
+<p>If a future solving stage is authorized, reuse the verified incumbent as a warm start and prioritize strengthening the dual bound. First audit the failed custom method and preserve complete source, version, parameter, seed, machine, and sandbox metadata. Repeating the same long-run configuration is not the preferred next step because the last 6,000-second run yielded no improvement.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

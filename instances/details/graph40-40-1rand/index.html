@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>graph40-40-1rand | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="graph40-40-1rand-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>graph40-40-1rand</h1><span class="badge optimal">Optimal</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Optimal</li>
+<li>Primal bound: -9</li>
+<li>Dual bound: -9</li>
+<li>Normalized gap: 0</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: -9</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: -68.9559386</li>
+<li>Dual difference (result minus baseline): 59.9559386</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Optimal, original-MPS/CNF/LRAT certificate</p>
+<p><strong>Source credit.</strong> The primal witness is the nine-cut packing from <a href="https://miplib.zib.de/instance_details_graph40-40-1rand.html">the published MIPLIB solution</a>. LLM4MIP verified the packing on the original model.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: -9</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="verification-scope">Verification scope</h3>
+<p>Bergner, Lübbecke, and Witt reported solving their <code>40-40</code> and <code>40-80</code> random-graph cut-packing instances to optimality in 2016. The original edge lists used in their experiments were unavailable to us, so we could not verify an edge-by-edge match with the graphs encoded in the MIPLIB MPS files.</p>
+<p>MIPLIB v36 listed feasible objectives of −9 and −7. The project reconstructed the graphs directly from the original MPS files and checked the known packings of 9 and 7 edge-disjoint cuts. It independently established optimality for those MPS inputs by replaying SAT/LRAT certificates that rule out packings of 10 and 8 cuts, respectively.</p>
+<p><a href="https://www.or.rwth-aachen.de/files/research/publications/jea2016-cutpacking.pdf#page=11">Bergner et al. (2016), Section 4.1</a></p>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>verify_graph40_40_optimality.py</code></td>
+<td><a href="../../references/graph40-40-1rand/verify_graph40_40_optimality.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="graph40-40-1rand--opt---9">graph40-40-1rand — OPT = -9</h3>
+<h3 id="result">Result</h3>
+<p><strong>The original-MPS optimum is -9.</strong>  The model packs pairwise edge-disjoint
+nonempty graph cuts.  The official nine-cut witness has zero violation in all
+360,900 original rows, while a checked LRAT refutation proves that ten cuts do
+not exist.</p>
+<p>The complete chain is:</p>
+<ol>
+<li>audit all 102,600 original variables, 360,900 rows, and 1,260,900 nonzeros;</li>
+<li>recover 300 oriented edge records representing 275 distinct undirected
+edges, including 25 reversed duplicate pairs;</li>
+<li>rebuild the 3,510-variable, 25,519-clause ten-cut CNF byte-for-byte;</li>
+<li>validate the known nine-cut witness against the same encoder;</li>
+<li>check CaDiCaL's DRAT proof with <code>drat-trim</code>, convert it to LRAT, and
+independently replay 5,752 RUP lemmas and the final empty clause;</li>
+<li>re-evaluate the official -9 solution against every original MPS row.</li>
+</ol>
+<p>The proof package is under
+<code>experiments/sat-k10-20260907/</code>, and the
+one-command full-chain checker is
+<code>scripts/verify_graph40_40_optimality.py</code>.
+Gurobi is used only to read the original MPS; verification makes no optimizer
+calls.</p>
+<h3 id="why-the-reduction-is-exact">Why the reduction is exact</h3>
+<p>For each active original block, four rows force every <code>y</code> variable to be the
+XOR of the endpoint shore bits.  A block with <code>x=1</code> must cross at least one
+edge, and every edge-record capacity row permits at most one active cut to
+cross it.  Thus objective at most -10 would yield ten pairwise edge-disjoint
+nonempty cuts.</p>
+<p>Conversely, any ten such cuts populate ten original blocks; all other blocks
+are zero and each edge slack is determined by whether that record is used.
+Fixing vertex 0 outside every shore removes cut-complement symmetry, and
+strictly sorting the distinct shore bit vectors removes cut-permutation
+symmetry without losing a solution.  Reversed duplicate records impose the
+same cut condition, so collapsing them to 275 unique edges preserves
+feasibility.</p>
+<h3 id="reproduction">Reproduction</h3>
+<pre><code class="language-sh">python scripts/verify_graph40_40_optimality.py \
+  --proof-dir experiments/sat-k10-20260907 \
+  --output optimality-replay.json
+</code></pre>
+<p>Python 3 and <code>gurobipy</code> are needed for original-MPS reading.  The LRAT checker
+itself uses only the Python standard library and exact Boolean propagation.</p>
+<h3 id="key-sha-256-values">Key SHA-256 values</h3>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>compressed MPS</td>
+<td><code>faf688f36bc47c807167d167dfb9e744a8afeb7d2aeec1d75eec6bb0ea9eea6e</code></td>
+</tr>
+<tr>
+<td>official solution</td>
+<td><code>e3ce93fb9606a264028c7ee59abeabae46d19e17f646b0bf51a66de2fc3b01d5</code></td>
+</tr>
+<tr>
+<td>canonical edge list</td>
+<td><code>bedbdab73007779c9212578fc4e3ad0091a8c21f1226f0afffcd1d733eefdabb</code></td>
+</tr>
+<tr>
+<td>ten-cut CNF</td>
+<td><code>c7d0060575a5947f16f96c615ff1a2b5f7d75851457a5f87e038f4da9457c1fd</code></td>
+</tr>
+<tr>
+<td>DRAT</td>
+<td><code>2b4679e9a0df0b3e955ffbae5d8eac1778895af1036d4b48ed506f2720a84f3d</code></td>
+</tr>
+<tr>
+<td>LRAT</td>
+<td><code>89387afef5755d00a01dc601999dc2ec7d9dfefa781e4ccbca96ce3f7caeaba7</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The earlier rational clique certificate and timed-out MIP decision run remain
+archived as historical intermediate results.  See the
+<code>full investigation report</code> (<code>reports/graph40-40-1rand_investigation.md</code>).</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

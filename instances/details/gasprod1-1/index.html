@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gasprod1-1 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="gasprod1-1-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>gasprod1-1</h1><span class="badge optimal">Optimal</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Optimal</li>
+<li>Primal bound: 291.5265300348231</li>
+<li>Dual bound: 291.52653003486193</li>
+<li>Normalized gap: Not applicable</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 291.1753206178254</li>
+<li>Primal difference (baseline minus result): -0.3512094169977</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 253.271446</li>
+<li>Dual difference (result minus baseline): 38.25508403486193</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Solver numerical global optimality; not an exact arithmetic or Lean proof</p>
+<p>All4 original public vectors fail1e-9; fixed rounded integers/full original continuous repair converge to about291.5265336024; repair is not claimed as a new primal record Reported numerical lower bound marginally exceeds primal; retain numerical qualification and do not clamp source values.</p>
+<ul>
+<li>Primal validation: See original-decimal Fraction check in instance package</li>
+<li>Dual validation: Numerical global bound with structural audits; no independent exact lower-bound certificate is claimed</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="verification-scope">Verification scope</h3>
+<p>The displayed objective of 291.5265300348231 passed the study’s 10&lt;sup&gt;−9&lt;/sup&gt; original-model feasibility checks and is used in the numerical closure. The separately repaired solution has objective 291.5265336024065 and a smaller feasibility residual. The catalogue reports this case as a dual improvement and records the primal work as a numerical repair.</p>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>verify.py</code></td>
+<td><a href="../../references/gasprod1-1/verify.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="gasprod1-1--numerical-global-optimum">gasprod1-1 — numerical global optimum</h3>
+<p>The lowest serialized point passing the requested <strong>1e-9</strong> original-model checks has objective <strong>291.5265300348231</strong>. The numerical global lower bound is <strong>291.52653003486193</strong>; their signed difference is about <strong>−3.88e-11</strong>, treated as numerical zero. This is solver numerical optimality, not an exact rational optimality proof.</p>
+<p>The official best headline is approximately <strong>291.1753206</strong>. Its published vector violates an original row by <strong>9.41575e-6</strong> and therefore is not a feasible baseline under this experiment's 1e-9 requirement. All four downloaded official vectors fail that requirement. Fixing each rounded integer pattern and reoptimizing every original continuous variable produces approximately <strong>291.5265336024</strong>. The final decrease of <strong>3.56758e-6</strong> is numerical polishing; no substantive structural primal improvement is claimed.</p>
+<p>Two points are retained:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>File</th>
+<th style="text-align:right">Objective</th>
+<th style="text-align:right">Maximum row violation</th>
+<th style="text-align:right">Bound / integrality violation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>best.sol.gz</code></td>
+<td style="text-align:right">291.5265300348231</td>
+<td style="text-align:right">8.65836e-10</td>
+<td style="text-align:right">0 / 0</td>
+</tr>
+<tr>
+<td><code>robust_best.sol.gz</code></td>
+<td style="text-align:right">291.5265336024065</td>
+<td style="text-align:right">6.83778e-13</td>
+<td style="text-align:right">0 / 0</td>
+</tr>
+</tbody>
+</table></div>
+<p>Neither has exact-zero row residuals. Checks use original decimal literals and Python <code>Fraction</code> arithmetic, then compare residuals with 1e-9.</p>
+<h3 id="offline-replay">Offline replay</h3>
+<p>Python 3.10 or newer and the standard library suffice. Run without <code>-O</code> or <code>-OO</code>; optimized mode is explicitly rejected.</p>
+<pre><code class="language-sh">python verify.py
+</code></pre>
+<p>The official 838,936-byte original MPS is included under <code>input/</code>; no network or commercial solver is needed. The program checks model and solution hashes, all <strong>10,920 variables</strong>, <strong>4,053 integer domains</strong>, <strong>27,695 rows</strong>, objective sense and constant, both retained solutions, and the public ID4 tolerance discrepancy. Unknown, duplicate or nonfinite solution values fail closed. The parser's only instance-specific extension accepts the original redundant <code>BV BOUND name 1</code> syntax; its full matrix/domain/objective interpretation was independently matched to Gurobi13.</p>
+<p>It also replays the stock/product and binary-pair-cut proofs directly from the original literals. The three saved branch-model hashes and independently recorded native-model crosswalks are checked against the numerical solver results. These checks validate provenance, structural cut validity and branch coverage. They do <strong>not</strong> re-prove the solvers' branch-and-bound computations or convert a numerical optimum into an exact certificate. Fresh outputs go to ignored <code>verification_output/</code>.</p>
+<h3 id="why-the-count-representation-worked">Why the count representation worked</h3>
+<p>Fresh structural analysis identified 168 repeated blocks of 65 columns and 3,051 binary equivalence classes. Early whole-class crossover and block neighborhoods retained all original continuous recourse but repeatedly stalled with one fractional selector.</p>
+<p>Within each block, original rows encode a gated flow <code>w=q*(1-b)</code>. The production lower bound <code>q&gt;=L*a</code>, with binary <code>a,b</code> and positive literal <code>L</code>, gives two valid product inequalities. Original stock balance, nonnegative demand, a fixed-zero auxiliary and mode-dependent bounds prove stock never exceeds 610. The source audits replay those implications without a solver.</p>
+<p>The decisive representation uses the integer total <code>N=sum(b)</code> of the 168 selectors. A redundant integer variable alone was removed by presolve; explicitly separating its values removed the difficult search tail:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Full original-model branch</th>
+<th>Numerical result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>N&lt;=17</code></td>
+<td>Infeasible, COPT8.0.4</td>
+</tr>
+<tr>
+<td><code>N=18</code></td>
+<td>Optimum/bound 291.52653003486193, Gurobi13.0.3</td>
+</tr>
+<tr>
+<td><code>N&gt;=19</code></td>
+<td>Optimum/bound 342.12173426788445, COPT8.0.4</td>
+</tr>
+</tbody>
+</table></div>
+<p>These three branches cover every integer value of <code>N</code>. Every original binary domain remained free; only proved-valid stock bounds and cuts were added. Independent crosswalks cover all original variables, rows, coefficients, objective and domains, plus every added row. The count-18 Gurobi model additionally contains 45,108 independently checked binary-pair cuts. COPT independently closed count18 near 291.5265336024, consistent within numerical feasibility effects.</p>
+<h3 id="budget-failures-and-evidence-scope">Budget, failures and evidence scope</h3>
+<p>Research started at epoch 1791139186 with a 150-minute deadline at 1791148186, including analysis, unsuccessful trials, solving and final checks. Search stopped early because the complete numerical partition closed. The final primal original-model replay finished at epoch 1791143741.356732. Each research stream used seven assigned remote cores plus one local control core; remote helpers shared assigned cores. Affinity snapshots are retained and are not claimed to be a continuous scheduler trace.</p>
+<p>COPT used zero relative/absolute gaps, <code>FeasTol=IntTol=1e-9</code>, and explicit thread counts. Gurobi used zero gaps, <code>FeasibilityTol=IntFeasTol=1e-9</code>, and one thread for count18. Per-run parameter files, logs, model hashes and complete scope descriptions are authoritative.</p>
+<p>Retained failures include initial rejection of redundant BV syntax, a missing COPT version attribute in probe metadata, a Windows affinity-wrapper argument error before solving, and long mode-path searches superseded by the count representation. An automatic queue ran several individual count tests after count18 before coordination stopped it; those extra tests are recorded and are not the justification for exhaustive coverage. Time limits and interrupted searches are never treated as infeasibility.</p>
+<p><code>artifacts/research_primal.tgz</code> and <code>research_dual.tgz</code> are sanitized historical evidence, with complete transformation/omission manifests. All included numerical model, solution and parameter tokens were compared with the private originals. Sensitive metadata and unsupported binary caches were omitted. Historical sanitized scripts are reference material; the standalone <code>verify.py</code> and proof scripts are the replay entry points. This package contains the completed research evidence.</p>
+<p>The official background is production planning for an industrial gas process. Sources: <a href="https://miplib.zib.de/instance_details_gasprod1-1.html">MIPLIB instance page</a>, <a href="https://miplib.zib.de/WebData/instances/gasprod1-1.mps.gz">original model</a>, <a href="https://miplib.zib.de/downloads/solutions/gasprod1-1/4/gasprod1-1.sol.gz">published solution ID4</a>.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

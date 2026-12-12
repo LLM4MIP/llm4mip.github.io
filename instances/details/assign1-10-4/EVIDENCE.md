@@ -6,12 +6,12 @@ MIPLIB v36 already recorded the feasible value 422. The project matched the feas
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `assign1_optimality_certificate.py` | [`MIPLIB2017/instances/assign1-10-4/scripts/assign1_optimality_certificate.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/assign1-10-4/scripts/assign1_optimality_certificate.py) (access required) |
+| `assign1_optimality_certificate.py` | [View code](https://llm4mip.github.io/instances/references/assign1-10-4/assign1_optimality_certificate.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/assign1-10-4/README.md) (access required).
+[Instance research record](source.md)

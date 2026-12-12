@@ -438,7 +438,7 @@ subproblem result, not a full-instance bound. See
   `nj1`, `nj2`, and `nj3` as unresolved MIPLIB districting instances, discusses
   labeling/flow/cut formulations, symmetry, and weak LP bounds, and points to
   the authors' code at
-  <https://github.com/hamidrezavalidi/Political-Districting-to-Minimize-Cut-Edges>.
+  `hamidrezavalidi/Political-Districting-to-Minimize-Cut-Edges`.
 
 Exact input hashes are in `input/SHA256SUMS`. The archived
 `nj1.mps.gz` SHA-256 is

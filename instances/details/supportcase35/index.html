@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>supportcase35 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="supportcase35-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>supportcase35</h1><span class="badge unbounded">Unbounded</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Unbounded</li>
+<li>Primal bound: instances/supportcase35/README.md</li>
+<li>Dual bound: instances/supportcase35/README.md</li>
+<li>Normalized gap: Not applicable</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: -164208.643099287</li>
+<li>Primal difference (baseline minus result): Not applicable</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: No finite bound</li>
+<li>Dual difference (result minus baseline): Not applicable</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>See instance evidence and portable replay</p>
+<ul>
+<li>Primal validation: See original-decimal Fraction check in instance package</li>
+<li>Dual validation: Exact unboundedness</li>
+<li>Primal comparison: Unboundedness certificate</li>
+<li>Dual comparison: Unboundedness certificate</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>fresh_streaming_check.py</code></td>
+<td><a href="../../references/supportcase35/fresh_streaming_check.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>replay_unbounded.py</code></td>
+<td><a href="../../references/supportcase35/replay_unbounded.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>root_independent_original_checker.py</code></td>
+<td><a href="../../references/supportcase35/root_independent_original_checker.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>supportcase35_dual_check_ray.py</code></td>
+<td><a href="../../references/supportcase35/supportcase35_dual_check_ray.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="supportcase35--exact-unboundedness-certificate">supportcase35 — exact unboundedness certificate</h3>
+<p><strong>The frozen original MPS is unbounded below.</strong> Its extended-real infimum is
+<strong>−∞</strong>; no finite optimum or finite global lower bound exists. The ordinary
+primal–dual gap is <strong>N/A</strong>. This package contains the frozen result and its replay evidence.</p>
+<p>The supplied finite feasible example has objective <strong>−715255740</strong>. It is <strong>not
+optimal</strong>: it is one member of an arbitrarily improving feasible family.</p>
+<h3 id="source-and-scope">Source and scope</h3>
+<p>The model and all seven public solutions were downloaded afresh from
+<a href="https://miplib.zib.de/instance_details_supportcase35.html">MIPLIB</a> for this
+campaign. URLs, download time and source hashes are in <code>input/provenance.json</code>;
+numbered public files are in <code>input/public_solutions</code>. That provenance file
+retains the original download-relative filenames. The frozen HTML includes
+solution ID 7. No previous local instance research was reused.</p>
+<p>This conclusion uses the <strong>literal decimal coefficients of the original MPS</strong>,
+without rounding coefficients or substituting a nearby model. The model has
+12941 variables, 6334 rows and 576 integer variables. The fresh Gurobi 13 native
+crosswalk agrees with the independently parsed matrix, objective and domains.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Artifact</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Decompressed original MPS</td>
+<td><code>da6e61781865b84b8c605e6d23f49f440a06f22aca5e38a78bf6cb9166cf5fc2</code></td>
+</tr>
+<tr>
+<td><code>input/supportcase35.mps.gz</code></td>
+<td><code>caa88d02c7d522fc91c508242259637901d7fa404ca67e262b54563f7f8ef43d</code></td>
+</tr>
+<tr>
+<td><code>solutions/finite_example.sol</code> (canonical ASCII/LF)</td>
+<td><code>57b9cb720459a8daacb16ceb191a420ef1434e58a8104aed277118d75171b1b0</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The prior CRLF serialization had a different hash; the correction is documented
+in <code>reports/primal_serialization_correction.json</code>. The mathematical vector is
+unchanged. All final references use the LF hash above.</p>
+<h3 id="exact-proof">Exact proof</h3>
+<p>The all-zero vector is feasible. Let direction <code>d</code> equal 1 on
+<code>x1459, x7818, x7838, x7858, x12199</code> and 0 elsewhere. These five variables are
+continuous, nonnegative and have no upper bound. All integer directions are 0.
+Their original constraint columns cancel, so <strong>Ad = 0 in every original row</strong>.
+Thus <code>x(λ) = λd</code> is feasible for every real <code>λ ≥ 0</code>.</p>
+<p>The exact objective slope is</p>
+<pre><code class="language-text">−19.5 + 3 × 6.49999976158142
+= −0.00000071525574
+= −35762787 / 50000000000000 &lt; 0.
+</code></pre>
+<p>The supplied example uses <code>λ = 10^15</code>, giving objective <code>−715255740</code>. Its full
+serialized vector has exactly zero row, bound and integrality violation.
+Three independently implemented original-source checks were recorded; the
+portable replay includes an independent rational ray checker and the exact
+streaming feasibility checker.</p>
+<h3 id="reproduce-without-a-solver">Reproduce without a solver</h3>
+<p>Requirements: Python 3 standard library only. From this package directory:</p>
+<pre><code class="language-sh">python scripts/replay_unbounded.py
+</code></pre>
+<p>This verifies all three frozen input hashes, checks the finite example and zero
+base against the original model, proves the ray conditions from original MPS
+literals, and re-audits all seven public vectors. Results go to <code>replay_output/</code>,
+leaving the frozen package reports intact. A successful run prints <code>passed: true</code>
+and <code>conclusion: unbounded_below</code>. Do not run Python with <code>-O</code>: the independent
+ray checker uses assertions for proof obligations.</p>
+<p>The actual successful preparation run is preserved in
+<code>reports/frozen_replay/summary.json</code>, with detailed per-row ray checks and exact
+feasibility reports. It was run on one allocated remote core, without a solver.</p>
+<p>Individual commands, after creating an output directory, are:</p>
+<pre><code class="language-sh">python scripts/supportcase35_dual_check_ray.py input/supportcase35.mps.gz replay_output/ray
+python scripts/fresh_streaming_check.py input/supportcase35.mps.gz solutions/finite_example.sol --out replay_output/finite.json --expected-model-sha256 da6e61781865b84b8c605e6d23f49f440a06f22aca5e38a78bf6cb9166cf5fc2 --expected-compressed-sha256 caa88d02c7d522fc91c508242259637901d7fa404ca67e262b54563f7f8ef43d --expected-solution-sha256 57b9cb720459a8daacb16ceb191a420ef1434e58a8104aed277118d75171b1b0
+</code></pre>
+<h3 id="public-solutions-and-numerical-solver-evidence">Public solutions and numerical solver evidence</h3>
+<p>At absolute row/bound/integrality tolerance <code>1e−9</code>, public IDs <strong>1, 3, 4, 5, 7</strong>
+pass; IDs <strong>2 and 6 fail</strong>. IDs <strong>1, 4, 5</strong> have exactly zero violations.
+Latest ID 7 passes tolerance but is not exact-zero. Its objective recomputed
+from literal source decimals is approximately <strong>−448327.525610868</strong>, differing
+from its reported headline <strong>−448327.524278849</strong>. The exact fractions and all
+violations are preserved in the replay and baseline reports.</p>
+<p>COPT 8.0.4 independently terminated with <strong>numerical status 3</strong>, reported as
+unbounded in its log. Its <code>−1e30</code> objective/bound fields are solver infinity
+sentinels, <strong>not finite optima or accepted finite global bounds</strong>. This numerical
+status is supporting evidence; the rational recession certificate establishes
+the exact conclusion. Actual solver parameters and a redacted log are in <code>logs/</code>.</p>
+<h3 id="package-evidence-and-limitations">Package evidence and limitations</h3>
+<ul>
+<li><code>reports/native/</code>: original-model Gurobi crosswalk and the streaming checker's
+native synthetic crosswalk and scope. Synthetic probes cover ranges, objective
+constants, negative bounds and integer-marker defaults. Ambiguous or unsupported
+MPS constructs are rejected rather than guessed.</li>
+<li><code>reports/</code>: original independent certificates, public baseline audits, solver
+interpretation, and the new complete replay. Historical report hashes refer to
+their original source artifacts; <code>artifacts/source_provenance.json</code> explicitly
+maps original to published bytes when redaction or formatting changed them.</li>
+<li><code>scripts/</code>: checking implementations copied byte-for-byte, plus the new portable
+orchestration wrapper. No solver installation or license is needed for replay.</li>
+<li><code>artifacts/root_independent_original_checker.py</code>: preserved third checker source
+with its original campaign-relative paths, for provenance rather than the portable
+command. <code>artifacts/manifest.json</code> covers every frozen package file except itself.</li>
+</ul>
+<p>Public log copies omit license/machine metadata and private runtime paths.
+Original research files and the unsanitized archive remain unchanged outside
+this package. The streaming checker uses exact rational arithmetic and retains
+O(rows + variables + serialized solution) state; this package makes no
+large-instance runtime or memory benchmark claim. Its documented parser scope
+is narrower than arbitrary MPS dialects, and it has been actually replayed on
+this frozen instance.</p>
+<p>Historical primal/dual research logs and unsuccessful routes are available as sanitized research archives (<code>artifacts/RESEARCH_ARCHIVES.md</code>), with raw-source hashes and complete transformation/omission records. These historical copies are separate from the portable replay entry point.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

@@ -42,19 +42,28 @@
     wrap.className = "result-links";
     const summary = document.createElement("a");
     summary.className = "button small";
-    summary.href = record.summary;
-    summary.textContent = "Summary.md";
+    const page = `details/${encodeURIComponent(record.instance)}/`;
+    summary.href = page;
+    summary.textContent = "Summary";
     const archive = document.createElement("a");
     archive.className = "button small";
     archive.href = record.archive;
     archive.download = "";
     archive.textContent = `Result bundle · ${formatBytes(record.archiveBytes)}`;
     wrap.append(summary);
+    if (record.evidence) {
+      const evidence = document.createElement("a");
+      evidence.className = "button small";
+      evidence.href = page + "#evidence";
+      evidence.textContent = "Evidence";
+      wrap.append(evidence);
+    }
     if (record.sourceUrl?.startsWith("https://llm4mip.github.io/")) {
       const source = document.createElement("a");
       source.className = "button small";
-      source.href = new URL(record.sourceUrl).pathname;
-      source.textContent = "Source record";
+      const hasSource = record.sourceUrl.endsWith("/source.md");
+      source.href = page + (hasSource ? "#source" : "#record");
+      source.textContent = hasSource ? "Source record" : "Research record";
       wrap.append(source);
     }
     wrap.append(archive);
@@ -81,7 +90,11 @@
     body.replaceChildren();
     visible.forEach(record => {
       const row = document.createElement("tr");
-      const name = cell(record.instance, "instance-name");
+      const name = cell("", "instance-name");
+      const link = document.createElement("a");
+      link.href = `details/${encodeURIComponent(record.instance)}/`;
+      link.textContent = record.instance;
+      name.append(link);
       const statusCell = document.createElement("td");
       const badge = document.createElement("span");
       badge.className = `badge ${record.status}`;

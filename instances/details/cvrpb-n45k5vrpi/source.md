@@ -1,6 +1,6 @@
 # cvrpb-n45k5vrpi: incumbent 751 and a closed optimality argument
 
-2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations (`../../docs/dual-bound-audit-2026-09-14/cases/cvrpb-n45k5vrpi.zh.md`). Reviewed lower bound: **751**. Historical K>=6 exclusion remains INFEASIBLE; the later 60-second local replay was TIME_LIMIT, not a second successful exclusion. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations. Reviewed lower bound: **751**. Historical K>=6 exclusion remains INFEASIBLE; the later 60-second local replay was TIME_LIMIT, not a second successful exclusion. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 ## Result
 

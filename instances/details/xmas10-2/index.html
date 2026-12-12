@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>xmas10-2 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="xmas10-2-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>xmas10-2</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: -497</li>
+<li>Dual bound: -515</li>
+<li>Normalized gap: 0.0349514563106796116504854368932038834951456311</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: -497</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: -515.926191</li>
+<li>Dual difference (result minus baseline): 0.926191</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Best known path reproduced; extensive cell-projection/LNS search; global optimum open</p>
+<p><strong>Source credit.</strong> The 497-cell path was seeded from <a href="https://miplib.zib.de/downloads/solutions/xmas10-2/3/xmas10-2.sol.gz">DeepMind, MIPLIB solution 3</a>. LLM4MIP reconstructed the continuous flow and rechecked the complete MPS solution.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 511 cells official; 515 study solver</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+<ul>
+<li><a href="../../references/xmas10-2/extract_grid.py" data-preview="">Grid structure extraction</a></li>
+</ul>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<p>Status: <strong>best known feasible value reproduced; global optimum still open</strong>.</p>
+<p>The audited path has 497 selected cells (MPS objective <strong>-497</strong>). No longer
+path was found, and the official cardinality interval remains 497--511.</p>
+<p><a href="https://miplib.zib.de/instance_details_xmas10-2.html">MIPLIB instance page</a></p>
+<h3 id="exact-projection">Exact projection</h3>
+<p>The formulation encodes a 30-by-30 grid puzzle using 900 binary cell variables
+and 7,200 continuous flow variables. Exact row inspection recovered:</p>
+<ul>
+<li>841 constraints forbidding a fully selected 2-by-2 square;</li>
+<li>898 lower and 898 upper local-degree constraints;</li>
+<li>two fixed path endpoints, <code>C0</code> and <code>C899</code>; and</li>
+<li>192 cells fixed to zero or one as puzzle clues.</li>
+</ul>
+<p>The 7,200 artificial flow variables were removed to obtain a cell-only search.
+Connectivity was enforced by lazy component/cycle cuts. A selected-cell pattern
+was accepted only after reconstruction in the original continuous-flow
+subsystem and a full original-model audit.</p>
+<p>The exact projection retained all 2,663 cell-only rows. After 1,739.7 seconds,
+it still had a 497-cell path and numerical upper bound 515; the official 511
+bound is stronger. The reconstructed original solution has zero row and bound
+violations.</p>
+<h3 id="solver-free-neighborhood-search">Solver-free neighborhood search</h3>
+<p>A separate rectangular row-mask search exhaustively replaced path segments in
+prioritized windows while enforcing the clues, exact degrees, crossing 2-by-2
+constraints, and a final global path audit. In 1,200 seconds it attempted 795
+windows, exhausted 793, visited 2,129,396 backtracking nodes, and found no
+improvement. This is strong local evidence, not a global certificate.</p>
+<p>Scripts are under <code>scripts/</code>, structured outputs under <code>artifacts/</code>, raw traces
+under <code>logs/</code>, and the reconstructed witness under <code>solutions/</code>.</p>
+<p>This was a five-turn direct-API investigation using 92,788 tokens. Raw API
+conversations and credentials are excluded.</p>
+<p>SHA-256:</p>
+<ul>
+<li>MPS: <code>6D47C225FCEF5745DB70FD0F6ADBEAFC6A0B23F6EDBD253BE895C16042E5EE45</code></li>
+<li>public solution: <code>26D107B9B6149D7F1A733962106C8DFDDA07A59A15ECBAAA37807F92BA5687C2</code></li>
+<li>reconstructed solution: <code>48CC5DA9738F2CD1B2BC22C05B97D711BAFCE8D0DD4B6A5F73450672AEEA2398</code></li>
+</ul>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

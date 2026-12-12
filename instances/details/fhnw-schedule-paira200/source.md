@@ -1,6 +1,6 @@
 # fhnw-schedule-paira200 — solver-verified OPT = -19.369961204645204
 
-2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations (`../../docs/dual-bound-audit-2026-09-14/cases/fhnw-schedule-paira200.zh.md`). Reviewed lower bound: **-19.36996120464520581**. Use this exact certified decimal; superseded floating-point headline digits below are historical. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations. Reviewed lower bound: **-19.36996120464520581**. Use this exact certified decimal; superseded floating-point headline digits below are historical. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 Official MIPLIB page: <https://miplib.zib.de/instance_details_fhnw-schedule-paira200.html>
 
@@ -50,8 +50,6 @@ maximum original-row violation `2.842e-14`, and no violation above `1e-9`.
 - `artifacts/independent-proof-rerun.json`
   records the second solver path.
 - `solutions/global-optimal.sol` is the final witness.
-- `reports/deep-study-2026-09-08.zh.md` is the
-  detailed Chinese report.
 
 The scripts require Gurobi. A fresh proof-model build may use the archived
 optimal solution as the MIP start:

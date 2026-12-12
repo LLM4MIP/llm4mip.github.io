@@ -1,6 +1,6 @@
 # `circ10-3`
 
-2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations (`../../docs/dual-bound-audit-2026-09-14/cases/circ10-3.zh.md`). Reviewed lower bound: **242**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations. Reviewed lower bound: **242**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 ## Result
 

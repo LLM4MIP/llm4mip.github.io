@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>neos-3695882-vesdre | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="neos-3695882-vesdre-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>neos-3695882-vesdre</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 518.5</li>
+<li>Dual bound: 517.4</li>
+<li>Normalized gap: 0.00212150433944069431051108968177434908389585342</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 518.3505480226543</li>
+<li>Primal difference (baseline minus result): -0.1494519773457</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: -7522.4774</li>
+<li>Dual difference (result minus baseline): 8039.8774</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Complete exact integer DP with source mapping and valid optimum-lattice rounding</p>
+<p><strong>Source credit.</strong> The primal witness comes from rounding the route choices in <a href="https://miplib.zib.de/instance_details_neos-3695882-vesdre.html">the published MIPLIB solution</a> and repairing the continuous variables.</p>
+<ul>
+<li>Primal validation: See original-decimal Fraction check in instance package</li>
+<li>Dual validation: Exact integer/rational certificate or complete DP replay</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>verify.py</code></td>
+<td><a href="../../references/neos-3695882-vesdre/primal/verify.py" data-preview="">Primal script</a></td>
+</tr>
+<tr>
+<td><code>verify.py</code></td>
+<td><a href="../../references/neos-3695882-vesdre/verify.py" data-preview="">Main script</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<p>The final strictly feasible primal objective is <strong>518.5</strong>, and the independently replayable exact global lower bound is <strong>517.4</strong>. The remaining relative gap is <strong>0.212150433%</strong>. Optimality is not established, and this campaign did not improve the strictly repaired public starting point.</p>
+<p>The official best-reported value, approximately 518.0526087, comes from a vector that fails the requested 1e-9 integrality tolerance. Rounded route choices with continuous repair give 518.5. Our selected integer-tenths time reconstruction satisfies every original decimal coefficient and bound with <strong>exactly zero</strong> rational violations. This explains the difference from the public headline; the repaired value is not claimed as a new primal improvement. See primal evidence (<code>primal/README.md</code>).</p>
+<p>The original model has 6,135 variables and 191,504 rows. A complete source audit identifies five depot-to-terminal routes, 34 customers, positive durations, time windows, and per-route capacity 25. The exact dual proof prices a relaxation containing every elementary feasible route, tracks seven distinguished customers and valid route partitions, and uses integer dynamic programming with time-span dominance. Complete pricing gives 517.3714284 before valid rounding to the 0.1 objective lattice. See the proof (<code>dual/proof.md</code>) and certificate manifest (<code>dual/certificate/pricing_manifest.json</code>).</p>
+<p>Primal research included continuous repair, route exchanges, multi-route neighborhoods, exact subset routing, finite route-pool recombination, population search and complete-model optimization. None produced a better strictly validated point. Finite route-pool bounds and fixed-neighborhood optima are not reported as global bounds. Final COPT and Gurobi searches on the independently crosschecked complete strengthened model retained the 518.5 incumbent and inherited the exact 517.4 lower bound.</p>
+<h3 id="reproduce">Reproduce</h3>
+<p>Use Python 3 and a C++17 compiler on Linux. No commercial solver is required for saved feasibility and exact dual verification:</p>
+<pre><code class="language-sh">python verify.py --threads 7 --cpus 0,1,2,3,4,5,6
+</code></pre>
+<p>Choose CPU identifiers available to the process. The top-level command checks every published file hash, checks the original primal vector, reconstructs every original row and every strengthened-model row, and reruns complete travel pricing plus all 55 complete span-pricing cases. Ordinary Python execution is required; optimized <code>-O</code> mode is rejected. For primal checking alone, run <code>python primal/verify.py</code>. Generated output is written separately from frozen evidence.</p>
+<p>Original decompressed MPS SHA256: <code>76edcc47cf037cdc0f2e9d4b255e91e334eb93b6ca5e7747ba2aa60d21fadc7d</code>.</p>
+<p>Research archives retain actual solver parameters, logs, failed trials and intermediate evidence. Their internal transformation manifests disclose omitted binaries, vendor files and large generated artifacts. Original numerical tokens in retained model, parameter and solution files are unchanged; the standalone portable checker is the executable reproduction entry point. Private full archives remain separate from sanitized research archives.</p>
+<p>Each stream had an eight-physical-core allocation including helpers. Sustained numerical workers were pinned. Short control/transfer helpers were not continuously audited, so uninterrupted historical compliance is not asserted. The campaign-level interruption and missed reporting intervals are disclosed in the campaign report (<code>../../studies/primal-dual10-fresh-next-20261004/README.md</code>).</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

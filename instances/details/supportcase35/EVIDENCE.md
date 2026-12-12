@@ -2,15 +2,15 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `fresh_streaming_check.py` | [`MIPLIB2017/instances/supportcase35/scripts/fresh_streaming_check.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/supportcase35/scripts/fresh_streaming_check.py) (access required) |
-| `replay_unbounded.py` | [`MIPLIB2017/instances/supportcase35/scripts/replay_unbounded.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/supportcase35/scripts/replay_unbounded.py) (access required) |
-| `root_independent_original_checker.py` | [`MIPLIB2017/instances/supportcase35/artifacts/root_independent_original_checker.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/supportcase35/artifacts/root_independent_original_checker.py) (access required) |
-| `supportcase35_dual_check_ray.py` | [`MIPLIB2017/instances/supportcase35/scripts/supportcase35_dual_check_ray.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/supportcase35/scripts/supportcase35_dual_check_ray.py) (access required) |
+| `fresh_streaming_check.py` | [View code](https://llm4mip.github.io/instances/references/supportcase35/fresh_streaming_check.py) |
+| `replay_unbounded.py` | [View code](https://llm4mip.github.io/instances/references/supportcase35/replay_unbounded.py) |
+| `root_independent_original_checker.py` | [View code](https://llm4mip.github.io/instances/references/supportcase35/root_independent_original_checker.py) |
+| `supportcase35_dual_check_ray.py` | [View code](https://llm4mip.github.io/instances/references/supportcase35/supportcase35_dual_check_ray.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/supportcase35/README.md) (access required).
+[Instance research record](source.md)

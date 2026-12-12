@@ -8,12 +8,12 @@ Heinlein et al. proved that the maximum code size is 257. This gives a lower bou
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `verify_geometry.py` | [`MIPLIB2017/instances/a2864-99blp/scripts/verify_geometry.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/a2864-99blp/scripts/verify_geometry.py) (access required) |
+| `verify_geometry.py` | [View code](https://llm4mip.github.io/instances/references/a2864-99blp/verify_geometry.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/a2864-99blp/README.md) (access required).
+[Instance research record](source.md)

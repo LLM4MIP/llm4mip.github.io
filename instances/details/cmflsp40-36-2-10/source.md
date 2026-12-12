@@ -1,6 +1,6 @@
 # cmflsp40-36-2-10 — strict incumbent and 985 exact neighborhoods
 
-2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations (`../../docs/dual-bound-audit-2026-09-14/cases/cmflsp40-36-2-10.zh.md`). Reviewed lower bound: **approximately 65928415.306808524**. Numerical support is accepted with the missing original global runner noted. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations. Reviewed lower bound: **approximately 65928415.306808524**. Numerical support is accepted with the missing original global runner noted. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 Official MIPLIB page: <https://miplib.zib.de/instance_details_cmflsp40-36-2-10.html>
 
@@ -47,9 +47,7 @@ proof.  A 600-second fixed-family search ended with gap `0.0194%`; a
 1,200-second global run ended with bound `65,928,415.30680852` and gap
 `0.7883%`.
 
-The complete report is
-`reports/deep-study-2026-09-08.zh.md`, and the
-aggregated trials are archived in
+The aggregated trials are archived in
 `artifacts/all-item-pairs-900s.json` and
 `artifacts/period-neighborhoods-900s.json`.
 

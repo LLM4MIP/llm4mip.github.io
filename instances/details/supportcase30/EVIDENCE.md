@@ -2,14 +2,14 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `analyze_structure.py` | [`MIPLIB2017/instances/supportcase30/scripts/analyze_structure.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/supportcase30/scripts/analyze_structure.py) (access required) |
-| `make_local_branch_lp.py` | [`MIPLIB2017/instances/supportcase30/scripts/make_local_branch_lp.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/supportcase30/scripts/make_local_branch_lp.py) (access required) |
-| `supportcase30_search.py` | [`MIPLIB2017/instances/supportcase30/scripts/supportcase30_search.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/supportcase30/scripts/supportcase30_search.py) (access required) |
+| `analyze_structure.py` | [View code](https://llm4mip.github.io/instances/references/supportcase30/analyze_structure.py) |
+| `make_local_branch_lp.py` | [View code](https://llm4mip.github.io/instances/references/supportcase30/make_local_branch_lp.py) |
+| `supportcase30_search.py` | [View code](https://llm4mip.github.io/instances/references/supportcase30/supportcase30_search.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/supportcase30/README.md) (access required).
+[Instance research record](source.md)

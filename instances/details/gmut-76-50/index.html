@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gmut-76-50 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="gmut-76-50-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>gmut-76-50</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: -14171397.8275</li>
+<li>Dual bound: no new certified global bound</li>
+<li>Normalized gap: Not applicable</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: -14171893.7789212</li>
+<li>Primal difference (baseline minus result): -495.9514212</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: -14173526.5</li>
+<li>Dual difference (result minus baseline): Not applicable</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Public lower-looking witness is nonintegral; no incumbent improvement claimed</p>
+<p><strong>Source credit.</strong> The retained primal witness is <a href="https://miplib.zib.de/downloads/solutions/gmut-76-50/1/gmut-76-50.sol.gz">MIPLIB solution 1</a>, rechecked against the original model.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: no new certified global bound</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: No final dual archived</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+<ul>
+<li><a href="../../references/gmut-76-50/forensic_structure.py" data-preview="">Model structure audit</a></li>
+</ul>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="gmut-76-50"><code>gmut-76-50</code></h3>
+<h3 id="result">Result</h3>
+<p>The timber-harvest scheduling instance remains open. This study found neither
+a new strict incumbent nor a new global bound. The best rigorously validated
+integer witness retained here is public solution 1, with recomputed objective</p>
+<pre><code class="language-text">-14171397.8275
+</code></pre>
+<p>Public solution 2 reports the better value <code>-14171893.7789212</code>, but eleven of
+its binary values are about <code>9.5e-6</code> away from integers. Rounding them and
+recomputing the six aggregate harvest variables leaves the first lower-flow
+constraint violated by approximately <code>0.065235</code>. It is therefore not treated
+as a strict integer incumbent.</p>
+<h3 id="structural-work">Structural work</h3>
+<p>Read-only MPS inspection recovered a seven-period generalized-management-unit
+area-restriction model, including 300 base-unit packing rows, 2,269
+period-specific adjacency rows, six harvest-volume equalities, ten temporal
+smoothing inequalities, and one terminal age constraint. Three custom methods
+were executed without general-purpose optimization:</p>
+<ul>
+<li>exact enumeration of 1,035 one-to-three-column exchanges around the rounded support;</li>
+<li>exact support-difference component analysis between the two public solutions;</li>
+<li>a bounded packing-preserving spatial ejection-chain beam.</li>
+</ul>
+<p>None yielded a better strict witness. The support difference contains 216
+columns in one conflict-connected component, so the attractive near-integral
+point is not repairable as a collection of independent small changes. These
+failed neighborhoods are diagnostic evidence, not a lower bound or proof.</p>
+<h3 id="evidence-boundary">Evidence boundary</h3>
+<p>Gurobi was used only to parse and audit the model; <code>optimize()</code> and <code>presolve()</code>
+were not called. No optimality claim is made. The file
+<code>solutions/public2-rounded-recomputed.sol</code> is deliberately retained as a
+<strong>failed candidate</strong>, not a feasible solution; its infeasibility is documented
+by the corresponding audit artifacts and full report.</p>
+<h3 id="provenance">Provenance</h3>
+<ul>
+<li><a href="https://miplib.zib.de/instance_details_gmut-76-50.html">MIPLIB instance page</a></li>
+<li>Original MPS SHA-256:
+<code>cc5a3eb49c5c896b819424770c19d7e4aba0f31dd89abd170eb9bafce047aede</code></li>
+<li>Research date: 2026-09-09</li>
+<li>Research effort: 60 minutes; generic solver optimization: 0 minutes</li>
+</ul>
+<h3 id="contents">Contents</h3>
+<ul>
+<li><code>reports/final_report.md</code>: full result and method discussion</li>
+<li><code>reports/effort_ledger.md</code>: experiment accounting</li>
+<li><code>sources/official_background.md</code>: forestry background and references</li>
+<li><code>artifacts/audit_public_1.json</code>: strict incumbent audit</li>
+<li><code>artifacts/audit_public_2.json</code>: fractional public-solution audit</li>
+<li><code>artifacts/api_local_exchange.json</code>: bounded exchange outcomes</li>
+<li><code>artifacts/api_support_difference.json</code>: exact component analysis</li>
+<li><code>artifacts/api_spatial_beam.json</code>: bounded spatial search diagnostics</li>
+<li><code>scripts/</code>: read-only structure, audit, and custom-search implementations</li>
+</ul>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

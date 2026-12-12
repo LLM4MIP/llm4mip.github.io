@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>neos-3634244-kauru | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="neos-3634244-kauru-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>neos-3634244-kauru</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 1398.0156859</li>
+<li>Dual bound: no new certified global bound</li>
+<li>Normalized gap: Not applicable</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 1398.014670518538</li>
+<li>Primal difference (baseline minus result): -0.001015381462</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 239.044636</li>
+<li>Dual difference (result minus baseline): Not applicable</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Equitable-minimax-clustering recovery; no incumbent improvement claimed</p>
+<p><strong>Source credit.</strong> The primal witness is reconstructed from <a href="https://miplib.zib.de/instance_details_neos-3634244-kauru.html">the published MIPLIB solution</a> and checked against the untouched MPS.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: no new certified global bound</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: No final dual archived</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>kauru_exact_v2.py</code></td>
+<td><a href="../../references/neos-3634244-kauru/kauru_exact_v2.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>kauru_sat.py</code></td>
+<td><a href="../../references/neos-3634244-kauru/kauru_sat.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="neos-3634244-kauru"><code>neos-3634244-kauru</code></h3>
+<h3 id="result">Result</h3>
+<p>Status: <strong>open; strict feasible solution reconstructed</strong>.</p>
+<p>A strictly integral solution of objective <strong>1398.0156859</strong> was reconstructed
+from the public incumbent and checked against all 761,450 rows of the untouched
+MPS with zero bound, integrality, and row violation. The established statement
+is therefore</p>
+<pre><code class="language-text">OPT &lt;= 1398.0156859.
+</code></pre>
+<p>No new global lower bound or optimality certificate was obtained. In
+particular, the lower-threshold search at <code>1397.4872804</code> did not terminate.</p>
+<p><a href="https://miplib.zib.de/instance_details_neos-3634244-kauru.html">MIPLIB instance page</a></p>
+<h3 id="recovered-structure-and-methods">Recovered structure and methods</h3>
+<p>The problem is an equitable minimax clustering instance: assign 175 entities
+to 25 interchangeable clusters of exactly seven and minimize the largest of
+two directed costs for any co-clustered pair. At threshold <code>1397.4872804</code>, it
+is a 25-coloring of a 175-vertex conflict graph with 7,725 edges.</p>
+<p>Two custom exact routes were executed without generic MIP optimization:</p>
+<ol>
+<li>A restricted-growth canonical coloring search removed the 25! cluster-label
+symmetry and explored 700,000 nodes in 568.3 seconds. Its partial trace is
+not a certificate.</li>
+<li>An exact-cover route enumerated more than five million independent
+seven-sets in about 11 seconds and hit its memory guard, showing that
+explicit column materialization is unsuitable here.</li>
+</ol>
+<h3 id="evidence-1">Evidence</h3>
+<ul>
+<li><code>solutions/rounded-public-strict.sol</code>
+is the accepted solution.</li>
+<li><code>artifacts/rounded-public-strict.audit.json</code>
+is its complete original-MPS audit.</li>
+<li><code>structure/recovered_model.json</code> records
+the verified clustering reconstruction and all pair costs.</li>
+<li><code>scripts/kauru_exact_v2.py</code> and
+<code>scripts/kauru_sat.py</code> implement the two custom routes.</li>
+<li><code>reports/final_report.md</code> and
+<code>logs/run-summary.md</code> document the run.</li>
+</ul>
+<p>The incomplete <code>.proof.tmp</code>, raw API exchanges, and runtime session files are
+intentionally omitted. They establish no result.</p>
+<p>SHA-256:</p>
+<ul>
+<li>MPS: <code>E805D533F2216A6BA683E186B730C517CBD22425F730077D51269CA9C03AD87F</code></li>
+<li>strict solution: <code>596F7BBE42169478855F35DD48C9BE132ABB7CA9C71245AC9AD4F0A42CAF80AD</code></li>
+</ul>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

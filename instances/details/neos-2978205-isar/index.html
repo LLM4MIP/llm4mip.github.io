@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>neos-2978205-isar | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="neos-2978205-isar-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>neos-2978205-isar</h1><span class="badge optimal">Optimal</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Optimal</li>
+<li>Primal bound: -11.925808687</li>
+<li>Dual bound: -11.925808687</li>
+<li>Normalized gap: 0</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: -11.92580869</li>
+<li>Primal difference (baseline minus result): -3E-9</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: -11.9872276</li>
+<li>Dual difference (result minus baseline): 0.061418913</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Optimal, computational global conclusion; exact symmetry quotient and lift with no portable formal lower-bound trace</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: -11.925808687</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>analyze_lagrangian.py</code></td>
+<td><a href="../../references/neos-2978205-isar/analyze_lagrangian.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>solve_aggregated.py</code></td>
+<td><a href="../../references/neos-2978205-isar/solve_aggregated.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="neos-2978205-isar"><code>neos-2978205-isar</code></h3>
+<h3 id="result">Result</h3>
+<p>This study obtained the computational global conclusion</p>
+<pre><code class="language-text">OPT = -11.925808687
+</code></pre>
+<p>which matches the public incumbent. The original MPS is an assignment/facility-
+selection model with 320 binary selectors and 103,680 continuous assignment
+variables. Exact coefficient comparison collapses the 320 selector columns to
+40 cost types, each appearing once in each of eight selector groups. A
+Gale--Ryser margin condition makes the resulting 40-type quotient equivalent to
+the original model.</p>
+<p>Gurobi solved that exact quotient at the root with equal primal and dual values.
+The quotient solution was then lifted constructively, and an independent audit
+of the lifted solution found zero row, bound, and integrality violation in the
+original 104,000-variable MPS.</p>
+<h3 id="evidence-boundary">Evidence boundary</h3>
+<p>The conclusion is based on the executable exact quotient/mapping argument,
+the quotient solver result, the deterministic lift, and the independent
+original-MPS audit. It is <strong>not</strong> a portable formal proof trace from a
+proof-producing solver or proof assistant. Reproduction therefore still relies
+on the stated quotient equivalence and on Gurobi's global solve of that quotient.
+It does not rely on fixing the incumbent or adding an assumed objective cutoff.</p>
+<p>The generated uncompressed quotient MPS is intentionally omitted because it is
+fully regenerable by the published script. The compact mapping certificate,
+solver records, lifted solutions, and independent audit are retained.</p>
+<h3 id="provenance">Provenance</h3>
+<ul>
+<li><a href="https://miplib.zib.de/instance_details_neos-2978205-isar.html">MIPLIB instance page</a></li>
+<li>Original MPS SHA-256:
+<code>4022931069021dc2667b4decb8a84bfcd42925c3e55386550402980205c938b9</code></li>
+<li>Research date: 2026-09-09</li>
+<li>Research model: <code>LLM</code>, used for bounded structural design and review</li>
+<li>Generic MIP optimization: approximately 0.565 seconds across two quotient runs</li>
+</ul>
+<h3 id="reproduction">Reproduction</h3>
+<p>From this instance directory, with Gurobi, NumPy, and SciPy available:</p>
+<pre><code class="language-powershell">python .\scripts\analyze_lagrangian.py `
+  .\input\neos-2978205-isar.mps.gz `
+  .\input\neos-2978205-isar.public.sol.gz `
+  .\artifacts\main_lagrangian.recheck.json --iterations 100000
+
+python .\scripts\solve_aggregated.py `
+  .\input\neos-2978205-isar.mps.gz `
+  .\input\neos-2978205-isar.public.sol.gz `
+  .\artifacts\aggregated_solve.recheck.json `
+  .\solutions\aggregated_lifted.recheck.sol.gz `
+  .\logs\aggregated_gurobi_recheck.log --time-limit 600
+</code></pre>
+<p>The second command validates the 40-type and group-transversal assumptions
+before building the quotient.</p>
+<h3 id="contents">Contents</h3>
+<ul>
+<li><code>reports/final_report.md</code>: full derivation and results</li>
+<li><code>reports/effort_ledger.md</code>: wall-time, API, and solver accounting</li>
+<li><code>sources/sources.md</code>: authoritative sources and sibling control</li>
+<li><code>artifacts/mapping_certificate.npz</code>: parsed type mapping</li>
+<li><code>artifacts/aggregated_solve.json</code>: quotient solve and lift record</li>
+<li><code>artifacts/independent_solution_audit.json</code>: original-MPS audit</li>
+<li><code>solutions/aggregated_lifted.sol.gz</code>: lifted witness</li>
+<li><code>logs/aggregated_gurobi_repro.log</code>: reproducibility solver log</li>
+</ul>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

@@ -166,7 +166,6 @@ python .\instances\liu\scripts\placement_to_mps_solution.py `
 ```
 
 The two CP-SAT scripts require OR-Tools.  See `scripts/`,
-`solutions/`, `artifacts/`, `logs/`, and
-the full Chinese report (`reports/liu-study.md`).  The exact commands added for
+`solutions/`, `artifacts/`, and `logs/`.  The exact commands added for
 the target-1080 follow-up are recorded in
 `experiments/critical-geometry-20260907/README.md`.

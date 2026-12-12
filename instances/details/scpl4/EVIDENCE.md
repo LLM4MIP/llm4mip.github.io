@@ -2,17 +2,17 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `dominance_reduce.py` | [`MIPLIB2017/instances/scpl4/scripts/dominance_reduce.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/scpl4/scripts/dominance_reduce.py) (access required) |
-| `exact_setcover_bnb.py` | [`MIPLIB2017/instances/scpl4/scripts/exact_setcover_bnb.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/scpl4/scripts/exact_setcover_bnb.py) (access required) |
-| `run_copt_reduced.py` | [`MIPLIB2017/instances/scpl4/scripts/run_copt_reduced.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/scpl4/scripts/run_copt_reduced.py) (access required) |
-| `verify_dominance.py` | [`MIPLIB2017/instances/scpl4/scripts/verify_dominance.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/scpl4/scripts/verify_dominance.py) (access required) |
-| `verify_lp_dual.py` | [`MIPLIB2017/instances/scpl4/scripts/verify_lp_dual.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/scpl4/scripts/verify_lp_dual.py) (access required) |
-| `verify_setcover_bnb.py` | [`MIPLIB2017/instances/scpl4/scripts/verify_setcover_bnb.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/scpl4/scripts/verify_setcover_bnb.py) (access required) |
-| `verify_setcover_solution.py` | [`MIPLIB2017/instances/scpl4/scripts/verify_setcover_solution.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/scpl4/scripts/verify_setcover_solution.py) (access required) |
+| `dominance_reduce.py` | [View code](https://llm4mip.github.io/instances/references/scpl4/dominance_reduce.py) |
+| `exact_setcover_bnb.py` | [View code](https://llm4mip.github.io/instances/references/scpl4/exact_setcover_bnb.py) |
+| `run_copt_reduced.py` | [View code](https://llm4mip.github.io/instances/references/scpl4/run_copt_reduced.py) |
+| `verify_dominance.py` | [View code](https://llm4mip.github.io/instances/references/scpl4/verify_dominance.py) |
+| `verify_lp_dual.py` | [View code](https://llm4mip.github.io/instances/references/scpl4/verify_lp_dual.py) |
+| `verify_setcover_bnb.py` | [View code](https://llm4mip.github.io/instances/references/scpl4/verify_setcover_bnb.py) |
+| `verify_setcover_solution.py` | [View code](https://llm4mip.github.io/instances/references/scpl4/verify_setcover_solution.py) |
 
 The following line numbers refer to the original source revision. These mentions have filename matches awaiting confirmation:
 
@@ -20,4 +20,4 @@ The following line numbers refer to the original source revision. These mentions
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/scpl4/README.md) (access required).
+[Instance research record](source.md)

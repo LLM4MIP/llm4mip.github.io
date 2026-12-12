@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>bppc6-06 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="bppc6-06-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>bppc6-06</h1><span class="badge optimal">Optimal</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Optimal</li>
+<li>Primal bound: 208</li>
+<li>Dual bound: 208</li>
+<li>Normalized gap: 0</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 208</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 201</li>
+<li>Dual difference (result minus baseline): 7</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Optimal, tight-profile CNF/LRAT certificate and exact witness</p>
+<p><strong>Source credit.</strong> The feasible placement of value 208 comes from <a href="https://miplib.zib.de/instance_details_bppc6-06.html">the published MIPLIB solution</a>. LLM4MIP checked the placement and separately verified a proof that 207 is impossible.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 208</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="verification-scope">Verification scope</h3>
+<p>MIPLIB v36 already recorded the feasible value 208. The project reduced the target-207 question to SAT and checked an LRAT proof. Replaying that check requires the archived proof trace.</p>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>check_lrat_rup.py</code></td>
+<td><a href="../../references/bppc6-06/check_lrat_rup.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>check_pattern_bound.py</code></td>
+<td><a href="../../references/bppc6-06/check_pattern_bound.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>exact_mps_solution_check.py</code></td>
+<td><a href="../../references/common/exact_mps_solution_check.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>tight_sat.py</code></td>
+<td><a href="../../references/bppc6-06/tight_sat.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="bppc6-06--opt--208"><code>bppc6-06</code> — OPT = 208</h3>
+<p>This directory archives a structure-specific optimality proof for the MIPLIB
+open instance <code>bppc6-06</code>. The original model is the bar relaxation / bin
+packing problem with contiguity: 20 set-partitioning rows choose one start for
+each item, 253 profile rows impose <code>load(t) &lt;= h</code>, and the objective minimizes
+the continuous peak variable <code>h</code>.</p>
+<h3 id="result">Result</h3>
+<p><strong>The global optimum is 208.</strong></p>
+<ul>
+<li>Upper bound: the public 208 placement has objective 208 and passes an exact
+Decimal evaluation of all 273 original rows, all bounds, and integrality with
+zero violation.</li>
+<li>Lower bound: every placement with <code>h &lt;= 207</code> would satisfy an exact
+tight-profile CNF. CaDiCaL proved that CNF UNSAT, <code>drat-trim</code> verified the
+complete DRAT proof, and a separate standard-library Python checker replayed
+the converted positive-hint LRAT proof through the final empty clause.</li>
+</ul>
+<p>The original compressed MPS has SHA-256
+<code>960123d55e8802a11a3435608e6973b5c1f856eeebc14e9d0227b0592d8728c4</code>.</p>
+<h3 id="why-the-target-207-encoding-is-valid">Why the target-207 encoding is valid</h3>
+<p>The MPS columns recover a physical horizon of 300 and the following exact item
+widths:</p>
+<pre><code class="language-text">97, 92, 84, 77, 74, 63, 62, 60, 57, 53,
+50, 41, 29, 25, 23, 22, 21, 14, 12, 7
+</code></pre>
+<p>For target 207, assign the 20 items the integer weights</p>
+<pre><code class="language-text">2, 0, 1, 1, 0, 2, 2, 1, 2, 1, 2, 1, 2, 1, 2, 2, 1, 1, 1, 1.
+</code></pre>
+<p>An independent Gray-code enumeration checks all <code>2^20 = 1,048,576</code> item
+subsets. Every subset whose original height is at most 207 has weight at most
+4. The total weighted length is exactly <code>1200 = 4 * 300</code>; consequently every
+positive-width profile segment of a hypothetical target-207 placement must
+have weight exactly 4. The CNF encodes:</p>
+<ol>
+<li>exactly one original start option per item;</li>
+<li>the exact interval-to-profile incidence from the MPS;</li>
+<li>original height at most 207 on every profile row; and</li>
+<li>the forced weight-4 equality on every profile row.</li>
+</ol>
+<p>Thus any original solution with <code>h &lt;= 207</code> maps to a satisfying assignment of
+the CNF. The checked UNSAT certificate excludes all such original solutions.</p>
+<h3 id="certificate-results">Certificate results</h3>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Artifact</th>
+<th style="text-align:right">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CNF</td>
+<td style="text-align:right">414,391 variables; 1,541,322 clauses</td>
+</tr>
+<tr>
+<td>CaDiCaL</td>
+<td style="text-align:right">UNSAT in 358.15 s</td>
+</tr>
+<tr>
+<td>DRAT</td>
+<td style="text-align:right">14,376,464 lines; SHA-256 <code>f57d7fb1f449190d9755fb62614012b66aae78af37c161deae1679ab9b8f782a</code></td>
+</tr>
+<tr>
+<td><code>drat-trim</code></td>
+<td style="text-align:right">VERIFIED; 503,102 core input clauses, 1,001,496 lemmas, 195,457,073 resolution steps</td>
+</tr>
+<tr>
+<td>LRAT</td>
+<td style="text-align:right">SHA-256 <code>0ec65b65188ef4b1889e68c9fb7e1f6a72d1a6b237a69d1f2f781ebd30c77705</code></td>
+</tr>
+<tr>
+<td>Independent LRAT replay</td>
+<td style="text-align:right">1,001,496 lemmas and 195,457,073 unit-propagation steps; final empty clause verified</td>
+</tr>
+</tbody>
+</table></div>
+<p>The full CNF, DRAT, and LRAT files total about 2.65 GiB and are not committed to
+Git. Their byte sizes and hashes are frozen in
+<code>artifacts/proof-208/manifest.json</code>. The
+repository contains the encoder snapshots, exact MPS mapping, solver/checker
+logs, independent replay summaries, and all compact evidence. This is a strict
+optimality result, but reproducing the final LRAT replay requires obtaining or
+regenerating the large proof files and matching the recorded hashes.</p>
+<p>Two earlier proof-generation attempts produced truncated or invalid DRAT files
+and are explicitly excluded. Only the final flushed proof whose hashes appear
+above supports the result.</p>
+<h3 id="compact-reproduction">Compact reproduction</h3>
+<p>The subset certificate and incumbent audit do not require an optimization
+solver:</p>
+<pre><code class="language-sh">python artifacts/proof-206/executed-code/check_pattern_bound.py \
+  input/bppc6-06.mps.gz artifacts/proof-206/pattern-bounds.json \
+  --output pattern-replay.json
+
+python ../../common/exact_mps_solution_check.py \
+  input/bppc6-06.mps.gz solutions/bppc6-06-verified208.sol \
+  --tolerance 0
+</code></pre>
+<p>To regenerate the exact target-207 CNF:</p>
+<pre><code class="language-sh">python artifacts/proof-208/executed-code/tight_sat.py \
+  input/bppc6-06.mps.gz artifacts/proof-206/pattern-bounds.json \
+  --target 207 --output regenerated-target-207
+</code></pre>
+<p>The regenerated <code>model.cnf</code> must have SHA-256
+<code>85cd2537ef615b878f0a57d1cb5198bbc6cd3835261306c6dfcc7086d25ecc6b</code>.
+Given the matching LRAT file, replay it with
+<code>artifacts/proof-208/independent-check/check_lrat_rup.py</code>.
+The checks rerun directly from this publication tree are summarized in
+<code>artifacts/publication-audit.json</code>.</p>
+<h3 id="historical-experiments">Historical experiments</h3>
+<p>The older Gurobi/COPT logs and neighborhood scripts are retained for
+provenance. Their time limits, lower bounds 201/202, and local infeasibility
+results were useful intermediate evidence but are superseded by the exact
+target-207 certificate above.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

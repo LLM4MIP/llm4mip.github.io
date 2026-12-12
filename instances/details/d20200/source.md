@@ -17,7 +17,6 @@ source/input hashes have passed locally; the local full-tree replay is still
 running. No local completion is claimed. The full 206 MiB compressed partial
 tree remains outside Git; see the archive index (`../../studies/ten-instance-2026-09-06/external-archives.json`).
 
-- Latest report (`../../docs/ten-instance-results-2026-09-06.zh.md#d20200`)
 - Compact final evidence and frozen code (`../../studies/ten-instance-2026-09-06/item-priority/runs/20260905-priority-d20200/`)
 - Exact seed bound and initial structure-specific experiments (`../../studies/ten-instance-2026-09-06/d20200/experiments/`)
 - [MIPLIB metadata](https://miplib.zib.de/instance_details_d20200.html)

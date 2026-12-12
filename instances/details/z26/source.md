@@ -179,6 +179,6 @@ The original compressed MPS SHA-256 is
   problem, including constraint-graph decomposition, SAT and solver
   portfolios.  It is background context; anonymous MPS names do not justify a
   claim that this paper documents the exact `z26` file.
-- [Official KaMIS repository](https://github.com/KarlsruheMIS/KaMIS): solver
+- The KaMIS project (`KarlsruheMIS/KaMIS`) provides solver
   provenance and documentation for ReduMIS, graphchecker and weighted
   branch-and-reduce.

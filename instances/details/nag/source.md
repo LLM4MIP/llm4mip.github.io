@@ -1,6 +1,6 @@
 # nag Experiment Archive
 
-2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations (`../../docs/dual-bound-audit-2026-09-14/cases/nag.zh.md`). Reviewed lower bound: **approximately 550.5405405405405**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations. Reviewed lower bound: **approximately 550.5405405405405**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 This directory records a controlled MIPLIB experiment for the `nag` minimization instance.
 

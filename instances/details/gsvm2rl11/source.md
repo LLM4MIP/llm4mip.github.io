@@ -33,7 +33,7 @@ A time limit is not an optimality or infeasibility result. The custom `unsupport
 
 The experiment used COPT, Gurobi, and CPU-only custom Python jobs in a controlled bubblewrap sandbox with no network access and read-only model inputs. Time, memory, output-size, and thread limits were controller-enforced. Python standard-library and C++17 capabilities were available; CaDiCaL and `drat-trim` were configured, but no successful proof was produced with them.
 
-Exact host-machine details, solver/tool version strings, numeric sandbox limits, full parameter dictionaries, and explicit random seeds were not visible in the compressed archival summaries used to draft this README. They are not guessed. Where available, consult the controller-managed `experiments.json`, `result.json`, and `reporting_bundle.json`. The baseline budgets were 300 seconds per solver, and the longer Gurobi run used 1800 seconds. No explicit seed was reported in the compressed summary.
+Exact host-machine details, solver/tool version strings, numeric sandbox limits, full parameter dictionaries, and explicit random seeds were not visible in the compressed archival summaries used for this record. They are not guessed. Where available, consult the controller-managed `experiments.json`, `result.json`, and `reporting_bundle.json`. The baseline budgets were 300 seconds per solver, and the longer Gurobi run used 1800 seconds. No explicit seed was reported in the compressed summary.
 
 Custom source paths should be read from the retained file inventory and machine-readable experiment records. The final report deliberately avoids inventing filenames that were absent from the compressed summary.
 

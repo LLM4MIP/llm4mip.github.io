@@ -8,18 +8,18 @@ Fukasawa et al. reported the nine-route optimum of 1,401 for Augerat’s `A-n64-
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `audit_compiled_mps_projection.py` | [`MIPLIB2017/instances/cvrpa-n64k9vrpi/experiments/audit_compiled_mps_projection.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/cvrpa-n64k9vrpi/experiments/audit_compiled_mps_projection.py) (access required) |
-| `audit_nonmerge_assumptions.py` | [`MIPLIB2017/instances/cvrpa-n64k9vrpi/experiments/audit_nonmerge_assumptions.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/cvrpa-n64k9vrpi/experiments/audit_nonmerge_assumptions.py) (access required) |
-| `audit_source_equivalence.py` | [`MIPLIB2017/instances/cvrpa-n64k9vrpi/experiments/audit_source_equivalence.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/cvrpa-n64k9vrpi/experiments/audit_source_equivalence.py) (access required) |
-| `check_degree_relaxation_dual.py` | [`MIPLIB2017/instances/cvrpa-n64k9vrpi/experiments/check_degree_relaxation_dual.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/cvrpa-n64k9vrpi/experiments/check_degree_relaxation_dual.py) (access required) |
-| `check_indicator_mps_solution.py` | [`MIPLIB2017/instances/cvrpa-n64k9vrpi/experiments/check_indicator_mps_solution.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/cvrpa-n64k9vrpi/experiments/check_indicator_mps_solution.py) (access required) |
-| `copt_route_lift.py` | [`MIPLIB2017/instances/cvrpa-n64k9vrpi/experiments/copt_route_lift.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/cvrpa-n64k9vrpi/experiments/copt_route_lift.py) (access required) |
-| `gurobi_customer_edge_nonmerge_k10.py` | [`MIPLIB2017/instances/cvrpa-n64k9vrpi/logs/executed-scripts/gurobi_customer_edge_nonmerge_k10.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/cvrpa-n64k9vrpi/logs/executed-scripts/gurobi_customer_edge_nonmerge_k10.py) (access required) |
+| `audit_compiled_mps_projection.py` | [View code](https://llm4mip.github.io/instances/references/cvrpa-n64k9vrpi/audit_compiled_mps_projection.py) |
+| `audit_nonmerge_assumptions.py` | [View code](https://llm4mip.github.io/instances/references/cvrpa-n64k9vrpi/audit_nonmerge_assumptions.py) |
+| `audit_source_equivalence.py` | [View code](https://llm4mip.github.io/instances/references/cvrpa-n64k9vrpi/audit_source_equivalence.py) |
+| `check_degree_relaxation_dual.py` | [View code](https://llm4mip.github.io/instances/references/cvrpa-n64k9vrpi/check_degree_relaxation_dual.py) |
+| `check_indicator_mps_solution.py` | [View code](https://llm4mip.github.io/instances/references/cvrpa-n64k9vrpi/check_indicator_mps_solution.py) |
+| `copt_route_lift.py` | [View code](https://llm4mip.github.io/instances/references/cvrpa-n64k9vrpi/copt_route_lift.py) |
+| `gurobi_customer_edge_nonmerge_k10.py` | [View code](https://llm4mip.github.io/instances/references/cvrpa-n64k9vrpi/gurobi_customer_edge_nonmerge_k10.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/cvrpa-n64k9vrpi/README.md) (access required).
+[Instance research record](source.md)

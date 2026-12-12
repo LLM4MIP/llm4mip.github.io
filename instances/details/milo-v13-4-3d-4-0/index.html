@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>milo-v13-4-3d-4-0 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="milo-v13-4-3d-4-0-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>milo-v13-4-3d-4-0</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 358152.26219370891</li>
+<li>Dual bound: 221230.41433552347</li>
+<li>Normalized gap: 0.382300664581954797123559506040266619242520761</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 358152.2621937089</li>
+<li>Primal difference (baseline minus result): -1E-11</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 253283.451</li>
+<li>Dual difference (result minus baseline): -32053.03666447653</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Same verified design; prior member-radius-7 result retained; global optimum open</p>
+<p><strong>Source credit.</strong> The reported primal incumbent is <a href="https://miplib.zib.de/instance_details_milo-v13-4-3d-4-0.html">the published MIPLIB solution</a>, independently checked on the original model.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 221,230.41433552347 (solver)</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>analyze_and_check.py</code></td>
+<td><a href="../../references/milo-v13-4-3d-4-0/analyze_and_check.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>make_local_branch_lp.py</code></td>
+<td><a href="../../references/milo-v13-4-3d-4-0/make_local_branch_lp.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="milo-v13-4-3d-4-0"><code>milo-v13-4-3d-4-0</code></h3>
+<h3 id="result">Result</h3>
+<p>The official incumbent is independently verified feasible. Its published objective is <code>358152.26219370891</code>; recomputation from the original MPS gives <code>358152.26219370893996</code>, with no row violation above <code>1e-9</code>, no bound violation, and no integrality violation.</p>
+<p>Global optimality remains open. The latest global lower bound is
+<strong>221230.41433552347</strong>, from the two-hour 2026-09-05 structural branch-and-cut
+run (gap approximately 38.23%). It supersedes the earlier COPT bound
+217809.698264445. This is a floating-point solver bound, not an independently
+checked exact proof tree. The nominally smaller saved objective is a numerical
+tolerance effect: all 80 member choices are unchanged, so it is <strong>not a new
+design or an improved upper bound</strong>. See the run evidence (<code>../../studies/ten-instance-2026-09-06/hour-pass/runs/20260905-2h/milo-v13-4-3d-4-0/</code>).</p>
+<p>A strict local certificate was obtained around the incumbent design: <strong>no better feasible solution can differ in at most seven of the 80 member choices</strong>. Radius 8 and radius 16 searches found no improving solution, but reached their time limits, so they are not certificates.</p>
+<h3 id="input-provenance-and-structure">Input, provenance, and structure</h3>
+<ul>
+<li>Compressed MPS SHA-256: <code>7D4AABE0B2C5D9F15E86B463851EDFBDFBB413C5FB28C468306848B1790F81DF</code></li>
+<li>Uncompressed MPS SHA-256: <code>DDDD6C41B46F599D6A4889CB4290211B3866D28C3164BB1A9A120FF79AD15ED8</code></li>
+<li>Official incumbent <code>.sol.gz</code> SHA-256: <code>E79AF257DDFE8D3BC21148477628115DB931CFFDE5731EE3BB54B1D5E538122E</code></li>
+<li>Browsing LP SHA-256: <code>F6F163B61E22BA553F5308B127DEAB57FF34BF5150E8BAFD3FCA28152F29058E</code></li>
+<li>MIPLIB metadata and solution source: <a href="https://miplib.zib.de/instance_details_milo-v13-4-3d-4-0.html">instance page</a></li>
+</ul>
+<p>The original model has 688 variables, 1,328 constraints, and 3,292 matrix nonzeros. The variable families recovered from the MPS are:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Family</th>
+<th style="text-align:right">Count</th>
+<th>Role visible in the formulation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>z</code></td>
+<td style="text-align:right">160 integer</td>
+<td>two section choices for each of 80 structural members</td>
+</tr>
+<tr>
+<td><code>x</code></td>
+<td style="text-align:right">80 continuous</td>
+<td>selected cross-sectional area</td>
+</tr>
+<tr>
+<td><code>d</code></td>
+<td style="text-align:right">48 continuous</td>
+<td>displacement variables</td>
+</tr>
+<tr>
+<td><code>phi</code></td>
+<td style="text-align:right">160 continuous</td>
+<td>disaggregated force-related variables</td>
+</tr>
+<tr>
+<td><code>psi</code>, <code>q</code>, <code>sigma</code></td>
+<td style="text-align:right">80 each</td>
+<td>elongation, internal-force, and stress-related variables</td>
+</tr>
+</tbody>
+</table></div>
+<p>For every member <code>i</code>, the formulation contains</p>
+<pre><code class="language-text">z_i_0 + z_i_1 = 1
+x_i = 2 z_i_0 + 100 z_i_1
+</code></pre>
+<p>so the 160 original integer variables encode 80 binary member decisions. The objective coefficients have three length classes: 32 coefficients equal to 100, 40 equal to <code>141.42135623730951</code>, and 8 equal to <code>173.20508075688772</code>. The incumbent uses the thick choice on 9 unit-length members, 18 square-root-of-two members, and no square-root-of-three members.</p>
+<h3 id="experiment-summary">Experiment summary</h3>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th style="text-align:right">CPU threads</th>
+<th style="text-align:right">Limit</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gurobi 13.0.1, incumbent start, feasibility focus</td>
+<td style="text-align:right">24</td>
+<td style="text-align:right">900 s</td>
+<td>incumbent retained; lower bound <code>143757.7001226</code>; 203,629 nodes</td>
+</tr>
+<tr>
+<td>Gurobi 13.0.1, incumbent start, bound focus</td>
+<td style="text-align:right">24</td>
+<td style="text-align:right">900 s</td>
+<td>incumbent retained; lower bound <code>212458.1364119</code>; 1,010,598 nodes</td>
+</tr>
+<tr>
+<td>COPT 8.0.4, incumbent start, aggressive heuristics</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>incumbent retained; lower bound <strong><code>217809.698264445</code></strong>; 98,734 nodes</td>
+</tr>
+<tr>
+<td>Gurobi strict-improvement ball, radius 4</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">600 s</td>
+<td><strong>infeasible</strong>, proved in 14.46 s; 10,680 nodes</td>
+</tr>
+<tr>
+<td>Gurobi strict-improvement ball, radius 6</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">600 s</td>
+<td><strong>infeasible</strong>, proved in 74.36 s; 102,200 nodes</td>
+</tr>
+<tr>
+<td>Gurobi strict-improvement ball, radius 7</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">600 s</td>
+<td><strong>infeasible</strong>, proved in 124.73 s; 186,469 nodes</td>
+</tr>
+<tr>
+<td>Gurobi strict-improvement ball, radius 8</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">600 s</td>
+<td>no solution; time limit; bound <code>334656.4242388</code>; 936,173 nodes</td>
+</tr>
+<tr>
+<td>COPT strict-improvement ball, radius 8</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">600 s</td>
+<td>no solution; time limit; bound <code>301544.837795842</code>; 763,482 nodes</td>
+</tr>
+<tr>
+<td>Gurobi strict-improvement ball, radius 16</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">600 s</td>
+<td>no solution; time limit; bound <code>214491.5201490</code>; 1,095,671 nodes</td>
+</tr>
+</tbody>
+</table></div>
+<p>All COPT experiments on <code>research host</code> were CPU-only; the GPU was not used.</p>
+<h3 id="why-the-local-cutoff-is-strict-and-safe">Why the local cutoff is strict and safe</h3>
+<p>The exhaustive objective-grid check over all possible counts in the three length classes finds that the nearest representable objective below the incumbent is</p>
+<pre><code class="language-text">357985.16226738894994
+</code></pre>
+<p>which is <code>167.09992631999002</code> below the verified incumbent. Therefore the local models use the conservative cutoff <code>objective &lt;= 358151.26219370891</code>. This one-unit margin cannot exclude any genuinely better member design.</p>
+<p>The local-branch constraint measures changed <strong>members</strong>, not changed <code>z</code> columns. Flipping one member changes both columns in its exactly-one pair, so a member radius <code>r</code> is a <code>z</code>-space Hamming radius <code>2r</code>.</p>
+<h3 id="numerical-note">Numerical note</h3>
+<p>The feasibility-focused Gurobi run wrote the same integer design as the official incumbent but reported <code>358152.2621321</code>, about <code>6.2e-5</code> lower. Independent checking found two row residuals above <code>1e-9</code>, a maximum residual of <code>5.9118e-7</code>, and zero violations above <code>1e-6</code>. Because the <code>z</code> Hamming distance is zero and the apparent change is continuous-tolerance drift rather than a new representable design, this repository retains the official objective as the canonical feasible value.</p>
+<h3 id="reproduce">Reproduce</h3>
+<p>The checker and local-branch generator use only the Python standard library:</p>
+<pre><code class="language-powershell">python .\instances\milo-v13-4-3d-4-0\scripts\analyze_and_check.py `
+  .\instances\milo-v13-4-3d-4-0\input\milo-v13-4-3d-4-0.mps.gz `
+  --solution .\instances\milo-v13-4-3d-4-0\solutions\official-incumbent.sol
+
+python .\instances\milo-v13-4-3d-4-0\scripts\make_local_branch_lp.py `
+  .\instances\milo-v13-4-3d-4-0\artifacts\milo_original.lp `
+  .\instances\milo-v13-4-3d-4-0\solutions\official-incumbent.sol `
+  7 358152.26219370891 local-radius7.lp
+</code></pre>
+<p>See exact checker (<code>scripts/analyze_and_check.py</code>), local-branch generator (<code>scripts/make_local_branch_lp.py</code>), official incumbent (<code>solutions/official-incumbent.sol</code>), and <code>logs/</code>.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>core4872-1529 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="core4872-1529-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>core4872-1529</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 1530</li>
+<li>Dual bound: 932</li>
+<li>Normalized gap: 0.390849673202614379084967320261437908496732026</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 1530.0</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 1514.10482</li>
+<li>Dual difference (result minus baseline): -582.10482</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Independently replayed disjoint-row-packing certificate; global optimum open</p>
+<p><strong>Source credit.</strong> The retained value 1,530 is <a href="https://miplib.zib.de/downloads/solutions/core4872-1529/3/core4872-1529.sol.gz">Edward Rothberg, MIPLIB solution 3</a>, which LLM4MIP checked on the original model.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 932 (portable)</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>recover_structure.py</code></td>
+<td><a href="../../references/core4872-1529/recover_structure.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="core4872-1529"><code>core4872-1529</code></h3>
+<h3 id="result">Result</h3>
+<p>Status: <strong>open</strong>.</p>
+<p>The public solution of objective <strong>1,530</strong> passes a complete audit of the
+untouched MPS. A solver-independent packing certificate proves the valid lower
+bound <strong>932</strong>, giving</p>
+<pre><code class="language-text">932 &lt;= OPT &lt;= 1530.
+</code></pre>
+<p>The bound 932 is a locally checkable bound from this study; it is not claimed
+as an improvement over every published solver bound. The cutoff decision at
+1,529 remains unresolved.</p>
+<p><a href="https://miplib.zib.de/instance_details_core4872-1529.html">MIPLIB instance page</a></p>
+<h3 id="structure-and-methods">Structure and methods</h3>
+<p>Read-only Gurobi parsing recovered a weighted railway set-cover core: 24,645
+binary columns, 4,872 unit covering rows, and costs one or two. No Gurobi
+optimization or general-purpose MIP optimization was used.</p>
+<p>An audited PB reduction forced 53 columns of total cost 82 and left 4,691
+cover rows, 24,365 columns, and a residual cardinality budget of 1,447.
+MiniCard returned <code>UNKNOWN</code> after 899.30 seconds, with no witness or proof.</p>
+<p>The accepted certificate instead selects 692 covering rows whose complete
+column supports are pairwise disjoint. Summing the cheapest column cost for
+each selected row gives 932. The independent verifier reparses the original
+MPS, calls no optimizer, and checks row identity, support disjointness,
+nonnegative costs and bounds, and the exact sum.</p>
+<h3 id="evidence-1">Evidence</h3>
+<ul>
+<li><code>artifacts/packing-independent-audit.json</code>
+is the independent replay of the lower-bound certificate.</li>
+<li><code>artifacts/dual-certificate.json</code> retains
+the generated certificate data.</li>
+<li><code>artifacts/public-id3.audit.json</code> and
+<code>solutions/public-id3.sol.gz</code> establish the
+upper bound.</li>
+<li><code>artifacts/pb-v3-result.json</code> records the PB
+run as <code>UNKNOWN</code>; it is not an infeasibility certificate.</li>
+<li><code>reports/final_report.md</code> and
+<code>logs/run-summary.md</code> document the full investigation.</li>
+</ul>
+<p>The 5 MB regenerable recovered-incidence dump and raw API material are omitted;
+<code>scripts/recover_structure.py</code> reconstructs
+the former.</p>
+<p>SHA-256:</p>
+<ul>
+<li>MPS: <code>20DB8AA3BF0CC9619DF3F08B5FCBB5EA51DFA25F3F2ADAD2EF2E5BCDD29F9C68</code></li>
+<li>public solution: <code>B8E447686CA686AE8B6DAF0F60817DA4ECF38874E6EF332C7907D2FFA9D6F904</code></li>
+</ul>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

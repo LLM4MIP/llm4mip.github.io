@@ -125,5 +125,4 @@ python .\instances\gsvm2rl9\scripts\analyze_structure.py `
 
 The generators themselves use only the Python standard library.  The LP
 enumeration, Benders experiment, and count screening require the COPT Python
-API.  See the full Chinese study (`reports/gsvm2rl9-study.md`),
-`scripts/`, `solutions/`, and `logs/`.
+API.  See `scripts/`, `solutions/`, and `logs/`.

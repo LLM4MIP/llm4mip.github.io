@@ -8,13 +8,13 @@ The project matched the MIPLIB graph to the genus-preserving core of North graph
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `run_page.py` | [`MIPLIB2017/instances/genus-g61-25/scripts/run_page.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/genus-g61-25/scripts/run_page.py) (access required) |
-| `verify.py` | [`MIPLIB2017/instances/genus-g61-25/scripts/verify.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/genus-g61-25/scripts/verify.py) (access required) |
+| `run_page.py` | [View code](https://llm4mip.github.io/instances/references/genus-g61-25/run_page.py) |
+| `verify.py` | [View code](https://llm4mip.github.io/instances/references/genus-g61-25/verify.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/genus-g61-25/README.md) (access required).
+[Instance research record](source.md)

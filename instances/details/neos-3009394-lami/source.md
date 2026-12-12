@@ -112,5 +112,4 @@ python .\common\exact_mps_solution_check.py `
   .\instances\neos-3009394-lami\solutions\matching-optimal.sol --tolerance 0
 ```
 
-See the Chinese study report (`reports/neos-3009394-lami-study-zh.md`),
-`artifacts/`, and `logs/`.
+See `artifacts/` and `logs/`.

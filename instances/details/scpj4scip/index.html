@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>scpj4scip | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="scpj4scip-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>scpj4scip</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 128</li>
+<li>Dual bound: 107</li>
+<li>Normalized gap: 0.1640625</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 128</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 108.947237</li>
+<li>Dual difference (result minus baseline): -1.947237</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Exact branch/dual certificates improved the lower bound; global optimum open; experiments paused</p>
+<p><strong>Source credit.</strong> The objective-128 incumbent comes from <a href="https://miplib.zib.de/instance_details_scpj4scip.html">the published MIPLIB solution</a>. LLM4MIP checked the covering and derived an independent lower bound.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 107 (strict)</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>verify_dominance.py</code></td>
+<td><a href="../../references/scpj4scip/verify_dominance.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>verify_setcover_bnb.py</code></td>
+<td><a href="../../references/scpj4scip/verify_setcover_bnb.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="scpj4scip--strict-interval-107-128">scpj4scip — strict interval [107, 128]</h3>
+<p>This directory archives structure-specific work on the MIPLIB open weighted
+set-covering instance <code>scpj4scip</code>.</p>
+<h3 id="current-result-1">Current result</h3>
+<p>The independently certified interval is <strong>[107, 128]</strong>.  Global optimality is
+still open.</p>
+<ul>
+<li>The public solution selects 128 columns, covers all 1,000 rows, and has
+objective 128.</li>
+<li>A denominator-<code>10^9</code> feasible LP dual gives the exact bound
+<code>104.083795408</code>, hence the initial integer lower bound 105.</li>
+<li>Complete branch/dual certificates rule out objective at most 105 and at most
+106.  Independent integer-only replay on both the local machine and <code>research host</code>
+raises the strict lower bound to 107.</li>
+</ul>
+<p>The target-107 searches did not finish, so no claim of lower bound 108 is made.</p>
+<h3 id="exact-reduction">Exact reduction</h3>
+<p>The original model has 99,947 binary columns and 1,000 covering rows.  An exact
+dominance pass removes 93,437 columns and retains 6,510.  For every removed
+column, <code>artifacts/dominance-certificate.json</code>
+lists retained columns whose union covers its support at no greater cost.
+<code>scripts/verify_dominance.py</code> rechecks all deletions
+against the original MPS.  The reduced model is therefore integer-optimum
+equivalent to the original.</p>
+<h3 id="exact-branch-certificates">Exact branch certificates</h3>
+<p>The proof generator uses floating-point LP solves only to choose branches and
+candidate duals.  Every pruning step stored in the certificate is justified by
+an integer-scaled feasible dual.  The independent checker calls no optimizer.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th style="text-align:right">Excluded target</th>
+<th style="text-align:right">Tree nodes</th>
+<th style="text-align:right">Dual leaves</th>
+<th style="text-align:right">Dynamic reduced-cost fixings</th>
+<th>Proof SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">105</td>
+<td style="text-align:right">15</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">2,093</td>
+<td><code>5c4832f3fbcbddc7b6ce9fce8ccdf1a0c2000c54c4cca0d9df4f44771c8b00f8</code></td>
+</tr>
+<tr>
+<td style="text-align:right">106</td>
+<td style="text-align:right">129</td>
+<td style="text-align:right">65</td>
+<td style="text-align:right">22,437</td>
+<td><code>67dd18ac11d95156803801126cdf04bed524fd71175e24079b34868d4c8b5849</code></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="reproduction">Reproduction</h3>
+<p>The certificate replays require only Python 3:</p>
+<pre><code class="language-sh">python scripts/verify_dominance.py \
+  input/scpj4scip.mps.gz artifacts/dominance-certificate.json
+
+python scripts/verify_setcover_bnb.py \
+  artifacts/scpj4scip-dominance-reduced.mps \
+  artifacts/structure.json \
+  artifacts/proof-target105.json --output replay-target105.json
+
+python scripts/verify_setcover_bnb.py \
+  artifacts/scpj4scip-dominance-reduced.mps \
+  artifacts/structure.json \
+  artifacts/proof-target106.json --output replay-target106.json
+</code></pre>
+<h3 id="incomplete-experiments-and-pause-state">Incomplete experiments and pause state</h3>
+<p>The COPT baseline on the exact reduced model retained objective 128 and ended
+with floating-point solver bound <code>108.43649202518031</code>; that is diagnostic only.
+Three CaDiCaL routes ended <code>UNKNOWN</code>, and their partial DRAT files are not
+proofs.  The first exact target-107 tree on <code>research host</code> stopped after 261 processed
+nodes with 262 open nodes.  A local repeat was paused by the user after 120
+processed nodes with 121 open nodes.  Both are archived as partial exploration
+only.  There are currently no active experiments for this instance.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ns1828997 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="ns1828997-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>ns1828997</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 8</li>
+<li>Dual bound: no new lower-bound-8 certificate</li>
+<li>Normalized gap: Not applicable</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 7.99999999999967</li>
+<li>Primal difference (baseline minus result): -3.3E-13</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 0</li>
+<li>Dual difference (result minus baseline): Not applicable</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Exact 375-choice projection and cutoff-7 CNF; exact search remains unknown</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: no new lower-bound-8 certificate</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: No final dual archived</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+<ul>
+<li><a href="../../references/ns1828997/audit_ns1828997.py" data-preview="">Original-model audit</a></li>
+<li><a href="../../references/ns1828997/validate_cnf_with_incumbent.py" data-preview="">CNF encoding check with a feasible incumbent</a></li>
+</ul>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="ns1828997"><code>ns1828997</code></h3>
+<h3 id="result">Result</h3>
+<p>Status: <strong>open; incumbent independently validated</strong>.</p>
+<p>Both official value-8 solutions were checked against the original MPS. The
+Local-MIP solution is exactly feasible at objective <strong>8</strong>; the COPT solution
+recomputes to <code>7.99999999999967</code> with maximum printed-value residual
+<code>5.70e-13</code>. This establishes the primal bound <code>OPT &lt;= 8</code> (and, from objective
+nonnegativity, the trivial interval <code>0 &lt;= OPT &lt;= 8</code>). It does <strong>not</strong> establish
+a lower bound of 8 or prove optimality.</p>
+<p><a href="https://miplib.zib.de/instance_details_ns1828997.html">MIPLIB instance page</a></p>
+<h3 id="exact-reduction-and-attempted-proof">Exact reduction and attempted proof</h3>
+<p>Read-only Gurobi parsing recovered 27,275 binaries and 81,725 rows. An exact,
+hash-bound exporter reduces the formulation to 375 core selections arranged
+as fifteen blocks of 25, exactly five selections per block, 710 hard conflicts,
+and 2,058 positive pair-product costs. The remaining 24,817 product variables
+and 25 existentially redundant zero-cost variables can be eliminated.</p>
+<p>Proving the value 8 optimal requires showing that the exact cutoff-7 problem is
+infeasible. CaDiCaL consumed about 20 minutes without a final status or proof;
+Kissat stalled in the local runtime layer. Both outcomes are <code>UNKNOWN</code>. A
+separate cutoff-8 encoding becomes SAT immediately when fixed to the audited
+incumbent, which is an encoding sanity check only.</p>
+<p>No generic MIP optimization was used.</p>
+<h3 id="evidence-1">Evidence</h3>
+<ul>
+<li><code>artifacts/exact_core.json</code> is the exact compact
+projection bound to the original MPS hash.</li>
+<li><code>artifacts/audit_public_id4.json</code> and
+<code>artifacts/audit_public_id5.json</code> validate
+the two incumbents.</li>
+<li><code>artifacts/core_pattern_analysis.json</code>
+records the recovered 15-block interaction graph.</li>
+<li><code>artifacts/cutoff8_incumbent_validation.json</code>
+records the positive-direction CNF check.</li>
+<li><code>reports/final_report.md</code> and
+<code>logs/reproducibility.md</code> state all limitations.</li>
+</ul>
+<p>The cutoff CNFs are regenerable from the retained exact core and scripts and
+are intentionally omitted. No SAT <code>UNKNOWN</code> status is presented as a proof.</p>
+<p>SHA-256:</p>
+<ul>
+<li>MPS: <code>FD75A2046132B9A7CDAC326B4FCAF2F953B5F59934EE80B3F120A6082CD1CA90</code></li>
+<li>Local-MIP solution: <code>EAC722C8C90815D902F59AA71392815865DE99E82F345BFA859B90FB8AA14055</code></li>
+<li>COPT solution: <code>0F95BB2CE3CFF78E2BE6666677BE34AAB98C6AF072CA2F8CC534E2412D369075</code></li>
+</ul>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

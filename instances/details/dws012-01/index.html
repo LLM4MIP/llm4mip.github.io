@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>dws012-01 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="dws012-01-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>dws012-01</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 82030.5522222395466198</li>
+<li>Dual bound: 44641.72316928</li>
+<li>Normalized gap: 0.455791507433287156895775377163141984187586337</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 82030.53014261134</li>
+<li>Primal difference (baseline minus result): -0.0220796282066198</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 47506.9179</li>
+<li>Dual difference (result minus baseline): -2865.19473072</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Fixed-design recourse optimum and exact projection blueprint; 45.5792% numerical gap; global optimum open</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 44,641.72316928 (solver)</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>verify_structure.py</code></td>
+<td><a href="../../references/dws012-01/verify_structure.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="dws012-01--strict-recourse-repair-and-structural-projection"><code>dws012-01</code> — strict recourse repair and structural projection</h3>
+<p>Official MIPLIB page: <a href="https://miplib.zib.de/instance_details_dws012-01.html">https://miplib.zib.de/instance_details_dws012-01.html</a></p>
+<h3 id="result">Result</h3>
+<p><code>dws012-01</code> remains <strong>globally open</strong>.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th style="text-align:right">value</th>
+<th>evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>numerically strict feasible UB</td>
+<td style="text-align:right"><strong><code>82030.55222224</code></strong></td>
+<td>original MPS; max Decimal row residual <code>1.825e-12</code>; zero bound/integrality violation</td>
+</tr>
+<tr>
+<td>numerical LB</td>
+<td style="text-align:right"><strong><code>44641.72316928</code></strong></td>
+<td>Gurobi 13.0.2, 600 s, two threads</td>
+</tr>
+<tr>
+<td>numerical gap</td>
+<td style="text-align:right"><code>45.5792%</code></td>
+<td>time-limit result</td>
+</tr>
+<tr>
+<td>fixed-design recourse</td>
+<td style="text-align:right"><code>82030.55222224</code></td>
+<td>continuous LP optimal for the fixed integer design only</td>
+</tr>
+</tbody>
+</table></div>
+<p>The official headline <code>82030.53014261134</code> has a maximum row violation of
+about <code>6.94e-7</code>.  The two official records use the same 15,576 binary
+assignments; their objective difference comes from the displayed continuous
+realization.  Reoptimizing continuous recourse for that common design produces
+<code>solutions/strict-repaired.sol</code>, accepted at
+<code>1e-9</code> feasibility and integrality tolerances.</p>
+<p>“Strict” here means a strong numerical <code>1e-9</code> check.  The serialized decimal
+vector has tiny nonzero residuals and is not described as an exact-zero
+rational certificate.</p>
+<h3 id="recovered-structure">Recovered structure</h3>
+<p>The water-network design model contains 66 candidate pipes and 198 pump
+blocks.  Each pump block has a 7-by-7 ACC grid and 72 triangle selectors.
+The supplied structural verifier (<code>structural/verify_structure.py</code>) confirms:</p>
+<ul>
+<li>198 operation binaries equal the corresponding installation binaries;</li>
+<li>66 flow-sign binaries are fixed;</li>
+<li>each pipe has 217 joint pump states, encodable with eight bits;</li>
+<li>each pipe has 19 feasible diameter states, encodable with five bits; and</li>
+<li>the resulting exact projection blueprint uses <strong>924 binaries</strong>, down from
+15,576.</li>
+</ul>
+<p>This is a proved projection/lift blueprint, but no 924-binary reduced model was
+generated or solved.  It therefore adds no global bound by itself.</p>
+<h3 id="reproduction-and-evidence-boundary">Reproduction and evidence boundary</h3>
+<p>The original MPS is downloaded separately as described in
+<code>input/README.md</code>.  The <a href="logs/fixed-integer-recourse.log" data-preview="">fixed-recourse
+log</a> and <a href="logs/original-proof-600s.log" data-preview="">600-second original-model
+log</a> are public, sanitized copies.</p>
+<p>The incumbent is independently checkable.  The lower bound is floating-point
+solver evidence without a portable proof trace, so this package does not
+claim global optimality.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

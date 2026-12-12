@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>sing11 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="sing11-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>sing11</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 19108639.4603941927675439822</li>
+<li>Dual bound: 18853382.0323116</li>
+<li>Normalized gap: 0.0133582209561102396484186469993801324648805790</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 19108639.43924989</li>
+<li>Primal difference (baseline minus result): -0.0211443027675439822</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 18776564.1</li>
+<li>Dual difference (result minus baseline): 76817.9323116</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>1,200 s root-cut LB improves archived PDF-only LB by about 76,817.9; 74/74 blocks and 6 selected groups closed conditionally; global optimum open</p>
+<p><strong>Source credit.</strong> The reported strict primal repairs a fixed integer pattern from <a href="https://miplib.zib.de/instance_details_sing11.html">the published MIPLIB solution</a>.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 18,853,382.0323116 (solver; 1.3358% gap)</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>repair_fixed_integer_solution.py</code></td>
+<td><a href="../../references/sing11/repair_fixed_integer_solution.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>sing17_experiment.py</code></td>
+<td><a href="../../references/sing11/sing17_experiment.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>The following line numbers refer to the original source revision. These mentions have filename matches awaiting confirmation:</p>
+<ul>
+<li>Line 110: <code>sing17_experiment.py</code></li>
+</ul>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="sing11--stronger-root-bound-global-optimum-still-open"><code>sing11</code> — stronger root bound; global optimum still open</h3>
+<p>2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations. Reviewed lower bound: <strong>approximately 18853382.0323116</strong>. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.</p>
+<p>Official MIPLIB page: <a href="https://miplib.zib.de/instance_details_sing11.html">https://miplib.zib.de/instance_details_sing11.html</a></p>
+<h3 id="result">Result</h3>
+<p><code>sing11</code> remains <strong>globally open</strong>. This study produced a substantially stronger
+reproducible numerical lower bound, repaired the public headline solution to a
+strict witness, and closed many conditional block neighborhoods. It did not
+make the upper and lower bounds meet.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th style="text-align:right">Value</th>
+<th>Evidence boundary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Strict feasible upper bound</td>
+<td style="text-align:right"><strong>19,108,639.4603941927675439822</strong></td>
+<td>Original-MPS fixed-integer LP repair; maximum row violation about <code>4.5e-13</code></td>
+</tr>
+<tr>
+<td>New locally reproducible lower bound</td>
+<td style="text-align:right"><strong>18,853,382.0323116</strong></td>
+<td>Gurobi 13.0.2 aggressive root cuts, 1,200 s, four threads, one node</td>
+</tr>
+<tr>
+<td>Reproducible relative gap</td>
+<td style="text-align:right"><strong>1.3358221%</strong></td>
+<td><code>(UB-LB)/abs(UB)</code></td>
+</tr>
+<tr>
+<td>Archived COPT 10-hour lower bound</td>
+<td style="text-align:right"><strong>18,776,564.1</strong></td>
+<td>Finite-precision PDF value; no matching raw log or proof trace</td>
+</tr>
+<tr>
+<td>Improvement over that archived value</td>
+<td style="text-align:right"><strong>about 76,817.9</strong></td>
+<td>Closes about 23.13% of the previous strict gap</td>
+</tr>
+</tbody>
+</table></div>
+<p>The lower bound is floating-point solver evidence rather than an independently
+checked rational certificate.</p>
+<h3 id="why-the-headline-objective-is-not-used-as-the-strict-ub">Why the headline objective is not used as the strict UB</h3>
+<p>MIPLIB currently displays <code>19,108,639.4392498955</code> for the 2025 cuOpt solution,
+but the same entry reports a <code>9.2e-6</code> constraint violation. Direct row replay
+found a maximum violation of about <code>9.233e-6</code>. Fixing all 165,337 integer
+variables and reoptimizing only the 10,015 continuous variables produces the
+strict solution in
+<code>solutions/sing11-strict-repaired.sol</code>.
+Its integer pattern is unchanged and its objective agrees with the 2019
+ODH|CPlex solution. The apparent <code>0.0211443</code> improvement in the headline file is
+therefore a precision/feasibility effect, not a new integer schedule.</p>
+<p>The full audit is
+<code>artifacts/sing11-public-fixed-lp-repair.json</code>.
+The exact file published here was also reread independently; the resulting
+float replay is <code>artifacts/published-solution-replay.json</code>.</p>
+<h3 id="structure-and-experiments">Structure and experiments</h3>
+<p>The model has 175,352 variables (165,337 binary and 10,015 continuous), 105,858
+rows, and 479,075 nonzeros. The official decomposition contains 74 blocks and
+336 master rows, with 189 master-only variables. See
+<code>artifacts/sing11-structure.json</code> and
+<code>artifacts/sing11-decomposition.json</code>.</p>
+<p>The strongest run kept the full original model, supplied every variable in the
+strict MIP start, set aggressive presolve/cuts and <code>MIPFocus=3</code>, and limited the
+tree to one node. The 1,200-second run reached
+<code>18,853,382.0323116</code>; the JSON (<code>artifacts/sing11-gurobi-rootcuts-1200s.json</code>)
+and raw log (<code>logs/sing11-gurobi-rootcuts-1200s.log</code>) are archived. Its gain came
+from root-node MIR and flow-cover separation, not deep-tree enumeration.</p>
+<p>Official-decomposition LNS then established the following conditional facts:</p>
+<ul>
+<li>all <strong>74/74</strong> one-block subproblems returned <code>OPTIMAL</code> with <code>MIPGap=0</code> and
+<code>MIPGapAbs=0</code>, without improving the incumbent;</li>
+<li>six historical-difference groups — <code>(61,71)</code>, <code>(7,18)</code>, <code>(2,19)</code>, <code>(12,73)</code>,
+<code>(61,71,7,18)</code>, and <code>(2,19,12,73)</code> — were also closed without improvement;</li>
+<li>the largest tested joint neighborhood released 26,563 variables.</li>
+</ul>
+<p>These results are in
+<code>artifacts/sing11-block-lns-all74-gap0.json</code>
+and <code>artifacts/sing11-block-group-lns.json</code>, with
+raw subproblem logs under <code>logs/</code>. They prove optimality only after
+all variables outside the selected block set are fixed; they are not a global
+optimality proof.</p>
+<p>The published one-block filenames are normalized to <code>sing11-block-XX.log</code>.
+Inside each unedited raw log, Gurobi's <code>LogFile</code> header still records the
+historical generic runner name <code>sing17-block-XX.log</code>; the model line and all
+solver output identify the actual instance as <code>sing11</code>.</p>
+<p>At the full-LP dual multipliers, the integer Lagrangian subproblem closed at
+approximately <code>18,640,171.224643</code>, essentially the LP relaxation. Twenty
+proximal-bundle inner MIPs all solved to zero gap; 19 candidate moves were null
+steps and none improved the bound meaningfully. The aggregate record is
+<code>artifacts/sing11-lagrangian-bundle-20.json</code>.</p>
+<h3 id="reproduction">Reproduction</h3>
+<p>Download the official MPS as described in <code>input/README.md</code>,
+then run these commands from this instance directory with Gurobi 13.x.</p>
+<p>Repair and re-audit the current public solution:</p>
+<pre><code class="language-powershell">python scripts/repair_fixed_integer_solution.py `
+  --mps input/sing11.mps.gz --solution input/sing11-public.sol.gz `
+  --output-json replay/fixed-lp-repair.json `
+  --output-sparse-sol replay/strict-repaired.sol `
+  --output-full-sol replay/strict-repaired-full.sol `
+  --log replay/fixed-lp-repair.log --time-limit 300 --threads 2
+</code></pre>
+<p>Reproduce the root-cut configuration:</p>
+<pre><code class="language-powershell">python scripts/sing17_experiment.py `
+  --mps input/sing11.mps.gz --solution solutions/sing11-strict-repaired.sol `
+  --output replay/rootcuts-1200s.json --log replay/rootcuts-1200s.log `
+  --time-limit 1200 --threads 4 --seed 512 --mip-focus 3 `
+  --cuts 3 --symmetry 2 --heuristics 0 --presolve 2 --node-limit 1 `
+  --result-tag sing11-rootcuts
+</code></pre>
+<p>The filename <code>sing17_experiment.py</code> is historical; the runner is instance
+agnostic. Input hashes are in <code>input/SHA256SUMS</code>.</p>
+<h3 id="scope-of-the-conclusion">Scope of the conclusion</h3>
+<p>The strict UB and new reproducible LB still differ by about 255,257.43. The
+LNS closures are conditional and the global LB is numerical. Consequently,
+<strong><code>sing11</code> remains open</strong>, despite the material lower-bound improvement.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

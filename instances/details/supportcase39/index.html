@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>supportcase39 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="supportcase39-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>supportcase39</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: -1085083.85682057046</li>
+<li>Dual bound: -1085325.230699</li>
+<li>Normalized gap: 0.000222397739960476160466321384451775208679345941</li>
+<li>Primal improvement vs MIPLIB v36: True</li>
+<li>MIPLIB v36 primal: -1085080.906934894</li>
+<li>Primal difference (baseline minus result): 2.94988567646</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: -1085222.66</li>
+<li>Dual difference (result minus baseline): -102.570699</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>New strict incumbent from Gaussian-boundary block search; global optimum open</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: -1,085,325.230699 root</li>
+<li>Primal comparison: Attributed improvement</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="verification-scope">Verification scope</h3>
+<p>Zhou, Chen, and Waltz’s 2009 study of mask image projection describes the pixel-blending model family and dragon-slice example. That structure informed the project’s boundary-focused search. The project checked its improved incumbent on the MIPLIB MPS. The connection to the earlier paper is based on the model structure and target image.</p>
+<p><a href="https://researchconnect.buffalo.edu/en/publications/optimized-mask-image-projection-for-solid-freeform-fabrication-2/">Zhou, Chen, and Waltz (2009)</a></p>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>boundary_block_search.py</code></td>
+<td><a href="../../references/supportcase39/boundary_block_search.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>exact_validate.py</code></td>
+<td><a href="../../references/supportcase39/exact_validate.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>integer_coordinate_descent.py</code></td>
+<td><a href="../../references/supportcase39/integer_coordinate_descent.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>pair_exchange_search.py</code></td>
+<td><a href="../../references/supportcase39/pair_exchange_search.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>reconstruct.py</code></td>
+<td><a href="../../references/supportcase39/reconstruct.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="supportcase39"><code>supportcase39</code></h3>
+<h3 id="result">Result</h3>
+<p><strong>New strict incumbent: -1085083.8568205704596390.</strong> This improves the public
+MIPLIB value -1085080.9069348944839990 by <strong>2.9498856759756400</strong>. Decimal
+evaluation of the serialized MPS reports zero row, bound, and integrality
+violations. A one-thread root-only Gurobi probe reports -1085325.230699, leaving
+a 0.022245% local gap; the global optimum remains open.</p>
+<p>The model is reconstructed as the dragon-mask pixel-blending instance for
+projection-based additive manufacturing: 1,024 integer controls form a 32 by
+32 projector mask, and a sparse Gaussian kernel maps them to a 128 by 128
+target. The target destroys the apparent translation and dihedral symmetries.</p>
+<p>The improvement comes from a structure-specific sliding boundary search. Exact
+one-control descent and all 4,220 blocking-row-generated two-control candidates found no
+improvement. Windows of size 5x5, 7x7, and 9x9 also found none. At 11x11, three
+coordinated moves reduced the objective by 2.9498856759756400. A second complete
+11x11 pass found no further move, while 13x13 windows reached the imposed local
+time boundary without improving the new point. The final solution differs from
+the public one in only 30 of the 1,024 controls.</p>
+<h3 id="provenance">Provenance</h3>
+<ul>
+<li>Compressed MPS SHA-256: <code>F81ED6F54424A444AA176045B4DCF921F100D696F9D995FBA7A2CCA9279AF406</code></li>
+<li>Official compressed solution SHA-256: <code>FD60906229EE011063B8EC03290D9D57F43579202A674A039C8AC96899B6E785</code></li>
+<li>New solution SHA-256: <code>C6253A555B8940108BE4E404844CE2FB08861D175EF9D477784015C7DC30B4FA</code></li>
+<li><a href="https://miplib.zib.de/instance_details_supportcase39.html">MIPLIB instance page</a></li>
+</ul>
+<h3 id="reproduction">Reproduction</h3>
+<p>Use <code>scripts/reconstruct.py</code> for the model audit and
+<code>scripts/exact_validate.py</code> for decimal solution
+validation. The recovered target and incumbent images are in
+<code>artifacts/</code>, and the bounded root probe is preserved in
+<code>logs/gurobi-root-10s.log</code>.</p>
+<p>The new search is reproduced by
+<code>scripts/integer_coordinate_descent.py</code>,
+<code>scripts/pair_exchange_search.py</code>, and
+<code>scripts/boundary_block_search.py</code>. Per-window
+status, objective, exact minimum slack, and runtimes are archived as JSON under
+<code>artifacts/</code>. The best point is
+<code>solutions/improved-1085083.856820570460.sol</code>.</p>
+<p>See the full structural report (<code>reports/structural-investigation.md</code>). The new
+incumbent is rigorously feasible, but the local-neighborhood closures are not a
+global optimality proof.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

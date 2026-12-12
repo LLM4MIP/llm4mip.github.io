@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>neos-4355351-swalm | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="neos-4355351-swalm-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>neos-4355351-swalm</h1><span class="badge optimal">Optimal</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Optimal</li>
+<li>Primal bound: 33.45763</li>
+<li>Dual bound: 33.45763</li>
+<li>Normalized gap: 0</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 33.45757454008309</li>
+<li>Primal difference (baseline minus result): -0.00005545991691</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 33.45763</li>
+<li>Dual difference (result minus baseline): 0</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Optimal, exact state-Steiner DP and zero-violation witness</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 33.45763</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: No difference above 1e-7</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>analyze_structure.py</code></td>
+<td><a href="../../references/neos-4355351-swalm/analyze_structure.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>exact_mps_solution_check.py</code></td>
+<td><a href="../../references/common/exact_mps_solution_check.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>recover_structure.py</code></td>
+<td><a href="../../references/neos-4355351-swalm/recover_structure.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>solve_state_steiner.py</code></td>
+<td><a href="../../references/neos-4355351-swalm/solve_state_steiner.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="neos-4355351-swalm--opt--3345763"><code>neos-4355351-swalm</code> — OPT = 33.45763</h3>
+<h3 id="result">Result</h3>
+<p><strong>The global optimum of the original MPS is 33.45763.</strong>  The proof does not
+rely on a long generic MIP search.  It recovers a four-terminal, forbidden-turn
+directed Steiner problem from the anonymous MPS, solves a state-expanded
+Steiner relaxation exactly by dynamic programming, and maps the optimum back
+to a zero-violation original-MPS witness.</p>
+<p>The compressed input has SHA-256
+<code>83b5acc7a1c763ef6a397c5b11bff4f8def686d33128de75d0eeb1e7ef95cba0</code>.</p>
+<h3 id="recovered-structure">Recovered structure</h3>
+<p>The 21,065 anonymous columns and 21,609 rows reduce as follows.</p>
+<ul>
+<li>The first 555 equalities contain 275 exact duplicate rows.  The remaining
+280 distinct equalities are node balances.</li>
+<li>There are 10,530 nonnegative flow variables and 10,530 paired integer
+activation variables.  Every link row is exactly
+<code>y_a - 0.25 f_a &gt;= 0</code>, so an activated arc has capacity four.</li>
+<li>The flow columns encode 10,530 directed arcs.  There are 5,208 physical
+edges with both orientations and 114 terminal-incident edges with one useful
+orientation.</li>
+<li>Five additional continuous columns identify source <code>R0132</code> with supply four
+and unit-demand terminals <code>R0014</code>, <code>R0140</code>, <code>R0141</code>, and <code>R0271</code>.</li>
+<li>Every one of the 10,524 remaining rows has the form
+<code>d_a y_a + sum(y_b for b in F(a)) &lt;= d_a</code>.  For integral variables this is
+exactly the collection of conflicts <code>y_a + y_b &lt;= 1</code>.  Deduplication yields
+292,664 conflict pairs: 5,208 forbid the two orientations of one physical
+edge and the other 287,456 forbid consecutive directed turns.  No conflict
+joins two arcs with disjoint endpoints.</li>
+</ul>
+<p>Thus an optimum can be taken to be a source-rooted directed arborescence that
+reaches the four terminals and avoids every forbidden parent-child turn.</p>
+<h3 id="lower-bound-proof">Lower-bound proof</h3>
+<p>Create one state for every directed arc, plus an artificial root state.  A
+transition from arc <code>a=(u,v)</code> to arc <code>b=(v,w)</code> is present exactly when the MPS
+does not declare <code>a</code> and <code>b</code> incompatible; entering <code>b</code> costs its original MPS
+objective coefficient.  The artificial root connects to arcs leaving
+<code>R0132</code>.  This gives 10,531 states and 125,453 allowed transitions.  Each
+terminal is a group consisting of all states whose arc ends at that terminal.</p>
+<p>Any feasible original solution contains a directed arborescence reaching all
+four terminals: decompose its nonnegative flow into source-terminal paths and
+discard cycles and unused activated arcs.  Mapping every arborescence arc to
+its state yields a directed Steiner tree in the state graph with the same
+cost.  Therefore the state-graph optimum is a valid lower bound for the MPS.</p>
+<p><code>scripts/solve_state_steiner.py</code> solves this four-terminal directed Steiner
+problem using the exact subset recurrence</p>
+<pre><code class="language-text">D[S,v] = min(
+    min over nonempty A proper subset of S: D[A,v] + D[S\A,v],
+    min over transitions v-&gt;w: cost(v,w) + D[S,w]
+)
+</code></pre>
+<p>with reverse shortest-path closures.  Every objective coefficient is scaled
+by 100,000 and handled as an integer, so this computation has no floating-point
+comparison ambiguity.  It returns the lower bound <code>3,345,763 / 100,000</code>.</p>
+<h3 id="matching-feasible-witness">Matching feasible witness</h3>
+<p>The recovered optimum uses 15 directed arcs.  It has no duplicate physical
+arrival, no selected conflict, and maps directly to a source-rooted tree.  The
+subtree terminal counts provide integral flows from one through four on its
+arcs.  A separate <code>Decimal</code> evaluation of the original compressed MPS reports:</p>
+<pre><code class="language-text">objective=33.45763
+rows=21609 exact_row_violations=0 row_violations_above_0.000001=0 max_row_violation=0
+bound_violations_above_0.000001=0 exact_integrality_violations=0 integrality_violations_above_0.000001=0 max_integrality_violation=0
+</code></pre>
+<p>The state relaxation and original-MPS feasible value coincide, proving
+<code>OPT = 33.45763</code>.  Gurobi 13.0.1 independently reoptimized the continuous
+variables with all 10,530 integer values fixed and also reported objective
+33.45763 with zero constraint, bound, and integrality violation.</p>
+<h3 id="why-the-miplib-headline-differs">Why the MIPLIB headline differs</h3>
+<p>The MIPLIB page currently displays the starred value <code>33.45757454008309</code>.
+That number is not on the original objective lattice of <code>1e-5</code>.  The site's
+solution table reports a <code>7.7e-6</code> integrality violation for that candidate.
+The site's second solution, and the exact witness here, have objective
+33.45763.  The latter is the strict feasible optimum of the archived MPS.</p>
+<h3 id="reproduction">Reproduction</h3>
+<pre><code class="language-sh">python scripts/analyze_structure.py input/neos-4355351-swalm.mps.gz \
+  --json artifacts/structure-summary.json --quiet
+
+python scripts/recover_structure.py input/neos-4355351-swalm.mps.gz \
+  --solution solutions/miplib-solution-2.sol \
+  --json artifacts/recovered-structure.json --quiet
+
+python scripts/solve_state_steiner.py input/neos-4355351-swalm.mps.gz \
+  --json artifacts/state-steiner.json \
+  --solution solutions/state-steiner.sol
+
+python ../../common/exact_mps_solution_check.py \
+  input/neos-4355351-swalm.mps.gz solutions/state-steiner.sol \
+  --tolerance 0
+</code></pre>
+<p>The key compact artifacts are
+<code>artifacts/state-steiner.json</code>,
+<code>solutions/state-steiner.sol</code>, and
+<code>artifacts/exact-solution-audit.txt</code>.
+The generic 900-second baselines are retained under <code>experiments/</code>: Gurobi
+ended with a 31.49% gap and COPT had not found an incumbent.  They document why
+the structural reduction, rather than more generic search, closed the case.</p>
+<ul>
+<li><a href="https://miplib.zib.de/instance_details_neos-4355351-swalm.html">MIPLIB metadata</a></li>
+</ul>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

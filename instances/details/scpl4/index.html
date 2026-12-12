@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>scpl4 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="scpl4-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>scpl4</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 259</li>
+<li>Dual bound: 214</li>
+<li>Normalized gap: 0.173745173745173745173745173745173745173745174</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 259.0</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 214.35471</li>
+<li>Dual difference (result minus baseline): -0.35471</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Complete target-213 exact branch/dual replay; COPT terminal exclusion corroborates; global optimum open</p>
+<p><strong>Source credit.</strong> The retained objective-259 incumbent is <a href="https://miplib.zib.de/downloads/solutions/scpl4/4/scpl4.sol.gz">Yuya Hattori, MIPLIB solution 4</a>.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 214 (portable strict)</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>dominance_reduce.py</code></td>
+<td><a href="../../references/scpl4/dominance_reduce.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>exact_setcover_bnb.py</code></td>
+<td><a href="../../references/scpl4/exact_setcover_bnb.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>run_copt_reduced.py</code></td>
+<td><a href="../../references/scpl4/run_copt_reduced.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>verify_dominance.py</code></td>
+<td><a href="../../references/scpl4/verify_dominance.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>verify_lp_dual.py</code></td>
+<td><a href="../../references/scpl4/verify_lp_dual.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>verify_setcover_bnb.py</code></td>
+<td><a href="../../references/scpl4/verify_setcover_bnb.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>verify_setcover_solution.py</code></td>
+<td><a href="../../references/scpl4/verify_setcover_solution.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>The following line numbers refer to the original source revision. These mentions have filename matches awaiting confirmation:</p>
+<ul>
+<li>Line 169: <code>verify_setcover_bnb.py</code></li>
+</ul>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="scpl4--portable-strict-interval-214-259">scpl4 — portable strict interval [214, 259]</h3>
+<p>Official MIPLIB page: <a href="https://miplib.zib.de/instance_details_scpl4.html">https://miplib.zib.de/instance_details_scpl4.html</a></p>
+<h3 id="current-result-1">Current result</h3>
+<p>The independently checked interval is</p>
+<pre><code class="language-text">214 &lt;= OPT &lt;= 259.
+</code></pre>
+<p>The public objective-259 solution remains the best incumbent found in this
+study. Global optimality is not proved. A complete 69-node exact branch/dual
+tree excludes objective at most 213, so the portable strict lower bound is
+<strong>214</strong>. A separate terminal COPT cutoff run reaches the same lower bound and
+is retained as corroborating computational evidence.</p>
+<h3 id="gurobi-first-structure-audit">Gurobi-first structure audit</h3>
+<p>Gurobi 13.0.1 on <code>research host</code> read the original compressed MPS without presolve or
+optimization. <code>analysis/gurobi-structure.json</code> and the
+read log (<code>logs/gurobi-read-research host.log</code>) record:</p>
+<ul>
+<li>2,000 linear rows, 200,000 <code>[0,1]</code> integer variables and 2,000,000 nonzeros;</li>
+<li>all rows are <code>&gt;= 1</code>, and every matrix coefficient is exactly 1;</li>
+<li>row degrees range from 871 to 1,104 (mean 1,000);</li>
+<li>column degrees range from 1 to 26 (mean 10);</li>
+<li>integer costs range from 1 to 100, with 1,959 cost-one columns.</li>
+</ul>
+<p>The model is therefore exactly a weighted set cover, not merely a generic MIP
+that happens to contain covering rows. See <code>background.md</code> for
+the instance family and primary literature.</p>
+<h3 id="strict-upper-bound">Strict upper bound</h3>
+<p>The official solution 4 contains 259 nonzero binary variables, all of cost one.
+<code>scripts/verify_setcover_solution.py</code> reparses the
+original MPS with <code>Decimal</code> arithmetic. The archived
+<code>analysis/public-solution-verification.json</code>
+checks all 200,000 variables and 2,000 rows and reports exact objective 259,
+minimum row activity 1, and zero row, bound, integrality, or unknown-variable
+violations.</p>
+<h3 id="exact-reduction-and-lower-bound-proof">Exact reduction and lower-bound proof</h3>
+<ol>
+<li><code>scripts/dominance_reduce.py</code> finds 185,175 columns
+whose support is covered by an explicit collection of cost-one columns at
+no greater cost. The exact-equivalent model retains 14,825 columns.</li>
+<li><code>scripts/verify_dominance.py</code> replays every listed
+replacement against the original MPS and checks that
+<code>analysis/scpl4-dominance-reduced.mps.gz</code> is
+exactly the retained-column projection. The result is
+<code>analysis/dominance-verification.json</code>.</li>
+<li>COPT 8.0.4 found the reduced root-LP value <code>211.74223174201288</code>. The row
+dual was rounded down to denominator <code>10^9</code>, producing the feasible exact
+value <code>211.742231169</code>. <code>scripts/verify_lp_dual.py</code>
+checks all <strong>original</strong> 200,000 columns with integer arithmetic; the minimum
+scaled slack is 1. This first gives <code>OPT &gt;= 212</code>. An independent SciPy/HiGHS
+solve returned <code>211.74223174200822</code> and a separately rounded feasible dual
+<code>211.742231143</code>; see
+<code>analysis/reduced-structure-lp.json</code>.</li>
+<li><code>analysis/proof-target212.json</code> is a complete
+three-node branch/dual certificate excluding every cover of cost at most
+212. Root reduced costs safely fix 13,167 columns. The two leaves carry
+integer-scaled feasible duals.</li>
+<li>The standard-library-only
+<code>scripts/verify_setcover_bnb.py</code> independently
+replays the root fixing, both branches and both dual leaves without calling
+any optimizer. <code>analysis/replay-target212.json</code>
+therefore proves <code>OPT &gt;= 213</code>.</li>
+<li>A subsequent exact run closed the target-213 tree after 69 nodes and 102
+main LP solves. <code>analysis/proof-target213.json</code>
+contains 68 integer-scaled feasible dual certificates; the completed tree
+has 35 dual leaves, 11,236 root reduced-cost fixings and 17,662 checked
+dynamic reduced-cost fixings. The same optimizer-free checker produced
+<code>analysis/replay-target213.json</code>, proving that no
+cover of cost at most 213 exists and hence <code>OPT &gt;= 214</code>.</li>
+</ol>
+<p>Key artifact hashes:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Artifact</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>original MPS</td>
+<td><code>5ee51ae9acd1e9f23490a7aee4fb9103e95253a9d41b98097a70a1fe4aa388a8</code></td>
+</tr>
+<tr>
+<td>public solution 4</td>
+<td><code>4c492adfda278158815ba74cf073df94d937da9a46d5706e72bb8f5bd9da361e</code></td>
+</tr>
+<tr>
+<td>compressed reduced MPS</td>
+<td><code>5d101a0824006154fb2bb153ea7ec56630ff1ab8ba47203830ebf995c9f738f9</code></td>
+</tr>
+<tr>
+<td>domination certificate</td>
+<td><code>3be54b356c251a6728df065e99e30e430f33ab585002c1d3a64551f9eff203d8</code></td>
+</tr>
+<tr>
+<td>target-212 proof</td>
+<td><code>b5bfc98d220e76066230eecf179e2a826b2de1dbb6c9c8d73f85079aa9d6ec7c</code></td>
+</tr>
+<tr>
+<td>incomplete target-213 tree</td>
+<td><code>7d4e4e793d2ae78d5492c57bd1201eebda5b5e2cdaa0aa3e49ac8498c0db6239</code></td>
+</tr>
+<tr>
+<td>complete target-213 proof</td>
+<td><code>7e3a7b4463a2a8931a817d7819145358f8695c2f158e1ed907419a9619acdcda</code></td>
+</tr>
+<tr>
+<td>target-213 independent replay</td>
+<td><code>c1c7e50a8fe024a9ad061d38b8ac90c2bb19f06cbe8d3557faf4faf19e99ee88</code></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="solver-experiments-and-evidence-boundary">Solver experiments and evidence boundary</h3>
+<p>The first target-213 exact run reached its finite limit without closing the
+tree. <code>analysis/proof-target213-incomplete.json</code>
+archives 17 processed nodes, 18 open nodes, 33 main LP solves and 272 strong-
+branch LP solves after 1842.67 seconds, and remains explicitly non-evidence.
+The lower-strong-branching follow-up then finished in 972.37 seconds: all open
+nodes were discharged, and its complete proof passed the independent replay
+above. The run log and frozen hashes are in
+<code>logs/proof-target213.log</code> and
+<code>analysis/exact-target213-12h-archive.json</code>.</p>
+<p>Three COPT 8.0.4 runs on <code>research host</code> had finished:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Run</th>
+<th style="text-align:right">Time / nodes</th>
+<th style="text-align:right">Incumbent</th>
+<th style="text-align:right">Numerical bound</th>
+<th>Outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>default reduced MIP</td>
+<td style="text-align:right">1200.07 s / 3,710</td>
+<td style="text-align:right">259</td>
+<td style="text-align:right">213.488241212</td>
+<td>time limit</td>
+</tr>
+<tr>
+<td>aggressive heuristics, <code>GPUMode=0</code></td>
+<td style="text-align:right">600.16 s / 127</td>
+<td style="text-align:right">259</td>
+<td style="text-align:right">213.077069255</td>
+<td>time limit</td>
+</tr>
+<tr>
+<td>objective <code>&lt;=213</code> feasibility cutoff</td>
+<td style="text-align:right">770.88 s / 4,566</td>
+<td style="text-align:right">none</td>
+<td style="text-align:right">n/a</td>
+<td>terminal <code>INFEASIBLE</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Both COPT solution files are identical and pass the original-MPS exact checker
+at objective 259. The first two floating-point bounds do not alter the portable
+strict interval. The third run retains the verified 14,825-column reduction,
+adds only the original objective cutoff <code>&lt;=213</code>, and replaces the solve
+objective by zero. Its terminal status independently corroborates <code>OPT &gt;= 214</code>.
+The run summary, complete logs (<code>logs/copt-exclude213-3600/</code>) and
+hash/provenance record (<code>analysis/copt-exclude213-3600-archive.json</code>) are
+archived. Unlike the exact tree, this COPT run did not emit a portable proof
+trace, so it is not needed for the strict lower-bound claim.</p>
+<p>Gurobi optimization of the reduced model was not available to OS user
+<code>yicheng</code>: the accessible Python environment had only a size-limited license,
+while the named license for <code>wyc</code> rejected the user mismatch. This launch
+failure is not evidence about the mathematical instance. It does not affect the
+successful Gurobi 13 read-only structure audit.</p>
+<h3 id="reproduction">Reproduction</h3>
+<p>From the repository root, the decisive checks need only Python 3:</p>
+<pre><code class="language-sh">python instances/scpl4/scripts/verify_setcover_solution.py \
+  instances/scpl4/input/scpl4.mps.gz \
+  instances/scpl4/solutions/scpl4-public-4.sol.gz \
+  --output public-solution-verification.json
+
+python instances/scpl4/scripts/verify_dominance.py \
+  instances/scpl4/input/scpl4.mps.gz \
+  instances/scpl4/analysis/dominance-certificate.json.gz \
+  instances/scpl4/analysis/scpl4-dominance-reduced.mps.gz \
+  --output dominance-verification.json
+
+python instances/scpl4/scripts/verify_lp_dual.py \
+  instances/scpl4/input/scpl4.mps.gz \
+  instances/scpl4/analysis/copt-root-dual.json \
+  --output copt-root-dual-verification.json
+
+python instances/scpl4/scripts/verify_setcover_bnb.py \
+  instances/scpl4/analysis/scpl4-dominance-reduced.mps.gz \
+  instances/scpl4/analysis/copt-root-dual.json \
+  instances/scpl4/analysis/proof-target213.json \
+  --output replay-target213.json
+</code></pre>
+<p>The terminal COPT cutoff can be rerun in an environment with COPT 8 as:</p>
+<pre><code class="language-sh">python instances/scpl4/scripts/run_copt_reduced.py \
+  --model instances/scpl4/analysis/scpl4-dominance-reduced.mps.gz \
+  --start instances/scpl4/solutions/scpl4-public-reduced.sol \
+  --outdir runs/scpl4-copt-exclude213 \
+  --mode exclude --target 213 --time-limit 3600 --threads 16
+</code></pre>
+<p>This command produces commercial-solver computational evidence, not the
+optimizer-independent proof object produced by the exact tree generator and
+checked by <code>verify_setcover_bnb.py</code>.</p>
+<p>The proof generator entry point
+<code>scripts/exact_setcover_bnb.py</code> reuses the generic
+SciPy implementation archived under <code>instances/scpk4/scripts</code>; its output is
+not trusted until the optimizer-free checker above succeeds.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

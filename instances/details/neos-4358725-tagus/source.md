@@ -22,7 +22,7 @@ Each primal/dual role had a 150-minute all-inclusive cap and at most 8 physical 
 
 ```bash
 python3 MIPLIB2017/studies/primal-dual10-r11-r20-20261004/replay.py verify --instance neos-4358725-tagus
-python3 MIPLIB2017/studies/primal-dual10-r11-r20-20261004/replay.py materialize --instance neos-4358725-tagus --root /large-disk/replay-neos-4358725-tagus --download-source
+python3 MIPLIB2017/studies/primal-dual10-r11-r20-20261004/replay.py materialize --instance neos-4358725-tagus --root ./replay-neos-4358725-tagus --download-source
 ```
 
 The first command verifies stored archive hashes, every decompressed retained member, aliases and the selected original solution hash without a solver. The second reconstructs original campaign-relative paths and downloads the hash-matched source. Read the reproduction guide (`../../studies/primal-dual10-r11-r20-20261004/REPRODUCE.md`) before running frozen checkers: historical host paths, CPU IDs and deadlines are not live execution settings. Large derived models and omitted caches must be regenerated from retained source builders when a particular export audit needs them.
@@ -31,4 +31,3 @@ Mathematical proof and review entry points:
 
 - `reports/proofs/proof.txt`
 - `reports/proofs/review.txt`
-

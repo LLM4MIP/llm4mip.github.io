@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>liu | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="liu-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>liu</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 1082</li>
+<li>Dual bound: 1074</li>
+<li>Normalized gap: 0.00739371534195933456561922365988909426987060998</li>
+<li>Primal improvement vs MIPLIB v36: True</li>
+<li>MIPLIB v36 primal: 1083.984782</li>
+<li>Primal difference (baseline minus result): 1.984782</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 560</li>
+<li>Dual difference (result minus baseline): 514</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Feasible; target-1,080 critical-path study closes two restricted neighborhoods, but global optimum remains open</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 1,074 (area + even-lattice certificate)</li>
+<li>Primal comparison: Attributed improvement</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>analyze_structure.py</code></td>
+<td><a href="../../references/liu/analyze_structure.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>exact_mps_solution_check.py</code></td>
+<td><a href="../../references/common/exact_mps_solution_check.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>make_indicator_lp.py</code></td>
+<td><a href="../../references/liu/make_indicator_lp.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>make_target_lp.py</code></td>
+<td><a href="../../references/liu/make_target_lp.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>placement_to_mps_solution.py</code></td>
+<td><a href="../../references/liu/placement_to_mps_solution.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="liu"><code>liu</code></h3>
+<h3 id="result">Result</h3>
+<p>The instance is a 33-rectangle rotatable floorpacking problem.  This study
+found a new square side <strong>1082</strong> solution.  Translation back to all 1,156
+original MPS variables passes all 2,178 rows, all bounds, and all integrality
+conditions in 80-digit Decimal arithmetic.  The exact solution is
+<code>solutions/cpsat-sequence-pair-1082.sol</code>, and
+its numbered layout is <code>artifacts/cpsat-sequence-pair-1082.svg</code>.
+Gurobi 13.0.1 and COPT 8.0.4 independently accepted the solution as an initial
+MIP solution with objective 1082 under <code>1e-9</code> feasibility and integrality
+tolerances; both reported zero solution violations.  The checker transcript is
+<code>artifacts/exact-check-1082.txt</code>.</p>
+<p>Global optimality remains open.  This study also proves that an optimal side
+length can be chosen <strong>even</strong>.  Together with the area bound
+<code>ceil(sqrt(1149192)) = 1073</code>, this gives the rigorous global lower bound
+<strong>1074</strong>.  After finding 1082, the next exact improvement target is therefore
+<strong>1080</strong>; there are no possible exact objectives strictly between them.</p>
+<p>The MIPLIB page currently displays <code>1083.984782*</code>, but its own exact objective
+column is 1084 and its maximum constraint violation is <code>0.007962</code>.  Independent
+recomputation finds 19 violated rows above <code>1e-6</code>; this file is retained only as
+a numerical reference, not as a strict improvement.</p>
+<h3 id="input-and-provenance">Input and provenance</h3>
+<ul>
+<li>Compressed MPS SHA-256: <code>50599CBD1C0EA27D88E97FB3A53F1AAE3D240A095C8C7BAAA1F1408290C8F85F</code></li>
+<li>Strict solution SHA-256: <code>E78FA2EC7882AFCDEC5A738C4D6C0AC0AA72F47896EBD717D63DC80677C04FC4</code></li>
+<li>Current numerical solution SHA-256: <code>A92206ECBAA4B6B8EFD7AC24EDDF7AB48D4E5AD003E65627CEE2DE58B4D09553</code></li>
+<li>New strict 1082 solution SHA-256: <code>06461CC352FB5267A9B01DCD1FD281DFA56324FA890DCA4D2C0993AEE2503AF3</code></li>
+<li>MIPLIB metadata and solutions: <a href="https://miplib.zib.de/instance_details_liu.html"><code>liu</code> instance page</a></li>
+<li>Sequence-pair reformulation: Murata et al., <a href="https://doi.org/10.1109/43.552084"><em>VLSI module placement based on rectangle-packing by the sequence-pair</em></a></li>
+</ul>
+<h3 id="recovered-structure">Recovered structure</h3>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Component</th>
+<th style="text-align:right">Count</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>continuous variables</td>
+<td style="text-align:right">67</td>
+<td>square side plus 66 coordinates</td>
+</tr>
+<tr>
+<td>rotation binaries</td>
+<td style="text-align:right">33</td>
+<td>one per rectangle; 2 are inactive for squares</td>
+</tr>
+<tr>
+<td>pair-code binaries</td>
+<td style="text-align:right">1,056</td>
+<td>two bits for each of 528 rectangle pairs</td>
+</tr>
+<tr>
+<td>pairwise rows</td>
+<td style="text-align:right">2,112</td>
+<td>four non-overlap alternatives per pair</td>
+</tr>
+<tr>
+<td>boundary rows</td>
+<td style="text-align:right">66</td>
+<td>two container bounds per rectangle</td>
+</tr>
+</tbody>
+</table></div>
+<p>The single objective variable <code>x1</code> is the side length.  The remaining
+continuous variables are lower-left coordinates.  Each pair code means:</p>
+<pre><code class="language-text">(0,0)  i left of j       (1,0)  j left of i
+(0,1)  i below j         (1,1)  j below i
+</code></pre>
+<p>All rectangle dimensions are even and their greatest common divisor is 2.  The
+total area is <code>1,149,192</code>, versus <code>1,170,724</code> for the new 1082 square; unused
+area is <code>21,532</code>.</p>
+<p>The 2026-09-07 follow-up attacked target 1080 through critical-path analysis,
+finite sequence-pair neighborhoods, an orientation-aware lower-bound filter,
+native two-dimensional propagation, and a fixed-orientation indicator model.
+It found no 1080 layout, but only explicitly restricted neighborhoods were
+closed as infeasible.  The global interval remains <strong>[1074, 1082]</strong>.  Full
+artifacts and evidence boundaries are in
+<code>experiments/critical-geometry-20260907/</code>.</p>
+<h3 id="even-lattice-reduction">Even-lattice reduction</h3>
+<p>Fix all binaries.  Every remaining row is a difference constraint in the
+coordinates and <code>x1</code>; its matrix is a node-arc incidence matrix.  All right-hand
+sides are even because the dimensions and the original <code>M=8398</code> are even.
+After scaling the continuous variables by 2, the right-hand side is integral
+and the matrix is totally unimodular.  Therefore an objective-minimizing
+extreme point for every fixed binary pattern has integral scaled coordinates,
+so a global optimum can be chosen with an even side length.</p>
+<p>Consequently there is no exact objective strictly between adjacent even target
+values.  This argument first reduced improvement over the official 1084 to the
+1082 feasibility target; the sequence-pair model found that target.  The same
+argument now reduces the next improvement to side 1080 and rounds the area
+lower bound from 1073 to 1074.
+The derivation and exact checker output are summarized in
+<code>artifacts/structure-summary.txt</code>.</p>
+<h3 id="reformulations">Reformulations</h3>
+<ol>
+<li><strong>Tight big-M.</strong>  Under <code>x1 &lt;= 1082</code>, every rectangle extent is at most 1082
+and every other coordinate is nonnegative, so 1082 is a valid replacement
+for 8398.  <code>artifacts/liu_target1082_tightM.lp</code>
+applies this change without altering the two-bit pair encoding.</li>
+<li><strong>Native indicators.</strong>  The exact fixed-side model chooses one of four
+directions for each pair and activates the corresponding separation with an
+indicator.  It removes the weak two-bit big-M relaxation; see
+<code>artifacts/liu_target1082_indicator.lp</code>.</li>
+<li><strong>Global no-overlap CP-SAT.</strong>  Coordinates and dimensions are divided by 2,
+yielding a 541 by 541 target with 33 optional-orientation rectangles.</li>
+<li><strong>Sequence pair.</strong>  Two all-different rank vectors encode the four spatial
+relations.  This explicitly enforces the transitivity absent from the
+original pair codes.  The official 1084 layout was converted to a valid
+sequence pair and used as a repair hint.  CP-SAT found side 1082 after
+<code>460.253</code> seconds; the placement was translated back to the original pair
+codes and checked exactly.</li>
+</ol>
+<h3 id="experiment-summary">Experiment summary</h3>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th style="text-align:right">Threads</th>
+<th style="text-align:right">Limit</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gurobi 13.0.1, original MPS with strict start</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">interrupted after about 250 s</td>
+<td>incumbent 1084; best bound 614</td>
+</tr>
+<tr>
+<td>COPT 8.0.4, original MPS with strict start</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">interrupted after about 250 s</td>
+<td>incumbent 1084; best bound 560</td>
+</tr>
+<tr>
+<td>Gurobi, tight-M 1082 target</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">interrupted after about 186 s</td>
+<td>no feasible point; tree not closed</td>
+</tr>
+<tr>
+<td>COPT, tight-M 1082 target</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">interrupted after about 189 s</td>
+<td>no feasible point; tree not closed</td>
+</tr>
+<tr>
+<td>Gurobi, indicator 1082 target</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>no feasible point; time limit</td>
+</tr>
+<tr>
+<td>COPT, indicator 1082 target</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>no feasible point; time limit</td>
+</tr>
+<tr>
+<td>Gurobi, indicator target with official binary start</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">300 s</td>
+<td>no feasible point; time limit</td>
+</tr>
+<tr>
+<td>CP-SAT, global no-overlap, side 1084</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">120 s</td>
+<td>unknown; the separate official solution remains exactly verified</td>
+</tr>
+<tr>
+<td>CP-SAT, sequence pair with 1084 repair hint, side 1082</td>
+<td style="text-align:right">64</td>
+<td style="text-align:right">900 s</td>
+<td><strong>feasible at 460.253 s</strong>; 314,800 conflicts and 1,755,079 branches</td>
+</tr>
+<tr>
+<td>Gurobi, indicator 1080 target with 1082 binary start</td>
+<td style="text-align:right">64</td>
+<td style="text-align:right">900 s</td>
+<td>no feasible point; 3,395,068 nodes; time limit</td>
+</tr>
+<tr>
+<td>CP-SAT, sequence pair with 1082 repair hint, side 1080</td>
+<td style="text-align:right">96</td>
+<td style="text-align:right">900 s</td>
+<td><code>UNKNOWN</code>; 677,817 conflicts and 3,849,381 branches</td>
+</tr>
+<tr>
+<td>dual-feasible-function search</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">657,721 function pairs</td>
+<td>strongest ratio <code>0.981607962</code>; no contradiction beyond area</td>
+</tr>
+<tr>
+<td>complete one-move sequence-pair enumeration</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">2,143 moves</td>
+<td>best remains <code>541 x 541</code>; 133 neutral moves</td>
+</tr>
+<tr>
+<td>solver-free 541-plateau breadth search</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">386.226 s</td>
+<td>50,000 states and 4,329,398 candidates; no improvement</td>
+</tr>
+<tr>
+<td>repaired sequence-pair ILS, seed 97</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">600 s</td>
+<td>11,202,782 iterations; best remains <code>541 x 541</code></td>
+</tr>
+<tr>
+<td>orientation-aware DFF filter</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">1,822,500 function pairs</td>
+<td>every tested inequality is redundant before choosing rotations</td>
+</tr>
+<tr>
+<td>CP-SAT, 12 modules free internally</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">presolve</td>
+<td><strong>restricted subproblem infeasible</strong></td>
+</tr>
+<tr>
+<td>CP-SAT, 12 modules free across fixed outside skeleton</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">156.092 s</td>
+<td><strong>restricted subproblem infeasible</strong>; 165,034 conflicts</td>
+</tr>
+<tr>
+<td>CP-SAT, 17 modules free across fixed outside skeleton</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">900 s</td>
+<td><code>UNKNOWN</code>; 1,204,936 conflicts and 3,610,806 branches</td>
+</tr>
+<tr>
+<td>CP-SAT, all coordinates free, 1082 rotations fixed</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">900 s</td>
+<td><code>UNKNOWN</code>; 1,896,203 conflicts and 6,742,329 branches</td>
+</tr>
+<tr>
+<td>CP-SAT, all coordinates and rotations free</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">900 s</td>
+<td><code>UNKNOWN</code>; 1,180,797 conflicts and 4,411,310 branches</td>
+</tr>
+<tr>
+<td>Gurobi indicator, all coordinates free, 1082 rotations fixed</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">900 s</td>
+<td>no feasible point; 4,658,131 nodes; time limit</td>
+</tr>
+</tbody>
+</table></div>
+<p>All COPT and CP-SAT runs on <code>research host</code> were CPU-only.  <strong>the GPU was not used.</strong>
+The fixed-side CP-SAT response is <code>OPTIMAL</code> because it is a satisfaction model;
+the claim made here is feasibility at 1082, not optimality of the original
+minimization problem.  “No feasible point” means only that a particular run
+found none; it is not an infeasibility certificate.  The two 12-module
+<code>INFEASIBLE</code> results close only their precisely frozen sequence-pair
+neighborhoods.  Neither those local closures nor the one-move, plateau, ILS,
+DFF, or time-limit results imply global infeasibility at 1080.  The final
+rigorous objective interval of this study is <strong>[1074, 1082]</strong>.</p>
+<h3 id="reproduce">Reproduce</h3>
+<p>The parser, exact checker, LP generators, and dual-feasible-bound search use
+only the Python standard library:</p>
+<pre><code class="language-powershell">python .\instances\liu\scripts\analyze_structure.py `
+  .\instances\liu\input\liu.mps.gz `
+  --solution .\instances\liu\solutions\cpsat-sequence-pair-1082.sol
+
+python .\common\exact_mps_solution_check.py `
+  .\instances\liu\input\liu.mps.gz `
+  .\instances\liu\solutions\cpsat-sequence-pair-1082.sol
+
+python .\instances\liu\scripts\make_target_lp.py `
+  .\instances\liu\artifacts\liu_original.lp `
+  .\instances\liu\artifacts\liu_target1082_tightM.lp --target 1082
+
+python .\instances\liu\scripts\make_indicator_lp.py `
+  .\instances\liu\input\liu.mps.gz `
+  .\instances\liu\artifacts\liu_target1082_indicator.lp --side 1082
+
+python .\instances\liu\scripts\placement_to_mps_solution.py `
+  .\instances\liu\input\liu.mps.gz `
+  .\instances\liu\logs\cpsat_sequence_pair_hint_target1082_15m.stdout `
+  .\instances\liu\solutions\cpsat-sequence-pair-1082.sol --side 1082
+</code></pre>
+<p>The two CP-SAT scripts require OR-Tools.  See <code>scripts/</code>,
+<code>solutions/</code>, <code>artifacts/</code>, and <code>logs/</code>.  The exact commands added for
+the target-1080 follow-up are recorded in
+<code>experiments/critical-geometry-20260907/README.md</code>.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>sing17 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="sing17-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>sing17</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 36161699.377938689354636741</li>
+<li>Dual bound: 35556219.47983733</li>
+<li>Normalized gap: 0.0167436793214078557793847707638148585208691008</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 36161699.37883251</li>
+<li>Primal difference (baseline minus result): 0.000893820645363259</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 35599182.4</li>
+<li>Dual difference (result minus baseline): -42962.92016267</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Same integer pattern and only 0.000893823 lower; 50/50 blocks closed conditionally; archived PDF-only LB 35,599,182.4 is stronger; global optimum open</p>
+<p><strong>Source credit.</strong> The reported primal retains the integer pattern of <a href="https://miplib.zib.de/instance_details_sing17.html">the published MIPLIB solution</a> and reoptimizes the continuous variables.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 35,556,219.47983733 (locally reproducible solver LB; 1.6744% gap)</li>
+<li>Primal comparison: No counted improvement</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>repair_fixed_integer_solution.py</code></td>
+<td><a href="../../references/sing17/repair_fixed_integer_solution.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>sing17_experiment.py</code></td>
+<td><a href="../../references/sing17/sing17_experiment.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="sing17--numerical-primal-polish-and-block-diagnosis-2026-09-08"><code>sing17</code> — numerical primal polish and block diagnosis (2026-09-08)</h3>
+<p>Official MIPLIB page: <a href="https://miplib.zib.de/instance_details_sing17.html">https://miplib.zib.de/instance_details_sing17.html</a></p>
+<h3 id="result">Result</h3>
+<p><code>sing17</code> remains <strong>globally open</strong>. Fixing the public integer pattern and
+reoptimizing the continuous variables yields a strictly feasible objective
+slightly below the MIPLIB headline, but the difference is only numerical-scale
+polishing. No discrete incumbent improvement or global proof was found.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th style="text-align:right">Value</th>
+<th>Evidence boundary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Strict polished upper bound</td>
+<td style="text-align:right"><strong>36,161,699.3779386893546367410</strong></td>
+<td>Original-MPS Decimal audit; maximum row violation <code>3.70e-13</code></td>
+</tr>
+<tr>
+<td>MIPLIB headline</td>
+<td style="text-align:right"><strong>36,161,699.378832512</strong></td>
+<td>Same integer pattern</td>
+</tr>
+<tr>
+<td>Numerical decrease</td>
+<td style="text-align:right"><strong>0.000893822645363259</strong></td>
+<td>Relative change about <code>2.47e-11</code>; not a structural primal result</td>
+</tr>
+<tr>
+<td>Locally reproducible lower bound</td>
+<td style="text-align:right"><strong>35,556,219.47983733</strong></td>
+<td>Gurobi 13.0.2 root cuts/symmetry, 2,400 s, four threads, one node</td>
+</tr>
+<tr>
+<td>Reproducible relative gap</td>
+<td style="text-align:right"><strong>1.6743679%</strong></td>
+<td><code>(UB-LB)/abs(UB)</code></td>
+</tr>
+<tr>
+<td>Archived COPT 10-hour lower bound</td>
+<td style="text-align:right"><strong>35,599,182.4</strong></td>
+<td>Stronger PDF-only value; no matching raw log or exact certificate</td>
+</tr>
+</tbody>
+</table></div>
+<p>The strict sparse witness is
+<code>solutions/sing17-strict-polished.sol</code>,
+and its audit is
+<code>artifacts/sing17-public-fixed-lp-repair.json</code>.
+All 432,541 integer variables are unchanged; only 20,246 continuous variables
+were reoptimized. A second read of the exact file published here is archived as
+<code>artifacts/published-solution-replay.json</code>.</p>
+<h3 id="structure-and-fractional-core">Structure and fractional core</h3>
+<p>The original model has 452,787 variables, 266,802 rows, and 1,205,830
+nonzeros. The official decomposition has 50 blocks and 672 master rows, of
+which 336 are hourly demand equations and 336 are reserve inequalities for a
+two-week, 336-hour horizon.</p>
+<p>At the LP relaxation only 4,540 of 432,541 integer variables are fractional.
+They are concentrated in blocks 15 (3,273), 16 (919), 20 (174), 9 (140), 10
+(32), and 50 (2). The counts and row/block diagnostics are archived in
+<code>artifacts/sing17-lp-block-diagnostics.json</code>.</p>
+<h3 id="full-mip-and-conditional-lns-evidence">Full-MIP and conditional LNS evidence</h3>
+<p>The 2,400-second aggressive root run reached <code>35,556,219.47983733</code> after about
+302,273 simplex iterations. It found no new incumbent. See the
+result JSON (<code>artifacts/sing17-deep-cuts-sym.json</code>) and
+raw log (<code>logs/sing17-deep-cuts-sym.log</code>). This is a valid numerical global
+solver bound, not a portable rational certificate; the archived COPT PDF value
+above is stronger but cannot be replayed from this repository.</p>
+<p>Every official block was then rerun under a uniform zero-gap configuration:</p>
+<ul>
+<li><strong>50/50</strong> single-block subproblems returned <code>OPTIMAL</code>;</li>
+<li><code>MIPGap=0</code>, <code>MIPGapAbs=0</code>, and the maximum recorded solver gap was
+<code>1.69e-14</code>;</li>
+<li>none improved the incumbent.</li>
+</ul>
+<p>No targeted multi-block test beat the final strict-polished upper bound. An
+early <code>(9,10)</code> pilot improved its less accurate rounded start by only
+<code>1.445e-6</code>, but its resulting objective was still worse than the final strict
+witness; it used the solver's default nonzero gap tolerance and is not counted
+as a zero-gap closure. In the later targeted runs,
+<code>(15,16,20)</code> closed to zero conditional gap, as did <code>(2,3,15,16)</code>. The larger
+historical group <code>(2,3,15,16,17,22)</code> stopped after 300 seconds with a 0.0563%
+conditional gap, while all six fractional blocks <code>(9,10,15,16,20,50)</code> stopped
+after 600 seconds with a 0.6718% conditional gap.</p>
+<p>The summaries are
+<code>artifacts/sing17-block-lns-all50-gap0.json</code>,
+<code>artifacts/sing17-group-lns-repeated.json</code>,
+<code>artifacts/sing17-group-lns-historical-coupled.json</code>,
+and <code>artifacts/sing17-group-lns-fractional-blocks.json</code>.
+Raw subproblem logs are under <code>logs/</code>. Some early multi-block log files
+contain only Gurobi's logger-initialization header; the complete parameters and
+numerical outcomes for those runs are preserved in the JSON summaries above.</p>
+<p>All of these LNS statements are conditional on fixing the complement of the
+released blocks. A zero conditional gap is not a global lower bound for the
+original <code>sing17</code> model.</p>
+<h3 id="reproduction">Reproduction</h3>
+<p>Download the official MPS as described in <code>input/README.md</code>,
+then run from this directory with Gurobi 13.x.</p>
+<p>Recreate the continuous-variable polish:</p>
+<pre><code class="language-powershell">python scripts/repair_fixed_integer_solution.py `
+  --mps input/sing17.mps.gz --solution input/sing17-public.sol.gz `
+  --output-json replay/fixed-lp-repair.json `
+  --output-sparse-sol replay/strict-polished.sol `
+  --output-full-sol replay/strict-polished-full.sol `
+  --log replay/fixed-lp-repair.log --time-limit 300 --threads 2
+</code></pre>
+<p>Recreate the deep root-bound configuration:</p>
+<pre><code class="language-powershell">python scripts/sing17_experiment.py `
+  --mps input/sing17.mps.gz --solution solutions/sing17-strict-polished.sol `
+  --output replay/deep-cuts-sym.json --log replay/deep-cuts-sym.log `
+  --time-limit 2400 --threads 4 --seed 1701 --mip-focus 3 `
+  --cuts 3 --symmetry 2 --heuristics 0 --presolve 2 --node-limit 1
+</code></pre>
+<p>Input hashes are in <code>input/SHA256SUMS</code>.</p>
+<h3 id="scope-of-the-conclusion">Scope of the conclusion</h3>
+<p>The same integer schedule has merely been completed more accurately in the
+continuous variables, and the reproducible numerical gap remains 1.6744%.
+Therefore this package records <strong>no meaningful primal improvement and no
+global optimality proof</strong>; <code>sing17</code> is still open.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

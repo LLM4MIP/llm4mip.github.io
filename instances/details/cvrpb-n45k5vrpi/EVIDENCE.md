@@ -8,16 +8,16 @@ Uchoa et al. list the fixed-five-route optimum of 751 for Augerat’s `B-n45-k5`
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `audit_compiled_mps_projection.py` | [`MIPLIB2017/instances/cvrpb-n45k5vrpi/experiments/audit_compiled_mps_projection.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/cvrpb-n45k5vrpi/experiments/audit_compiled_mps_projection.py) (access required) |
-| `audit_source_equivalence.py` | [`MIPLIB2017/instances/cvrpb-n45k5vrpi/experiments/audit_source_equivalence.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/cvrpb-n45k5vrpi/experiments/audit_source_equivalence.py) (access required) |
-| `check_indicator_mps_solution.py` | [`MIPLIB2017/instances/cvrpb-n45k5vrpi/experiments/check_indicator_mps_solution.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/cvrpb-n45k5vrpi/experiments/check_indicator_mps_solution.py) (access required) |
-| `copt_route_lift.py` | [`MIPLIB2017/instances/cvrpb-n45k5vrpi/experiments/copt_route_lift.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/cvrpb-n45k5vrpi/experiments/copt_route_lift.py) (access required) |
-| `prove_standard_cvrp.py` | [`MIPLIB2017/instances/cvrpb-n45k5vrpi/experiments/prove_standard_cvrp.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/cvrpb-n45k5vrpi/experiments/prove_standard_cvrp.py) (access required) |
-| `prove_standard_cvrp_route_interval.py` | [`MIPLIB2017/instances/cvrpb-n45k5vrpi/experiments/prove_standard_cvrp_route_interval.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/cvrpb-n45k5vrpi/experiments/prove_standard_cvrp_route_interval.py) (access required) |
+| `audit_compiled_mps_projection.py` | [View code](https://llm4mip.github.io/instances/references/cvrpb-n45k5vrpi/audit_compiled_mps_projection.py) |
+| `audit_source_equivalence.py` | [View code](https://llm4mip.github.io/instances/references/cvrpb-n45k5vrpi/audit_source_equivalence.py) |
+| `check_indicator_mps_solution.py` | [View code](https://llm4mip.github.io/instances/references/cvrpb-n45k5vrpi/check_indicator_mps_solution.py) |
+| `copt_route_lift.py` | [View code](https://llm4mip.github.io/instances/references/cvrpb-n45k5vrpi/copt_route_lift.py) |
+| `prove_standard_cvrp.py` | [View code](https://llm4mip.github.io/instances/references/cvrpb-n45k5vrpi/prove_standard_cvrp.py) |
+| `prove_standard_cvrp_route_interval.py` | [View code](https://llm4mip.github.io/instances/references/cvrpb-n45k5vrpi/prove_standard_cvrp_route_interval.py) |
 
 The following line numbers refer to the original source revision. These mentions have filename matches awaiting confirmation:
 
@@ -25,4 +25,4 @@ The following line numbers refer to the original source revision. These mentions
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/cvrpb-n45k5vrpi/README.md) (access required).
+[Instance research record](source.md)

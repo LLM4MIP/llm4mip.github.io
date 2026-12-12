@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>milo-v12-6-r1-75-1 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="milo-v12-6-r1-75-1-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>milo-v12-6-r1-75-1</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 1153756.398205675</li>
+<li>Dual bound: 1125907.0416245167</li>
+<li>Normalized gap: 0.0241379866880649095112816438191202541071433709</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 1153756.39820567</li>
+<li>Primal difference (baseline minus result): -5E-9</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 1135852.03</li>
+<li>Dual difference (result minus baseline): -9944.9883754833</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>2.4138% numerical gap; 5,236 fixed-topology tests; global optimum open</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 1,125,907.0416245167 (solver)</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>milo_neighborhood.py</code></td>
+<td><a href="../../references/milo-v12-6-r1-75-1/milo_neighborhood.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="milo-v12-6-r1-75-1--24138-numerical-gap-and-neighborhood-study">milo-v12-6-r1-75-1 — 2.4138% numerical gap and neighborhood study</h3>
+<p>Official MIPLIB page: <a href="https://miplib.zib.de/instance_details_milo-v12-6-r1-75-1.html">https://miplib.zib.de/instance_details_milo-v12-6-r1-75-1.html</a></p>
+<h3 id="current-result-1">Current result</h3>
+<p>The public design retains objective <strong>1,153,756.398205675</strong>. A 900-second
+Gurobi run reached numerical lower bound <strong>1,125,907.0416245167</strong>, leaving a
+<strong>2.4138%</strong> gap. No better feasible solution and no global proof were found.</p>
+<h3 id="recovered-design-structure">Recovered design structure</h3>
+<p>The model is a two-dimensional cantilever sizing problem with 385 structural
+members. Each member chooses one of six cross-section levels:</p>
+<pre><code class="language-text">2, 10, 25, 100, 200, 500.
+</code></pre>
+<p>The public design uses 149, 84, 10, 44, 56, and 42 members at these respective
+levels. Its objective was recomputed as 1,153,756.3982056752; the largest
+floating-point row residual was <code>2.09e-12</code>, with no reported bound or
+integrality violation.</p>
+<h3 id="fixed-topology-experiments">Fixed-topology experiments</h3>
+<p>After fixing the discrete member sizes, the remaining recourse problem is an
+LP. This provides an inexpensive oracle for physically meaningful local moves.</p>
+<ul>
+<li>All 236 possible one-level member decreases were tested; Gurobi classified
+every fixed-topology LP as infeasible.</li>
+<li>There are 43,512 nominally improving one-down/one-up exchanges.</li>
+<li>The 5,000 exchanges with the largest nominal savings were tested; every
+fixed-topology LP was classified infeasible.</li>
+</ul>
+<p>These are numerical LP results. They do not exclude the remaining 38,512
+exchanges, multi-member changes, or any unrestricted global improvement.</p>
+<h3 id="global-and-reformulation-runs">Global and reformulation runs</h3>
+<p>With the public solution as a start and priority on the cumulative size
+variables, Gurobi 13.0.2 produced:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th style="text-align:right">Limit</th>
+<th style="text-align:right">Incumbent</th>
+<th style="text-align:right">Numerical lower bound</th>
+<th style="text-align:right">Gap</th>
+<th style="text-align:right">Nodes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">300 s</td>
+<td style="text-align:right">1,153,756.398205675</td>
+<td style="text-align:right">1,122,560.6482495745</td>
+<td style="text-align:right">2.7038%</td>
+<td style="text-align:right">100,438</td>
+</tr>
+<tr>
+<td style="text-align:right">900 s</td>
+<td style="text-align:right">1,153,756.398205675</td>
+<td style="text-align:right">1,125,907.0416245167</td>
+<td style="text-align:right">2.4138%</td>
+<td style="text-align:right">208,913</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two exact local disaggregation formulations were also built: replacement of
+the cumulative product linearization, and a redundant augmented version. Both
+gave weaker short-run bounds and were stopped. The negative comparison is kept
+in <code>artifacts/disaggregated-formulation-comparison.json</code>.</p>
+<h3 id="reproduction">Reproduction</h3>
+<p>The experiments require Gurobi and a valid license:</p>
+<pre><code class="language-sh">python instances/milo-v12-6-r1-75-1/scripts/milo_neighborhood.py \
+  instances/milo-v12-6-r1-75-1/input/milo-v12-6-r1-75-1.mps.gz \
+  instances/milo-v12-6-r1-75-1/solutions/milo-v12-6-r1-75-1-public-3.sol.gz \
+  --output neighborhood-top5000.json --max-pairs 5000
+</code></pre>
+<p>Input hashes are recorded in <code>input/SHA256SUMS</code>.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

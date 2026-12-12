@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>fhnw-binschedule2 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="fhnw-binschedule2-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>fhnw-binschedule2</h1><span class="badge optimal">Optimal</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Optimal</li>
+<li>Primal bound: 2428</li>
+<li>Dual bound: 2428</li>
+<li>Normalized gap: 0</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 2428</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 2273.5</li>
+<li>Dual difference (result minus baseline): 154.5</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Optimal, exact endpoint clique/parity certificate</p>
+<p><strong>Source credit.</strong> The matching makespan of 2,428 is attained by <a href="https://miplib.zib.de/instance_details_fhnw-binschedule2.html">the published MIPLIB solution</a>. LLM4MIP independently established the lower bound.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 2,428</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>verify_fhnw_binschedule2.py</code></td>
+<td><a href="../../references/fhnw-binschedule2/verify_fhnw_binschedule2.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<p>Status: <strong>global optimum proved</strong>.</p>
+<p>Exact optimum: <strong>2,428</strong>.</p>
+<p><a href="https://miplib.zib.de/instance_details_fhnw-binschedule2.html">MIPLIB instance page</a></p>
+<h3 id="reconstructed-structure">Reconstructed structure</h3>
+<p>The original anonymized MPS is a six-machine makespan model with 497
+set-partition items and 114 ordered bins. The bins are distributed
+39/9/9/9/9/39. Exactly 76 items can use only the two 39-position endpoint
+machines; each has 39 choices at either endpoint. The remaining 421 items have
+nine choices on every machine. The model also contains 1,614 bin-local OR
+variables, 1,908 selector windows, and 228 difference indicators. All 6,503
+rows are accounted for by these blocks.</p>
+<h3 id="exact-certificate">Exact certificate</h3>
+<p>For each of the 76 endpoint-only items, its assignment coefficient plus every
+OR cost forced by selecting it is independent of its endpoint and position.
+Summing these fixed item costs gives 4,546.</p>
+<p>Both endpoint sequences share an explicit set <code>Q</code> of 35 item intervals whose
+interiors contain 11/2. These intervals are pairwise incomparable. If endpoint
+<code>k</code> receives <code>n_k</code> mandatory items and has <code>D_k</code> active difference indicators,
+deleting its <code>39-n_k</code> nonmandatory positions and cutting at the active
+differences covers the selected intervals with at most <code>40-n_k+D_k</code> chains.
+Every chain contains at most one selected member of <code>Q</code>, so</p>
+<pre><code class="language-text">D_k &gt;= q_k + n_k - 40.
+D_0 + D_5 &gt;= 35 + 76 - 80 = 31.
+</code></pre>
+<p>Every endpoint difference costs 10, hence the endpoint-load sum is at least
+<code>4546 + 10*31 = 4856</code>. Every endpoint load is an even integer. If the objective
+were strictly below 2,428, both endpoint loads would be at most 2,426 and their
+sum at most 4,852, contradicting 4,856. The public solution is exactly feasible
+and has both endpoint loads equal to 2,428. Therefore the global optimum is
+2,428.</p>
+<h3 id="reproduce">Reproduce</h3>
+<p>The final verifier imports no solver. It parses the compressed MPS and public
+solution directly with exact <code>Fraction</code> arithmetic, verifies the file hashes
+and every structural assumption above, checks all 6,503 original rows, and
+fails closed unless the certificate is complete:</p>
+<pre><code class="language-powershell">python .\instances\fhnw-binschedule2\scripts\verify_fhnw_binschedule2.py `
+  .\instances\fhnw-binschedule2\input\fhnw-binschedule2.mps.gz `
+  .\instances\fhnw-binschedule2\solutions\fhnw-binschedule2-public.sol.gz
+</code></pre>
+<p>The exploratory scripts that recovered and tested the endpoint structure are
+also retained under <code>scripts/</code>. Their final independent output is archived in
+<code>logs/verify-fhnw-binschedule2.log</code>; recovered structural metadata is under
+<code>artifacts/</code>.</p>
+<h3 id="provenance">Provenance</h3>
+<p>This result was produced in a four-turn direct-API investigation using 139,499
+tokens. A 76-variable derived LP/MIP was used only as an exploratory oracle; the
+final proof above is solver-independent. Raw API responses and machine-specific
+runtime metadata are deliberately not included.</p>
+<p>SHA-256:</p>
+<ul>
+<li>MPS: <code>F3F816C31A5AFCB288BD0AA84F9CCE205D36890A5E46A6F2175C2FA35C8DAC5F</code></li>
+<li>public solution: <code>FAAC8E4E4C8D8DD76C276FF7E9A4B2D96133117EF7214DF8A6341AF7F6D721C9</code></li>
+</ul>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

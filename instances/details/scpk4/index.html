@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>scpk4 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="scpk4-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>scpk4</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 318</li>
+<li>Dual bound: 283</li>
+<li>Normalized gap: 0.110062893081761006289308176100628930817610063</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 318.0</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 287.057116</li>
+<li>Dual difference (result minus baseline): -4.057116</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Exact domination and independently replayed target-282 branch/dual certificate; global optimum open</p>
+<p><strong>Source credit.</strong> The primal value 318 comes from <a href="https://miplib.zib.de/instance_details_scpk4.html">the published MIPLIB solution</a>. LLM4MIP verified its feasibility and separately derived a lower bound.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 283 (strict)</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>verify_dominance.py</code></td>
+<td><a href="../../references/scpk4/verify_dominance.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>verify_setcover_bnb.py</code></td>
+<td><a href="../../references/scpk4/verify_setcover_bnb.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="scpk4--strict-interval-283-318">scpk4 — strict interval [283, 318]</h3>
+<p>Official MIPLIB page: <a href="https://miplib.zib.de/instance_details_scpk4.html">https://miplib.zib.de/instance_details_scpk4.html</a></p>
+<h3 id="current-result-1">Current result</h3>
+<p>The public objective-318 solution is feasible, and this study proves the
+independently checkable global lower bound <strong>283</strong>. Therefore</p>
+<pre><code class="language-text">283 &lt;= OPT &lt;= 318.
+</code></pre>
+<p>Global optimality remains open. A 300-second Gurobi run reached numerical bound
+284, but that floating-point bound is kept separate from the exact certificate.</p>
+<h3 id="exact-proof-chain">Exact proof chain</h3>
+<p>The original instance is a binary set cover with 2,000 rows, 100,000 columns,
+and 1,000,000 unit covering coefficients. The public solution selects 294
+columns and covers every row at cost 318.</p>
+<ol>
+<li><code>scripts/verify_dominance.py</code> checks 86,293 explicit
+domination replacements against the original MPS and confirms that the
+13,707-column reduced MPS contains exactly the retained original columns,
+with unchanged costs and supports.</li>
+<li>The root LP value is 280.54420019725717. A denominator-<code>10^9</code> feasible
+integer dual has value 280.544199711 and gives the initial integer bound 281.</li>
+<li><code>artifacts/proof-target282.json</code> is a complete
+27-node branch-and-bound certificate excluding every cover of cost at most
+282. Floating-point LPs choose branches only; all pruning decisions use
+stored integer-scaled feasible duals.</li>
+<li><code>scripts/verify_setcover_bnb.py</code> independently
+replays 26 dual certificates, 4,961 dynamic reduced-cost fixings, and all 14
+proof leaves without calling an optimizer. The checked result is archived in
+<code>artifacts/replay-target282.json</code>.</li>
+</ol>
+<p>Key artifact hashes:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Artifact</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dominance certificate</td>
+<td><code>52ffc32315bfb2da31dfdad380bc0edaf558d338effd742f65c2b7f7b1d5cee7</code></td>
+</tr>
+<tr>
+<td>reduced MPS</td>
+<td><code>ea8e1d653f28f44ecdacb16fae7a1e0962f447fc84c3685df58f2409d6ff6ecb</code></td>
+</tr>
+<tr>
+<td>target-282 proof</td>
+<td><code>e5b898aa694d2e1380d246b75a7ec9efa10885c50d5c5dad57dfab2db0527132</code></td>
+</tr>
+<tr>
+<td>replay result</td>
+<td><code>9a59366b06f8b5e6fd6bfe1bf9fa001979bf0284359d2e761713bc7b7848b9b5</code></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="reproduction">Reproduction</h3>
+<p>The two decisive checks require only Python 3:</p>
+<pre><code class="language-sh">python instances/scpk4/scripts/verify_dominance.py \
+  instances/scpk4/input/scpk4.mps.gz \
+  instances/scpk4/artifacts/dominance-certificate.json \
+  instances/scpk4/artifacts/scpk4-dominance-reduced.mps
+
+python instances/scpk4/scripts/verify_setcover_bnb.py \
+  instances/scpk4/artifacts/scpk4-dominance-reduced.mps \
+  instances/scpk4/artifacts/structure-lp-audit.json \
+  instances/scpk4/artifacts/proof-target282.json \
+  --output replay-target282.json
+</code></pre>
+<p>Input hashes are recorded in <code>input/SHA256SUMS</code>.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

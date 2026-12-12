@@ -2,17 +2,17 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `decode_route_structure.py` | [`MIPLIB2017/instances/ns1905797/experiments/decode_route_structure.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ns1905797/experiments/decode_route_structure.py) (access required) |
-| `gurobi_forensics.py` | [`MIPLIB2017/instances/ns1905797/experiments/gurobi_forensics.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ns1905797/experiments/gurobi_forensics.py) (access required) |
-| `helper_circuit_solver.py` | [`MIPLIB2017/instances/ns1905797/experiments/helper_circuit_solver.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ns1905797/experiments/helper_circuit_solver.py) (access required) |
-| `helper_copt_warmstart.py` | [`MIPLIB2017/instances/ns1905797/experiments/helper_copt_warmstart.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ns1905797/experiments/helper_copt_warmstart.py) (access required) |
-| `helper_exactify_solution.py` | [`MIPLIB2017/instances/ns1905797/experiments/helper_exactify_solution.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ns1905797/experiments/helper_exactify_solution.py) (access required) |
-| `helper_validate_solution.py` | [`MIPLIB2017/instances/ns1905797/experiments/helper_validate_solution.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ns1905797/experiments/helper_validate_solution.py) (access required) |
-| `solve_exact_cpsat.py` | [`MIPLIB2017/instances/ns1905797/experiments/solve_exact_cpsat.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ns1905797/experiments/solve_exact_cpsat.py) (access required) |
+| `decode_route_structure.py` | [View code](https://llm4mip.github.io/instances/references/ns1905797/decode_route_structure.py) |
+| `gurobi_forensics.py` | [View code](https://llm4mip.github.io/instances/references/ns1905797/gurobi_forensics.py) |
+| `helper_circuit_solver.py` | [View code](https://llm4mip.github.io/instances/references/ns1905797/helper_circuit_solver.py) |
+| `helper_copt_warmstart.py` | [View code](https://llm4mip.github.io/instances/references/ns1905797/helper_copt_warmstart.py) |
+| `helper_exactify_solution.py` | [View code](https://llm4mip.github.io/instances/references/ns1905797/helper_exactify_solution.py) |
+| `helper_validate_solution.py` | [View code](https://llm4mip.github.io/instances/references/ns1905797/helper_validate_solution.py) |
+| `solve_exact_cpsat.py` | [View code](https://llm4mip.github.io/instances/references/ns1905797/solve_exact_cpsat.py) |
 
 The following line numbers refer to the original source revision. These mentions have filename matches awaiting confirmation:
 
@@ -27,4 +27,4 @@ The following line numbers refer to the original source revision. These mentions
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ns1905797/README.md) (access required).
+[Instance research record](source.md)

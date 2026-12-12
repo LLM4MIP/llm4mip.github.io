@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ns1905797 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="ns1905797-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>ns1905797</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 13.98258</li>
+<li>Dual bound: 12.38858</li>
+<li>Normalized gap: 0.113998990172056945141740651582182973385455331</li>
+<li>Primal improvement vs MIPLIB v36: True</li>
+<li>MIPLIB v36 primal: No finite bound</li>
+<li>Primal difference (baseline minus result): Not applicable</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 12.38858</li>
+<li>Dual difference (result minus baseline): 0</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Serialized file passes zero-tolerance Fraction audit; 11.40% numerical gap; global optimum open</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 12.38858 (COPT, numerical)</li>
+<li>Primal comparison: First finite solution</li>
+<li>Dual comparison: No difference above 1e-7</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>decode_route_structure.py</code></td>
+<td><a href="../../references/ns1905797/decode_route_structure.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>gurobi_forensics.py</code></td>
+<td><a href="../../references/ns1905797/gurobi_forensics.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>helper_circuit_solver.py</code></td>
+<td><a href="../../references/ns1905797/helper_circuit_solver.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>helper_copt_warmstart.py</code></td>
+<td><a href="../../references/ns1905797/helper_copt_warmstart.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>helper_exactify_solution.py</code></td>
+<td><a href="../../references/ns1905797/helper_exactify_solution.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>helper_validate_solution.py</code></td>
+<td><a href="../../references/ns1905797/helper_validate_solution.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>solve_exact_cpsat.py</code></td>
+<td><a href="../../references/ns1905797/solve_exact_cpsat.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>The following line numbers refer to the original source revision. These mentions have filename matches awaiting confirmation:</p>
+<ul>
+<li>Line 249: <code>decode_route_structure.py</code></li>
+<li>Line 248: <code>gurobi_forensics.py</code></li>
+<li>Line 247: <code>gurobi_structure_probe.py</code></li>
+<li>Line 134: <code>helper_combine_blocks.py</code></li>
+<li>Line 223: <code>helper_exactify_solution.py</code></li>
+<li>Line 225: <code>helper_validate_solution.py</code></li>
+<li>Line 263: <code>make_copt_lp_hint.py</code></li>
+<li>Line 255: <code>solve_exact_cpsat.py</code></li>
+</ul>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="ns1905797-exact-structural-recovery-and-feasibility-experiments">ns1905797: exact structural recovery and feasibility experiments</h3>
+<h3 id="current-conclusion">Current conclusion</h3>
+<p>This study found a new strictly validated feasible solution with objective
+<code>699129/50000 = 13.98258</code>.  It is a new finite upper bound, not a proof of
+optimality.  The serialized solution is
+<code>solutions/ns1905797-feasible-13.98258.sol</code>, SHA-256
+<code>e8faedb2b88ae0567487e76cbe93a612f1816b2de5070382fb201dfa4fd48691</code>.
+The file itself was reparsed with <code>Fraction</code> and checked at zero tolerance
+against all 18,192 variable domains and all 51,884 original MPS rows: there are
+no bound, integrality, or row violations, and the maximum exact row violation
+is zero.  The durable audit is
+<code>analysis/helper_feasible_13.98258/strict-audit.json</code>.</p>
+<p>The input used throughout is <code>input/ns1905797.mps.gz</code>, SHA-256
+<code>510f8d4863756bbf931592a965e00e03a705455ad1cf28994226064d6f592021</code>.</p>
+<p>The <a href="https://miplib.zib.de/instance_details_ns1905797.html">current MIPLIB page</a>
+labels the instance <code>open</code> and <code>no_solution</code> and says that no solution is
+available.  Relative to that public status, <code>13.98258</code> therefore supplies a
+strict new incumbent/upper bound.  The LP value is <code>11.75098</code>, so the remaining
+gap to that relaxation is 15.96% when normalized by the new upper bound.</p>
+<h3 id="provenance-and-historical-evidence">Provenance and historical evidence</h3>
+<p>The historical
+<a href="https://miplib2010.zib.de/miplib2010/ns1905797.php">MIPLIB 2010 page</a> marked
+feasibility as <code>Feasible</code>, while leaving the integer objective unknown and
+reporting LP objective <code>11.75098</code>; the
+<a href="https://miplib2010.zib.de/miplib2010-feas.php">historical feasibility legend</a>
+defines that label as a known feasible solution.  However, the official
+download area has no <code>ns1905797.sol.gz</code>, and <code>miplib2010_all.solu</code> records the
+instance as <code>=unkn=</code>.  Thus the old label was useful evidence, but not a public
+primal certificate.</p>
+<p>The original contributor directory is
+<a href="https://miplib2010.zib.de/contrib/submission2010/mittelmann1/"><code>mittelmann1</code></a>,
+whose <a href="https://miplib2010.zib.de/contrib/submission2010/mittelmann1/data/">data index</a>
+lists <code>ns1905797.mod</code>; its body currently returns HTTP 403.  A recovered
+contributor MPS has compressed SHA-256
+<code>4342dbbeff0146508f79c247a65f5ac4800ae5058775237d15d57b6d4e621b22</code>
+and uncompressed SHA-256
+<code>1cb32ea991a1e8006b6352dec5a9a918b9681b27fbf225cbd87a166742599aad</code>.
+Line comparison against this repository's input found exactly one textual
+difference, the first <code>NAME</code> line (<code>temp</code> versus <code>ns1905797</code>); the remaining
+378,548 lines are byte-identical.  The structural and solution certificates
+therefore address the historical constraint matrix exactly.</p>
+<h3 id="gurobi-read-only-structure-audit">Gurobi read-only structure audit</h3>
+<p>Gurobi 13.0.1 on <code>research host</code> read the original compressed MPS without modifying
+it.  The host's size-limited license permits this audit but not optimization of
+the full model.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>item</th>
+<th style="text-align:right">exact count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>variables</td>
+<td style="text-align:right">18,192</td>
+</tr>
+<tr>
+<td>rows</td>
+<td style="text-align:right">51,884</td>
+</tr>
+<tr>
+<td>nonzeros</td>
+<td style="text-align:right">239,700</td>
+</tr>
+<tr>
+<td>binary-domain integer variables</td>
+<td style="text-align:right">17,676</td>
+</tr>
+<tr>
+<td>other integer variables</td>
+<td style="text-align:right">4</td>
+</tr>
+<tr>
+<td>continuous variables</td>
+<td style="text-align:right">512</td>
+</tr>
+<tr>
+<td>equality / inequality rows</td>
+<td style="text-align:right">352 / 51,532</td>
+</tr>
+<tr>
+<td>nonzero objective coefficients</td>
+<td style="text-align:right">17,148</td>
+</tr>
+</tbody>
+</table></div>
+<p>The machine-readable audit is <code>analysis/gurobi-structure.json</code>; the solver
+transcript is <code>logs/gurobi-structure.log</code>.  The ordered matrix hash recorded by
+the deeper audit is
+<code>b453af3572b9e821a5ad6e95e786a27f41c7ff812fcdc937cc56a37be68466cb</code>.</p>
+<h3 id="recovered-routing-formulation">Recovered routing formulation</h3>
+<p>The official decomposition and a direct coefficient-level reconstruction agree
+on four exchangeable blocks.  Each block has 12,953 local rows and 4,548 local
+variables.  The decomposition marks 72 rows as master, but only
+<code>R0001</code>--<code>R0060</code> truly couple blocks; the other 12 marked rows are single-block
+degree rows.  There are no linking variables.</p>
+<p>Within each block:</p>
+<ul>
+<li>4,419 binary variables are directed arcs on 67 nodes.  They are exactly the
+complete loopless digraph (<code>67*66 = 4,422</code>) minus <code>(61,0)</code>, <code>(63,0)</code>, and
+<code>(64,0)</code>.</li>
+<li>67 continuous variables are time potentials.  Their windows are one node in
+<code>[6,18]</code>, ten in <code>[6,12]</code>, thirty in <code>[8,14]</code>, twenty-five in <code>[6,18]</code>, and
+node 66 in <code>[11,12]</code>.</li>
+<li>61 continuous variables are work/load potentials in <code>[0,10]</code>.</li>
+<li>one general integer variable lies in <code>[1,305]</code>.</li>
+</ul>
+<p>Nodes 1 through 60 are the ordinary visits.  Every such visit is assigned to
+exactly one of the four blocks, and flow conservation gives one incoming and
+one outgoing selected arc in its assigned block.  Node 0 has one outgoing arc
+per block.  Node 66 has one incoming and one outgoing arc per block.  The
+predecessor of node 0 is constrained to be node 62 or 65.</p>
+<p>The general integer equals the number of selected arcs entering special nodes
+61 through 65 from the complementary side; the reverse crossing count is one
+less.  A weighted visit total, with visit weights <code>1</code>, <code>0.2</code>, and <code>2</code> for the
+three ordinary-visit classes, is at most ten times this integer.  The work
+potential rows enforce the corresponding within-segment accumulation.</p>
+<p>The remaining 50,912 mixed rows are one- or two-trigger difference constraints
+for time and work potentials.  This explains both the vehicle-routing origin
+and the unusual numerical/search difficulty much more precisely than the raw
+anonymous <code>C...</code>/<code>R...</code> names.  Full coefficient maps are in
+<code>analysis/gurobi-forensics.json</code> and <code>analysis/route-structure.json</code>; they can be
+regenerated with <code>experiments/gurobi_forensics.py</code> and
+<code>experiments/decode_route_structure.py</code>.</p>
+<h3 id="exact-cp-sat-translation">Exact CP-SAT translation</h3>
+<p><code>experiments/solve_exact_cpsat.py</code> parses the MPS with <code>Fraction</code>, rather than
+through floating-point solver objects.  All 512 continuous variables occur
+only with coefficients <code>+1</code> or <code>-1</code>, at most two per row.  After multiplication
+by 100,000, their bounds and every affected right-hand side are integral.  For
+any fixed binary vector this is a system of difference constraints, whose
+signed node-arc matrix is totally unimodular.  Hence real feasibility is
+equivalent to feasibility with integral scaled potentials.  This makes the
+CP-SAT translation an exact feasibility reformulation, not a discretization.</p>
+<p>Further exact transformations are checked from variable bounds before use:</p>
+<ul>
+<li>50,908 of the 50,912 big-M rows are replaced by logically equivalent
+enforcement constraints; the four unproved cases retain their original row.</li>
+<li>264 two-variable conflicts become native at-most-one constraints.</li>
+<li>60 assignment rows and 240 ordinary-node flow rows become 240 block
+assignment channels plus 60 exactly-one constraints.</li>
+<li>180 first-use partitioning-orbitope inequalities remove the full <code>S_4</code>
+block-label symmetry.</li>
+</ul>
+<p>Every accepted CP-SAT block output is converted back to original variable
+values and checked with exact rational arithmetic.  For the final certificate,
+<code>helper_combine_blocks.py</code> additionally writes exact terminating decimals,
+reparses the actual <code>.sol</code> file, and repeats the full original-MPS check.</p>
+<h4 id="why-the-native-circuit-is-redundant">Why the native circuit is redundant</h4>
+<p><code>experiments/helper_circuit_solver.py</code> adds one optional-node <code>Circuit</code> per
+block, but this does not cut off any solution of the original MPS.  The claim is
+checked directly from the anonymous original rows as follows.</p>
+<ol>
+<li><code>R0001</code>--<code>R0060</code>, together with the node-balance rows
+<code>R16413</code>--<code>R16680</code>, give every assigned ordinary node one selected incoming
+and outgoing arc in its block.  <code>R0061</code>--<code>R0064</code> give node 0 one outgoing
+arc in each block.</li>
+<li><code>R16401</code>--<code>R16404</code> say that exactly one of <code>62-&gt;0</code> and <code>65-&gt;0</code> is selected
+per block.  Node-0 balance and the preceding unit outdegree therefore force
+every other arc entering 0 to zero and give node 0 indegree one.</li>
+<li><code>R16405</code>--<code>R16408</code> require exactly one listed predecessor of node 66, while
+<code>R16409</code>--<code>R16412</code> require exactly one successor.  The former rows omit
+<code>0-&gt;66</code>; node-66 balance consequently forces that otherwise exceptional arc
+to zero.</li>
+<li>The coefficient audit in <code>analysis/helper_route_logic.json</code> accounts for all
+17,676 block arcs: 17,428 have an active time-potential implication and the
+remaining 248 all enter node 0.  Every active time increment is strictly
+positive except the four copies of <code>0-&gt;66</code>, already forced to zero above.
+Summing the implications around any selected directed cycle not containing
+node 0 would therefore give <code>t &gt;= t + positive</code>, a contradiction.</li>
+</ol>
+<p>The balanced selected-arc graph is thus a union of directed cycles, has exactly
+one cycle through node 0, and cannot have any other cycle.  It is already the
+single optional-node circuit imposed by CP-SAT.  Unassigned ordinary nodes and
+unused special nodes receive self-loops only in the native representation; the
+self-loops are not MPS variables.</p>
+<h3 id="experiments">Experiments</h3>
+<p>All full solves ran CPU-only on <code>research host</code>; <code>CUDA_VISIBLE_DEVICES</code> was empty.
+Gurobi was used for structure on <code>research host</code>, while COPT 8.0.4 and OR-Tools CP-SAT
+9.15.6755 performed the optimization experiments.</p>
+<p>The principal negative full-model runs were:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>run</th>
+<th style="text-align:right">limit / threads</th>
+<th>terminal evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>COPT, all 60 LP assignments fixed</td>
+<td style="text-align:right">600 s / 16</td>
+<td>no incumbent; status 8; solver bound 13.48958</td>
+</tr>
+<tr>
+<td>COPT, 44 confidence-0.95 assignments fixed</td>
+<td style="text-align:right">600 s / 16</td>
+<td>no incumbent; status 8; solver bound 12.60833</td>
+</tr>
+<tr>
+<td>exact CP-SAT, same 44 fixed, original objective</td>
+<td style="text-align:right">600 s / 16</td>
+<td><code>UNKNOWN</code>; 1,926,105 branches</td>
+</tr>
+<tr>
+<td>exact CP-SAT plus four redundant native circuits</td>
+<td style="text-align:right">900 s / 16</td>
+<td><code>UNKNOWN</code>; 1,570,065 branches</td>
+</tr>
+<tr>
+<td>original 24-task fourth block, seven seeds</td>
+<td style="text-align:right">300 s each / 4 or 8</td>
+<td>all <code>UNKNOWN</code>; no infeasibility claim</td>
+</tr>
+</tbody>
+</table></div>
+<p>These transcripts are archived under <code>logs/helper_negative_full_runs</code> and
+<code>logs/helper_negative_block4</code>.</p>
+<h4 id="construction-of-the-initial-incumbent">Construction of the initial incumbent</h4>
+<p>The LP argmax assignment had block task counts <code>19/8/9/24</code>.  Exact independent
+block models quickly found routes for blocks 1--3, while every 300-second seed
+for the 24-task fourth block timed out.  Moving tasks <code>46, 51, 54</code> to block 2,
+tasks <code>47, 55</code> to block 3, and task <code>56</code> to block 1 produced final counts
+<code>20/11/11/18</code>.  Each fixed-assignment block retains every original local row;
+the 60 cross-block assignment equations become the corresponding local RHS
+zero or one.  A redundant native circuit strengthens route search.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th style="text-align:right">block</th>
+<th style="text-align:right">tasks</th>
+<th>exact CP-SAT status</th>
+<th style="text-align:right">solve seconds</th>
+<th style="text-align:right">block objective</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">1</td>
+<td style="text-align:right">20</td>
+<td><code>OPTIMAL</code> in the preserved-order insertion neighborhood</td>
+<td style="text-align:right">0.123</td>
+<td style="text-align:right">4.58400</td>
+</tr>
+<tr>
+<td style="text-align:right">2</td>
+<td style="text-align:right">11</td>
+<td><code>OPTIMAL</code> for the fixed assignment</td>
+<td style="text-align:right">92.055</td>
+<td style="text-align:right">3.60400</td>
+</tr>
+<tr>
+<td style="text-align:right">3</td>
+<td style="text-align:right">11</td>
+<td><code>OPTIMAL</code> for the fixed assignment</td>
+<td style="text-align:right">61.708</td>
+<td style="text-align:right">3.66100</td>
+</tr>
+<tr>
+<td style="text-align:right">4</td>
+<td style="text-align:right">18</td>
+<td><code>OPTIMAL</code> for the fixed assignment</td>
+<td style="text-align:right">1.186</td>
+<td style="text-align:right">3.18529</td>
+</tr>
+</tbody>
+</table></div>
+<p>The four component results and sparse partial vectors are archived under
+<code>logs/helper_feasible_15.03429</code>.  Their assigned-task sets are each checked
+against the common assignment file, SHA-256
+<code>61f6e3f12a8ae1ff4227ed7a6d8a27bf58c1b1d599ca0786c309ff3a7645b45e</code>.
+Combining them gives objective <code>15.03429</code>.  A mistakenly mixed diagnostic
+combination had apparent objective <code>14.94729</code> but violated <code>R0054</code>; the exact
+validator rejected it, and it is not a feasible result.</p>
+<h4 id="copt-warm-start-improvement">COPT warm-start improvement</h4>
+<p>The complete, strictly validated <code>15.03429</code> vector was then supplied to COPT as
+a MIP start, with all 18,192 original variables loaded and omitted sparse
+entries materialized as zero.  A five-second smoke run returned <code>14.62129</code>; its
+serialized candidate was independently exactified and validated before it was
+used as the next start.  A 120-second CPU-only run with 24 threads then returned
+<code>13.98258</code> and a numerical solver bound of <code>12.38858</code>.  It stopped at the time
+limit, so neither the incumbent nor that numerical bound is an optimality
+certificate.</p>
+<p>COPT's <code>.sol</code> writer emits binary floating-point artifacts.  Therefore
+<code>helper_exactify_solution.py</code> rounded integer variables to integers and the 512
+potential variables to the exact <code>1/100000</code> lattice established above, and
+then <code>helper_validate_solution.py</code> reparsed the resulting file.  The largest
+pre-rounding continuous error was only <code>43/10000000000</code> of one grid unit.  The
+reparsed <code>13.98258</code> file has zero exact bound, integrality, and row violations.
+The numerical solver output, exactification report, local and remote validation
+reports, and hashes are archived under <code>analysis/helper_feasible_13.98258</code>.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>formal warm-start run</th>
+<th style="text-align:right">limit / threads</th>
+<th style="text-align:right">nodes</th>
+<th style="text-align:right">incumbent</th>
+<th style="text-align:right">solver bound</th>
+<th>terminal evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>COPT from strict <code>14.62129</code></td>
+<td style="text-align:right">900 s / 32</td>
+<td style="text-align:right">11,453</td>
+<td style="text-align:right"><code>13.98258</code></td>
+<td style="text-align:right"><code>12.38858</code></td>
+<td>status 8 / time limit; exact revalidation <code>valid=true</code>, same solution SHA-256 <code>e8faedb2...</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The 900-second transcript, result JSON, and strict-validation summary are the
+<code>copt-900s-*</code> files in that archive.  This longer run did not improve the
+120-second incumbent or bound.</p>
+<p>An <code>UNKNOWN</code> status or a time limit is recorded only as negative computational
+evidence.  It is never reported as an infeasibility proof.</p>
+<h3 id="reproduction">Reproduction</h3>
+<p>Read-only Gurobi reconstruction:</p>
+<pre><code class="language-bash">python gurobi_structure_probe.py ns1905797.mps.gz gurobi-structure.json
+python gurobi_forensics.py ns1905797.mps.gz gurobi-forensics.json
+python decode_route_structure.py ns1905797.mps.gz route-structure.json
+</code></pre>
+<p>Exact full-model CP-SAT search:</p>
+<pre><code class="language-bash">CUDA_VISIBLE_DEVICES= python solve_exact_cpsat.py \
+  --model ns1905797.mps.gz --outdir run \
+  --time-limit 1200 --workers 16 --random-seed 7
+</code></pre>
+<p>LP assignment hint followed by an exact hinted search:</p>
+<pre><code class="language-bash">CUDA_VISIBLE_DEVICES= python make_copt_lp_hint.py \
+  --model ns1905797.mps.gz --outdir lp-hint
+CUDA_VISIBLE_DEVICES= python solve_exact_cpsat.py \
+  --model ns1905797.mps.gz --outdir hinted-run \
+  --assignment-hint lp-hint/assignment-hint.json \
+  --time-limit 1200 --workers 16
+</code></pre>
+<p>Zero-tolerance validation of the serialized incumbent, using only the Python
+standard library:</p>
+<pre><code class="language-bash">python experiments/helper_validate_solution.py \
+  --model input/ns1905797.mps.gz \
+  --solution solutions/ns1905797-feasible-13.98258.sol \
+  --output strict-audit.json
+</code></pre>
+<p>Reproduce the COPT improvement and exact-file boundary (with the COPT 8 Python
+module on <code>PYTHONPATH</code>):</p>
+<pre><code class="language-bash">CUDA_VISIBLE_DEVICES= python experiments/helper_copt_warmstart.py \
+  --model input/ns1905797.mps.gz \
+  --solution solutions/ns1905797-feasible-14.62129.sol \
+  --outdir copt-run --time-limit 120 --threads 24
+python experiments/helper_exactify_solution.py \
+  --model input/ns1905797.mps.gz \
+  --input-solution copt-run/incumbent.sol \
+  --output-solution copt-run/incumbent-exact.sol \
+  --report copt-run/exactify.json
+python experiments/helper_validate_solution.py \
+  --model input/ns1905797.mps.gz \
+  --solution copt-run/incumbent-exact.sol \
+  --output copt-run/strict-validation.json
+</code></pre>
+<h3 id="evidence-boundary">Evidence boundary</h3>
+<ul>
+<li>The Gurobi dimensions, four-block decomposition, arc crosswalk, exact
+integerization argument, and original-row validator are structural facts.</li>
+<li>The reparsed solution file proves feasibility and the finite upper bound
+<code>13.98258</code>; it does not prove global optimality.</li>
+<li>A solver terminal status <code>INFEASIBLE</code> for the complete exact CP-SAT model
+would prove infeasibility; no such status has been obtained in this study.</li>
+<li>The COPT search bound <code>12.38858</code> and all time-limited solver searches are
+numerical/computational evidence only.</li>
+<li>The historical <code>Feasible</code> metadata is not itself a primal witness.  The new
+serialized vector, rather than that metadata, is the feasibility certificate
+reported here.</li>
+</ul>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

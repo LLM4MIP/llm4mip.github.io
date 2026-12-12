@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>n3700 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="n3700-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>n3700</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 1247295</li>
+<li>Dual bound: 1063103.147061621</li>
+<li>Normalized gap: 0.147673046824030401789472418313229829350714947</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 1218974.9999999998</li>
+<li>Primal difference (baseline minus result): -28320.0000000002</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 1065546</li>
+<li>Dual difference (result minus baseline): -2442.852938379</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Feasible; fixed-charge/network repair tested; global optimum open</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 1,063,103.147061621</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="n3700-experiment-archive">n3700 Experiment Archive</h3>
+<h3 id="result-at-a-glance">Result at a glance</h3>
+<p>This archive contains a <strong>partial feasible result</strong>, not an optimality or infeasibility proof.</p>
+<ul>
+<li>Objective sense: minimize</li>
+<li>Best tolerance-verified primal bound: <strong>1,247,295</strong></li>
+<li>Best dual bound: <strong>1,063,103.147061621</strong></li>
+<li>Relative gap using verified evidence: <strong>approximately 14.7673%</strong></li>
+<li>Verification: passed a controller Decimal check at tolerance <strong>1e-9</strong></li>
+<li>Optimality proved: <strong>No</strong></li>
+<li>Infeasibility proved: <strong>No</strong></li>
+</ul>
+<p>A Gurobi time-limit run reported the lower objective 1,244,035.98328589, but that candidate did not pass the separate verification check. It is retained as an unverified solver-accepted candidate and is not presented as the verified primal record. The reporting bundle's 14.5440% combined gap uses this unverified value; the conservative verified-evidence gap is 14.7673%.</p>
+<h3 id="methods">Methods</h3>
+<h4 id="short-generic-baseline">Short generic baseline</h4>
+<p>The baseline used approximately 300-second runs of Gurobi and COPT. Gurobi produced the final best verified incumbent, while COPT initially supplied the stronger baseline dual bound. Both runs ended at their time limits.</p>
+<h4 id="problem-specific-research">Problem-specific research</h4>
+<p>A custom Python method attempted to recover a fixed-charge/network abstraction from the MPS matrix and construct a candidate from pairing, incidence, activation, and balance structure. The executed custom run returned <code>no_solution</code> after 1.1744 seconds. Planned extensions included residual shortest-path augmentation, activation-variable local search, and a Lagrangian lower-bound routine, contingent on validating the inferred incidence structure.</p>
+<p>Longer follow-on Gurobi and COPT runs attempted incumbent and bound improvement. The long COPT run produced the strongest dual bound. The long Gurobi run produced the best numerical incumbent, but that incumbent failed independent tolerance verification.</p>
+<h3 id="run-outcomes">Run outcomes</h3>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Solver stack</th>
+<th>Termination</th>
+<th style="text-align:right">Runtime (s)</th>
+<th>Main result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gurobi baseline</td>
+<td><code>TIME_LIMIT</code></td>
+<td style="text-align:right">300.0121</td>
+<td>Verified incumbent 1,247,295</td>
+</tr>
+<tr>
+<td>COPT baseline</td>
+<td><code>TIMEOUT</code></td>
+<td style="text-align:right">300.0299</td>
+<td>Verified incumbent 1,311,206</td>
+</tr>
+<tr>
+<td>Custom Python</td>
+<td><code>no_solution</code></td>
+<td style="text-align:right">1.1744</td>
+<td>No candidate</td>
+</tr>
+<tr>
+<td>Gurobi follow-on</td>
+<td><code>TIME_LIMIT</code></td>
+<td style="text-align:right">6,000.0364</td>
+<td>Unverified candidate 1,244,035.98328589</td>
+</tr>
+<tr>
+<td>COPT follow-on</td>
+<td><code>TIMEOUT</code></td>
+<td style="text-align:right">7,000.0271</td>
+<td>Best dual 1,063,103.147061621</td>
+</tr>
+<tr>
+<td>Gurobi follow-on</td>
+<td><code>TIME_LIMIT</code></td>
+<td style="text-align:right">400.0115</td>
+<td>Verified incumbent 1,263,637</td>
+</tr>
+</tbody>
+</table></div>
+<p>A time-limit status is neither an optimality proof nor an infeasibility proof.</p>
+<h3 id="reproducibility-metadata">Reproducibility metadata</h3>
+<p>The controlled summaries record use of Gurobi, COPT, and custom Python. The reporting excerpts do not expose machine/CPU/OS details, solver or Python version strings, full parameter dictionaries, random seeds, the exact custom source-file path, or numerical sandbox limits; those fields are therefore marked unavailable rather than guessed. Solver time, threads, logs, and result paths were controller-controlled. Custom execution was CPU-only in a bubblewrap sandbox with read-only inputs and controller-enforced time, memory, file-size, and thread limits. The custom run ID is <code>custom-20260903-165248-dda2b247</code>; its immutable controller record is the canonical provenance where the source path is not reproduced in the compressed summary.</p>
+<h3 id="files">Files</h3>
+<ul>
+<li><code>final_report.md</code> — detailed interpretation, methodology, limitations, and next recommendation.</li>
+<li><code>result.json</code> — controller-managed machine-readable final result.</li>
+<li><code>experiments.json</code> — controller-managed experiment ledger.</li>
+<li><code>experiments.md</code> — human-readable run table generated by the controller.</li>
+<li><code>reporting_bundle.json</code> — compressed reporting evidence.</li>
+<li><code>strategy.md</code> — formal solving strategy, when retained.</li>
+</ul>
+<h3 id="recommended-continuation">Recommended continuation</h3>
+<p>First diagnose the unverified 1,244,035.98328589 candidate with high-precision row activities and attempt a narrowly constrained feasibility repair. Then validate the inferred network incidence structure before extending the custom method with residual augmentation and activation-variable local search. Any repaired candidate should be independently verified before use as the archived incumbent.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

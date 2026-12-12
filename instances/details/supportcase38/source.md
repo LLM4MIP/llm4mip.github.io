@@ -15,7 +15,7 @@ python verify.py --download
 Or reuse the unmodified official model locally:
 
 ```sh
-python verify.py --model /path/to/supportcase38.mps.gz
+python verify.py --model ./supportcase38.mps.gz
 ```
 
 The checker checks both compressed and uncompressed model SHA256 (uncompressed SHA only for plain MPS), the solution hash, all 6,296,679 variable domains, 2,505 integer variables, 4,231,124 rows, and the literal objective. Sparse omitted values are zero. Unexpected variables, duplicates, nonfinite values and unsupported syntax fail closed. A fresh report is written to ignored `verification_output/`.

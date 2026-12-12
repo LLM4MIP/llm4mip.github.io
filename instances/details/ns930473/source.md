@@ -20,7 +20,7 @@ Each primal/dual role had a 150-minute all-inclusive cap and at most 8 physical 
 
 ```bash
 python3 MIPLIB2017/studies/primal-dual10-r11-r20-20261004/replay.py verify --instance ns930473
-python3 MIPLIB2017/studies/primal-dual10-r11-r20-20261004/replay.py materialize --instance ns930473 --root /large-disk/replay-ns930473 --download-source
+python3 MIPLIB2017/studies/primal-dual10-r11-r20-20261004/replay.py materialize --instance ns930473 --root ./replay-ns930473 --download-source
 ```
 
 The first command verifies stored archive hashes, every decompressed retained member, aliases and the selected original solution hash without a solver. The second reconstructs original campaign-relative paths and downloads the hash-matched source. Read the reproduction guide (`../../studies/primal-dual10-r11-r20-20261004/REPRODUCE.md`) before running frozen checkers: historical host paths, CPU IDs and deadlines are not live execution settings. Large derived models and omitted caches must be regenerated from retained source builders when a particular export audit needs them.
@@ -29,4 +29,3 @@ Mathematical proof and review entry points:
 
 - `reports/proofs/ns930473_dual_proof.txt`
 - `reports/proofs/ns930473_primal_dual_independent_review.txt`
-

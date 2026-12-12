@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>polygonpack4-7 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="polygonpack4-7-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>polygonpack4-7</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: -51837707.95034043267785954996</li>
+<li>Dual bound: no new global lower bound</li>
+<li>Normalized gap: Not applicable</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: -51837758.96241999</li>
+<li>Primal difference (baseline minus result): -51.01207955732214045004</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: -75324457.9</li>
+<li>Dual difference (result minus baseline): Not applicable</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Full submitted-MPS geometry audit; no strict incumbent improvement; global optimum open</p>
+<p><strong>Source credit.</strong> The reported primal is a strict-feasibility repair of <a href="https://miplib.zib.de/downloads/solutions/polygonpack4-7/2/polygonpack4-7.sol.gz">Robert Ashford and Alkis Vazacopoulos, MIPLIB solution 2</a>.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: no new global lower bound</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: No final dual archived</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>certify_copy_symmetry.py</code></td>
+<td><a href="../../references/polygonpack4-7/certify_copy_symmetry.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>copt_orientation_enumeration.py</code></td>
+<td><a href="../../references/polygonpack4-7/copt_orientation_enumeration.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>exact_mps_solution_check.py</code></td>
+<td><a href="../../references/common/exact_mps_solution_check.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>make_geometry_certificate.py</code></td>
+<td><a href="../../references/polygonpack4-7/make_geometry_certificate.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>recover_geometry.py</code></td>
+<td><a href="../../references/polygonpack4-7/recover_geometry.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>screen_object_subsets.py</code></td>
+<td><a href="../../references/polygonpack4-7/screen_object_subsets.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="polygonpack4-7-exact-decimal-geometry-and-tolerance-audit">polygonpack4-7: exact-decimal geometry and tolerance audit</h3>
+<h3 id="current-conclusion">Current conclusion</h3>
+<p>This study does <strong>not</strong> claim a new MIPLIB incumbent or global optimality.
+The current headline improvement is a solver-tolerance artifact: the newest
+public solution uses three orientation variables at <code>1e-6</code>.  Their large
+negative objective coefficients create most of the nominal gain, but they are
+not integers.</p>
+<p>We do provide a genuinely zero-tolerance MPS-feasible repair with objective</p>
+<pre><code class="language-text">-51837707.95034043267785954996
+</code></pre>
+<p>Every one of the 34,529 original rows, all bounds, and all integrality
+conditions has zero violation under 80-digit <code>Decimal</code> replay.  This is a
+strict-feasibility repair of the historical incumbent, not an improvement over
+the tolerance-based MIPLIB headline.</p>
+<p>Numerically, the MIPLIB page headline is <code>-51,837,758.96241999</code>, whereas the
+strict repair is <code>-51,837,707.95034043267785954996</code>.  Because this is a
+minimization model, the strict point is <strong>worse by
+<code>51.01207955732214045004</code></strong>.  It therefore must not be reported as an
+incumbent improvement.</p>
+<h3 id="problem-background">Problem background</h3>
+<p>The <a href="https://miplib.zib.de/instance_details_polygonpack4-7.html">official MIPLIB instance page</a>
+describes a maximum-area subset packing problem: choose from seven nonconvex
+polygons, place the chosen objects without overlap inside a rectangle, and
+allow rotations by 0, 90, 180, or 270 degrees.  Polygons have no fully enclosed
+holes but may have bays.  The submitted instance is still open and tagged
+<code>numerics</code>, <code>set_packing</code>, <code>invariant_knapsack</code>, and <code>mixed_binary</code>.</p>
+<p>The MPS itself retains descriptive Italian row names.  They show that the
+formulation uses containment constraints and a no-fit-region disjunction for
+each pair of objects and orientations.  This is consistent with the general
+no-fit-polygon modeling literature.  For methodological context, the later
+<a href="https://arxiv.org/abs/2206.00032">NFP model based on vertical slices</a> explains
+how binary choices can select a convex feasible subregion and linear
+halfspaces can enforce the associated relative placement.  That paper is not
+claimed as the source of this MIPLIB instance; MIPLIB lists no bibliography for
+<code>polygonpack4-7</code>.</p>
+<p>A <a href="https://etd.adm.unipi.it/t/etd-01172018-224127/">2018 University of Pisa master's thesis</a>
+supervised by the instance submitter surveys the same irregular-polygon
+packing setting, including finite rotations and exact, heuristic, and
+matheuristic approaches.  It is useful contemporaneous background, but the
+archive page does not identify <code>polygonpack4-7</code> as one of its generated
+instances.  NVIDIA's later
+<a href="https://developer.nvidia.com/blog/learn-how-nvidia-cuopt-accelerates-mixed-integer-optimization-using-primal-heuristics/">cuOpt announcement</a>
+explicitly names <code>polygonpack4-7</code> among four open MIPLIB instances targeted by
+its primal heuristics; the exact audit below uses the public MIPLIB solution
+file rather than the announcement's rounded objective.</p>
+<p>No original polygon-vertex data was found on the instance page or under the
+corresponding entries of MIPLIB's supplementary-model archive.  Consequently,
+the geometry certificate below is exact for the submitted decimal MPS and its
+no-fit disjunctions, but is not a reconstruction of unknown pre-MPS vertices.</p>
+<h3 id="required-gurobi-structure-read">Required Gurobi structure read</h3>
+<p>The original compressed MPS was first read on <code>research host</code> with
+<code>LOCAL_ARTIFACT/python</code> and Gurobi 13.0.1.  The license
+is the bundled restricted non-production license, expiring 2027-11-29.  No GPU
+was used and no optimization was attempted in this step.</p>
+<p>Gurobi reported:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>property</th>
+<th style="text-align:right">value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rows</td>
+<td style="text-align:right">34,529</td>
+</tr>
+<tr>
+<td>columns</td>
+<td style="text-align:right">10,788</td>
+</tr>
+<tr>
+<td>nonzeros</td>
+<td style="text-align:right">178,591</td>
+</tr>
+<tr>
+<td>continuous columns</td>
+<td style="text-align:right">14</td>
+</tr>
+<tr>
+<td>0-1 integer columns</td>
+<td style="text-align:right">10,774</td>
+</tr>
+<tr>
+<td>nonzero objective columns</td>
+<td style="text-align:right">42</td>
+</tr>
+</tbody>
+</table></div>
+<p>The source MPS SHA-256 is
+<code>dcbed0f1ef6230b21175b335eac5a552a59fc3f93cbba14e7933302958ca9cb5</code>.
+See <code>analysis/gurobi-13.0.1-structure.json</code>
+and <code>logs/gurobi-13.0.1-structure.log</code>.
+The restricted license can read this model but refuses to optimize even the
+14-variable fixed-pattern model while all 34,529 rows remain present; that
+failure is retained in <code>logs/official-4-fixed-lp.log</code>.</p>
+<h3 id="exact-structure-recovered">Exact structure recovered</h3>
+<p><code>experiments/recover_geometry.py</code> parses the
+literal MPS decimals and recovers all row and variable roles:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>role</th>
+<th style="text-align:right">count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>coordinate variables (<code>x_i,y_i</code>)</td>
+<td style="text-align:right">14</td>
+</tr>
+<tr>
+<td>presence/orientation variables</td>
+<td style="text-align:right">28 = 7 x 4</td>
+</tr>
+<tr>
+<td>no-fit slice/disjunction variables</td>
+<td style="text-align:right">10,746</td>
+</tr>
+<tr>
+<td>containment rows</td>
+<td style="text-align:right">28</td>
+</tr>
+<tr>
+<td>orientation-cardinality rows</td>
+<td style="text-align:right">14</td>
+</tr>
+<tr>
+<td>pair/orientation slice-choice rows</td>
+<td style="text-align:right">336</td>
+</tr>
+<tr>
+<td>no-fit halfspace rows</td>
+<td style="text-align:right">34,151</td>
+</tr>
+</tbody>
+</table></div>
+<p>The 336 choice rows are exactly
+<code>C(7,2) x 4 x 4</code>: one for every unordered object pair and orientation pair.
+Each has the form</p>
+<pre><code class="language-text">z[i,ri] + z[j,rj] - sum_s delta[i,ri,j,rj,s] &lt;= 1,
+</code></pre>
+<p>so two selected orientations must activate at least one feasible no-fit slice.
+Each active <code>delta</code> then activates three to seven halfspace inequalities for
+the relative <code>(x,y)</code> placement.  Across a pair/orientation combination there
+are 20--48 candidate slices and 71--170 halfspace rows.</p>
+<p>The seven objects occur in three repeated geometric families with multiplicity
+2, 2, and 3.  Their axis-aligned bounding-box extents, depending on quarter
+turn, are approximately:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>object family</th>
+<th style="text-align:right">copies</th>
+<th style="text-align:right">horizontal orientation</th>
+<th style="text-align:right">quarter-turn orientation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">154 x 141.4</td>
+<td style="text-align:right">141.4 x 154</td>
+</tr>
+<tr>
+<td>B</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">246 x 84.8</td>
+<td style="text-align:right">84.7 x 246</td>
+</tr>
+<tr>
+<td>C</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">163.2 x 129</td>
+<td style="text-align:right">129 x 163.1</td>
+</tr>
+</tbody>
+</table></div>
+<p>The container dimensions recovered from the containment right-hand sides are
+350 x 250.  Full literal coefficients, objective values, mappings, and row
+histograms are in
+<code>analysis/structure-and-zero-tolerance-repair.json</code>.</p>
+<h3 id="why-the-published-improvements-are-numerical">Why the published improvements are numerical</h3>
+<p>The exact checker intentionally uses the finite decimal strings stored in the
+MPS and solution files; missing solution columns are zero.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>public revision</th>
+<th style="text-align:right">literal objective replay</th>
+<th style="text-align:right">exact row violations</th>
+<th style="text-align:right">exact integer violations</th>
+<th>strict interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MIPLIB <code>/4/</code>, cuOpt</td>
+<td style="text-align:right">-51,837,750.18738644608</td>
+<td style="text-align:right">12, max <code>1e-6</code></td>
+<td style="text-align:right">3, max <code>1e-6</code></td>
+<td>not strict</td>
+</tr>
+<tr>
+<td><code>/4/</code> after integer rounding</td>
+<td style="text-align:right">-51,837,707.11617517954</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0</td>
+<td>strict, but no improvement</td>
+</tr>
+<tr>
+<td>MIPLIB <code>/3/</code>, PartiMIP</td>
+<td style="text-align:right">-51,837,712.9799563899...</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">2</td>
+<td>not strict</td>
+</tr>
+<tr>
+<td>MIPLIB <code>/2/</code>, historical</td>
+<td style="text-align:right">-51,837,707.9503404327...</td>
+<td style="text-align:right">2, max <code>1.035955e-14</code></td>
+<td style="text-align:right">0</td>
+<td>tolerance-feasible, not Decimal-zero</td>
+</tr>
+<tr>
+<td>this study's repair</td>
+<td style="text-align:right">-51,837,707.95034043267785954996</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0</td>
+<td>strict MPS-feasible</td>
+</tr>
+</tbody>
+</table></div>
+<p>The compact machine-readable audit, including the smallest and largest exact
+residual for every retained public or experimental candidate, is in
+<code>analysis/candidate-exact-audit.json</code>.</p>
+<p>For revision <code>/4/</code>, the three fractional orientation columns each equal
+<code>1e-6</code> and have objective coefficients of order <code>-10^7</code>.  Integer rounding
+therefore removes roughly 43 objective units.  The nominal header objective
+also differs from the literal objective replay by about 8.775, matching the
+objective-violation warning on the MIPLIB solution table.</p>
+<p>The strict repair changes only two continuous coordinates from revision <code>/2/</code>:</p>
+<pre><code class="language-text">C0000000 += 1e-11
+C0000004 += 2e-11
+</code></pre>
+<p>The objective worsens by only <code>6.9386e-11</code>, while both tiny negative no-fit
+slacks become nonnegative.  The candidate and captured replay are
+<code>solutions/official-2-zero-tolerance-repair.sol</code>
+and <code>solutions/zero-tolerance-repair.validation.log</code>.</p>
+<h3 id="no-fit-geometry-certificate">No-fit geometry certificate</h3>
+<p>The repaired solution selects objects 0--3 with rotations <code>(3,3,3,0)</code> and
+leaves objects 4--6 absent.  For all six selected pairs, the certificate names
+the active no-fit slice and checks every defining halfspace with exact Decimal
+arithmetic.  Each pair has exactly one active slice; all six slice systems have
+zero violations.  The smallest positive halfspace slack is <code>7.06408e-14</code>.</p>
+<p>See
+<code>analysis/zero-tolerance-nfp-geometry-certificate.json</code>.
+This certificate is deliberately phrased as MPS no-fit geometry, not as an
+independent polygon-intersection test without source vertices.</p>
+<h3 id="solver-experiments-and-finite-next-search">Solver experiments and finite next search</h3>
+<p>Fixing the rounded cuOpt discrete layout and reoptimizing all 14 coordinates
+with COPT 8.0.4 on <code>research host</code> returns <code>-51837707.950340435</code> in 0.03 seconds.  Its
+floating point has one <code>1.76e-17</code> Decimal violation, while the explicit repair
+above is zero-violation.  Thus the fixed-layout experiment independently
+confirms that the apparent cuOpt gain is not retained by its integral layout.</p>
+<p>A 600-second full COPT run, seeded with the zero-tolerance repair, explored
+142,906 nodes.  It found no better incumbent and ended with floating best bound
+<code>-75324617.46384819</code> (31.18% gap).  This is a baseline log, not a certified
+global bound.</p>
+<p>An exact objective-only screen over all <code>2^7 = 128</code> presence masks uses the
+nonnegative coordinate costs and zero-cost slice variables.  It proves that
+109 masks cannot strictly improve the repaired incumbent before any geometry
+is considered.  Only 19 masks remain, including the current <code>1111000</code> mask and
+18 masks selecting five or more objects.  See
+<code>analysis/objective-layer-screen.json</code>.</p>
+<p>The repeated families suggest eight natural family-count groups, but they are
+<strong>not used as certified symmetry orbits</strong>.  The exact audit verifies identical
+bounds, objectives, containment, and rotation-cardinality data for copies
+<code>{0,1}</code>, <code>{2,3}</code>, and <code>{4,5,6}</code>.  It also verifies all 96 same-endpoint-order
+family/rotation comparisons, the full big-M and active no-fit rows, all 336
+choice rows, and binary slice bounds.  However, a permutation inside one
+family can reverse a pair's endpoint order.  After exactly exchanging the two
+rotations and negating the coordinate normal, 47 of 48 endpoint-reversal slice
+multisets differ.  Therefore a simple permutation of the extended MPS slice
+variables is not certified.</p>
+<p>Different slice decompositions could still describe the same projected union
+of geometric regions.  Establishing that would require a separate exact
+union-of-polyhedra proof, which is not available here.  The audit therefore
+neither proves nor disproves projected geometric copy symmetry, and no mask
+result is extrapolated through it.  See
+<code>analysis/copy-symmetry-audit.json</code>,
+generated by
+<code>experiments/certify_copy_symmetry.py</code>.</p>
+<p>Instead, every one of the 19 surviving masks received its own CPU-only COPT
+run.  All runs ended at status 8 (time limit).  Eighteen found no feasible
+point.  The <code>1111000</code> run returned the known floating incumbent, whose exact
+replay has three positive row residuals between <code>1.5044e-15</code> and
+<code>2.425412e-13</code>; the separately repaired strict point remains the valid
+reference.  No run found a strict improvement or closed a mask by independent
+proof.</p>
+<p>One attempted noninteractive launch resolved the system COPT 7.2.8 module
+against the COPT 8 license files and failed before model creation with an
+invalid-signature error.  It is not counted as a solver run; the captured
+diagnostic is in
+<code>logs/copt72-invalid-license-launch.log</code>.
+All reported runs explicitly load COPT 8.0.4.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>mask</th>
+<th style="text-align:right">seconds</th>
+<th style="text-align:right">nodes</th>
+<th>outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0111111</code></td>
+<td style="text-align:right">120</td>
+<td style="text-align:right">30,491</td>
+<td>no feasible point found; timeout</td>
+</tr>
+<tr>
+<td><code>1011111</code></td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">4,348</td>
+<td>no feasible point found; timeout</td>
+</tr>
+<tr>
+<td><code>1100111</code></td>
+<td style="text-align:right">120</td>
+<td style="text-align:right">50,652</td>
+<td>no feasible point found; timeout</td>
+</tr>
+<tr>
+<td><code>1101011</code></td>
+<td style="text-align:right">120</td>
+<td style="text-align:right">48,858</td>
+<td>no feasible point found; timeout</td>
+</tr>
+<tr>
+<td><code>1101101</code></td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">7,867</td>
+<td>no feasible point found; timeout</td>
+</tr>
+<tr>
+<td><code>1101110</code></td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">7,003</td>
+<td>no feasible point found; timeout</td>
+</tr>
+<tr>
+<td><code>1101111</code></td>
+<td style="text-align:right">120</td>
+<td style="text-align:right">33,629</td>
+<td>no feasible point found; timeout</td>
+</tr>
+<tr>
+<td><code>1110011</code></td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">7,291</td>
+<td>no feasible point found; timeout</td>
+</tr>
+<tr>
+<td><code>1110101</code></td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">7,131</td>
+<td>no feasible point found; timeout</td>
+</tr>
+<tr>
+<td><code>1110110</code></td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">7,835</td>
+<td>no feasible point found; timeout</td>
+</tr>
+<tr>
+<td><code>1110111</code></td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">4,671</td>
+<td>no feasible point found; timeout</td>
+</tr>
+<tr>
+<td><code>1111000</code></td>
+<td style="text-align:right">300</td>
+<td style="text-align:right">208,309</td>
+<td>known floating incumbent; no strict improvement; timeout</td>
+</tr>
+<tr>
+<td><code>1111001</code></td>
+<td style="text-align:right">180</td>
+<td style="text-align:right">11,941</td>
+<td>no feasible point found; timeout</td>
+</tr>
+<tr>
+<td><code>1111010</code></td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">6,653</td>
+<td>no feasible point found; timeout</td>
+</tr>
+<tr>
+<td><code>1111011</code></td>
+<td style="text-align:right">120</td>
+<td style="text-align:right">34,525</td>
+<td>no feasible point found; timeout</td>
+</tr>
+<tr>
+<td><code>1111100</code></td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">6,557</td>
+<td>no feasible point found; timeout</td>
+</tr>
+<tr>
+<td><code>1111101</code></td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">4,222</td>
+<td>no feasible point found; timeout</td>
+</tr>
+<tr>
+<td><code>1111110</code></td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">3,678</td>
+<td>no feasible point found; timeout</td>
+</tr>
+<tr>
+<td><code>1111111</code></td>
+<td style="text-align:right">120</td>
+<td style="text-align:right">22,525</td>
+<td>no feasible point found; timeout</td>
+</tr>
+</tbody>
+</table></div>
+<p>Thus all 19 surviving masks have a direct recorded result, but all 19 remain
+open in the proof sense.  The exact coverage check, individual summary/log
+hashes, and status boundary are in
+<code>analysis/presence-mask-search-summary.json</code>.</p>
+<p>The natural next solver is a small logic-based Benders scheme:</p>
+<ol>
+<li>enumerate only the 19 remaining presence masks and four orientations per
+selected object;</li>
+<li>choose one no-fit slice for every active object pair in a SAT/PB master;</li>
+<li>check the resulting placement in only 14 continuous variables;</li>
+<li>learn an infeasible orientation/slice core from an LP Farkas ray;</li>
+<li>replay every feasible leaf with exact MPS decimals, and retain rationalized
+Farkas certificates for closed leaves.</li>
+</ol>
+<p><code>experiments/copt_orientation_enumeration.py</code>
+implements the first useful finite experiment: orientations are enumerated and
+COPT solves only slice/placement leaves.  Its infeasibility statuses remain
+solver evidence until accompanied by independent Farkas certificates.</p>
+<p>For the current <code>1111000</code> presence mask, a one-second-per-leaf sweep examined
+all 256 orientations.  COPT marked 125 leaves infeasible, left 130 unresolved,
+and found a floating solution in 48 leaves (the counts overlap because one
+leaf can have a solution at a time limit).  Only one leaf reached optimality.
+The best written point was <code>-51,837,699.08382522</code>, already worse than the
+strict repair, and Decimal replay found two row residuals with maximum
+<code>2.8e-14</code>; this is search evidence, not a new incumbent or a proof.</p>
+<p>A separate 180-second COPT run fixed the first five-object mask <code>1111001</code> while
+leaving rotations, slices, and coordinates free.  It explored 11,941 nodes,
+found no feasible solution, and stopped with bound <code>-59,667,768.95422855</code>.
+Time-limit termination is not an infeasibility proof.</p>
+<p>For that same mask, a four-way orientation sweep visited all <code>4^5 = 1,024</code>
+leaves exactly once.  At one second per leaf COPT reported 776 leaves
+infeasible, left 248 leaves unresolved, and found no feasible leaf.  These
+statuses remain solver evidence; the 248 leaves are explicit timeouts and the
+776 others lack rational Farkas certificates.  See
+<code>analysis/orientation-feasibility-1111001-summary.json</code>.</p>
+<h3 id="reproduce-the-exact-checks">Reproduce the exact checks</h3>
+<p>From the repository root:</p>
+<pre><code class="language-bash">python common/exact_mps_solution_check.py \
+  instances/polygonpack4-7/input/polygonpack4-7.mps.gz \
+  instances/polygonpack4-7/solutions/official-2-zero-tolerance-repair.sol \
+  --tolerance 0
+
+python instances/polygonpack4-7/experiments/recover_geometry.py \
+  instances/polygonpack4-7/input/polygonpack4-7.mps.gz \
+  instances/polygonpack4-7/analysis/structure-and-zero-tolerance-repair.json \
+  --solution instances/polygonpack4-7/solutions/official-2-zero-tolerance-repair.sol \
+  --active-limit 1e-9
+
+python instances/polygonpack4-7/experiments/make_geometry_certificate.py \
+  instances/polygonpack4-7/analysis/structure-and-zero-tolerance-repair.json \
+  instances/polygonpack4-7/input/polygonpack4-7.mps.gz \
+  instances/polygonpack4-7/solutions/official-2-zero-tolerance-repair.sol \
+  instances/polygonpack4-7/analysis/zero-tolerance-nfp-geometry-certificate.json
+
+python instances/polygonpack4-7/experiments/screen_object_subsets.py \
+  instances/polygonpack4-7/input/polygonpack4-7.mps.gz \
+  -51837707.95034043267785954996 \
+  instances/polygonpack4-7/analysis/objective-layer-screen.json
+
+python instances/polygonpack4-7/experiments/certify_copy_symmetry.py \
+  instances/polygonpack4-7/input/polygonpack4-7.mps.gz \
+  instances/polygonpack4-7/analysis/copy-symmetry-audit.json \
+  --screen instances/polygonpack4-7/analysis/objective-layer-screen.json
+</code></pre>
+<p>All optimization runs here were CPU-only.  the GPU was not used.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

@@ -3,3 +3,5 @@ data/skill-study/source/** -text
 data/skill-study/packages/** -text
 data/research-evidence/** -text
 instances/details/*/source.md -text
+instances/references/** -text
+instances/details/*/logs/*.log -text

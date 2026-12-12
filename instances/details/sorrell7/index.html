@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>sorrell7 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="sorrell7-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>sorrell7</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: -198</li>
+<li>Dual bound: -210</li>
+<li>Normalized gap: 0.0571428571428571428571428571428571428571428571</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: -198.0</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: -223.02692</li>
+<li>Dual difference (result minus baseline): 13.02692</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Feasible; any improvement must change at least 27 bits; global optimum open</p>
+<p><strong>Source credit.</strong> The reported primal is Mars Davletshin’s size-198 code, published as <a href="https://miplib.zib.de/instance_details_sorrell7.html">the published MIPLIB solution</a>. The literature upper bound on code size is 210, reported by <a href="https://doi.org/10.1007/978-0-387-98096-6_12">Butenko, Pardalos, Sergienko, Shylo, and Stetsyuk</a>. LLM4MIP verified the primal and derived a separate local certificate.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: -210 published; -216 study solver</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>analyze_graph.py</code></td>
+<td><a href="../../references/sorrell7/analyze_graph.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>exact_mps_solution_check.py</code></td>
+<td><a href="../../references/common/exact_mps_solution_check.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>exchange_and_ils.py</code></td>
+<td><a href="../../references/sorrell7/exchange_and_ils.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>make_compact_model.py</code></td>
+<td><a href="../../references/sorrell7/make_compact_model.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="sorrell7"><code>sorrell7</code></h3>
+<p>2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations. Reviewed lower bound: <strong>-210</strong>. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.</p>
+<h3 id="result">Result</h3>
+<p>The official MPS objective <strong>-198</strong>, representing an independent set/code of
+size 198, is independently verified with exact decimal arithmetic.  This study
+found no 199-point code and did not prove global optimality.  The best currently
+published code range is</p>
+<pre><code class="language-text">198 &lt;= alpha(G) &lt;= 210,
+</code></pre>
+<p>or, in the minimization sign used by the MPS, <code>-210 &lt;= OPT &lt;= -198</code>.  The upper
+bound 210 comes from the coding-theory literature recorded by OEIS; it is not a
+new certificate from this repository.  The strongest global solver bound
+obtained here was <code>alpha(G) &lt;= 216</code> from the compact Gurobi model.</p>
+<p>The main new result is a strict local certificate.  No independent set of size
+at least 199 can retain 186 or more of the 198 official vertices.  Therefore
+any improvement must remove at least <strong>13</strong> official vertices, add at least 14,
+and lie at binary Hamming distance at least <strong>27</strong> from the official solution.</p>
+<h3 id="input-and-provenance">Input and provenance</h3>
+<ul>
+<li>MPS SHA-256: <code>11B427BDAF61E4D7B54268B26BDF37707A446DF82E6E7CBCCE88751AD1997B45</code></li>
+<li>Official compressed solution SHA-256: <code>E87BADF103705A6743522CD4C9A6BFEA6339A2C74CED2B78EA09856ACF8E4AB5</code></li>
+<li><a href="https://miplib.zib.de/instance_details_sorrell7.html">MIPLIB instance page</a></li>
+<li><a href="https://oeis.org/A010101">OEIS A010101: binary asymmetric-distance-two codes</a></li>
+<li><a href="https://oeis.org/A265032/a265032.html">Sloane's independent-set challenge page</a></li>
+</ul>
+<p>MIPLIB still marks the instance open.  It reports that Mars Davletshin found
+the size-198 solution in 2023 with the Huawei OptVerse neural heuristic.</p>
+<h3 id="recovered-structure">Recovered structure</h3>
+<p>The 2,048 variables are the 11-bit words in numeric order: <code>x_(word+1)</code>.  The
+MPS minimizes <code>-sum(x)</code>.  Every one of its 78,848 rows is a two-variable edge
+inequality, and every edge occurs exactly twice.  Deduplication leaves 39,424
+unique edges.  Two words are adjacent exactly when</p>
+<ul>
+<li>their Hamming distance is one; or</li>
+<li>their Hamming distance is two and their Hamming weights are equal.</li>
+</ul>
+<p>Thus the instance is the length-11 single-asymmetric-error, or Z-channel,
+confusability graph <code>1zc.2048</code>.  An independent set is a binary code with
+asymmetric distance two.  The graph is connected, and a word of weight <code>w</code> has
+degree <code>11 + w(11-w)</code>.</p>
+<h3 id="exact-compact-formulation">Exact compact formulation</h3>
+<p>For every word <code>y</code>, both of the following sets are cliques:</p>
+<pre><code class="language-text">{y} union {one-bit supersets of y}
+{y} union {one-bit subsets of y}.
+</code></pre>
+<p>The resulting 4,096 clique inequalities imply every original edge row and are
+exact for binary feasibility.  They replace 78,848 duplicated rows.  The model
+also adds valid constant-weight distance-four packing caps</p>
+<pre><code class="language-text">weight: 0  1  2   3   4   5   6   7   8  9 10 11
+cap:    1  1  5  17  35  66  66  35  17  5  1  1
+</code></pre>
+<p>Pair/subset counting proves all caps.  For weight three, parity rules out the
+naive value 18; for weight four, linking at a coordinate and using the degree
+bound for triple packings gives <code>4*A_4 &lt;= 11*13</code>, hence <code>A_4 &lt;= 35</code>.
+Complementation supplies the symmetric caps.</p>
+<p>The compact LP value is <code>233.333333</code>, below the original root LP value
+<code>238.72955</code> and the historical Lovasz-theta value <code>237.4</code>.  Gurobi cuts reduced
+the compact global upper bound further to 216.</p>
+<h3 id="official-solution-audit">Official solution audit</h3>
+<p>The selected-word histogram by Hamming weight is</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th style="text-align:right">weight</th>
+<th style="text-align:right">0</th>
+<th style="text-align:right">1</th>
+<th style="text-align:right">2</th>
+<th style="text-align:right">3</th>
+<th style="text-align:right">4</th>
+<th style="text-align:right">5</th>
+<th style="text-align:right">6</th>
+<th style="text-align:right">7</th>
+<th style="text-align:right">8</th>
+<th style="text-align:right">9</th>
+<th style="text-align:right">10</th>
+<th style="text-align:right">11</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">selected</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">15</td>
+<td style="text-align:right">31</td>
+<td style="text-align:right">47</td>
+<td style="text-align:right">47</td>
+<td style="text-align:right">31</td>
+<td style="text-align:right">15</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">1</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both the recovered graph checker and the shared decimal MPS checker report zero
+conflicts, zero row/bound violations, and zero integrality violations.  Every
+outside vertex conflicts with between one and six selected vertices, so the
+198 set is maximal.  The conflict-count histogram is
+<code>{1: 2, 2: 107, 3: 407, 4: 629, 5: 549, 6: 156}</code>.</p>
+<p>Exhaustive exchange enumeration independently rules out every improvement that
+removes at most three selected vertices.  Two 45-second destroy/repair searches
+performed 48,303 total iterations and also retained 198.  Both output solutions
+pass the exact MPS checker.</p>
+<h3 id="solver-experiments">Solver experiments</h3>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th style="text-align:right">Threads</th>
+<th style="text-align:right">Limit / time</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gurobi 13.0.1, original MPS, official start</td>
+<td style="text-align:right">64</td>
+<td style="text-align:right">180 s</td>
+<td><code>-198</code>; MPS bound <code>-221</code></td>
+</tr>
+<tr>
+<td>COPT 8.0.4, original MPS, official start</td>
+<td style="text-align:right">64</td>
+<td style="text-align:right">180 s</td>
+<td><code>-198</code>; raw MPS bound <code>-232.650724638</code></td>
+</tr>
+<tr>
+<td>Gurobi, compact global model</td>
+<td style="text-align:right">64</td>
+<td style="text-align:right">600 s</td>
+<td>size 198; code upper bound 216; 4,602 nodes</td>
+</tr>
+<tr>
+<td>COPT, compact global model</td>
+<td style="text-align:right">64</td>
+<td style="text-align:right">600 s</td>
+<td>size 198; code upper bound 233.333333332</td>
+</tr>
+<tr>
+<td>exact exchange enumeration</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">—</td>
+<td>no improvement after removing at most 3</td>
+</tr>
+<tr>
+<td>destroy/repair ILS, seeds 7 and 198</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">90 s total</td>
+<td>48,303 iterations; best 198</td>
+</tr>
+<tr>
+<td>Gurobi / COPT, target 199, remove at most 4</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">0.39 / 1.51 s</td>
+<td>both infeasible</td>
+</tr>
+<tr>
+<td>Gurobi / COPT, target 199, remove at most 6</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">92.25 / 109.76 s</td>
+<td>both infeasible</td>
+</tr>
+<tr>
+<td>Gurobi / COPT, target 199, remove at most 8</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">238.39 / 110.92 s</td>
+<td>both infeasible</td>
+</tr>
+<tr>
+<td>Gurobi, target 199, remove at most 10</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">300 s</td>
+<td>no solution; timed out, not a proof</td>
+</tr>
+<tr>
+<td>COPT, target 199, remove at most 10</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">128.47 s</td>
+<td>infeasible; 670 nodes</td>
+</tr>
+<tr>
+<td>COPT, target 199, remove at most 12</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">222.36 s</td>
+<td><strong>infeasible</strong>; 3,924 nodes</td>
+</tr>
+</tbody>
+</table></div>
+<p>All COPT work on <code>research host</code> used CPU only; <strong>the GPU was not used</strong>.  The Gurobi
+license identifier and private installation paths have been removed from the
+archived logs.</p>
+<h3 id="interpretation-and-next-algorithm">Interpretation and next algorithm</h3>
+<p>The known 198 code is not globally certified: the published upper bound is
+still 210.  Longer unchanged edge-MIP runs are unlikely to close that gap.  The
+local certificate also shows why one- and two-exchange heuristics have stalled:
+an improving code must make a coordinated change involving at least 27 bits.</p>
+<p>For the lower-bound search, the next useful method is large-neighborhood
+destroy/repair that removes at least 13 codewords, followed by exact MIP/CP-SAT
+repair, combined with coordinate-permutation and complement canonicalization.
+Reimplementing the weighting local search used for earlier MIPLIB improvements
+is another reasonable route.  For a global proof, the promising direction is
+an SDP/association-scheme bound with symmetry-reduced branch-and-bound, not a
+plain continuation of the compact LP tree.</p>
+<h3 id="reproduction">Reproduction</h3>
+<p>The structural audit, exchange enumeration, and exact solution checks use only
+the Python standard library:</p>
+<pre><code class="language-powershell">python .\instances\sorrell7\scripts\analyze_graph.py `
+  .\instances\sorrell7\input\sorrell7.mps.gz `
+  --solution .\instances\sorrell7\solutions\official-198.sol `
+  --json .\instances\sorrell7\artifacts\structure-and-solution-audit.json
+
+python .\instances\sorrell7\scripts\exchange_and_ils.py `
+  .\instances\sorrell7\solutions\official-198.sol `
+  --max-removed 3 --seconds 45 --seed 7 `
+  --output .\instances\sorrell7\solutions\ils-best.sol `
+  --json .\instances\sorrell7\artifacts\exchange-and-ils.json
+
+python .\common\exact_mps_solution_check.py `
+  .\instances\sorrell7\input\sorrell7.mps.gz `
+  .\instances\sorrell7\solutions\official-198.sol --tolerance 0
+
+python .\instances\sorrell7\scripts\make_compact_model.py `
+  --lp .\instances\sorrell7\artifacts\sorrell7-target199-r12.lp `
+  --solution .\instances\sorrell7\solutions\official-198.sol `
+  --target 199 --max-removed 12
+</code></pre>
+<p>Generate the compact or local model with
+<code>scripts/make_compact_model.py</code>.  See <code>artifacts/</code> and <code>logs/</code>.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

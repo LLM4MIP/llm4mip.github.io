@@ -4,7 +4,9 @@ from collections import Counter
 from decimal import Decimal, getcontext
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
-import hashlib,json,tarfile
+import hashlib,json,tarfile,re
+
+REFERENCE_URL = 'https://llm4mip.github.io/instances/references/'
 
 ROOT=Path(__file__).resolve().parents[1]
 getcontext().prec=100
@@ -25,6 +27,7 @@ def main():
     frontend = (ROOT / 'instances/data.js').read_text(encoding='utf-8').strip()
     assert json.loads(frontend.removeprefix('window.INSTANCE_DATA=').removesuffix(';')) == records
     aggregate_files={}
+    references=set()
     for record in records:
         row=by_name[record['instance']]
         assert (record['bestResult'],record['bestBound'])==(row['final_primal'],row['final_dual'])
@@ -46,10 +49,26 @@ def main():
         summary=ROOT/'instances'/record['summary']
         assert read(summary.parent / 'result.json') == row
         members = ['result.json', 'summary.md', source.name]
+        extras = {}
+        supplement = summary.parent / 'record.md'
+        if supplement.is_file():
+            extras[supplement.name] = supplement.read_text(encoding='utf-8').encode()
+        if source.suffix == '.md':
+            for log in re.findall(r'\]\((logs/[\w.-]+\.log)\)', source.read_text(encoding='utf-8')):
+                extras[log] = (summary.parent / log).read_bytes()
         evidence = summary.parent / 'EVIDENCE.md'
         if evidence.is_file():
             assert record['evidence'] == evidence.relative_to(ROOT / 'instances').as_posix()
             members.append(evidence.name)
+            text = evidence.read_text(encoding='utf-8')
+            assert '](record.md)' in text if supplement.exists() else '](source.md)' in text
+            for url in re.findall(r'\]\(([^)]+)\)', text):
+                if url.startswith(REFERENCE_URL):
+                    key = 'references/' + url.removeprefix(REFERENCE_URL)
+                    script = ROOT / 'instances' / key
+                    references.add(script)
+                    extras[key] = script.read_bytes()
+            members.extend(extras)
         else:
             assert 'evidence' not in record
         with tarfile.open(path) as tar:
@@ -66,9 +85,12 @@ def main():
             assert archive_summary==site_summary.replace(link_label+target+')',link_label+source.name+')',1)
             if evidence.is_file():
                 assert '[Evidence and reproduction notes](EVIDENCE.md)' in site_summary
-                assert tar.extractfile(base + evidence.name).read().decode() == evidence.read_text(encoding='utf-8')
+                assert tar.extractfile(base + evidence.name).read().decode() == text.replace(REFERENCE_URL, 'references/')
+                for key, data in extras.items():
+                    assert tar.extractfile(base + key).read() == data, key
             for member in members:
                 aggregate_files[f"instances/{row['instance']}/{member}"]=tar.extractfile(base+member).read()
+    assert references == {p for p in (ROOT / 'instances/references').rglob('*') if p.is_file()}
     with tarfile.open(ROOT/'downloads/results-217.tar.gz') as tar:
         names=tar.getnames()
         assert set(names)==aggregate_files.keys() | {'LICENSE','results-217.json','results-217.csv'}
@@ -84,16 +106,29 @@ def main():
         'index.html', 'instances/index.html', 'skill/index.html', 'solver-replacement/index.html',
         'related-works/index.html', 'case-study/index.html', 'case-study/supportcase26.html', 'evidence/index.html',
     )
-    for name in pages:
+    instance_pages = {}
+    for path in details.glob('*/index.html'):
+        page = Links()
+        page.feed(path.read_text(encoding='utf-8'))
+        assert {'summary', 'evidence'} <= page.ids and {'source','record'} & page.ids, path
+        instance_pages[path] = page
+    assert len(instance_pages) == len(records)
+    for name in (*pages, *instance_pages):
         path=ROOT/name;p=Links();p.feed(path.read_text(encoding='utf-8'))
         for link in p.links:
             url=urlsplit(link)
-            if url.scheme or url.netloc:continue
+            if path in instance_pages:
+                assert url.hostname not in {'github.com','raw.githubusercontent.com'}, (path,link)
+            if (url.scheme or url.netloc) and url.netloc != 'llm4mip.github.io':continue
             if not url.path:
                 if url.fragment:assert unquote(url.fragment) in p.ids,(name,link)
                 continue
-            target=(path.parent/unquote(url.path)).resolve()
+            target=((ROOT if url.path.startswith('/') else path.parent)/unquote(url.path).lstrip('/')).resolve()
             assert target.exists(),(name,link)
+            if target.is_dir():
+                target /= 'index.html'
+            if url.fragment and target in instance_pages:
+                assert unquote(url.fragment) in instance_pages[target].ids,(name,link)
     print(f"PASS: {len(records)} instance folders, {sum('evidence' in r for r in records)} evidence notes, results, download bundles, and local page links.")
 
 if __name__=='__main__':main()

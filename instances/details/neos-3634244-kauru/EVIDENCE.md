@@ -2,13 +2,13 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `kauru_exact_v2.py` | [`MIPLIB2017/instances/neos-3634244-kauru/scripts/kauru_exact_v2.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/neos-3634244-kauru/scripts/kauru_exact_v2.py) (access required) |
-| `kauru_sat.py` | [`MIPLIB2017/instances/neos-3634244-kauru/scripts/kauru_sat.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/neos-3634244-kauru/scripts/kauru_sat.py) (access required) |
+| `kauru_exact_v2.py` | [View code](https://llm4mip.github.io/instances/references/neos-3634244-kauru/kauru_exact_v2.py) |
+| `kauru_sat.py` | [View code](https://llm4mip.github.io/instances/references/neos-3634244-kauru/kauru_sat.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/neos-3634244-kauru/README.md) (access required).
+[Instance research record](source.md)

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>neos-2629914-sudost | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="neos-2629914-sudost-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>neos-2629914-sudost</h1><span class="badge optimal">Optimal</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Optimal</li>
+<li>Primal bound: 48180</li>
+<li>Dual bound: 48180</li>
+<li>Normalized gap: 0</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 48180</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 42387.0653</li>
+<li>Dual difference (result minus baseline): 5792.9347</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Optimal, exact QAP/cut-enumeration certificate</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 48,180</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>exact_mps_solution_check.py</code></td>
+<td><a href="../../references/common/exact_mps_solution_check.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>sudost_optimality_certificate.py</code></td>
+<td><a href="../../references/neos-2629914-sudost/sudost_optimality_certificate.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="neos-2629914-sudost"><code>neos-2629914-sudost</code></h3>
+<h3 id="result">Result</h3>
+<p>The known objective <strong>48,180 is globally optimal</strong>:</p>
+<pre><code class="language-text">OPT = 48180.
+</code></pre>
+<p>This is certified independently of a floating-point solver gap.  The original
+MIP is checked exactly against a 16-by-16 quadratic assignment problem (QAP),
+and an exhaustive nested-cut dynamic program proves the matching lower bound.
+The saved solution passes all 51,872 original MPS rows, bounds, and integrality
+conditions with zero tolerance.</p>
+<h3 id="input-and-provenance">Input and provenance</h3>
+<ul>
+<li>Compressed MPS SHA-256: <code>D13E000B9CBFF6EBC6C6426CDFAEA2E44501714A5BE294C669E9E8E9D57D60E5</code></li>
+<li>Uncompressed MPS SHA-256: <code>9ECC76582A0FD3E28BD5C0064EC91EDC9DAA00AE13B3A92130CFEAA1575CF8D9</code></li>
+<li>Optimal solution SHA-256: <code>2DEA845A10682A864BED1C9BC035487B336736DEB6B530941AA6BF03B4D590C8</code></li>
+<li><a href="https://miplib.zib.de/instance_details_neos-2629914-sudost.html">MIPLIB instance page</a></li>
+</ul>
+<p>MIPLIB currently lists 496 variables, 51,872 constraints, 209,792 nonzeros,
+and the incumbent 48,180, while retaining the <code>open</code> status.</p>
+<h3 id="exact-reduction-and-proof">Exact reduction and proof</h3>
+<p>The verifier mechanically checks the following bridge from the full MPS:</p>
+<ul>
+<li>256 binary variables form a 16-by-16 permutation matrix;</li>
+<li>240 continuous variables represent ordered facility-pair costs;</li>
+<li>48,000 product lower-bound rows imply the extracted QAP cost for every
+permutation; and</li>
+<li>the saved incumbent satisfies all 51,872 original rows exactly.</li>
+</ul>
+<p>The extracted location distance matrix has the exact form</p>
+<pre><code class="language-text">D[p,q] = 10 + ManhattanDistance(grid[p], grid[q])  for p != q.
+</code></pre>
+<p>Decomposing Manhattan distance into nested coordinate cuts gives every QAP
+objective as</p>
+<pre><code class="language-text">36020 + 2 * (Cx + Cy).
+</code></pre>
+<p>Independent dynamic programs give <code>min Cx=2254</code> and <code>min Cy=3793</code>.  Any strict
+improvement over 48,180 would therefore lie among 32,367 capped X chains and
+8,147 capped Y chains.  The exact verifier checks all
+<code>8,147 * 1,728 = 14,078,016</code> grid-compatible assignments.  Their minimum is
+<code>Cx+Cy=6080</code>, proving the lower bound <code>36020 + 2*6080 = 48180</code>.  The saved
+permutation attains the same value with <code>Cx=2273</code> and <code>Cy=3807</code>.</p>
+<p>This is an independently rerunnable computational proof using integer
+arithmetic and the Python standard library; it is not a proof-assistant
+formalization.</p>
+<h3 id="archived-experiments">Archived experiments</h3>
+<p>The original workspace also contained the direct Gurobi probe, compact QAP
+model, QAP warm start, three-minute QAP run, and their solution/log files.  They
+are preserved under <code>logs/</code>, <code>solutions/</code>, and
+<code>artifacts/</code>.  License identifiers and private machine paths were
+redacted.  The optimality conclusion relies on the exact certificate, not on
+these time-limited solver runs.</p>
+<h3 id="reproduction">Reproduction</h3>
+<p>Run from this instance directory:</p>
+<pre><code class="language-powershell">python -B .\scripts\sudost_optimality_certificate.py `
+  .\input\neos-2629914-sudost.mps.gz `
+  --solution .\solutions\sudost_48180.sol
+</code></pre>
+<p>The final line must contain:</p>
+<pre><code class="language-text">CERTIFIED OPTIMUM: 48180 (lower bound 36020 + 2*6080)
+</code></pre>
+<p>An independent original-MPS check can be run from the repository root:</p>
+<pre><code class="language-powershell">python .\common\exact_mps_solution_check.py `
+  .\instances\neos-2629914-sudost\input\neos-2629914-sudost.mps.gz `
+  .\instances\neos-2629914-sudost\solutions\sudost_48180.sol `
+  --tolerance 0
+</code></pre>
+<p>See the full proof (<code>reports/sudost-optimality-proof.md</code>) and the
+recorded certificate run (<code>artifacts/certificate-run.txt</code>).</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

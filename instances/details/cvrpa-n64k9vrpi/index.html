@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cvrpa-n64k9vrpi | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="cvrpa-n64k9vrpi-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>cvrpa-n64k9vrpi</h1><span class="badge optimal">Optimal</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Optimal</li>
+<li>Primal bound: 1401</li>
+<li>Dual bound: 1401</li>
+<li>Normalized gap: 0</li>
+<li>Primal improvement vs MIPLIB v36: True</li>
+<li>MIPLIB v36 primal: 1617.0</li>
+<li>Primal difference (baseline minus result): 216</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 0</li>
+<li>Dual difference (result minus baseline): 1401</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Optimal, mixed database/computational evidence; exact MPS projection and rational 17+ bound, but no portable complete lower-bound trace</p>
+<p><strong>Source credit.</strong> The nine-route solution of cost 1,401 comes from <a href="https://galgos.inf.puc-rio.br/cvrplib/en/download/bks/28">the A-n64-k9 solution published by CVRPLIB for the Augerat et al. benchmark</a>. The fixed-nine optimum recorded by CVRPLIB is a premise of the lower-bound argument for the free-fleet MIPLIB model.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 1,401</li>
+<li>Primal comparison: Attributed improvement</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="verification-scope">Verification scope</h3>
+<p>Fukasawa et al. reported the nine-route optimum of 1,401 for Augerat’s <code>A-n64-k9</code> in 2003. The project mapped the known CVRPLIB routes to the original indicator MPS and verified a feasible objective of 1,401, improving the v36 value of 1,617. Demand and capacity require at least nine routes. The larger-fleet argument uses solver-backed checks for 10–16 routes and an exact rational certificate for 17–63 routes to exclude solutions cheaper than 1,401.</p>
+<p><a href="https://www.producao.uff.br/conteudo/rpep/volume32003/relpesq_303_08.pdf#page=13">Fukasawa et al., Table 2</a></p>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>audit_compiled_mps_projection.py</code></td>
+<td><a href="../../references/cvrpa-n64k9vrpi/audit_compiled_mps_projection.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>audit_nonmerge_assumptions.py</code></td>
+<td><a href="../../references/cvrpa-n64k9vrpi/audit_nonmerge_assumptions.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>audit_source_equivalence.py</code></td>
+<td><a href="../../references/cvrpa-n64k9vrpi/audit_source_equivalence.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>check_degree_relaxation_dual.py</code></td>
+<td><a href="../../references/cvrpa-n64k9vrpi/check_degree_relaxation_dual.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>check_indicator_mps_solution.py</code></td>
+<td><a href="../../references/cvrpa-n64k9vrpi/check_indicator_mps_solution.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>copt_route_lift.py</code></td>
+<td><a href="../../references/cvrpa-n64k9vrpi/copt_route_lift.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>gurobi_customer_edge_nonmerge_k10.py</code></td>
+<td><a href="../../references/cvrpa-n64k9vrpi/gurobi_customer_edge_nonmerge_k10.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="cvrpa-n64k9vrpi-opt--1401">cvrpa-n64k9vrpi: OPT = 1401</h3>
+<p>2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations. Reviewed lower bound: <strong>1401</strong>. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.</p>
+<h3 id="result">Result</h3>
+<p>The downloaded indicator MPS has optimum objective <strong>1401</strong>.  As of 2026-09-08,
+MIPLIB listed this instance as open with incumbent 1617, so the new solution
+improves the published upper bound by 216, or <strong>13.3581%</strong>, and closes the gap.</p>
+<p>The conclusion uses a deliberately explicit mixture of evidence.  The upper
+bound is a full MPS solution checked at exact zero tolerance.  The lower bound
+combines a coefficient-level projection from the MPS to a free-fleet CVRP,
+CVRPLIB's external <code>Opt=yes</code> status for the fixed-nine instance, terminal
+Gurobi/COPT infeasibility runs for the remaining finite route-count cases, and
+an independently replayable exact rational certificate for 17 or more routes.
+There is no single portable proof trace for that complete lower-bound chain;
+the precise evidence boundary is stated below and in the route-count note.</p>
+<p>The full 75,340-entry solution is
+<code>solutions/cvrpa-1401-full.sol</code>.  Its
+solver-independent exact validation is
+<code>solutions/cvrpa-1401-full.validation.json</code>.
+The route-count argument and its precise logical boundaries are documented in
+<code>analysis/route-count-proof.md</code>.</p>
+<h3 id="mandatory-gurobi-structure-read">Mandatory Gurobi structure read</h3>
+<p>The original MPS was first loaded read-only with Gurobi 13.0.1 on <code>research host</code>;
+<code>optimize()</code> was not called.  Gurobi's native indicator view reports:</p>
+<ul>
+<li>75,340 variables: 49,951 integer and 25,389 continuous;</li>
+<li>75,339 ordinary linear rows and 353,044 linear nonzeros;</li>
+<li>118,943 general constraints, all indicators;</li>
+<li>one nonzero objective coefficient, on the variable named <code>objective</code>.</li>
+</ul>
+<p>Among the indicators, 118,443 activate at one and enforce a two-term equality;
+500 activate at zero and enforce a one-term inequality.  The complete reports
+are <code>analysis/gurobi-structure-research host.json</code>
+and <code>analysis/gurobi-structure.json</code>.  The
+former records Gurobi 13.0.1, Python 3.10.20, the Linux platform, the compressed
+MPS SHA-256, and <code>read_only_no_optimize=true</code>.</p>
+<p>MIPLIB's web-page dimensions are larger because they describe an expanded view
+of the indicator formulation.  The counts above are Gurobi's native view of
+the exact downloaded bytes; this difference is not evidence of a different
+instance.</p>
+<h3 id="recovered-source-and-data-identity">Recovered source and data identity</h3>
+<p>MIPLIB describes <code>cvrpa-n64k9vrpi</code> as a CPLEX 12.7.1 indicator-MPS compilation
+of a MiniZinc Challenge CVRP model.  The recovered source is the MiniZinc
+benchmark <code>cvrp/cvrp.mzn</code> with data <code>A-n64-k9.vrp.dzn</code>, corresponding to
+CVRPLIB's Augerat <code>A-n64-k9</code> instance.</p>
+<p><code>analysis/source-equivalence.json</code> checks
+the identification entry by entry:</p>
+<ul>
+<li>the original instance has 64 points, consisting of one depot and 63
+customers;</li>
+<li>MiniZinc customer <code>c</code> is CVRPLIB node <code>c+1</code>, while DZN matrix index 0 is the
+depot;</li>
+<li>all 63 demands agree and are positive, capacity is 100, and total demand is
+848;</li>
+<li>all 4,096 entries of the 64 by 64 distance matrix agree with TSPLIB
+<code>EUC_2D</code>, <code>floor(sqrt(dx^2+dy^2)+0.5)</code>;</li>
+<li>the model permits as many as 63 vehicles, rather than fixing the fleet at
+the nine vehicles encoded in the historical instance name; and</li>
+<li>the finite arrival-time domain is redundant for capacity-feasible routes:
+the audit's safe per-route upper bound is 2,596, below <code>timeBudget=5,662</code>.</li>
+</ul>
+<p>The source URLs, retrieval date, and hashes are in
+<code>sources/PROVENANCE.md</code>.  In particular, the exact
+compressed MPS used here has SHA-256
+<code>725230241fe30c12913e054214190f0551e66f191835fba6bdca11c13e8bfbd8</code>.</p>
+<h3 id="coefficient-level-projection-from-the-mps">Coefficient-level projection from the MPS</h3>
+<p>Source-name identification and one feasible witness are not enough to transfer
+a CVRP lower bound to an anonymous compiled MPS.  The independent exact parser
+behind <code>analysis/compiled-mps-projection.json</code>
+therefore checks a sufficient set of actual MPS coefficients and indicators.
+It:</p>
+<ul>
+<li>closes 24,696 unconditional two-variable alias equations;</li>
+<li>recognizes all 252 shared one-hot element gadgets (<code>4N</code>);</li>
+<li>uses 126 predecessor-indexed gadgets plus 63 fixed end-to-next-start arcs to
+prove that the effective 189-entry successor vector is a permutation;</li>
+<li>verifies all 126 customer/start distance, arrival, and load-propagation
+blocks against the DZN data;</li>
+<li>verifies positive demands, integral loads in <code>0..100</code>, and the exact
+objective equation <code>objective = sum(arrival_time[127..189])</code>.</li>
+</ul>
+<p>Deleting the 63 fixed connector arcs from this permutation leaves start-to-end
+paths and possible customer-only cycles.  Positive demand and load propagation
+exclude the cycles; each remaining path has load at most 100.  Arrival
+propagation makes each end arrival at least the integer length of its route, so
+the projected CVRP cost is no greater than the MPS objective.</p>
+<p>This is deliberately a <strong>one-way sufficient projection</strong>: every feasible MPS
+point yields capacity-feasible free-fleet routes of no greater cost.  It is not
+a claim to reverse-compile every auxiliary constraint.  That one direction is
+the direction needed for lower bounds.</p>
+<h3 id="the-1401-feasible-witness">The 1401 feasible witness</h3>
+<p>CVRPLIB's downloaded nine-route solution has route loads
+<code>[99, 56, 100, 99, 98, 100, 97, 99, 100]</code> and route costs
+<code>[184, 47, 236, 138, 152, 165, 118, 98, 263]</code>.  It covers customers 1 through
+63 exactly once and has recomputed total cost 1401; the full routes and all
+data checks appear in
+<code>analysis/source-equivalence.json</code>.</p>
+<p><code>experiments/copt_route_lift.py</code> constructs
+the 189-entry <code>successor</code>, <code>predecessor</code>, <code>vehicle</code>, <code>load</code>, and <code>arrivalTime</code>
+arrays, fixes every surviving source-level variable plus <code>objective=1401</code>, and
+asks COPT only to complete compiler auxiliaries.  COPT 8.0.4 completed this
+fixed subproblem in presolve in 0.504 seconds with zero branch-and-bound nodes.
+The semantic witness and summary are
+<code>analysis/semantic-witness-1401.json</code>
+and <code>analysis/copt-route-lift-summary.json</code>.</p>
+<p>The lift summary reports <code>best_bound=1401</code>, but that number belongs to the
+subproblem in which both the semantic route variables and the objective were
+already fixed.  It is a feasibility construction and <strong>must not be interpreted
+as a global lower bound for the original MPS</strong>.</p>
+<p>The resulting solution was checked without Gurobi or COPT by
+<code>experiments/check_indicator_mps_solution.py</code>.
+The checker parses the compressed MPS with Python <code>Decimal</code>, treats a missing
+solution entry as zero, and activates an indicator row only when its binary
+trigger equals the stated value.  At exact zero tolerance it reports:</p>
+<ul>
+<li>all 75,340 MPS variables present in the solution;</li>
+<li>exact objective 1401;</li>
+<li>zero violations among 75,339 ordinary rows;</li>
+<li>zero violations among 880 active indicators, with 118,063 inactive;</li>
+<li>zero bound, integrality, malformed-trigger, and unknown-entry violations.</li>
+</ul>
+<p>The full-solution SHA-256 is
+<code>256a337f452f117720cfa66d965fcad31c9085f1b18ffafe62694e924172c4ed</code>.</p>
+<h3 id="optimality-argument-and-evidence-status">Optimality argument and evidence status</h3>
+<p>Total demand and capacity give at least <code>ceil(848/100)=9</code> nonempty routes.
+CVRPLIB lists fixed-nine <code>A-n64-k9</code> with upper bound 1401 and <code>Opt=yes</code>.
+That is authoritative external database evidence, but this repository does not
+contain a standalone exact proof of the fixed-nine optimum.</p>
+<p>The larger route counts were separated because the MiniZinc model allows a
+free fleet.  Every possible count is now covered:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th style="text-align:right">nonempty routes</th>
+<th>current evidence for cost <code>&lt;=1400</code></th>
+<th>status used here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">9</td>
+<td>CVRPLIB reports 1401 and <code>Opt=yes</code></td>
+<td>external fixed-fleet result, not an in-repository proof</td>
+</tr>
+<tr>
+<td style="text-align:right">10</td>
+<td>Gurobi 13.0.1 terminally excluded the exact nonmerge submodel; the fixed-nine result and merge lemma show every improving 10-route solution would lie in that submodel</td>
+<td>solver-certified exclusion, conditional on the external fixed-nine result</td>
+</tr>
+<tr>
+<td style="text-align:right">11</td>
+<td>COPT 8.0.4 terminally excluded the nonmerge submodel; its 10-route prerequisite is now supplied by the preceding row</td>
+<td>solver-certified exclusion, conditional on the same external fixed-nine result</td>
+</tr>
+<tr>
+<td style="text-align:right">12--13</td>
+<td>COPT 8.0.4 returned terminal status 2 (<code>INFEASIBLE</code>) on the exact directed-flow models</td>
+<td>solver-certified exclusion</td>
+</tr>
+<tr>
+<td style="text-align:right">14</td>
+<td>both COPT 8.0.4 and Gurobi 13.0.1 returned terminal infeasibility</td>
+<td>independently solver-certified exclusion</td>
+</tr>
+<tr>
+<td style="text-align:right">15--16</td>
+<td>Gurobi 13.0.1 returned terminal <code>INFEASIBLE</code></td>
+<td>solver-certified exclusion</td>
+</tr>
+<tr>
+<td style="text-align:right">17--63</td>
+<td>exact rational dual gives cost at least <code>2943/2 = 1471.5</code></td>
+<td>independently replayable exclusion</td>
+</tr>
+</tbody>
+</table></div>
+<p>The decisive fixed-10 archive is
+<code>logs/route-count/gurobi-k10-nonmerge/</code>,
+and the exact executed source is
+<code>logs/executed-scripts/gurobi_customer_edge_nonmerge_k10.py</code>.
+The summary records <code>INFEASIBLE</code> after 380.254 seconds and 333,634 nodes for
+<code>K=10</code>, objective at most 1400, with the nonmerge strengthening enabled.  Its
+script SHA-256 matches the archived source.  The JSON's short
+<code>proof_statement</code> must be read together with
+<code>forbid_mergeable_route_pairs=true</code> and its recorded prerequisite: the run by
+itself excludes the nonmerge submodel, while the fixed-nine result plus the
+merge lemma makes that submodel exhaustive for an improving 10-route solution.</p>
+<p>The rational certificate and standard-library verifier are
+<code>analysis/degree-relaxation-kge17-dual.json</code>
+and
+<code>analysis/degree-relaxation-kge17-dual.validation.json</code>.
+The solver runs are exhaustive terminal results for exact CVRP formulations
+or mathematically valid conditional strengthenings of them, but neither
+Gurobi nor COPT emitted a standalone formal proof trace.  See
+<code>analysis/route-count-proof.md</code> for the
+formulations, run inventory, and complete route-count disjunction.</p>
+<h3 id="reproduce-the-solver-independent-checks">Reproduce the solver-independent checks</h3>
+<p>Run these commands from the repository root:</p>
+<pre><code class="language-bash">python instances/cvrpa-n64k9vrpi/experiments/audit_source_equivalence.py \
+  instances/cvrpa-n64k9vrpi/sources/A-n64-k9.vrp \
+  instances/cvrpa-n64k9vrpi/sources/A-n64-k9.vrp.dzn \
+  instances/cvrpa-n64k9vrpi/sources/A-n64-k9.sol \
+  instances/cvrpa-n64k9vrpi/sources/cvrp.mzn \
+  --json instances/cvrpa-n64k9vrpi/analysis/source-equivalence.json
+
+python instances/cvrpa-n64k9vrpi/experiments/audit_compiled_mps_projection.py \
+  instances/cvrpa-n64k9vrpi/input/cvrpa-n64k9vrpi.mps.gz \
+  instances/cvrpa-n64k9vrpi/sources/A-n64-k9.vrp.dzn \
+  --json instances/cvrpa-n64k9vrpi/analysis/compiled-mps-projection.json
+
+python instances/cvrpa-n64k9vrpi/experiments/check_indicator_mps_solution.py \
+  instances/cvrpa-n64k9vrpi/input/cvrpa-n64k9vrpi.mps.gz \
+  instances/cvrpa-n64k9vrpi/solutions/cvrpa-1401-full.sol \
+  --json instances/cvrpa-n64k9vrpi/solutions/cvrpa-1401-full.validation.json
+
+python instances/cvrpa-n64k9vrpi/experiments/check_degree_relaxation_dual.py \
+  instances/cvrpa-n64k9vrpi/sources/A-n64-k9.vrp.dzn \
+  instances/cvrpa-n64k9vrpi/analysis/degree-relaxation-kge17-dual.json \
+  --json instances/cvrpa-n64k9vrpi/analysis/degree-relaxation-kge17-dual.validation.json
+
+python instances/cvrpa-n64k9vrpi/experiments/audit_nonmerge_assumptions.py \
+  instances/cvrpa-n64k9vrpi/sources/A-n64-k9.vrp.dzn \
+  instances/cvrpa-n64k9vrpi/analysis/k10-nonmerge-premises.json \
+  --routes 10
+</code></pre>
+<p>The two source/MPS audit wrappers call the repository's generic implementations
+under <code>instances/cvrpb-n45k5vrpi/experiments/</code>; those generic files are part of
+the reproducible dependency and must be retained with this directory.</p>
+<h3 id="evidence-boundary">Evidence boundary</h3>
+<ul>
+<li>CVRPLIB's <code>Opt=yes</code> supplies the fixed-nine lower bound only as an external
+authoritative status; no independently replayable fixed-nine proof trace is
+stored here.</li>
+<li>The 10--16 exclusions rely on terminal commercial-solver statuses.  The
+underlying exact formulations and the conditional nonmerge inequalities are
+audited, but the solvers did not emit independently checkable branch-and-bound
+proof traces.</li>
+<li>In particular, the fixed-10 terminal run is not an unconditional exact-CVRP
+certificate in isolation; it becomes exhaustive only when combined with the
+fixed-nine database result and the verified route-merging implication.</li>
+<li>Thus <code>OPT=1401</code> is a mixed database/computational conclusion, not a portable
+formally verified lower-bound certificate.  The feasible 1401 MPS witness
+and the <code>K&gt;=17</code> rational layer are independently replayable.</li>
+</ul>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

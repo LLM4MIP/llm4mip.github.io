@@ -8,6 +8,6 @@ Ballard, Ikenmeyer, Landsberg, and Ryder published the rank-23 construction used
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/fastxgemm-n3r21s3t6/REPRODUCE.md) (access required).
+[Reproduction notes](record.md)
 
-- [Lower-bound proof checker](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/fastxgemm-n3r21s3t6/scripts/dp_verify_k30_support_symmetry.py) (access required)
+- [Lower-bound proof checker](https://llm4mip.github.io/instances/references/fastxgemm-n3r21s3t6/dp_verify_k30_support_symmetry.py)

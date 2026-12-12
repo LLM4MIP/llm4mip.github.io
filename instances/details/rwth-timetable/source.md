@@ -8,7 +8,7 @@ Every value in the canonical complete solution has a terminating decimal represe
 
 Dual work combines a room-cost projection, exact-audited conflict cliques, solver tree bounds, and rational LP certificate repair. The verifier replays every final exact certificate and selects their maximum. See the dual summary (`reports/dual_summary.json`), proof (`reports/proof.md`), and result record (`reports/result-20261005.json`).
 
-Run `python verify.py --out /path/outside/package/receipt.json`, optionally with `--tmp-dir /path/to/scratch`. Only Python's standard library is needed. Verification checks all public hashes, complete original rational feasibility at zero tolerance, the native primal archive manifest, and all dual parts before safe extraction and isolated no-solver certificate replay. The numerical tree is not rerun.
+Run `python verify.py --out ../receipt.json`, optionally with `--tmp-dir ./scratch`. Only Python's standard library is needed. Verification checks all public hashes, complete original rational feasibility at zero tolerance, the native primal archive manifest, and all dual parts before safe extraction and isolated no-solver certificate replay. The numerical tree is not rerun.
 
 - Original model (`input/rwth-timetable.mps.gz`) and provenance (`input/provenance.json`)
 - Primal archive: file 1 (`artifacts/research_primal.zip`); reassembly recipe (`reports/primal_replay_recipe.json`)

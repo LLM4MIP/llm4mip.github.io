@@ -25,16 +25,24 @@ an equal-budget causal comparison or a live MIPLIB leaderboard.
 
 Per-instance bundles contain the current summary, result JSON, source research
 record and license. The website hosts the same source files for direct access.
-Where available, `EVIDENCE.md` in the same instance folder gives prior-work
-attribution, verification scope, or links to the referenced research scripts.
-The per-instance bundle and the aggregate download include these notes. Links
-to the research archive require permission to access that repository.
-Published source records may differ from the original experiment files.
-Snapshot manifests identify the source revision and published checksums.
+Each instance has an `EVIDENCE.md` file linking to its public research record
+and any cited verification scripts. The website hosts the scripts under
+`instances/references/`. The individual and aggregate downloads include
+the same materials with local links for offline reading.
+
+The evidence notes use the English source records on this site. The 20 skill
+study instances have individual Markdown records alongside the comparison
+CSV. Seven instances have separate certificate or reproduction notes.
+These supplements and the scripts come from research archive revision
+`57d4f53b00fce852b80e1361ec138854cf753336`. Public copies omit machine-specific
+details. Replaying an experiment may require separate model inputs, historical
+artifacts, solver licenses and the original directory structure.
 
 ## Rebuild and validate
 
-No solver or network access is required to rebuild from the checked-in inputs:
+The checked-in HTML pages work without a Markdown service. To regenerate them
+locally, install `markdown-it-py==4.0.0` in your Python environment. The build
+reads the checked-in inputs and requires no solver or network access.
 
 ```sh
 python scripts/build_site_data.py

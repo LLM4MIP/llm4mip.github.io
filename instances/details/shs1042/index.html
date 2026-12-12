@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>shs1042 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="shs1042-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>shs1042</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 11070.7016616034</li>
+<li>Dual bound: 10905.7397762548</li>
+<li>Normalized gap: 0.0149007615227080483871055662804407046974781700</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 11070.7015802402</li>
+<li>Primal difference (baseline minus result): -0.0000813632</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 11218.5138</li>
+<li>Dual difference (result minus baseline): -312.7740237452</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>1.4901% local reproducible gap; article partition and truck-radius-2 neighborhoods closed; global optimum open</p>
+<p>Historical COPT lower bound exceeds the archived feasible primal. Kept as a baseline inconsistency, not a valid superiority comparison.</p>
+<p><strong>Source credit.</strong> The reported strict primal repairs <a href="https://miplib.zib.de/instance_details_shs1042.html">the published MIPLIB solution</a>.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 10,905.7397762548 (solver)</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: Historical bound exceeds feasible primal</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>analyze_decomposition.py</code></td>
+<td><a href="../../references/shs1042/analyze_decomposition.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>component_neighborhood_search.py</code></td>
+<td><a href="../../references/shs1042/component_neighborhood_search.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>multi_component_neighborhood_search.py</code></td>
+<td><a href="../../references/shs1042/multi_component_neighborhood_search.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>partition_neighborhood_search.py</code></td>
+<td><a href="../../references/shs1042/partition_neighborhood_search.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>repair_public_solution.py</code></td>
+<td><a href="../../references/shs1042/repair_public_solution.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>rins_submip.py</code></td>
+<td><a href="../../references/shs1042/rins_submip.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>small_domain_extension_probe.py</code></td>
+<td><a href="../../references/shs1042/small_domain_extension_probe.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>truck_schedule_local_branching.py</code></td>
+<td><a href="../../references/shs1042/truck_schedule_local_branching.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="shs1042-extended-research-report--2026-09-07"><code>shs1042</code> extended research report — 2026-09-07</h3>
+<h3 id="executive-result">Executive result</h3>
+<p><code>shs1042</code> is <strong>not proved globally optimal</strong>, and no primal improvement over the
+MIPLIB incumbent was found. The main new results are nevertheless substantive:</p>
+<ol>
+<li>A strictly feasible repair of the public solution was produced at
+<strong>11070.7016616034</strong>.</li>
+<li>A 900-second dual-focused Gurobi run improved our reproducible full-model lower
+bound to <strong>10905.7397762548</strong>, reducing the gap to <strong>1.490076%</strong>.</li>
+<li>The anonymized MPS was decomposed into exactly <strong>400 article-flow networks</strong> and
+<strong>8 truck-flow networks</strong> plus a coupling layer.</li>
+<li>With all truck-network integers fixed, all <strong>452,077 article-network integer
+variables were jointly reoptimized</strong> and the incumbent was proved optimal for
+that partition.</li>
+<li>With a strict <code>1e-5</code> improvement cutoff, no improving solution exists whose
+1,728 small-domain truck decisions have categorical Hamming distance at most two
+from the incumbent. This was confirmed with <code>DualReductions=0</code>,
+<code>FeasibilityTol=1e-9</code>, and <code>IntFeasTol=1e-9</code>.</li>
+</ol>
+<p>These are conditional/local optimality statements, not a global proof. Any globally
+better solution must make a larger coordinated change to the truck schedule and
+simultaneously reroute article flows.</p>
+<h3 id="benchmark-and-external-state">Benchmark and external state</h3>
+<p>The <a href="https://miplib.zib.de/instance_details_shs1042.html">MIPLIB instance page</a> still
+lists the instance as open. It describes joint online truck scheduling and inventory
+management for multiple warehouses and reports:</p>
+<ul>
+<li>467,589 variables and 133,377 rows;</li>
+<li>864 binary, 464,295 general integer, and 2,430 continuous variables;</li>
+<li>public objective <strong>11070.7015802402</strong>.</li>
+</ul>
+<p>The primary <a href="https://optimization-online.org/wp-content/uploads/2005/01/1051.pdf">case-study paper</a>
+shows that the model couples time-discretized truck-flow networks, one pallet-flow
+network per article, loading/unloading and truck-capacity constraints, and convex
+piecewise-linear inventory-quality costs.</p>
+<p>A 2025 <a href="https://optimization-online.org/wp-content/uploads/2025/10/Smoothie-PhaseI.pdf">Smoothie Phase I report</a>
+reports primal <strong>11070.702</strong>, dual <strong>11067.84</strong>, and gap <strong>0.0258%</strong> for <code>shs1042</code>.
+That run used 25 concurrent single-thread Gurobi/Xpress workers, 512 GB or more of RAM,
+and a 12-hour limit. The authors explicitly caution that their dual bounds were not
+independently verified. Therefore 11067.84 is important evidence and a target, but it
+is not presented here as our bound or as a certified proof.</p>
+<h3 id="public-solution-repair">Public-solution repair</h3>
+<p>Direct evaluation of the public solution reproduced small numerical violations:</p>
+<ul>
+<li>maximum bound violation: <code>6.5101e-7</code>;</li>
+<li>maximum integrality violation: <code>6.5101e-7</code> across 40 integer variables;</li>
+<li>maximum row violation: <code>6.5101e-7</code>;</li>
+<li>no violation above <code>1e-6</code>.</li>
+</ul>
+<p>Rounding those 40 integer values produces a full solution with:</p>
+<ul>
+<li>objective <strong>11070.701661603372</strong>;</li>
+<li>zero bound and integrality violation;</li>
+<li>maximum row violation <code>1.8858e-11</code>;</li>
+<li>zero row violations above <code>1e-9</code>.</li>
+</ul>
+<p>The repaired objective is <code>8.14e-5</code> worse than the tolerance-feasible MIPLIB value,
+so this is a numerical repair, not a primal improvement.</p>
+<h3 id="recovered-block-structure">Recovered block structure</h3>
+<p>Connecting variables through equality rows of degree at most 20 recovers 408
+components:</p>
+<ul>
+<li>400 article components, normally 1,124--1,128 variables each, with nine slightly
+larger special components;</li>
+<li>8 truck components: six around 849--853 variables and two of size 3,988;</li>
+<li>a remaining high-degree coupling layer containing capacity and aggregate linking
+rows.</li>
+</ul>
+<p>All 1,728 original small-domain integer variables belong to the truck components:</p>
+<ul>
+<li>864 variables with domain <code>[0,1]</code>;</li>
+<li>864 variables with domain <code>[0,2]</code>.</li>
+</ul>
+<p>This matches the model interpretation: article flows are conditionally easy, while
+the small-domain truck decisions define the difficult shared schedule.</p>
+<h3 id="primal-and-neighborhood-experiments">Primal and neighborhood experiments</h3>
+<h4 id="single-network-neighborhoods">Single-network neighborhoods</h4>
+<p>Every one of the 408 components was opened while all other integer variables were
+fixed. The first pass used Gurobi's default relative-gap tolerance; 81 article
+subproblems still had a lower-bound difference up to about 1.095 and were therefore
+not accepted as exact evidence. Those 81 were rerun with <code>MIPGap=1e-9</code>.</p>
+<p>Final result: all 408 single-network neighborhoods close at the incumbent to numerical
+precision; no improvement larger than <code>1e-7</code> exists in any single component.</p>
+<h4 id="multi-network-neighborhoods">Multi-network neighborhoods</h4>
+<p>Fifty-seven combined neighborhoods were rerun with <code>MIPGap=1e-9</code>, including:</p>
+<ul>
+<li>pairs of the five initially most promising article components;</li>
+<li>each such article component plus one truck component;</li>
+<li>each such article component plus all eight truck components;</li>
+<li>all five article components together;</li>
+<li>all five article components plus all eight truck components.</li>
+</ul>
+<p>The largest neighborhood opened 18,711 integer variables. All 57 closed at the
+incumbent at the root node, with no improvement.</p>
+<h4 id="lp-guided-rins-neighborhood">LP-guided RINS neighborhood</h4>
+<p>A plain-LP/incumbent comparison opened every integer variable on which the two
+solutions disagreed and fixed the rest:</p>
+<ul>
+<li>integer variables opened: 11,158;</li>
+<li>integer variables fixed: 454,001;</li>
+<li>fractional integer variables in the plain LP: 2,384.</li>
+</ul>
+<p>With <code>MIPGap=1e-9</code>, this sub-MIP closed at the incumbent at the root. The plain LP
+objective is weaker than Gurobi's MIP root because MIP presolve uses integrality to
+strengthen the formulation; the experiment is still a valid exact neighborhood test.</p>
+<h4 id="all-articles-free-all-trucks-fixed">All articles free, all trucks fixed</h4>
+<p>This is the strongest primal structural result. All 13,082 truck-component integer
+variables were fixed to the incumbent and all 452,077 article-component integers were
+opened simultaneously. Gurobi reduced the model and proved at the root:</p>
+<ul>
+<li>candidate: <strong>11070.7016616036</strong> (numerically the incumbent);</li>
+<li>bound: <strong>11070.7016616034</strong>;</li>
+<li>gap: approximately <code>1.8e-14</code>;</li>
+<li>status: <code>OPTIMAL</code> with <code>MIPGap=1e-9</code>.</li>
+</ul>
+<p>Thus no reallocation or exchange among the 400 articles improves the solution while
+the full truck plan is fixed.</p>
+<h4 id="truck-schedule-local-branching">Truck-schedule local branching</h4>
+<p>The 864 ternary <code>[0,2]</code> truck variables were represented by one-hot binaries, and the
+864 <code>[0,1]</code> truck variables were promoted to explicit binaries. A categorical Hamming
+distance was then imposed on these 1,728 decisions while every other original variable
+remained free. The model also required an objective at least <code>1e-5</code> better than the
+incumbent.</p>
+<p>For numerical rigor the confirmation runs used <code>FeasibilityTol=1e-9</code>,
+<code>IntFeasTol=1e-9</code>, <code>MIPGap=1e-9</code>, and <code>DualReductions=0</code>.</p>
+<ul>
+<li>Distance 0: <code>INFEASIBLE</code> at the root in 7.67 seconds.</li>
+<li>Distance 1--2: <code>INFEASIBLE</code> after 79 nodes in 308.51 seconds.</li>
+</ul>
+<p>Therefore no solution improving the incumbent by at least <code>1e-5</code> exists within
+categorical Hamming distance two of its small-domain truck schedule. A better solution,
+if one exists, must change at least three such truck decisions.</p>
+<h3 id="full-model-dual-experiments">Full-model dual experiments</h3>
+<p>All full-model runs used the repaired incumbent.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Solver/configuration</th>
+<th style="text-align:right">Time</th>
+<th style="text-align:right">Best lower bound</th>
+<th style="text-align:right">Gap</th>
+<th>Outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gurobi, 8 threads, <code>MIPFocus=3</code>, <code>Cuts=2</code></td>
+<td style="text-align:right">175 s</td>
+<td style="text-align:right">10737.5404035</td>
+<td style="text-align:right">3.0094%</td>
+<td>baseline dual run</td>
+</tr>
+<tr>
+<td>Gurobi, 16 threads, <code>MIPFocus=3</code>, <code>Cuts=3</code></td>
+<td style="text-align:right">900 s</td>
+<td style="text-align:right"><strong>10905.7397763</strong></td>
+<td style="text-align:right"><strong>1.4901%</strong></td>
+<td>best local full-model bound</td>
+</tr>
+<tr>
+<td>Gurobi race seed 1, 8 threads, <code>Cuts=2</code></td>
+<td style="text-align:right">600 s</td>
+<td style="text-align:right">10857.4575975</td>
+<td style="text-align:right">1.9262%</td>
+<td>no improvement over best</td>
+</tr>
+<tr>
+<td>Gurobi race seed 7, <code>Symmetry=2</code>, 8 threads</td>
+<td style="text-align:right">600 s</td>
+<td style="text-align:right">10855.9151071</td>
+<td style="text-align:right">1.9401%</td>
+<td>no benefit from forced symmetry</td>
+</tr>
+<tr>
+<td>One-hot small-domain extension, 16 threads</td>
+<td style="text-align:right">240 s</td>
+<td style="text-align:right">10676.7173028</td>
+<td style="text-align:right">3.5588%</td>
+<td>valid but weaker at cutoff</td>
+</tr>
+<tr>
+<td>COPT 8.0.3 default</td>
+<td style="text-align:right">about 208 s</td>
+<td style="text-align:right">10459.9650629</td>
+<td style="text-align:right">--</td>
+<td>weaker root processing</td>
+</tr>
+</tbody>
+</table></div>
+<p>The 900-second Gurobi run never left the root. It used 512,664 simplex iterations and
+generated primarily flow-cover cuts (1,219), followed by MIR (387), strong-CG (80),
+zero-half (60), and implied-bound cuts (52). The lower bound continued to rise until
+the time limit, showing that long root separation is productive on this instance.</p>
+<p>The two-worker parameter race did not beat the single 16-thread long run. This does
+not contradict Smoothie: Smoothie used 25 workers, two commercial solvers, dynamic
+restarts, shared incumbents/no-goods, and a 12-hour horizon.</p>
+<h3 id="what-is-proved-and-what-is-not">What is proved and what is not</h3>
+<p>Proved or directly checked here:</p>
+<ul>
+<li>the repaired incumbent is strictly feasible to the reported tolerances;</li>
+<li>no single recovered network improves the incumbent by more than <code>1e-7</code>;</li>
+<li>none of the 57 tested multi-network neighborhoods improves it;</li>
+<li>no LP-guided 11,158-integer RINS move improves it;</li>
+<li>with all truck integers fixed, joint reoptimization of all article integers cannot
+improve it;</li>
+<li>no improvement of at least <code>1e-5</code> exists when at most two of the 1,728 small-domain
+truck decisions change.</li>
+</ul>
+<p>Not proved:</p>
+<ul>
+<li>global optimality of 11070.7016616034;</li>
+<li>impossibility of a coordinated truck move at Hamming distance three or larger;</li>
+<li>independent validity of the Smoothie dual bound 11067.84;</li>
+<li>a full-model lower bound stronger than our 10905.7397763.</li>
+</ul>
+<h3 id="research-conclusion-and-next-route">Research conclusion and next route</h3>
+<p>The incumbent appears exceptionally strong. Large generic primal searches, exact
+single- and multi-component neighborhoods, LP-guided RINS, full joint article
+reoptimization, and truck-radius-two local branching all failed to improve it. The
+remaining difficulty is not article routing conditional on a truck plan; it is selecting
+a globally different truck schedule and coordinating the resulting changes across many
+articles.</p>
+<p>The most defensible next algorithmic direction is a truck-master decomposition:</p>
+<ol>
+<li>use the 1,728 small-domain truck variables as the master schedule;</li>
+<li>solve the 400 article networks conditionally as subproblems;</li>
+<li>add Benders/Lagrangian or logic-based no-good cuts to the truck master;</li>
+<li>expand local-branching radii from 2 to 4, 8, and beyond only when the smaller radius
+is certified;</li>
+<li>run a longer multi-seed/multi-solver portfolio if comparable compute is available.</li>
+</ol>
+<p>This mirrors the actual mathematical bottleneck and the successful design ideas in the
+Smoothie report more closely than another short generic MIP run.</p>
+<h3 id="reproduction-artifacts">Reproduction artifacts</h3>
+<p>Key scripts:</p>
+<ul>
+<li><code>scripts/repair_public_solution.py</code></li>
+<li><code>scripts/analyze_decomposition.py</code></li>
+<li><code>scripts/component_neighborhood_search.py</code></li>
+<li><code>scripts/multi_component_neighborhood_search.py</code></li>
+<li><code>scripts/rins_submip.py</code></li>
+<li><code>scripts/partition_neighborhood_search.py</code></li>
+<li><code>scripts/small_domain_extension_probe.py</code></li>
+<li><code>scripts/truck_schedule_local_branching.py</code></li>
+</ul>
+<p>Key results:</p>
+<ul>
+<li><code>solutions/shs1042-rounded.sol.gz</code></li>
+<li><code>artifacts/decomposition_analysis.json</code></li>
+<li><code>artifacts/component_neighborhood_strict_retry.json</code></li>
+<li><code>artifacts/multi_component_neighborhood_search_strict.json</code></li>
+<li><code>artifacts/rins_analysis_corrected_1s.json</code></li>
+<li><code>artifacts/partition_articles_free_180s.json</code></li>
+<li><code>artifacts/gurobi_aggressive_900s.json</code> and <code>logs/gurobi_aggressive_900s.log</code></li>
+<li><code>artifacts/gurobi_race_seed1_600s.json</code> and <code>logs/gurobi_race_seed1_600s.log</code></li>
+<li><code>artifacts/gurobi_race_seed7_sym2_600s.json</code> and <code>logs/gurobi_race_seed7_sym2_600s.log</code></li>
+<li><code>artifacts/small_domain_onehot_240s.json</code> and <code>logs/small_domain_onehot_240s.log</code></li>
+<li><code>artifacts/truck_schedule_radius0_tight_confirm.json</code> and <code>logs/truck_schedule_radius0_tight_confirm.log</code></li>
+<li><code>artifacts/truck_schedule_radius2_tight_confirm.json</code> and <code>logs/truck_schedule_radius2_tight_confirm.log</code></li>
+</ul>
+<p>Input SHA-256 hashes:</p>
+<ul>
+<li>MPS: <code>5d66ae49b1b1916c9b6086419cc3d90e80e8cd2d00365e98f62c2ebe2da885f6</code></li>
+<li>public solution: <code>1af00631835e8435ba3462ff14d9701a3acafade9036c534080522ea470bb16e</code></li>
+<li>strict repaired solution: <code>e8a010307bf5f926afbac38664a0f409df03b9e65d0e5ea90abfcd92e6682a53</code></li>
+</ul>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

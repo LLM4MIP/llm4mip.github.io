@@ -2,13 +2,13 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `bley_projection.py` | [`MIPLIB2017/instances/bley_xs1noM/experiments/bley_projection.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/bley_xs1noM/experiments/bley_projection.py) (access required) |
-| `remote_copt_probe.py` | [`MIPLIB2017/instances/bley_xs1noM/experiments/remote_copt_probe.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/bley_xs1noM/experiments/remote_copt_probe.py) (access required) |
+| `bley_projection.py` | [View code](https://llm4mip.github.io/instances/references/bley_xs1noM/bley_projection.py) |
+| `remote_copt_probe.py` | [View code](https://llm4mip.github.io/instances/references/bley_xs1noM/remote_copt_probe.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/bley_xs1noM/README.md) (access required).
+[Instance research record](source.md)

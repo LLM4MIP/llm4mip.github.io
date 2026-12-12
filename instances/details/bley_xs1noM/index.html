@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>bley_xs1noM | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="bley_xs1noM-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>bley_xs1noM</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 3855895.86</li>
+<li>Dual bound: 3344924.0428</li>
+<li>Normalized gap: 0.132517016992258706903977432627031581708744592</li>
+<li>Primal improvement vs MIPLIB v36: True</li>
+<li>MIPLIB v36 primal: 3873690.77</li>
+<li>Primal difference (baseline minus result): 17794.91</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 3713869.16</li>
+<li>Dual difference (result minus baseline): -368945.1172</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Equivalent Big-M strengthening improves same-budget numerical bound by 554.6058; global optimum open</p>
+<p><strong>Source credit.</strong> The incumbent was transferred from the sibling instance’s <a href="https://miplib.zib.de/downloads/solutions/bley_xs1/8/bley_xs1.sol.gz">Robert Ashford and Alkis Vazacopoulos, MIPLIB solution 8</a>. LLM4MIP verified that the original variable assignment is feasible for this instance.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 3,344,924.0428 (solver, 720 s)</li>
+<li>Primal comparison: Attributed improvement</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bley_projection.py</code></td>
+<td><a href="../../references/bley_xs1noM/bley_projection.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>remote_copt_probe.py</code></td>
+<td><a href="../../references/bley_xs1noM/remote_copt_probe.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="bley_xs1nom-sibling-projection-and-strict-incumbent-improvement">bley_xs1noM: sibling projection and strict incumbent improvement</h3>
+<h3 id="result">Result</h3>
+<p>The public <code>bley_xs1</code> incumbent maps by the identity column map to an exactly
+feasible <code>bley_xs1noM</code> solution with objective <strong>3,855,895.86</strong>.  The public
+<code>bley_xs1noM</code> baseline has objective <strong>3,873,690.77</strong>, so this is a strict
+incumbent improvement of <strong>17,794.91</strong>.</p>
+<p>This is an incumbent result only.  It is not a proof of global optimality, and
+the formulation relationship by itself must not be read as one.</p>
+<p>The mapped solution is
+<code>solutions/transferred-sibling-best.sol</code>.</p>
+<h3 id="2026-09-08-deeper-structural-study">2026-09-08 deeper structural study</h3>
+<p>A subsequent 42-minute study did not improve the strict incumbent or prove
+global optimality, but it produced an integer-feasible-set-equivalent Big-M
+strengthening and several exact conditional/local results.</p>
+<ul>
+<li>The original model has 349 rows of the form
+<code>10^20 sum(z) - x &gt;= 0</code>, with binary <code>z</code> and <code>0 &lt;= x &lt;= 100</code>.  Replacing
+every <code>10^20</code> coefficient by <code>100</code> is equivalent for integer points: if all
+<code>z=0</code>, both rows force <code>x=0</code>; otherwise <code>100-x&gt;=0</code> follows from the upper
+bound.  The complete certificate covers 1,333 coefficients.</li>
+<li>Under the same 720-second strict-search budget, the numerical lower bound
+improved from <code>3,344,369.4370</code> to <code>3,344,924.0428</code>, a gain of <code>554.6058</code>.</li>
+<li>Fixing all 2,253 zero-cost routing/metric variables and optimizing all 990
+costed design variables closes in one node at <code>3,855,895.86</code>.</li>
+<li>All 53 single capacity-block and 20 selected high-cost two-block strict
+improvement subproblems return <code>CUTOFF</code>; all routing variables remain free
+in these neighborhoods.</li>
+</ul>
+<p>These are not a global lower-bound closure.  The full evidence is in
+<code>experiments/deep-20260908/</code>.
+The equivalent strengthened model is archived as
+<code>experiments/deep-20260908/bley_xs1noM-tightM100.mps.gz</code>,
+SHA-256 <code>0ddad5c74a40b7ee301657f5691ce82ea3a5524cd9425589041b5219bfd8b66d</code>.</p>
+<h3 id="exact-formulation-certificate">Exact formulation certificate</h3>
+<p><code>experiments/bley_projection.py</code> parses both
+fixed/free MPS records with <code>Decimal</code> and compares names, order, row senses,
+matrix coefficients, RHS, ranges, objective coefficients, bounds, and integer
+status.  Its complete machine-readable output is
+<code>experiments/bley-projection-result.json</code>.</p>
+<p>The certificate establishes:</p>
+<ul>
+<li>the 3,290 rows and 3,243 columns have identical names and order, so the
+variable permutation is the identity;</li>
+<li>all row senses, coefficients, RHS, ranges, and objective coefficients agree;</li>
+<li>integer status agrees for every column: both MPS files open <code>INTORG</code> before
+the first structural column and close <code>INTEND</code> after the last one;</li>
+<li>2,360 variables are binary and 883 are general integer in both models;</li>
+<li>the only formulation differences are 883 upper bounds: <code>bley_xs1</code> has
+<code>LI 0</code> with no finite upper bound, while <code>bley_xs1noM</code> has <code>UP 100</code>;</li>
+<li>consequently the target feasible set is a subset of the sibling feasible
+set, while transfer feasibility is proved separately for this concrete
+candidate.</li>
+</ul>
+<p>The mapped incumbent has zero row, bound, and integrality violations under
+zero-tolerance <code>Decimal</code> checking against the original compressed target MPS.
+The captured report is
+<code>solutions/transferred-sibling-best.validation.log</code>.
+The official target baseline is checked by the same code.</p>
+<p>As an independent parser/API cross-check, COPT 8.0.4 reports 2,360 binary, 883
+integer, and 0 continuous columns for the target; see
+<code>experiments/copt8-vtype-crosscheck.json</code>.</p>
+<h3 id="provenance-and-hashes">Provenance and hashes</h3>
+<p>The models, public incumbents, and official metadata pages came from MIPLIB:</p>
+<ul>
+<li><a href="https://miplib.zib.de/instance_details_bley_xs1noM.html">https://miplib.zib.de/instance_details_bley_xs1noM.html</a></li>
+<li><a href="https://miplib.zib.de/instance_details_bley_xs1.html">https://miplib.zib.de/instance_details_bley_xs1.html</a></li>
+<li><a href="https://miplib.zib.de/downloads/solutions/bley_xs1noM/3/bley_xs1noM.sol.gz">https://miplib.zib.de/downloads/solutions/bley_xs1noM/3/bley_xs1noM.sol.gz</a></li>
+<li><a href="https://miplib.zib.de/downloads/solutions/bley_xs1/8/bley_xs1.sol.gz">https://miplib.zib.de/downloads/solutions/bley_xs1/8/bley_xs1.sol.gz</a></li>
+</ul>
+<p><code>input/SHA256SUMS</code> records the exact downloaded bytes.  In
+particular, the noM official baseline is the MIPLIB solution revision <code>/3/</code>
+linked above; it is not a locally generated benchmark.</p>
+<h3 id="reproduce">Reproduce</h3>
+<p>From the repository root:</p>
+<pre><code class="language-bash">python instances/bley_xs1noM/experiments/bley_projection.py \
+  --target-mps instances/bley_xs1noM/input/bley_xs1noM.mps.gz \
+  --sibling-mps instances/bley_xs1noM/input/bley_xs1.mps.gz \
+  --sibling-solution instances/bley_xs1noM/solutions/sibling-official-best.sol.gz \
+  --target-official-solution instances/bley_xs1noM/solutions/official-best.sol.gz \
+  --mapped-solution instances/bley_xs1noM/solutions/transferred-sibling-best.sol \
+  --output instances/bley_xs1noM/experiments/bley-projection-result.json
+</code></pre>
+<p>For the independent COPT type check, copy
+<code>experiments/remote_copt_probe.py</code>
+to a machine with COPT 8 and run it on the target MPS without <code>--solve</code>.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

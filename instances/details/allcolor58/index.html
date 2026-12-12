@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>allcolor58 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="allcolor58-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>allcolor58</h1><span class="badge optimal">Optimal</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#record">Certificate</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Optimal</li>
+<li>Primal bound: 42</li>
+<li>Dual bound: 42</li>
+<li>Normalized gap: 0</li>
+<li>Primal improvement vs MIPLIB v36: True</li>
+<li>MIPLIB v36 primal: 258.0</li>
+<li>Primal difference (baseline minus result): 216</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 42</li>
+<li>Dual difference (result minus baseline): 0</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Optimal, exact parity certificate and validated witness</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 42</li>
+<li>Primal comparison: Attributed improvement</li>
+<li>Dual comparison: No difference above 1e-7</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#record">Exact objective-42 certificate</a></p>
+<ul>
+<li><a href="../../references/allcolor58/validate_solution.py" data-preview="">Original-model solution checker</a></li>
+</ul>
+</section>
+<section id="record" aria-labelledby="record-title">
+<div class="reader-heading"><h2 id="record-title">Certificate</h2>
+<a href="record.md" download>Download Markdown</a></div>
+<h3 id="allcolor58-exact-objective-42-certificate">allcolor58: exact objective-42 certificate</h3>
+<blockquote>
+<p>These instructions refer to the original research archive. The <a href="#evidence">public evidence notes</a> list the available scripts. Reproduction may also require separate inputs, solver installations and historical artifacts.</p>
+</blockquote>
+<p>On September 5, 2026, we verified that <strong>the optimum is exactly 42.</strong></p>
+<h3 id="1-certificate-and-lower-bound">1. Certificate and lower bound</h3>
+<p>The sparse MPS solution is
+<code>solutions/objective-42-exact.sol</code>.  It has objective 42 and is feasible for
+the unmodified official <code>allcolor58.mps.gz</code>.</p>
+<p>The matching lower bound is elementary but model-specific.  Every allowed
+configuration has even capacity (4, 6, 8, or 10), and every store assignment
+count is integral.  Hence the total number of units shipped to each store is
+even.  Exactly 42 of the 58 stores have odd total demand.  At each such store,
+the shipment-demand balance therefore has nonzero odd parity.  The MPS charges
+one per overstock unit and ten per understock unit, so each odd-demand store
+costs at least one.  The 42 stores give the disjoint lower bound</p>
+<p><strong>OPT(allcolor58) ≥ 42.</strong></p>
+<p>The witness has no understock, exactly one permitted overstock unit at each of
+those 42 stores, and no discrepancy at the other 16 stores.  Thus it attains
+the lower bound and proves</p>
+<p><strong>OPT(allcolor58) = 42.</strong></p>
+<h3 id="2-human-readable-configuration-certificate">2. Human-readable configuration certificate</h3>
+<p>Products are numbered 1--24.  The 14 configuration rows in the witness are:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th style="text-align:right">row</th>
+<th style="text-align:right">capacity</th>
+<th>nonzero product counts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">1</td>
+<td style="text-align:right">8</td>
+<td><code>19:1, 20:1, 21:1, 22:2, 23:2, 24:1</code></td>
+</tr>
+<tr>
+<td style="text-align:right">2</td>
+<td style="text-align:right">4</td>
+<td><code>5:2, 10:1, 11:1</code></td>
+</tr>
+<tr>
+<td style="text-align:right">3</td>
+<td style="text-align:right">6</td>
+<td><code>1:1, 2:1, 7:1, 8:2, 12:1</code></td>
+</tr>
+<tr>
+<td style="text-align:right">4</td>
+<td style="text-align:right">4</td>
+<td><code>4:1, 9:1, 16:1, 17:1</code></td>
+</tr>
+<tr>
+<td style="text-align:right">5</td>
+<td style="text-align:right">10</td>
+<td><code>1:1, 2:1, 4:2, 7:1, 8:2, 10:1, 11:1, 12:1</code></td>
+</tr>
+<tr>
+<td style="text-align:right">6</td>
+<td style="text-align:right">8</td>
+<td><code>19:1, 20:1, 21:2, 22:2, 23:1, 24:1</code></td>
+</tr>
+<tr>
+<td style="text-align:right">7</td>
+<td style="text-align:right">6</td>
+<td><code>4:1, 9:2, 14:1, 15:1, 16:1</code></td>
+</tr>
+<tr>
+<td style="text-align:right">8</td>
+<td style="text-align:right">8</td>
+<td><code>19:1, 20:1, 21:1, 22:3, 23:1, 24:1</code></td>
+</tr>
+<tr>
+<td style="text-align:right">9</td>
+<td style="text-align:right">10</td>
+<td><code>2:1, 3:2, 4:1, 6:1, 9:4, 10:1</code></td>
+</tr>
+<tr>
+<td style="text-align:right">10</td>
+<td style="text-align:right">10</td>
+<td><code>2:1, 6:1, 13:1, 14:2, 15:3, 17:1, 18:1</code></td>
+</tr>
+<tr>
+<td style="text-align:right">11</td>
+<td style="text-align:right">8</td>
+<td><code>4:2, 9:2, 16:4</code></td>
+</tr>
+<tr>
+<td style="text-align:right">12</td>
+<td style="text-align:right">4</td>
+<td><code>4:1, 11:1, 16:1, 17:1</code></td>
+</tr>
+<tr>
+<td style="text-align:right">13</td>
+<td style="text-align:right">4</td>
+<td><code>3:2, 10:1, 11:1</code></td>
+</tr>
+<tr>
+<td style="text-align:right">14</td>
+<td style="text-align:right">4</td>
+<td><code>4:1, 10:1, 16:1, 17:1</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The sparse <code>.sol</code> contains all nonzero store multipliers and the deterministic
+binary/product-linearization auxiliaries needed by the original MPS.</p>
+<h3 id="3-search-chronology">3. Search chronology</h3>
+<p>The compact search in <code>compact_search.cpp</code> uses the separable factorization</p>
+<p><code>d_s + e_s = sum(x_bs * y_b for b = 1, …, 14)</code>, with each count <code>x_bs</code> in {0, …, 7},</p>
+<p>where <code>e_s=0</code> for even-demand stores and is one allowed product unit for
+odd-demand stores.  For a fixed capacity multiset it enumerates all assignment
+count vectors with the required store total, hashes their 24-dimensional
+shipments exactly, and prices an entire configuration row from residual target
+equations.  It uses integer arithmetic throughout. Randomness only chooses
+among equal-score configurations and row orders.</p>
+<p>Starting from the public optimal <code>allcolor10</code> ID-4 configurations, fixed-
+capacity coordinate search with seed 17 improved exact target coverage from
+21 to 55 of 58 stores in 53 seconds.  The remaining stores were 6, 8, and 33.
+A diagnostic fixed-capacity residual sweep covered all 91 labeled row pairs.
+None of its exact target-induced candidate pairs repaired all three missing
+stores.  This result applies only to the neighborhood of that 55-store state.</p>
+<p>Allowing the replaced row to choose any capacity in <code>{4,6,8,10}</code> was decisive.
+The flex search started from the preserved 55-store matrix, used seed 271828,
+and improved 55 to 56 to 57 to 58 in 40 seconds.  It reached 58 on pass 7 when
+row 9 changed to the capacity-10 configuration shown above.  The 53- and
+40-second wall times are the preserved log birth-to-modification intervals.</p>
+<p>As a separate bounded experiment, 97 distinct configurations collected from
+the six public <code>allcolor58</code> solutions, public <code>allcolor10</code> ID 4, and the
+55-store state were placed in a compact selection MIP (5,891 variables and
+7,061 constraints).  Gurobi 13.0.2, <code>Threads=2</code>, <code>TimeLimit=600</code>, seed
+20260905, proved that restricted dictionary infeasible in 3.22 seconds and one
+node.  This negative result only rules out that finite dictionary.</p>
+<h3 id="4-independent-exact-validation">4. Independent exact validation</h3>
+<p>Two validators were used on the emitted witness.</p>
+<ol>
+<li><code>validate_solution.py</code> parses the raw compressed MPS and the
+sparse solution using exact rational arithmetic.  It checked all 84,376
+variable names, bounds, and integrality conditions and all 197,154 row
+activities, senses, and right-hand sides.  It found zero unknown variables,
+zero bound violations, zero integrality violations, zero row violations,
+maximum row violation zero, and objective exactly 42.</li>
+<li>Independently written <code>audit_witness.py</code> repeated the complete
+MPS check with <code>Decimal</code> arithmetic (517,968 parsed matrix entries) and also
+reconstructed the <code>y</code>, <code>x</code>, shipment, overstock, and understock semantics.
+It found capacities <code>[8,4,6,4,10,8,6,8,10,10,8,4,4,4]</code>, 42 total
+overstock, zero understock, 16 exact stores, and 42 stores with exactly one
+mismatching product.  All 58 attain their parity minimum.</li>
+</ol>
+<p>Finally, Gurobi loaded the sparse witness as a partial MIP start with
+<code>Threads=1</code>, <code>NodeLimit=0</code>, <code>SolutionLimit=1</code>, and <code>TimeLimit=60</code>.  It completed
+the omitted zero variables, accepted objective 42 in 0.03 seconds, explored
+zero nodes and zero simplex iterations, and stopped after 0.04 seconds.  The
+Gurobi-written result was again passed through the exact rational validator.
+This run checked feasibility. The <a href="https://llm4mip.github.io/case-study/allcolor58.html">case study</a> describes a separate run in which Gurobi proved optimality.</p>
+<h3 id="5-reproduction">5. Reproduction</h3>
+<p>From the research archive’s <code>MIPLIB2017</code> directory:</p>
+<pre><code class="language-sh">clang++ -O3 -std=c++17 instances/allcolor58/scripts/compact_search.cpp \
+  -lz -o ./allcolor58_compact_search
+
+./allcolor58_compact_search \
+  instances/allcolor58/input/allcolor58.mps.gz \
+  instances/allcolor58/artifacts/objective-42-search-seed.tsv \
+  instances/allcolor58/solutions/objective-42-exact.sol \
+  271828 18 flexsearch
+
+python3 instances/allcolor58/scripts/validate_solution.py \
+  instances/allcolor58/input/allcolor58.mps.gz \
+  instances/allcolor58/solutions/objective-42-exact.sol
+
+python3 instances/allcolor58/scripts/audit_witness.py \
+  instances/allcolor58/input/allcolor58.mps.gz \
+  instances/allcolor58/solutions/objective-42-exact.sol \
+  --output instances/allcolor58/artifacts/objective-42-independent-audit.json
+
+gurobi_cl Threads=1 TimeLimit=60 NodeLimit=0 SolutionLimit=1 \
+  InputFile=instances/allcolor58/solutions/objective-42-exact.sol \
+  ResultFile=instances/allcolor58/solutions/objective-42-gurobi.sol \
+  LogFile=instances/allcolor58/logs/allcolor58-42_gurobi_start_validation.log \
+  instances/allcolor58/input/allcolor58.mps.gz
+</code></pre>
+<p>Key artifacts and SHA-256 values:</p>
+<pre><code class="language-text">official model                           cecf7b32c4333a8cf3a838387afb8d00092067c3e56bd72b48b031df66a58397
+objective-42 sparse witness              73d5c1f5504e552298467399d2cfb1b8dba79c9703afd8e339f65a5e6c45a23d
+Gurobi-accepted output                   59eddcb657d2f5d9c2cf62fd5dccba6b8eb913fa7cef21c9e1dc47e6ef1001aa
+compact search source                    23e0b8442b84baf25be8f70265f60b72c740647c53bd0e2bf491ffcddb12bc57
+flex-search log                          288cd430eff91e57a098b1e55a763460c152c5cf20be70a1058361d987014807
+exact rational validation log           e330d18c42952ae60a6232555106f81de85c9d16a5975494c84f9904441eacfd
+independent Decimal/semantic audit       4b383888d264079ffdaf9e8a2c8a03cd9f3d00d4bf9942d275316b5b345a4ebf
+Gurobi start-acceptance log              664b0692b8885162e81ec0f59dba6641f256b5a22bb50b747b157d28bee82106
+exact audit of Gurobi output             800e053ab10096c0fb0574916277fa96efae38e4116041b24cc71c58b2946ced
+</code></pre>
+<p>The original archive contains the following verification records.</p>
+<ul>
+<li><code>../logs/allcolor58_compact_search_from10_seed17.log</code></li>
+<li><code>../logs/allcolor58_flexsearch_seed271828.log</code></li>
+<li><code>../logs/allcolor58-42_exact_mps_validation.log</code></li>
+<li><code>../artifacts/objective-42-independent-audit.json</code></li>
+<li><code>../logs/allcolor58-42_gurobi_start_validation.log</code></li>
+<li><code>../logs/allcolor58-42_gurobi_output_exact_validation.log</code>.</li>
+</ul>
+<h3 id="6-source-status">6. Source status</h3>
+<p>The <a href="https://miplib.zib.de/instance_details_allcolor58.html">official MIPLIB instance page</a>
+listed 258 as its best solution when checked.  The prepack optimization paper
+reported that its heuristic reached 42 but did not publish a replayable
+witness.  The local certificate above supplies that missing witness and checks
+it directly against the official MPS.</p>
+<ul>
+<li><a href="https://www.dei.unipd.it/~salvagni/pdf/prepack.pdf#page=13">Fischetti, Monaci and Salvagnin, Section 4.3</a></li>
+</ul>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="allcolor58-experiment-archive"><code>allcolor58</code> experiment archive</h3>
+<h3 id="exact-objective-42-certificate-2026-09-05">Exact objective-42 certificate (2026-09-05)</h3>
+<p>The instance is now <strong>solved locally with a self-contained exact certificate</strong>:</p>
+<pre><code class="language-text">OPT = 42.
+</code></pre>
+<p>Every configuration capacity is even and assignment counts are integral, so
+the total shipment to each store is even. Exactly 42 stores have odd total
+demand. Each needs at least one unit of overstock or understock, of cost at
+least one, proving the global lower bound 42. The saved witness attains that
+bound with one unit of overstock at each odd-demand store and no other
+deviation.</p>
+<p>Two independent exact audits check all 84,376 variables and 197,154 original
+MPS rows with zero violations. Gurobi also accepts the witness from a partial
+start at objective 42, but the exact validators are the primary evidence.</p>
+<ul>
+<li>Compressed MPS SHA-256: <code>CECF7B32C4333A8CF3A838387AFB8D00092067C3E56BD72B48B031DF66A58397</code></li>
+<li>Exact objective-42 witness SHA-256: <code>73D5C1F5504E552298467399D2CFB1B8DBA79C9703AFD8E339F65A5E6C45A23D</code></li>
+<li>Full proof and reproduction instructions:
+<code>reports/objective-42-certificate.md</code></li>
+<li>Machine-readable independent audit:
+<code>artifacts/objective-42-independent-audit.json</code></li>
+</ul>
+<p>The MIPLIB page still listed objective 258 when this study was performed. The
+local result is not described as an official leaderboard update until accepted
+upstream.</p>
+<h3 id="archived-autonomous-rerun-2026-09-05-1847-1911">Archived autonomous rerun (2026-09-05, 18:47-19:11)</h3>
+<p>The audited autonomous rerun (<code>framework-runs/20260905-184627/operator-audit.md</code>)
+used 175,930/200,000 tokens and performed eleven structural diagnostics (six completed,
+five errors; 60.94s actual custom runtime). It produced no new accepted solution,
+bound improvement or proof. Eight web searches timed out. The previously checked
+incumbent remains 258. No Gurobi/COPT optimization or GPU work was used.
+The post-run original-MPS audit also rules out the agent's proposed objective-zero
+target; this is not an optimality proof or a claimed public-bound improvement.</p>
+<h3 id="archived-structure-only-trial-research-agent-v3-2026-09-05">Archived structure-only trial: research-agent-v3 (2026-09-05)</h3>
+<p>The new structure-only campaign (<code>framework-runs/20260905-151556/operator-audit.md</code>)
+reproduced the public incumbent 258, with a fresh zero-tolerance check finding
+no violations. It did not improve the incumbent, establish a new dual bound,
+or prove optimality. It used 191,290 of 200,000 tokens in about seven minutes;
+92.9% were input tokens. Only a reproduction program and a structural audit
+ran (9.808 seconds combined); no new optimization algorithm was executed.
+The audit's custom parser skipped indented <code>rhs</code> records and its reported
+violations are invalid. Gurobi/COPT performed no optimization. Full logs,
+sources, and the post-run diagnosis are preserved in the linked archive.</p>
+<p>The older report below is retained as history: its objective-0 candidates
+are invalid, and the accepted incumbent is 258, as explained in the audit correction.</p>
+<blockquote>
+<p><strong>Post-run audit correction (2026-09-04):</strong> the official public solution with
+objective <strong>258</strong> was downloaded and independently checked against all
+197,154 original rows, bounds, and integrality conditions with zero
+violations. The objective-0 candidates generated in this run remain invalid;
+they do not improve the verified public incumbent. No optimality proof was
+obtained.</p>
+</blockquote>
+<h3 id="archived-controller-result-at-a-glance">Archived controller result at a glance</h3>
+<p>The following subsection describes the earlier controller run only. It is
+retained for audit history and is superseded by the exact objective-42
+certificate above.</p>
+<p>That earlier archive recorded a <strong>partial result</strong> for the MIPLIB instance
+<code>allcolor58</code>.</p>
+<ul>
+<li>Objective sense: minimization.</li>
+<li>Best solver-accepted objective: <strong>0</strong>.</li>
+<li>Independently tolerance-verified incumbent: <strong>none</strong>.</li>
+<li>Recorded dual bound: <strong>none</strong>.</li>
+<li>Relative gap: <strong>not available</strong>.</li>
+<li>Optimality proved: <strong>no</strong>.</li>
+<li>Infeasibility proved: <strong>no</strong>.</li>
+</ul>
+<p>The objective-0 solution files produced by custom methods were rejected by the controller's separate tolerance-based verification. They must not be treated as verified feasible solutions or as optimality proofs.</p>
+<h3 id="numerical-comparison">Numerical comparison</h3>
+<p>The reconstructed background record contains no sourced public numerical primal or dual target. Accordingly, this experiment claims:</p>
+<ul>
+<li>no verified public primal-bound improvement;</li>
+<li>no sourced public dual-bound improvement;</li>
+<li>no public gap reduction; and</li>
+<li>no verified experiment-internal numerical improvement over a generic baseline.</li>
+</ul>
+<p>No Gurobi or COPT run appears in the final experiment ledger, so there is no numerical short internal generic-solver baseline. The objective-0 candidates are experiment-internal, solver-accepted candidates only.</p>
+<h3 id="model">Model</h3>
+<p>The instance is a sparse linear mixed-integer minimization problem with 84,376 variables, 197,154 constraints, and 515,184 nonzeros. It has 80,780 general integer and 3,596 continuous variables, no declared binaries, and no quadratic, SOS, or general constraints. All nonzero objective coefficients are positive integers. The sparse short-row structure, small integral coefficients, and large zero-cost support motivated custom constructive, propagation, repair, and proof-oriented methods.</p>
+<h3 id="experiment-summary">Experiment summary</h3>
+<p>The final ledger contains ten custom executions:</p>
+<ul>
+<li>9 Python runs and 1 C++ run;</li>
+<li>8 successful program terminations, 1 error, and 1 failure;</li>
+<li>113.494353 seconds of aggregate custom runtime;</li>
+<li>0 seconds of recorded direct Gurobi/COPT runtime;</li>
+<li>100% custom and 0% direct-solver share of recorded compute; and</li>
+<li>63.770185 seconds for the longest custom run.</li>
+</ul>
+<p>A successful custom-program termination is only evidence that declared algorithmic work completed. It is not evidence of feasibility, optimality, or infeasibility. Three runs reported objective 0; all three failed independent verification. No run reported a usable dual bound or independently checked certificate.</p>
+<p>The compressed summary does not safely identify the exact number of distinct algorithm families or whether the formal scaled-run gate was met. Those values are not guessed; consult <code>method_selection.md</code>, <code>strategy.md</code>, and the archived run records for any more specific controller-recorded designation.</p>
+<h3 id="reproducibility">Reproducibility</h3>
+<p>Custom programs ran CPU-only in a network-disabled sandbox using Python's standard library or C++17. Inputs and configured tools were mounted read-only, with private writable output and controller-enforced time, memory, file-size, and thread limits. CaDiCaL and DRAT-trim were configured capabilities; no checked proof from them is part of the final result. Exact machine hardware, tool versions, random seeds, and numeric sandbox limits were not present in the compressed reporting summary and are not invented here. The ledger records empty custom parameter dictionaries.</p>
+<p>See:</p>
+<ul>
+<li><code>final_report.md</code> for the full interpretation, run table, failure diagnosis, compute accounting, and recommended next experiment;</li>
+<li><code>background.md</code> for model structure and the public-bound sourcing boundary;</li>
+<li><code>method_selection.md</code> and <code>strategy.md</code> for algorithm design records, where available;</li>
+<li><code>experiments.md</code> for the controller-generated human-readable ledger;</li>
+<li><code>experiments.json</code> for the controller-generated machine-readable ledger; and</li>
+<li><code>result.json</code> for the controller-generated final result.</li>
+</ul>
+<h3 id="recommended-continuation">Recommended continuation</h3>
+<p>The next useful experiment is an exact row-by-row discrepancy and repair pipeline, not another blind rerun of the same constructor. It should independently parse the original model, locate every violated bound and row using exact arithmetic where possible, repair only affected constraint components, and reparse the serialized solution before submission. A subsequent SAT/PB encoding of the objective-0 face should be used for proof only if its mapping is auditable and any UNSAT certificate is independently checked.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

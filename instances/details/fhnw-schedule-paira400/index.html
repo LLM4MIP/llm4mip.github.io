@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>fhnw-schedule-paira400 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="fhnw-schedule-paira400-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>fhnw-schedule-paira400</h1><span class="badge optimal">Optimal</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Optimal</li>
+<li>Primal bound: -36.27696674236886</li>
+<li>Dual bound: -36.276966742368865136</li>
+<li>Normalized gap: 1.41577437729972187407784852273457751844566032E-16</li>
+<li>Primal improvement vs MIPLIB v36: True</li>
+<li>MIPLIB v36 primal: -35.54680465280395</li>
+<li>Primal difference (baseline minus result): 0.73016208956491</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: -95.8844179</li>
+<li>Dual difference (result minus baseline): 59.607451157631134864</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Computational optimum; two master runs and Pair-A/Pair-B full-row audits</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: -36.27696674236886 (safe suffix master)</li>
+<li>Primal comparison: Attributed improvement</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="fhnw-schedule-paira400--solver-verified-opt---3627696674236886">fhnw-schedule-paira400 — solver-verified OPT = -36.27696674236886</h3>
+<p>2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations. Reviewed lower bound: <strong>-36.276966742368865136</strong>. Use this exact certified decimal; superseded floating-point headline digits below are historical. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.</p>
+<p>Official MIPLIB page: <a href="https://miplib.zib.de/instance_details_fhnw-schedule-paira400.html">https://miplib.zib.de/instance_details_fhnw-schedule-paira400.html</a></p>
+<h3 id="result">Result</h3>
+<pre><code class="language-text">MIPLIB headline     -35.54680465280395
+new strict optimum  -36.27696674236886
+improvement           0.73016208956491
+selected jobs        60
+</code></pre>
+<p>This is a <strong>solver-verified global conclusion</strong>, not a portable formal MIP
+certificate. A conservative 400-binary relaxation constructed from the
+official Pair-A rows is solved to zero gap twice, and its optimum is matched by
+a complete solution that passes all 160,000 rows of the untouched Pair-A MPS.
+The same selection is independently reconstructed and audited in Pair B.</p>
+<h3 id="safe-release-suffix-master">Safe release-suffix master</h3>
+<p>The original model has 80,600 variables, including 79,800 pair-order binaries,
+and a weak pairwise big-M relaxation. Of the 400 jobs, 96 are fixed to zero and
+304 eligible jobs share completion deadline 1, up to MPS decimal roundoff.</p>
+<p>For every release threshold <code>t</code>, any feasible single-machine schedule must
+satisfy</p>
+<pre><code class="language-text">sum_{i: r_i &gt;= t} p_i z_i &lt;= D_safe - t,
+</code></pre>
+<p>where <code>D_safe = 1.000000000001057</code> is strictly no smaller than every completion
+deadline recovered from Pair A. The model consisting of the original objective,
+96 fixed-zero rows and all 304 suffix-capacity rows is therefore a relaxation;
+its minimum is a valid global lower bound.</p>
+<p>The first run (2 threads, Seed 29) closes in 0.130 seconds and 61 nodes. The
+frozen master is then reread with one thread, Seed 73 and different settings;
+it closes in 0.154 seconds and 35 nodes at the same objective and bound. The
+selected jobs, ordered by release time, finish at <code>0.9993391698566962</code>.
+Decimal substitution gives maximum Pair-A row violation <code>3.406e-14</code>, with zero
+bound/integrality violations and no row violation above <code>1e-9</code>.</p>
+<h3 id="correction-of-an-earlier-invalid-attempt">Correction of an earlier invalid attempt</h3>
+<p>An earlier local experiment incorrectly used <code>UB(start_i)</code> as a completion
+deadline instead of <code>UB(start_i) + p_i</code>. Its 750 energetic cuts and every dual,
+zero-gap or <code>OPTIMAL</code> claim derived from them are rejected. Jobs <code>{108,335}</code>
+give an explicit original-MPS-feasible counterexample to one such cut. The final
+result above is independent of all rejected cuts. See
+<code>artifacts/invalid-old-cut-counterexample.json</code>
+and the detailed report for the audit trail.</p>
+<h3 id="evidence-1">Evidence</h3>
+<ul>
+<li><code>artifacts/summary.json</code> gives the compact conclusion.</li>
+<li><code>artifacts/paira400-safe-suffix-master.mps.gz</code>
+is the frozen relaxation.</li>
+<li><code>artifacts/safe-suffix-master-proof.json</code>
+records both runs and the mathematical validity statement.</li>
+<li><code>artifacts/independent-cross-audit.json</code>
+records the Pair-A/Pair-B structure, mappings and original-MPS audits.</li>
+<li><code>solutions/global-optimal.sol</code> is the final Pair-A witness.</li>
+</ul>
+<p>The independent Pair-B safe-master build and portable generation/audit scripts
+are archived under <a href="../fhnw-schedule-pairb400/#source"><code>../fhnw-schedule-pairb400/</code></a>.
+Hashes are in <code>input/SHA256SUMS</code>.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

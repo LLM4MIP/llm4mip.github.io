@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>z26 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="z26-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>z26</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: -1198</li>
+<li>Dual bound: -1646</li>
+<li>Normalized gap: 0.272174969623329283110571081409477521263669502</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: -1198.0</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: -1273.9627</li>
+<li>Dual difference (result minus baseline): -372.0373</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Exact MPS-to-MIS interval; global optimum open</p>
+<p><strong>Source credit.</strong> The primal is <a href="https://miplib.zib.de/instance_details_z26.html">the published MIPLIB solution</a>, independently verified against the original model.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: -1,646 (strict)</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>check_graph_certificates_from_mps.py</code></td>
+<td><a href="../../references/z26/check_graph_certificates_from_mps.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>dominance_reduce.py</code></td>
+<td><a href="../../references/z26/dominance_reduce.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>exact_mps_solution_check.py</code></td>
+<td><a href="../../references/common/exact_mps_solution_check.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>reconstruct_graph.py</code></td>
+<td><a href="../../references/z26/reconstruct_graph.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="z26--exact-mps-to-mis-reduction-and-certified-graph-bounds"><code>z26</code> — exact MPS-to-MIS reduction and certified graph bounds</h3>
+<h3 id="result-2026-09-07">Result (2026-09-07)</h3>
+<p>Every original variable has objective coefficient <code>-1</code>, so the MIP minimizes
+the negative cardinality of an independent set.  The independently certified
+graph interval is</p>
+<pre><code class="language-text">1198 &lt;= alpha(G) &lt;= 1646.
+</code></pre>
+<p>In the original minimization convention this reverses to</p>
+<pre><code class="language-text">LB = -1646 &lt;= optimum &lt;= -1198 = UB.
+</code></pre>
+<p>The right endpoint is the exactly validated official feasible solution.  The
+left endpoint comes from a clique partition after an alpha-preserving
+dominance reduction.  With the same minimization-gap definition used for the
+other instances,</p>
+<pre><code class="language-text">(UB - LB) / max(1, |UB|) = 448 / 1198
+                              = 0.3739565943238731... (37.395659%).
+</code></pre>
+<p>This does not prove optimality and does not improve MIPLIB's incumbent.  The
+current <a href="https://miplib.zib.de/instance_details_z26.html">MIPLIB page</a> labels
+<code>z26</code> open and publishes objective <code>-1198</code>, but no current dual bound; therefore
+the certified <code>-1646</code> is reported as this repository's reproducible lower
+bound, not as a claimed improvement over an unavailable current MIPLIB bound.</p>
+<p>The user supplied the earlier result that the exact MIS conversion had been
+identified and a dedicated exact algorithm had not finished in 20 minutes.
+That is prior work, not a new result claimed here.  New work in this directory
+is the coefficient-level mapping audit, duplicate-edge/component analysis,
+formal sequential dominance certificate with incumbent back-mapping, and a
+fully checkable clique-cover upper bound on <code>alpha</code>.</p>
+<h3 id="first-stage-gurobi-inspection">First-stage Gurobi inspection</h3>
+<p>Gurobi 13.0.1 on <code>research host</code> read the original compressed MPS with
+<code>LOCAL_ARTIFACT/python</code>.  Only <code>gp.read()</code> and model
+attribute/matrix inspection were used; <code>optimize()</code> was never called.  The
+JSON (<code>analysis/z26-gurobi-structure.json</code>) and
+log (<code>analysis/gurobi-read-research host.log</code>) explicitly record
+<code>optimize_called: false</code>, 850,513 rows, 17,937 integer variables, 1,715,613
+stored nonzeros, unit matrix coefficients, and only <code>&lt;=</code> rows.</p>
+<p>The independent exact parser establishes that all variables are binary with
+unit upper bound, all objective coefficients are <code>-1</code>, and every nonempty row
+is a unit-coefficient set-packing constraint with RHS one.  Clique-expanding
+those rows is therefore an exact unweighted maximum-independent-set model.</p>
+<p>The reconstructed graph has:</p>
+<ul>
+<li>17,937 vertices and 520,860 unique conflict edges;</li>
+<li>945,279 row-induced pair occurrences, including 424,419 duplicates;</li>
+<li>848,838 two-variable <code>E</code> rows and 1,675 <code>K</code> rows (14 empty);</li>
+<li>1,661 nonempty <code>K</code> cliques that partition all vertices; and</li>
+<li>37 connected components, with the largest two having 13,951 and 1,042
+vertices.</li>
+</ul>
+<p>The detailed audit is <code>analysis/structure.json</code>.</p>
+<h3 id="safe-dominance-reduction">Safe dominance reduction</h3>
+<p>The reduction uses this sufficient condition in the current induced graph:
+if <code>uv</code> is an edge and</p>
+<pre><code class="language-text">N(u) \ {v} subseteq N(v) \ {u},
+</code></pre>
+<p>then <code>v</code> can be deleted.  Indeed, an independent set containing <code>v</code> cannot
+contain <code>u</code>; replacing <code>v</code> by <code>u</code> cannot introduce a conflict because every
+other neighbor of <code>u</code> is also a neighbor of <code>v</code>.  This proves equality of the
+maximum independent-set sizes before and after each deletion, not merely a
+heuristic reduction.</p>
+<p><code>analysis/dominance-reduction.json</code> records 366
+sequential deletions (353 in pass one and 13 in pass two), leaving 17,571
+vertices.  The initial static same-<code>K</code> scan found 302 candidates, but that
+number is not used as a certificate.  The checker replays the stronger
+sequential condition against the original graph at the exact active set of
+every deletion.  It also applies every replacement to the official 1,198-set;
+the final mapped set still has 1,198 active vertices and is independent.</p>
+<h3 id="clique-cover-bound-and-independent-replay">Clique-cover bound and independent replay</h3>
+<p><code>analysis/clique-cover-after-dominance.json</code>
+partitions all 17,571 remaining vertices into 1,646 conflict cliques.  Every
+independent set takes at most one vertex from each clique, so the reduced graph
+has <code>alpha &lt;= 1646</code>; dominance preserves alpha exactly, hence the same bound
+holds globally for the original MPS.</p>
+<p><code>experiments/check_graph_certificates_from_mps.py</code>
+does not import the graph generator or cover search.  Starting from the
+original MPS, it independently reconstructs all 520,860 edges, checks the
+MPS-to-MIS mapping, replays all 366 deletion conditions, back-maps the official
+incumbent, and verifies every pair in every cover clique.  The saved
+certificate replay (<code>analysis/certificate-replay.json</code>) reports all mapping,
+dominance, cover, and solver-output checks true and the exact interval
+<code>[-1646,-1198]</code> in original minimization signs.</p>
+<p>The official solution separately passes exact original-MPS evaluation at
+tolerance zero:</p>
+<pre><code class="language-text">objective=-1198
+rows=850513 exact_row_violations=0
+bound_violations=0 integrality_violations=0
+</code></pre>
+<h3 id="bounded-solver-experiments-no-new-incumbent">Bounded solver experiments (no new incumbent)</h3>
+<p>All optimization experiments on <code>research host</code> were CPU-only; GPU 0 and all other
+GPUs were unused.</p>
+<ul>
+<li>COPT 8.0.4, 32 threads, 30 seconds accepted the public <code>-1198</code> start but
+only produced computational bound <code>-14180</code> at one node.  This is much weaker
+than the exact clique certificate and is explicitly not a proof artifact;
+see <code>analysis/copt-30.json</code>.</li>
+<li>KaMIS ReduMIS ran three 75-second seeds in parallel.  The independently
+checked cardinalities were 1,186, 1,184 and 1,189, all below the official
+1,198.  Logs and one-zero vectors are in
+research host-kamis (<code>experiments/research host-kamis/</code>).</li>
+<li>The KaMIS weighted exact branch-and-reduce code was given a METIS graph with
+every vertex weight exactly one.  <code>graphchecker</code> accepted the graph.  The
+90-second run explicitly ended with <code>%timeout</code> and returned a valid set of
+only 975 vertices.  It neither completed nor emitted a usable global bound,
+so it is a timed-out local experiment, not an optimality or bound claim.</li>
+</ul>
+<h3 id="reproduction">Reproduction</h3>
+<p>Run from the repository root:</p>
+<pre><code class="language-sh">python instances/z26/experiments/reconstruct_graph.py \
+  instances/z26/input/z26.mps.gz \
+  instances/z26/analysis/structure.rebuilt.json \
+  --solution instances/z26/solutions/official-best.sol.gz \
+  --certificate instances/z26/analysis/clique-cover-seed.rebuilt.json
+
+python instances/z26/experiments/dominance_reduce.py \
+  instances/z26/input/z26.mps.gz \
+  instances/z26/solutions/official-best.sol.gz \
+  instances/z26/analysis/dominance-reduction.rebuilt.json
+
+python instances/z26/experiments/check_graph_certificates_from_mps.py \
+  instances/z26/input/z26.mps.gz \
+  instances/z26/solutions/official-best.sol.gz \
+  instances/z26/analysis/dominance-reduction.json \
+  instances/z26/analysis/clique-cover-after-dominance.json \
+  instances/z26/analysis/certificate-replay.rebuilt.json \
+  --kamis-output instances/z26/experiments/research host-kamis/redumis-s1.is \
+  --kamis-output instances/z26/experiments/research host-kamis/redumis-s7.is \
+  --kamis-output instances/z26/experiments/research host-kamis/redumis-s19.is \
+  --kamis-output instances/z26/experiments/research host-kamis/exact-unit-90.is
+
+python common/exact_mps_solution_check.py \
+  instances/z26/input/z26.mps.gz \
+  instances/z26/solutions/official-best.sol.gz --tolerance 0
+</code></pre>
+<p>The original compressed MPS SHA-256 is
+<code>63ca4683d1311d5e1390472d5dfb880af2a6100dd11a8a08006d90fa1e27b783</code>.</p>
+<h3 id="background-sources">Background sources</h3>
+<ul>
+<li><a href="https://miplib.zib.de/instance_details_z26.html">Current MIPLIB <code>z26</code> page</a>:
+open status, dimensions, incumbent history, and direct description as a set
+packing problem from the U.S. Frequency Spectrum Auction in collaboration
+with Ion Media Networks.</li>
+<li><a href="https://doi.org/10.1609/aaai.v30i1.10077">Fréchette, Newman and Leyton-Brown, <em>Solving the Station Repacking Problem</em></a>:
+authoritative context for the FCC incentive-auction station-repacking
+problem, including constraint-graph decomposition, SAT and solver
+portfolios.  It is background context; anonymous MPS names do not justify a
+claim that this paper documents the exact <code>z26</code> file.</li>
+<li>The KaMIS project (<code>KarlsruheMIS/KaMIS</code>) provides solver
+provenance and documentation for ReduMIS, graphchecker and weighted
+branch-and-reduce.</li>
+</ul>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

@@ -2,13 +2,13 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `verify_dominance.py` | [`MIPLIB2017/instances/scpj4scip/scripts/verify_dominance.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/scpj4scip/scripts/verify_dominance.py) (access required) |
-| `verify_setcover_bnb.py` | [`MIPLIB2017/instances/scpj4scip/scripts/verify_setcover_bnb.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/scpj4scip/scripts/verify_setcover_bnb.py) (access required) |
+| `verify_dominance.py` | [View code](https://llm4mip.github.io/instances/references/scpj4scip/verify_dominance.py) |
+| `verify_setcover_bnb.py` | [View code](https://llm4mip.github.io/instances/references/scpj4scip/verify_setcover_bnb.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/scpj4scip/README.md) (access required).
+[Instance research record](source.md)

@@ -2,12 +2,12 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `verify.py` | [`MIPLIB2017/instances/neos-3754224-navua/verify.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/neos-3754224-navua/verify.py) (access required) |
+| `verify.py` | [View code](https://llm4mip.github.io/instances/references/neos-3754224-navua/verify.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/neos-3754224-navua/REPRODUCE_CURRENT.md) (access required).
+[Reproduction notes](record.md)

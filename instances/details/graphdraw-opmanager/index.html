@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>graphdraw-opmanager | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="graphdraw-opmanager-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>graphdraw-opmanager</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 99445.5</li>
+<li>Dual bound: 58950</li>
+<li>Normalized gap: 0.407212996063170279198153762613692927281777456</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 99445.5</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 56741.4457</li>
+<li>Dual difference (result minus baseline): 2208.5543</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>New global geometric proof; historical four-rectangle local exclusion remains separate; global optimum open</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 58,950 (exact global certificate)</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>analyze_structure.py</code></td>
+<td><a href="../../references/graphdraw-opmanager/analyze_structure.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>solve_compact_cpsat.py</code></td>
+<td><a href="../../references/graphdraw-opmanager/solve_compact_cpsat.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="graphdraw-opmanager--exact-global-lower-bound-and-local-certificates">graphdraw-opmanager — exact global lower bound and local certificates</h3>
+<p>Official MIPLIB page: <a href="https://miplib.zib.de/instance_details_graphdraw-opmanager.html">https://miplib.zib.de/instance_details_graphdraw-opmanager.html</a></p>
+<h3 id="current-result-1">Current result</h3>
+<p>The new exact global lower bound is <strong>58,950</strong>, improving the historical
+58,625.5 bound by <strong>324.5</strong>. Together with the verified public layout:</p>
+<pre><code class="language-text">58,950 &lt;= OPT &lt;= 99,445.5.
+</code></pre>
+<p>See the 2026-09-14 geometric proof and portable rational certificates (<code>../../docs/dual-bound-audit-2026-09-14/README.md</code>). The global optimum remains open.</p>
+<p>The public layout has verified objective <strong>99,445.5</strong>. An exact compact model
+and completed CP-SAT searches show that no strict improvement can be obtained
+by moving at most four rectangles while all other rectangles remain at their
+public coordinates.</p>
+<p>This is a complete <strong>local-neighborhood</strong> conclusion, not a global optimality
+proof. The instance remains open.</p>
+<h3 id="recovered-geometry">Recovered geometry</h3>
+<p>The 75,395-row extended MPS represents a much smaller layout problem:</p>
+<ul>
+<li>48 rectangles on an 82 by 82 grid;</li>
+<li>1,128 unordered rectangle pairs and four order variables per pair;</li>
+<li>54 relationship edges;</li>
+<li>one relationship component of size 45 and three isolated rectangles;</li>
+<li>total rectangle area 3,372, or 50.1487% of the grid.</li>
+</ul>
+<p>The compact formulation replaces the pair-order variables and 69,184 triangle
+inequalities by one exact <code>NoOverlap2D</code> constraint and 96 integer coordinates.
+All half-integral quantities are multiplied by two.</p>
+<p>The public objective is independently reconstructed as</p>
+<pre><code class="language-text">166 * edge Manhattan distance + center deviation
+= 166 * 591 + 1339.5
+= 99445.5.
+</code></pre>
+<p>Individual edge minima plus the center-deviation minimum give the direct global
+lower bound 54,717. A 180-second unrestricted compact search remained
+<code>UNKNOWN</code> with CP-SAT bound 58,625.5.</p>
+<h3 id="completed-neighborhoods">Completed neighborhoods</h3>
+<p>The strict-improvement cutoff is objective at most 99,445.0.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th style="text-align:right">Changed rectangles</th>
+<th>CP-SAT result</th>
+<th style="text-align:right">Runtime</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">at most 1</td>
+<td><code>INFEASIBLE</code></td>
+<td style="text-align:right">0.49 s</td>
+</tr>
+<tr>
+<td style="text-align:right">at most 2</td>
+<td><code>INFEASIBLE</code></td>
+<td style="text-align:right">6.92 s</td>
+</tr>
+<tr>
+<td style="text-align:right">at most 3</td>
+<td><code>INFEASIBLE</code></td>
+<td style="text-align:right">47.36 s</td>
+</tr>
+<tr>
+<td style="text-align:right">exactly 4</td>
+<td><code>INFEASIBLE</code></td>
+<td style="text-align:right">419.26 s</td>
+</tr>
+</tbody>
+</table></div>
+<p>Combining the final two rows proves solver-certified local optimality for the
+entire radius-four rectangle-coordinate neighborhood. The four-rectangle run
+used OR-Tools 9.15.6755 with 64 workers and explored 2,558,587 branches.</p>
+<p>CP-SAT did not export a DRAT/LRAT proof trace. Consequently these statuses are
+archived as reproducible solver certificates and are not described as
+independently checked mathematical proofs.</p>
+<h3 id="reproduction">Reproduction</h3>
+<p>Install the pinned dependency in <code>requirements.txt</code>, then
+run from the repository root:</p>
+<pre><code class="language-sh">python instances/graphdraw-opmanager/scripts/analyze_structure.py \
+  instances/graphdraw-opmanager/input/graphdraw-opmanager.mps.gz \
+  instances/graphdraw-opmanager/solutions/graphdraw-opmanager-public-6.sol.gz \
+  --json structure-audit.json
+
+python instances/graphdraw-opmanager/scripts/solve_compact_cpsat.py \
+  instances/graphdraw-opmanager/input/graphdraw-opmanager.mps.gz \
+  --hint instances/graphdraw-opmanager/solutions/graphdraw-opmanager-public-6.sol.gz \
+  --objective-upper-bound 99445 --min-moved-entities 4 \
+  --max-moved-entities 4 --time-limit 900 --workers 64 \
+  --summary local-k4.json
+</code></pre>
+<p>Input hashes are recorded in <code>input/SHA256SUMS</code>.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

@@ -17,7 +17,7 @@ higher than the v36 headline `3109.903477759654`, a display/recomputation-scale
 difference.  The new evidence is the floating-point branch-and-bound lower
 bound that meets the strict incumbent.
 
-2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations (`../../docs/dual-bound-audit-2026-09-14/cases/minutedispatchstrategy.zh.md`). Reviewed lower bound: **approximately 3109.9034777596576**. The conflicting old PDF primal record remains unresolved. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations. Reviewed lower bound: **approximately 3109.9034777596576**. The conflicting old PDF primal record remains unresolved. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 ## Result
 

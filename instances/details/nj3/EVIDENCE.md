@@ -6,19 +6,19 @@ The frozen v36 table had no finite primal value for these three instances. The p
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `build_and_check_nj3_solution.py` | [`MIPLIB2017/instances/nj3/experiments/build_and_check_nj3_solution.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/nj3/experiments/build_and_check_nj3_solution.py) (access required) |
-| `compound_kick_descent.py` | [`MIPLIB2017/instances/nj1/experiments/compound_kick_descent.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/nj1/experiments/compound_kick_descent.py) (access required) |
-| `connected_large_neighborhood.py` | [`MIPLIB2017/instances/nj1/experiments/connected_large_neighborhood.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/nj1/experiments/connected_large_neighborhood.py) (access required) |
-| `exact_mps_solution_check.py` | [`common/exact_mps_solution_check.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/common/exact_mps_solution_check.py) (access required) |
-| `nj2_nj3_projection.py` | [`MIPLIB2017/instances/nj3/experiments/nj2_nj3_projection.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/nj3/experiments/nj2_nj3_projection.py) (access required) |
-| `run_exact_pair_batch.py` | [`MIPLIB2017/instances/nj3/experiments/run_exact_pair_batch.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/nj3/experiments/run_exact_pair_batch.py) (access required) |
-| `run_exact_quad_batch.py` | [`MIPLIB2017/instances/nj3/experiments/run_exact_quad_batch.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/nj3/experiments/run_exact_quad_batch.py) (access required) |
-| `run_exact_triple_batch.py` | [`MIPLIB2017/instances/nj3/experiments/run_exact_triple_batch.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/nj3/experiments/run_exact_triple_batch.py) (access required) |
+| `build_and_check_nj3_solution.py` | [View code](https://llm4mip.github.io/instances/references/nj3/build_and_check_nj3_solution.py) |
+| `compound_kick_descent.py` | [View code](https://llm4mip.github.io/instances/references/nj1/compound_kick_descent.py) |
+| `connected_large_neighborhood.py` | [View code](https://llm4mip.github.io/instances/references/nj1/connected_large_neighborhood.py) |
+| `exact_mps_solution_check.py` | [View code](https://llm4mip.github.io/instances/references/common/exact_mps_solution_check.py) |
+| `nj2_nj3_projection.py` | [View code](https://llm4mip.github.io/instances/references/nj3/nj2_nj3_projection.py) |
+| `run_exact_pair_batch.py` | [View code](https://llm4mip.github.io/instances/references/nj3/run_exact_pair_batch.py) |
+| `run_exact_quad_batch.py` | [View code](https://llm4mip.github.io/instances/references/nj3/run_exact_quad_batch.py) |
+| `run_exact_triple_batch.py` | [View code](https://llm4mip.github.io/instances/references/nj3/run_exact_triple_batch.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/nj3/README.md) (access required).
+[Instance research record](source.md)

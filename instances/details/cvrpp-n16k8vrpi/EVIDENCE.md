@@ -8,12 +8,12 @@ Uchoa et al. list the fixed-eight-route optimum of 450 for Augerat’s `P-n16-k8
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `cvrpp_n16k8_exact_dp.py` | [`MIPLIB2017/instances/cvrpp-n16k8vrpi/scripts/cvrpp_n16k8_exact_dp.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/cvrpp-n16k8vrpi/scripts/cvrpp_n16k8_exact_dp.py) (access required) |
+| `cvrpp_n16k8_exact_dp.py` | [View code](https://llm4mip.github.io/instances/references/cvrpp-n16k8vrpi/cvrpp_n16k8_exact_dp.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/cvrpp-n16k8vrpi/README.md) (access required).
+[Instance research record](source.md)

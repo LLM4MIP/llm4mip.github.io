@@ -10,12 +10,12 @@ MIPLIB v36 listed feasible objectives of −9 and −7. The project reconstructe
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `verify_graph40_40_optimality.py` | [`MIPLIB2017/instances/graph40-40-1rand/scripts/verify_graph40_40_optimality.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/graph40-40-1rand/scripts/verify_graph40_40_optimality.py) (access required) |
+| `verify_graph40_40_optimality.py` | [View code](https://llm4mip.github.io/instances/references/graph40-40-1rand/verify_graph40_40_optimality.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/graph40-40-1rand/README.md) (access required).
+[Instance research record](source.md)

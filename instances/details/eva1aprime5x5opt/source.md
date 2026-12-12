@@ -107,5 +107,4 @@ python .\instances\eva1aprime5x5opt\scripts\make_local_branch_model.py `
   --cutoff=-17.94807660443689
 ```
 
-See the Chinese report (`reports/eva1aprime5x5opt-study.md`),
-`scripts/`, `solutions/`, and `logs/`.
+See `scripts/`, `solutions/`, and `logs/`.

@@ -2,13 +2,13 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `paira_energy_solver.py` | [`MIPLIB2017/instances/fhnw-schedule-paira200/scripts/paira_energy_solver.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/fhnw-schedule-paira200/scripts/paira_energy_solver.py) (access required) |
-| `semantic_audit.py` | [`MIPLIB2017/instances/fhnw-schedule-paira200/scripts/semantic_audit.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/fhnw-schedule-paira200/scripts/semantic_audit.py) (access required) |
+| `paira_energy_solver.py` | [View code](https://llm4mip.github.io/instances/references/fhnw-schedule-paira200/paira_energy_solver.py) |
+| `semantic_audit.py` | [View code](https://llm4mip.github.io/instances/references/fhnw-schedule-paira200/semantic_audit.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/fhnw-schedule-paira200/README.md) (access required).
+[Instance research record](source.md)

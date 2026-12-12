@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>pb-gfrd-pnc | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="pb-gfrd-pnc-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>pb-gfrd-pnc</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 8844</li>
+<li>Dual bound: 8566</li>
+<li>Normalized gap: 0.0314337403889642695612844866576209859791949344</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 8844.0</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 8521.83408</li>
+<li>Dual difference (result minus baseline): 44.16592</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Exact identical-column quotient removes 9,944 variables; 3.1434% numerical gap; global optimum open</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 8,566 (solver)</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+<ul>
+<li><a href="../../references/pb-gfrd-pnc/structural_audit.py" data-preview="">Identical-column reduction audit</a></li>
+</ul>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="pb-gfrd-pnc--exact-symmetry-quotient-global-optimum-open"><code>pb-gfrd-pnc</code> — exact symmetry quotient; global optimum open</h3>
+<p>Official MIPLIB page: <a href="https://miplib.zib.de/instance_details_pb-gfrd-pnc.html">https://miplib.zib.de/instance_details_pb-gfrd-pnc.html</a></p>
+<h3 id="result">Result</h3>
+<p>The instance remains <strong>globally open</strong>.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th style="text-align:right">value</th>
+<th>evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>strict feasible UB</td>
+<td style="text-align:right"><strong><code>8844</code></strong></td>
+<td>exact-decimal replay on all 874 original rows</td>
+</tr>
+<tr>
+<td>numerical LB</td>
+<td style="text-align:right"><strong><code>8566</code></strong></td>
+<td>Gurobi 13.0.2 on the exact quotient, 600 s, two threads</td>
+</tr>
+<tr>
+<td>numerical gap</td>
+<td style="text-align:right"><code>3.1434%</code></td>
+<td>time-limit result</td>
+</tr>
+<tr>
+<td>portable global LB</td>
+<td style="text-align:right">none</td>
+<td>no exact proof trace</td>
+</tr>
+</tbody>
+</table></div>
+<p>The full lifted vector is
+<code>solutions/strict-8844-lifted.sol</code>. Missing entries
+are interpreted as zero; objective, every row, every bound and integrality all
+replay exactly.</p>
+<h3 id="exact-identical-column-quotient">Exact identical-column quotient</h3>
+<p>The downloaded MPS is a pure binary model with 27,888 columns, 874 rows and
+60,737 nonzeros. An exact full-column signature audit finds 836 symmetry
+classes containing 10,780 binaries. Replacing each class of size <code>k</code> by a
+bounded integer count in <code>[0,k]</code> gives:</p>
+<ul>
+<li>17,108 unchanged binaries;</li>
+<li>836 bounded integer counts;</li>
+<li>17,944 total quotient variables; and</li>
+<li>40,849 constraint nonzeros.</li>
+</ul>
+<p>This removes 9,944 interchangeable columns without changing the feasible
+objectives. The generator, inverse mapping and generated quotient are under
+<code>analysis/</code> and <code>model/aggregated/</code>.
+Regeneration differs from the retained files only by line endings.</p>
+<p>The sanitized 600-second log (<code>logs/aggregated-proof-600s.log</code>) ends at
+incumbent 8844 and lower bound 8566. That lower bound is numerical solver
+evidence. Exact reformulation does not turn a floating-point branch-and-bound
+log into a portable certificate, so no optimality claim is made.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

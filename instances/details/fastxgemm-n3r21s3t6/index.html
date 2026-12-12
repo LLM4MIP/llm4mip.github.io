@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>fastxgemm-n3r21s3t6 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="fastxgemm-n3r21s3t6-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>fastxgemm-n3r21s3t6</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#record">Reproduction notes</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 2147</li>
+<li>Dual bound: 93</li>
+<li>Normalized gap: 0.956683744760130414531904983698183511877037727</li>
+<li>Primal improvement vs MIPLIB v36: True</li>
+<li>MIPLIB v36 primal: 4110.99800117485</li>
+<li>Primal difference (baseline minus result): 1963.99800117485</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 84</li>
+<li>Dual difference (result minus baseline): 9</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Project-derived improvement from attributed external construction; global optimum open</p>
+<p><strong>Source credit.</strong> The incumbent adapts the rank-23 cyclic decomposition of <a href="https://arxiv.org/abs/1801.00843v1">Ballard, Ikenmeyer, Landsberg, and Ryder (2018), Appendix B</a>. LLM4MIP removed two singleton terms and completed and checked the resulting pattern on the original MPS.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 93</li>
+<li>Primal comparison: External-derived improvement</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="verification-scope">Verification scope</h3>
+<p>Ballard, Ikenmeyer, Landsberg, and Ryder published the rank-23 construction used here. The project adapted it to obtain and verify improved v36 incumbents for <code>fastxgemm-n3r21s3t6</code> and <code>fastxgemm-n3r22s4t6</code>. The feasible value of 153 for <code>fastxgemm-n3r23s5t6</code> comes from checking a transcription of the published construction. The project also verified global lower bounds of 93, 90, and 90, respectively. All three instances retain a primal–dual gap.</p>
+<p><a href="https://arxiv.org/abs/1801.00843v1">Ballard et al., Appendix B</a></p>
+<h3 id="research-record">Research record</h3>
+<p><a href="#record">Reproduction notes</a></p>
+<ul>
+<li><a href="../../references/fastxgemm-n3r21s3t6/dp_verify_k30_support_symmetry.py" data-preview="">Lower-bound proof checker</a></li>
+</ul>
+</section>
+<section id="record" aria-labelledby="record-title">
+<div class="reader-heading"><h2 id="record-title">Reproduction notes</h2>
+<a href="record.md" download>Download Markdown</a></div>
+<h3 id="reproduce-fastxgemm-n3r21s3t6-continuation">Reproduce <code>fastxgemm-n3r21s3t6</code> continuation</h3>
+<blockquote>
+<p>These instructions refer to the original research archive. The <a href="#evidence">public evidence notes</a> list the available scripts. Reproduction may also require separate inputs, solver installations and historical artifacts.</p>
+</blockquote>
+<p>Run from this instance directory with Python 3.13. Official-MPS completion and
+bound probes additionally require Gurobi 13.0.2.</p>
+<h3 id="rebuild-the-external-derived-2147-solution">Rebuild the external-derived 2147 solution</h3>
+<pre><code class="language-powershell">python .\scripts\enumerate_bilr_a_deletions.py `
+  ..\fastxgemm-n3r23s5t6\artifacts\external-audit\ballard-laderman-z3-audit.json `
+  --output-json .\artifacts\bilr_a_deletion_enumeration.json `
+  --best-core-json .\artifacts\bilr_r21_best_core.json
+
+python .\scripts\complete_external_r21_candidate.py `
+  .\input\fastxgemm-n3r21s3t6.mps.gz `
+  .\artifacts\bilr_r21_best_core.json `
+  --solution .\solutions\external-bilr-derived-strict-2147.sol `
+  --report .\artifacts\bilr_mps_completion_2147.json `
+  --log .\logs\bilr_mps_completion_2147.log
+</code></pre>
+<p>Expected: <code>E=2</code>, <code>K=49</code>, objective 2147, and zero official-MPS violations.</p>
+<h3 id="verify-the-lower-bound-proof-cases">Verify the lower-bound proof cases</h3>
+<pre><code class="language-powershell">python .\scripts\classify_k30_high_sets.py `
+  --output-json .\artifacts\classify_k30_high_sets.json
+
+python .\scripts\dp_verify_k30_support_symmetry.py `
+  --output-json .\artifacts\dp_verify_k30_support_symmetry.json `
+  --workers 1
+</code></pre>
+<p>Expected: 12 symmetry representatives cover all 84 high-row sets and all 12
+are unreachable. <code>--workers 1</code> is the portable setting. A larger worker count
+may be used where multiprocessing is available.</p>
+<h3 id="build-and-probe-the-lb93-model">Build and probe the LB93 model</h3>
+<pre><code class="language-powershell">python .\scripts\build_and_probe_lb93.py `
+  .\input\fastxgemm-n3r21s3t6.mps.gz `
+  --solution .\solutions\external-bilr-derived-strict-2147.sol `
+  --output-model .\artifacts\fastxgemm-n3r21s3t6-lb93.mps.gz `
+  --output-json .\artifacts\gurobi-lb93-probe.json `
+  --lp-log .\logs\lb93-lp.log `
+  --root-log .\logs\lb93-root.log
+</code></pre>
+<p>Expected LP optimum and root bound: 93.</p>
+<h3 id="recheck-the-strict-upper-bound">Recheck the strict upper bound</h3>
+<p>The archived audits are:</p>
+<ul>
+<li><code>artifacts/bilr_mps_completion_2147.json</code></li>
+<li><code>artifacts/bilr_exact_decimal_mps_audit_2147.json</code></li>
+<li><code>artifacts/bilr_exact_semantic_audit_2147.json</code>.</li>
+</ul>
+<p>They must agree on <code>E=2</code>, <code>K=49</code>, objective 2147, and zero official-MPS or
+tensor violations. <code>result_summary.json</code> cross-checks the headline fields.</p>
+<h3 id="rebuild-machine-summaries-and-checksums">Rebuild machine summaries and checksums</h3>
+<p>From the repository root, use the Git-index mode so hashes describe the exact
+published blobs independently of checkout line-ending settings:</p>
+<pre><code class="language-powershell">python .\instances\fastxgemm-n3r21s3t6\scripts\build_result_summary.py --git-index
+python .\instances\fastxgemm-n3r21s3t6\scripts\make_sha256_manifest.py `
+  .\instances\fastxgemm-n3r21s3t6 `
+  .\instances\fastxgemm-n3r21s3t6\SHA256SUMS.txt --git-index
+python .\instances\fastxgemm-n3r21s3t6\scripts\verify_sha256_manifest.py `
+  .\instances\fastxgemm-n3r21s3t6\SHA256SUMS.txt --git-index
+</code></pre>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="fastxgemm-n3r21s3t6"><code>fastxgemm-n3r21s3t6</code></h3>
+<p>Continuation date: <strong>2026-09-09</strong>.</p>
+<h3 id="strict-result">Strict result</h3>
+<pre><code class="language-text">93 &lt;= OPT &lt;= 2147
+</code></pre>
+<p>Both endpoints improve the previous project interval <code>[90,2168]</code>, but their
+provenance differs:</p>
+<ul>
+<li>
+<p><strong>UB 2147 is external-derived and counts as a project primal
+improvement based on external work (counting policy updated 2026-09-16).</strong> Delete the two singleton fixed-A terms from the BILR 2018
+cyclic rank-23 <code>S_Lader-Z3</code> construction. The child has <code>E=2</code>, <code>K=49</code>, raw
+factor support 147, and objective <code>2000+147=2147</code>.</p>
+</li>
+<li>
+<p><strong>LB 93 is a new project theorem.</strong> The proof excludes exact <code>K=30</code>, so an
+exact R21 construction has <code>K&gt;=31</code>. Together with the inexact branch it gives
+the globally integer-valid cut</p>
+<pre><code class="language-text">sum(ABS_ALT) + 9*sum(RESIDUAL) &gt;= 93.
+</code></pre>
+</li>
+</ul>
+<p>The problem remains open. A fixed-pattern Gurobi status <code>OPTIMAL</code> certifies
+only the completion of that external-derived factor pattern, not the global
+MIP.</p>
+<h3 id="verification">Verification</h3>
+<p>The 2147 pattern was completed on the unmodified official MPS. An independent
+Decimal replay checked all 219,368 rows exactly; row, bound, and integrality
+violations are all zero. The semantic cross-check has zero mismatch with the
+official formulation, and an independent tensor expansion confirms <code>E=2</code>: the
+only tensor errors are the two missing diagonal unit entries <code>(4,4,4)</code> and
+<code>(8,8,8)</code>.</p>
+<p>The LB proof is independently audited twice: direct classification checks all
+<code>C(9,3)=84</code> high-row sets, and a solver-free bitmask dynamic program checks 12
+symmetry representatives covering all 84 sets. All representatives are
+unreachable. The augmented official MPS has LP optimum and root bound 93.</p>
+<h3 id="scoped-negative-searches">Scoped negative searches</h3>
+<p>No improvement was found by all single-vector replacements, coefficient
+Hamming radius 1/2, or the 4,800 bounded-conjugation fixed-A truncations. On
+the same 49 support locations, arbitrary deletion/re-signing with objective
+at most 2146 is completely <code>INFEASIBLE</code>. Allowing at most one new support
+location ended at <code>TIME_LIMIT</code> after 300 seconds and is explicitly unresolved.</p>
+<h3 id="main-files">Main files</h3>
+<ul>
+<li>Full report (<code>REPORT.md</code>) and reproduction guide (<code>REPRODUCE.md</code>)</li>
+<li>External-derived strict solution 2147 (<code>solutions/external-bilr-derived-strict-2147.sol</code>)</li>
+<li>LB93 proof (<code>artifacts/LB93_PROOF.md</code>)</li>
+<li>Solver-free DP audit (<code>artifacts/dp_verify_k30_support_symmetry.json</code>)</li>
+<li>Direct finite classification (<code>artifacts/classify_k30_high_sets.json</code>)</li>
+<li>Official-MPS cut probe (<code>artifacts/gurobi-lb93-probe.json</code>)</li>
+<li>Machine-readable summary (<code>result_summary.json</code>)</li>
+</ul>
+<p><code>3K</code> is raw factor support, not the optimized CSE/SLP addition count.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

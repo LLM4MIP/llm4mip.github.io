@@ -1,6 +1,6 @@
 # `sorrell7`
 
-2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations (`../../docs/dual-bound-audit-2026-09-14/cases/sorrell7.zh.md`). Reviewed lower bound: **-210**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations. Reviewed lower bound: **-210**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 ## Result
 
@@ -159,6 +159,4 @@ python .\instances\sorrell7\scripts\make_compact_model.py `
 ```
 
 Generate the compact or local model with
-`scripts/make_compact_model.py`.  See the
-Chinese study report (`reports/sorrell7-study-zh.md`),
-`artifacts/`, and `logs/`.
+`scripts/make_compact_model.py`.  See `artifacts/` and `logs/`.

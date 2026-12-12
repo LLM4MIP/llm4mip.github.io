@@ -6,19 +6,19 @@ The frozen v36 table had no finite primal value for these three instances. The p
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `build_and_check_nj_solution.py` | [`MIPLIB2017/instances/nj1/experiments/build_and_check_nj_solution.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/nj1/experiments/build_and_check_nj_solution.py) (access required) |
-| `connected_boundary_steepest_descent.py` | [`MIPLIB2017/instances/nj1/experiments/connected_boundary_steepest_descent.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/nj1/experiments/connected_boundary_steepest_descent.py) (access required) |
-| `connected_two_node_steepest_descent.py` | [`MIPLIB2017/instances/nj1/experiments/connected_two_node_steepest_descent.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/nj1/experiments/connected_two_node_steepest_descent.py) (access required) |
-| `exact_district_pair_copt.py` | [`MIPLIB2017/instances/nj3/experiments/exact_district_pair_copt.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/nj3/experiments/exact_district_pair_copt.py) (access required) |
-| `exact_mps_solution_check.py` | [`common/exact_mps_solution_check.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/common/exact_mps_solution_check.py) (access required) |
-| `extract_copt_assignment.py` | [`MIPLIB2017/instances/nj2/experiments/extract_copt_assignment.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/nj2/experiments/extract_copt_assignment.py) (access required) |
-| `gurobi13_structure.py` | [`MIPLIB2017/instances/nj1/experiments/gurobi13_structure.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/nj1/experiments/gurobi13_structure.py) (access required) |
-| `nj1_nj2_projection.py` | [`MIPLIB2017/instances/nj2/experiments/nj1_nj2_projection.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/nj2/experiments/nj1_nj2_projection.py) (access required) |
+| `build_and_check_nj_solution.py` | [View code](https://llm4mip.github.io/instances/references/nj1/build_and_check_nj_solution.py) |
+| `connected_boundary_steepest_descent.py` | [View code](https://llm4mip.github.io/instances/references/nj1/connected_boundary_steepest_descent.py) |
+| `connected_two_node_steepest_descent.py` | [View code](https://llm4mip.github.io/instances/references/nj1/connected_two_node_steepest_descent.py) |
+| `exact_district_pair_copt.py` | [View code](https://llm4mip.github.io/instances/references/nj3/exact_district_pair_copt.py) |
+| `exact_mps_solution_check.py` | [View code](https://llm4mip.github.io/instances/references/common/exact_mps_solution_check.py) |
+| `extract_copt_assignment.py` | [View code](https://llm4mip.github.io/instances/references/nj2/extract_copt_assignment.py) |
+| `gurobi13_structure.py` | [View code](https://llm4mip.github.io/instances/references/nj1/gurobi13_structure.py) |
+| `nj1_nj2_projection.py` | [View code](https://llm4mip.github.io/instances/references/nj2/nj1_nj2_projection.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/nj2/README.md) (access required).
+[Instance research record](source.md)

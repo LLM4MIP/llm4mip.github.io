@@ -20,8 +20,8 @@ Use a Linux server with Python 3 and NumPy/SciPy where imported by the frozen bu
 
 ```bash
 python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/replay.py verify --instance dlr2
-python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/replay.py materialize --instance dlr2 --root /large-disk/replay-dlr2 --download-source
-python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/run_frozen.py --root /large-disk/replay-dlr2 verify_original.py inputs/dlr2.mps.gz instances/dlr2/primal/best-sparse.sol fresh-primal-check.json
+python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/replay.py materialize --instance dlr2 --root ./replay-dlr2 --download-source
+python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/run_frozen.py --root ./replay-dlr2 verify_original.py inputs/dlr2.mps.gz instances/dlr2/primal/best-sparse.sol fresh-primal-check.json
 ```
 
 The first command checks all published stored and decompressed hashes without a solver. The second restores unchanged code, certificate data, configs, reports and logs. Original/derived MPS and large regenerable arrays are omitted; their locations are explicitly listed. Generate those models/caches from the hash-matched original source using the archived builders before running the corresponding full export audit. The study reproduction guide (`../../studies/primal-dual15-r51-r65-20261003/REPRODUCE.md`) explains source paths, CPU portability, solver reruns and limitations. Mathematical dual replay starts from these original English method documents:

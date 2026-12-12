@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>pythago7825 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="pythago7825-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>pythago7825</h1><span class="badge infeasible">Infeasible</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Infeasible</li>
+<li>Primal bound: —</li>
+<li>Dual bound: published UNSAT theorem</li>
+<li>Normalized gap: Not applicable</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: No finite bound</li>
+<li>Primal difference (baseline minus result): Not applicable</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 0</li>
+<li>Dual difference (result minus baseline): Not applicable</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Infeasible, exact encoding/core crosswalk + published theorem; proof archive not replayed locally</p>
+<p><strong>Source credit.</strong> Infeasibility uses <a href="https://arxiv.org/abs/1605.00723">Heule, Kullmann, and Marek’s published result for the Boolean Pythagorean triples problem</a>. LLM4MIP checked the correspondence between the original MPS and the reduced Boolean formula.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: published UNSAT theorem</li>
+<li>Primal comparison: Infeasibility certificate</li>
+<li>Dual comparison: Infeasibility certificate</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="verification-scope">Verification scope</h3>
+<p>Heule, Kullmann, and Marek proved the Boolean Pythagorean triples formula unsatisfiable at 7,825 in 2016. The project verified that the original MPS encodes the SAT core obtained by repeatedly eliminating variables that occur only once. The infeasibility conclusion for the MPS relies on the published proof and the checked correspondence.</p>
+<p><a href="https://arxiv.org/abs/1605.00723">Heule, Kullmann, and Marek, Theorem 1</a></p>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="pythago7825-experiment"><code>pythago7825</code> experiment</h3>
+<h3 id="exact-infeasibility-theorem-transfer-2026-09-05">Exact infeasibility theorem transfer (2026-09-05)</h3>
+<p><strong>Global conclusion: the MIP is infeasible.</strong></p>
+<p>The model is exactly the degree-one-reduced core of the standard Boolean
+Pythagorean-triples formula <code>F_7825</code>: every retained Pythagorean triple must be
+non-monochromatic, and reversing the degree-one eliminations extends any core
+coloring to the full formula. The local checker matches all 3,745 variables and
+14,672 MPS rows to the 7,336-triple reduced core.</p>
+<p>The published UNSAT theorem for <code>F_7825</code>, combined with this exact encoding
+crosswalk, therefore proves the MIP infeasible. The approximately 200 TB DRAT
+proof and its compressed reconstruction certificate were not replayed or
+redistributed here, so this is a <strong>literature-dependent theorem transfer</strong>, not
+a self-contained local proof archive. See the
+15-instance structural report (<code>../../docs/top15-structural-investigation-2026-09-05.md#2-pythago7825</code>)
+for the evidence boundary and sources.</p>
+<p>The controller run below predates this exact crosswalk and is retained as
+experiment history; its <code>unknown</code> status describes that run only.</p>
+<blockquote>
+<p><strong>Batch-3 accounting note (2026-09-04):</strong> the 14,400 solver-seconds quoted
+below aggregate historical runs already present in this directory. The new
+batch-3 controller launched no additional Gurobi or COPT job for this
+instance, so the batch itself stayed within the global 1,800-second solver
+allowance. The new work was solver-independent NAE-SAT/hypergraph search and
+proof experimentation; it still produced neither a coloring nor a checked
+infeasibility certificate.</p>
+</blockquote>
+<h3 id="archived-controller-result-at-a-glance">Archived controller result at a glance</h3>
+<p><strong>Archived run status: unknown (partial negative result).</strong></p>
+<p>No feasible solution passed tolerance-based verification, and no infeasibility or optimality proof was obtained. The best solver dual bound was <code>0</code>; there is no verified finite primal bound, so the final relative gap is undefined.</p>
+<p>The instance is a zero-objective binary feasibility model with 3,745 variables and 14,672 three-term constraints. Complementary row pairs require every 3-element hyperedge to contain both colors, making the model a 3-uniform hypergraph 2-coloring problem, equivalently monotone NAE-3SAT.</p>
+<h3 id="bound-comparison">Bound comparison</h3>
+<ul>
+<li>Public primal improvement: <strong>no</strong>.</li>
+<li>Sourced public dual improvement: <strong>no</strong>; final dual <code>0</code> equals the documented public dual <code>0</code>.</li>
+<li>Improvement over short internal baselines: <strong>no</strong>.</li>
+<li>Gap reduction: <strong>no claim possible</strong>, because no verified primal bound exists.</li>
+<li>Public record: <strong>none</strong>.</li>
+</ul>
+<p>A custom C++ run reported <code>9</code>, but the controller did not verify it as a feasible MIP objective. Since every feasible solution would have objective <code>0</code>, the value is treated only as a residual-violation search score.</p>
+<h3 id="execution-summary">Execution summary</h3>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Category</th>
+<th style="text-align:right">Runs</th>
+<th style="text-align:right">Successful custom runs</th>
+<th style="text-align:right">Runtime (s)</th>
+<th style="text-align:right">Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Direct Gurobi/COPT</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">14,400.190</td>
+<td style="text-align:right">98.924%</td>
+</tr>
+<tr>
+<td>Custom C++/Python</td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">156.578</td>
+<td style="text-align:right">1.076%</td>
+</tr>
+<tr>
+<td>Total</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">14,556.768</td>
+<td style="text-align:right">100%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The short generic baseline was one approximately 900-second run from each solver, totaling 1,800.053 seconds. Later direct runs totaled 12,600.138 seconds and did not improve it. The longest successful/scaled custom run lasted 91.468 seconds.</p>
+<p>All four Gurobi runs and both COPT runs stopped at time limits. These terminations are not proofs. No independently checked SAT/DRAT certificate was produced.</p>
+<h3 id="algorithm-design">Algorithm design</h3>
+<p>The custom work used the solver-independent hypergraph/NAE-SAT abstraction rather than hiding a generic MIP solve:</p>
+<ul>
+<li>a C++ coloring/local-search method minimized monochromatic hyperedges and reached a residual score of 9;</li>
+<li>Python methods exercised preprocessing, encoding, and proof-oriented tooling;</li>
+<li>several proof-pipeline revisions failed through runtime or solver-integration errors;</li>
+<li>CaDiCaL and <code>drat-trim</code> were configured as trusted capabilities, but no checked certificate resulted.</li>
+</ul>
+<p>There were seven custom launches, three with controller status <code>success</code>. The compressed report does not expose enough information to certify every configured algorithm-first threshold or the exact number of distinct algorithm families; the proof target was not achieved. Successful completion of a custom run is not equivalent to feasibility or proof.</p>
+<h3 id="reproducibility">Reproducibility</h3>
+<p>Custom code ran CPU-only in controller-enforced bubblewrap sandboxes with no network, read-only model/source/tool inputs, and private writable output. Python standard library and C++17 were available. Time, memory, output size, and threads were controller-controlled. The compressed summaries do not expose reliable CPU/RAM details, exact sandbox limits, random seeds, or Gurobi/COPT version strings, so these are not invented here. Per-run parameters and statuses are preserved in <code>experiments.json</code> and summarized in <code>experiments.md</code>.</p>
+<p>See <code>final_report.md</code> for the structural analysis, individual terminations, verification boundary, failure diagnoses, runtime accounting, and recommended next experiment.</p>
+<h3 id="recommended-continuation">Recommended continuation</h3>
+<p>Use a validated monotone NAE-SAT encoding with deterministic variable mapping and color-complement symmetry breaking. Seed it with the best local-search coloring and apply exact repair or incremental CDCL to the residual conflict core. Any UNSAT result must include a proof independently checked with <code>drat-trim</code>; any SAT assignment must be translated back and tolerance-verified against the original MIP.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

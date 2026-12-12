@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>s82 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="s82-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>s82</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: -33.7970576238223</li>
+<li>Dual bound: exact structural bound max sum(A8)=36</li>
+<li>Normalized gap: Not applicable</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: -33.7970576238223</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: -33.8093843</li>
+<li>Dual difference (result minus baseline): Not applicable</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Full objective open; high-level acceptance count globally optimal and line 4 conditionally optimal</p>
+<p><strong>Source credit.</strong> The reported primal is <a href="https://miplib.zib.de/instance_details_s82.html">the published MIPLIB solution</a>. That solution also attains the structural bound of 36 selected acceptance variables.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: exact structural bound max sum(A8)=36</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: No final dual archived</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>a8_11_certificate.py</code></td>
+<td><a href="../../references/s82/a8_11_certificate.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="s82--exact-high-level-result-max-suma8--36">s82 — exact high-level result max sum(A8) = 36</h3>
+<p>Official MIPLIB page: <a href="https://miplib.zib.de/instance_details_s82.html">https://miplib.zib.de/instance_details_s82.html</a></p>
+<h3 id="result">Result</h3>
+<p>The public objective <code>-33.7970576238223</code> remains the best strict primal in this
+study.  The full objective is <strong>not</strong> proved globally optimal.</p>
+<p>The new global structural conclusion is that at most 36 of the 42 high-level
+acceptance variables <code>A8_j</code> can be selected, and the public solution selects
+exactly those 36.  Hence:</p>
+<pre><code class="language-text">max sum_j A8_j = 36
+</code></pre>
+<p>This cardinality result is global and solver-independent, but it does not close
+the full weighted objective, which also contains volume, route and timing
+terms.</p>
+<h3 id="two-row-proof">Two-row proof</h3>
+<p>Five omitted variables are fixed to zero by singleton original-MPS rows:
+<code>A8_2</code>, <code>A8_3</code>, <code>A8_8</code>, <code>A8_12</code>, and <code>A8_41</code>.</p>
+<p>For the only remaining omitted variable, let <code>S</code> be the sum of the same 93
+binary path variables appearing in rows <code>c96</code> and <code>c258</code>:</p>
+<pre><code class="language-text">c96:  -A8_11 + S &gt;= 0
+c258: 8712 S &lt;= 6500
+</code></pre>
+<p>Since <code>S</code> is a nonnegative integer and <code>6500/8712 &lt; 1</code>, the second row gives
+<code>S=0</code>; the first then gives <code>A8_11=0</code>.  Thus six of 42 acceptance variables
+are globally impossible.  The compact machine check is
+<code>artifacts/a8-11-two-row-certificate.json</code>.
+The publication-copy replay of the portable command is
+<code>artifacts/replay-a8-11-two-row-certificate.json</code>.</p>
+<h3 id="model-and-additional-experiments">Model and additional experiments</h3>
+<p>Gurobi reads 1,690,631 variables, 87,878 rows and 7,022,608 nonzeros.  The
+public solution has no bound or integrality violation and maximum row violation
+<code>5.82e-11</code>.</p>
+<p>With the other three production-line paths fixed, line 4 was reoptimized to
+zero gap with no improvement.  Lines 0, 1 and 2 were explored for 420, 180 and
+180 seconds; they did not improve the incumbent but did not close, so no local
+optimality claim is made for those lines.</p>
+<h3 id="input-provenance-and-reproduction">Input provenance and reproduction</h3>
+<p>The 47.17 MiB official MPS is not duplicated in this Git repository.  Download
+it from MIPLIB and verify SHA-256
+<code>c8c38e3cd2fd4cf20a749d8e245a37b1301978da5d5bc77c8b88d0b6b8570fc4</code>.
+The public solution is archived locally and identified in
+<code>input/SHA256SUMS</code>.</p>
+<p>After saving the model as <code>input/s82-official.mps.gz</code>, replay the decisive
+certificate with:</p>
+<pre><code class="language-sh">python scripts/a8_11_certificate.py \
+  input/s82-official.mps.gz LOCAL_ARTIFACT/a8-11-certificate.json
+</code></pre>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

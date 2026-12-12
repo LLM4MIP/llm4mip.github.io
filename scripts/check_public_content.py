@@ -39,6 +39,12 @@ def inspect(raw,name,counts,findings):
     if '\x00' in text:return
     counts['text']+=1
     text=re.sub(r'\\u([0-9a-fA-F]{4})',lambda m:chr(int(m[1],16)),text)
+    if name.startswith(('instances/', 'downloads/results-217')):
+        instance_text = name + '\n' + text
+        if re.search(r'[\u3400-\u9fff\uf900-\ufaff]|[._-]zh\b|\bChinese\b|\btranslate English\b', instance_text, re.I):
+            findings.append((name, 'unpublished language or draft reference'))
+        if re.search(r'github(?:usercontent)?\.com/|access required|MIPLIB_openproblem', instance_text, re.I):
+            findings.append((name, 'external repository reference'))
     # Public HTTP links can legitimately contain directory names also used on local machines.
     text=re.sub(r'https?://[^\s"\x27<>]+','PUBLIC_URL',text)
     # Allow the public model credit on the homepage.

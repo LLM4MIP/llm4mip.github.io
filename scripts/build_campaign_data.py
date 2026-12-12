@@ -13,6 +13,7 @@ import tarfile
 
 SITE = Path(__file__).resolve().parents[1]
 SITE_URL = 'https://llm4mip.github.io/'
+REFERENCE_URL = SITE_URL + 'instances/references/'
 STATUS = {
     'optimal': ('Optimal', '#8c1515'),
     'infeasible': ('Infeasible', '#620059'),
@@ -48,6 +49,19 @@ def bundle(path, files):
                 info=tarfile.TarInfo(name); info.size=len(raw); info.mtime=0; info.mode=0o644
                 tar.addfile(info,io.BytesIO(raw))
 
+def evidence_files(folder, text):
+    """Include cited scripts and supplements with links relative to each bundle."""
+    files = {'EVIDENCE.md': text.replace(REFERENCE_URL, 'references/').encode()}
+    supplement = folder / 'record.md'
+    if supplement.is_file():
+        files[supplement.name] = supplement.read_text(encoding='utf-8').encode()
+    root = SITE / 'instances/references'
+    for path in re.findall(r'\]\(' + re.escape(REFERENCE_URL) + r'([^)]+)\)', text):
+        script = (root / path).resolve()
+        assert script.is_relative_to(root) and script.suffix in {'.py', '.sh'}, path
+        files['references/' + path] = script.read_bytes()
+    return files
+
 def replace_block(text, key, replacement):
     pattern=f'<!-- CAMPAIGN_{key}_START -->.*?<!-- CAMPAIGN_{key}_END -->'
     text,n=re.subn(pattern,lambda _:f'<!-- CAMPAIGN_{key}_START -->\n{replacement}\n<!-- CAMPAIGN_{key}_END -->',text,flags=re.S)
@@ -64,7 +78,7 @@ def main():
     counts=Counter('optimal' if r['conclusion'].startswith('optimal') else r['conclusion'] for r in rows)
     for key in STATUS: assert counts[key]==metrics[key]
     assert metrics['resolved']==sum(counts[k] for k in ['optimal','infeasible','unbounded'])
-    records=[]; all_files={}; license_raw=(SITE/'LICENSE').read_bytes()
+    records=[]; all_files={}; license_raw=(SITE/'LICENSE').read_text(encoding='utf-8').encode()
     for row in sorted(rows,key=lambda r:r['instance'].lower()):
         name=row['instance']; status='optimal' if row['conclusion'].startswith('optimal') else row['conclusion']
         grade=row['evidence_grade']; folder=SITE/'instances/details'/name; folder.mkdir(parents=True,exist_ok=True)
@@ -126,7 +140,10 @@ own result. These are project results against fixed baselines.
         write(f'instances/details/{name}/result.json',row_json)
         files={'summary.md':bundle_summary.encode(),'result.json':row_json.encode(),source.name:source_raw,'LICENSE':license_raw}
         if evidence_text:
-            files[evidence.name] = evidence_text.encode('utf-8')
+            files.update(evidence_files(folder, evidence_text))
+        if source.suffix == '.md':
+            for log in re.findall(r'\]\((logs/[\w.-]+\.log)\)', source_raw.decode('utf-8')):
+                files[log] = (folder / log).read_bytes()
         archive=folder/f'{name}-findings.tar.gz'; bundle(archive,{f'{name}-findings/{k}':v for k,v in files.items()})
         all_files.update({f'instances/{name}/{filename}':raw for filename,raw in files.items() if filename!='LICENSE'})
         details=' '.join(filter(None,[row['evidence'],row['notes']]))

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ivu06 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="ivu06-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>ivu06</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 142.864331576</li>
+<li>Dual bound: 135.900242315</li>
+<li>Normalized gap: 0.0487461718693254861723919035095069571881031148</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 142.86</li>
+<li>Primal difference (baseline minus result): -0.004331576</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 135.944621</li>
+<li>Dual difference (result minus baseline): -0.044378685</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Exact rational dual checked against all columns; global optimum open</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 135.900242315 (portable)</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ivu06_exact_dual_audit.py</code></td>
+<td><a href="../../references/ivu06/ivu06_exact_dual_audit.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="ivu06"><code>ivu06</code></h3>
+<h3 id="result">Result</h3>
+<p>The public-transit duty-scheduling set-partitioning instance remains open. This
+study establishes the certified interval</p>
+<pre><code class="language-text">135.900242315 &lt;= OPT &lt;= 142.864331576.
+</code></pre>
+<p>The upper bound is the independently audited public exact cover. The lower
+bound is the exact rational value</p>
+<pre><code class="language-text">27180048463 / 200000000 = 135.900242315.
+</code></pre>
+<p>An LP solve supplied candidate row multipliers. A separate streaming checker
+then parsed every decimal coefficient of the original compressed MPS, rounded
+the multipliers downward to denominator <code>10^9</code>, and verified all 787,239 dual
+column inequalities in integer arithmetic. The minimum integer slack is 5,660.
+The certificate is therefore a global lower bound, but it does not prove
+optimality because it is below the incumbent.</p>
+<h3 id="structural-work-and-limitations">Structural work and limitations</h3>
+<p>Exact support hashing found 15,320 safely removable non-cheapest duplicate
+columns. A custom incumbent-owner search completed all singleton, all 6,328
+owner-pair, and 11,404 observed owner-triple repairs without improvement.
+Columns involving four or more incumbent owners and unobserved triple
+structures were outside that neighborhood, so this is local evidence only.</p>
+<p>The 12 MB reduced-cost retained-column list and 3 MB detailed exchange ledger
+were omitted as large regenerable outputs. The scripts, compact diagnostics,
+row-dual witness, exact audit, and incumbent are retained.</p>
+<h3 id="provenance">Provenance</h3>
+<ul>
+<li><a href="https://miplib.zib.de/instance_details_ivu06.html">MIPLIB instance page</a></li>
+<li>Original MPS SHA-256:
+<code>c1bc0aa446a73e76f0c17a332c543e2dd37b52ba5e024d1f0f8ea88c7d49a02c</code></li>
+<li>Research date: 2026-09-09</li>
+<li>Investigation exceeded 60 minutes; the only generic optimization was one LP solve</li>
+</ul>
+<h3 id="recheck-the-exact-dual">Recheck the exact dual</h3>
+<p>From this instance directory:</p>
+<pre><code class="language-powershell">python .\scripts\ivu06_exact_dual_audit.py `
+  .\input\ivu06.mps.gz `
+  .\artifacts\ivu06.row_dual.txt `
+  --incumbent 142.864331576 `
+  --out .\artifacts\ivu06.exact_dual.recheck.json
+</code></pre>
+<p>The output must report <code>all_dual_inequalities_verified: true</code> and lower-bound
+numerator/denominator <code>27180048463 / 200000000</code>.</p>
+<h3 id="contents">Contents</h3>
+<ul>
+<li><code>reports/final_report.md</code>: full analysis</li>
+<li><code>reports/effort_ledger.md</code>: experiment accounting</li>
+<li><code>reports/background_and_sources.md</code>: application background</li>
+<li><code>artifacts/ivu06.row_dual.txt</code>: rationalized row multipliers</li>
+<li><code>artifacts/ivu06.exact_dual.json</code>: exact full-column audit</li>
+<li><code>artifacts/public_solution_audit.json</code>: incumbent audit</li>
+<li><code>solutions/best_exchange.sol</code>: duplicate-normalized incumbent, with no improvement claimed</li>
+</ul>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

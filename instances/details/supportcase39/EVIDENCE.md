@@ -8,16 +8,16 @@ Zhou, Chen, and Waltz’s 2009 study of mask image projection describes the pixe
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `boundary_block_search.py` | [`MIPLIB2017/instances/supportcase39/scripts/boundary_block_search.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/supportcase39/scripts/boundary_block_search.py) (access required) |
-| `exact_validate.py` | [`MIPLIB2017/instances/supportcase39/scripts/exact_validate.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/supportcase39/scripts/exact_validate.py) (access required) |
-| `integer_coordinate_descent.py` | [`MIPLIB2017/instances/supportcase39/scripts/integer_coordinate_descent.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/supportcase39/scripts/integer_coordinate_descent.py) (access required) |
-| `pair_exchange_search.py` | [`MIPLIB2017/instances/supportcase39/scripts/pair_exchange_search.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/supportcase39/scripts/pair_exchange_search.py) (access required) |
-| `reconstruct.py` | [`MIPLIB2017/instances/supportcase39/scripts/reconstruct.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/supportcase39/scripts/reconstruct.py) (access required) |
+| `boundary_block_search.py` | [View code](https://llm4mip.github.io/instances/references/supportcase39/boundary_block_search.py) |
+| `exact_validate.py` | [View code](https://llm4mip.github.io/instances/references/supportcase39/exact_validate.py) |
+| `integer_coordinate_descent.py` | [View code](https://llm4mip.github.io/instances/references/supportcase39/integer_coordinate_descent.py) |
+| `pair_exchange_search.py` | [View code](https://llm4mip.github.io/instances/references/supportcase39/pair_exchange_search.py) |
+| `reconstruct.py` | [View code](https://llm4mip.github.io/instances/references/supportcase39/reconstruct.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/supportcase39/README.md) (access required).
+[Instance research record](source.md)

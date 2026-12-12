@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>fastxgemm-n3r23s5t6 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="fastxgemm-n3r23s5t6-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>fastxgemm-n3r23s5t6</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 153</li>
+<li>Dual bound: 90</li>
+<li>Normalized gap: 0.411764705882352941176470588235294117647058824</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 3089.997998</li>
+<li>Primal difference (baseline minus result): 2936.997998</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 84</li>
+<li>Dual difference (result minus baseline): 6</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Strict interval <code>[90,153]</code>; LB is our proof, UB is excluded from our primal count; global optimum open</p>
+<p>Numerical difference shown, but frozen project attribution is not upgraded by this arithmetic audit.</p>
+<p><strong>Source credit.</strong> The value 153 comes from the published rank-23 cyclic decomposition of <a href="https://arxiv.org/abs/1801.00843v1">Ballard, Ikenmeyer, Landsberg, and Ryder (2018), Appendix B</a>. LLM4MIP transcribed and checked the construction on the original MPS.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 90</li>
+<li>Primal comparison: Numerically better; not project-attributed</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="verification-scope">Verification scope</h3>
+<p>Ballard, Ikenmeyer, Landsberg, and Ryder published the rank-23 construction used here. The project adapted it to obtain and verify improved v36 incumbents for <code>fastxgemm-n3r21s3t6</code> and <code>fastxgemm-n3r22s4t6</code>. The feasible value of 153 for <code>fastxgemm-n3r23s5t6</code> comes from checking a transcription of the published construction. The project also verified global lower bounds of 93, 90, and 90, respectively. All three instances retain a primal–dual gap.</p>
+<p><a href="https://arxiv.org/abs/1801.00843v1">Ballard et al., Appendix B</a></p>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>build_and_probe_lb90.py</code></td>
+<td><a href="../../references/fastxgemm-n3r23s5t6/build_and_probe_lb90.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>truncation_conjugation_orbit.py</code></td>
+<td><a href="../../references/fastxgemm-n3r23s5t6/truncation_conjugation_orbit.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>verify_lb90_combinatorics.py</code></td>
+<td><a href="../../references/fastxgemm-n3r23s5t6/verify_lb90_combinatorics.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>The following line numbers refer to the original source revision. These mentions have filename matches awaiting confirmation:</p>
+<ul>
+<li>Line 86: <code>compare_cyclic_cores.py</code></li>
+</ul>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="fastxgemm-n3r23s5t6"><code>fastxgemm-n3r23s5t6</code></h3>
+<p>Research date: 2026-09-09
+Official template: balanced ternary, <code>N=3,R=23,S=5,T=6</code></p>
+<h3 id="result">Result</h3>
+<p>The strict interval established and audited in this continuation is</p>
+<pre><code class="language-text">90 &lt;= OPT &lt;= 153.
+</code></pre>
+<p>The two ends have different provenance:</p>
+<ul>
+<li>
+<p><strong>153 is external, not a project/GPT primal contribution.</strong>  It is the
+<code>S_Lader-Z3</code> decomposition published by Ballard, Ikenmeyer, Landsberg, and
+Ryder (BILR), arXiv:1801.00843v1, Appendix B, equations (77)--(84).  Exact
+transcription gives <code>E=0,K=51</code>, hence full raw factor support and official
+objective 153.  Fixing all 414 integer variables in the unmodified official
+MPS gives objective 153 with zero row, bound, integrality, and exact tensor
+violations.  The direct source/official-MPS audit is in
+<code>artifacts/external-audit/</code>. The attribution-labelled
+official-MPS solution is also archived as
+<code>solutions/external-bilr2018-strict-153.sol</code>.</p>
+</li>
+<li>
+<p><strong>90 is a new global integer lower bound for this official template.</strong>  A
+mathematical case split excludes exact <code>K=29</code>, so exact solutions have
+<code>K&gt;=30</code> and raw factor support at least 90.  Combining this with the
+official support floor 84 on the inexact branch gives the integer-valid
+cut</p>
+<pre><code class="language-text">sum(ABS_ALT_U,ABS_ALT_V,ABS_ALT_W) + 6*sum(RESIDUAL) &gt;= 90.
+</code></pre>
+</li>
+</ul>
+<p>The instance remains open.  Because every inexact integer factor pattern has
+objective at least <code>1000+84</code>, a proof of optimality at 153 now reduces to
+excluding exact <code>30&lt;=K&lt;=50</code>.  No experiment in this directory does that.</p>
+<h3 id="why-the-lower-bound-is-valid">Why the lower bound is valid</h3>
+<p>Every one of the nine tensor slices has rank three, so every factor row has
+degree at least three.  A degree-three (<em>tight</em>) row uses three rank positions;
+different tight rows cannot share a position.  At <code>K=29</code>, the only degree
+patterns are <code>(5,3^8)</code> and <code>(4,4,3^7)</code>.  The first needs 24 positions, but only
+23 exist.  In the second, seven tight rows cover 21 positions in every mode
+and leave two underlying vectors supported only on the same two non-tight grid
+coordinates.</p>
+<p>The complete cyclic case split for those two vectors gives these one-factor
+support upper bounds.  The proof column uses only the restrictions needed for
+the contradiction; the finite audit intersects the tight-slice restrictions
+from all three modes and is sometimes sharper.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>uncovered-vector types</th>
+<th style="text-align:right">hand-proof upper bound</th>
+<th style="text-align:right">all-mode finite-audit bound</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>two fixed <code>A</code> vectors</td>
+<td style="text-align:right">25</td>
+<td style="text-align:right">25</td>
+</tr>
+<tr>
+<td>one <code>A</code>, one <code>B/C/D</code> vector</td>
+<td style="text-align:right">28</td>
+<td style="text-align:right">26</td>
+</tr>
+<tr>
+<td>two <code>B/C/D</code> vectors in one orbit</td>
+<td style="text-align:right">27</td>
+<td style="text-align:right">26</td>
+</tr>
+<tr>
+<td>two <code>B/C/D</code> vectors in different orbits</td>
+<td style="text-align:right">27</td>
+<td style="text-align:right">27</td>
+</tr>
+</tbody>
+</table></div>
+<p>All are below the assumed <code>K=29</code>.  The delicate last case uses the official
+constraint that every factor column is nonzero; the official-MPS audit finds
+all 69 such rows.  The human-readable proof is
+<code>artifacts/LB90_PROOF.md</code>.  The independent finite
+post-lemma enumeration checks 9,108 coordinate/orbit cases in
+<code>artifacts/lb90_combinatorial_audit.json</code>.</p>
+<p>Adding the cut to the official MPS changes its LP optimum from 84 to 90 and
+its probed root bound to 90.  This numerical probe checks the implementation;
+global validity comes from the integer proof.  See <code>artifacts/lb90_probe.json</code>
+and <code>artifacts/fastxgemm-n3r23s5t6-lb90.mps.gz</code>.</p>
+<h3 id="external-153-solution-and-equivalence-audit">External 153 solution and equivalence audit</h3>
+<p>Before the BILR source was identified, a small-unimodular simultaneous
+conjugation of the author's <code>K=58</code> start independently reached <code>K=51</code>.  The
+map was</p>
+<pre><code class="language-text">P = [[1,0,0],[0,1,-1],[0,0,1]],
+M -&gt; P^(-T) M P^T.
+</code></pre>
+<p>Although that core differs from the BILR transcription in 89 of 207 raw
+coefficients, <code>compare_cyclic_cores.py</code> proves that they are equivalent under
+an explicit finite group: a simultaneous signed coordinate permutation,
+fixed-<code>A</code> column permutation, cyclic-group permutation/rotation, and admissible
+sign gauges.  It is therefore an independent rediscovery and equivalence
+check of an external published construction, not a new project primal.</p>
+<p>The transformed core was also completed on the official MPS: 20,394 variables,
+240,116 rows, objective 153, and zero violations.  See
+<code>artifacts/conjugation_vs_bilr153_equivalence.json</code> and
+<code>artifacts/external_bilr153_official_mps_audit.json</code>. It is archived separately
+as <code>artifacts/bilr-equivalent-shear-strict-153.sol</code>; the canonical direct BILR
+transcription is <code>solutions/external-bilr2018-strict-153.sol</code>.</p>
+<h3 id="improvement-searches-and-their-exact-scope">Improvement searches and their exact scope</h3>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>experiment</th>
+<th>actual search domain</th>
+<th>result</th>
+<th>permitted conclusion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fixed BILR support, <code>E=0,K&lt;=50</code></td>
+<td>arbitrary deletion/resigning within the 51 published locations; all 156 outside locations fixed zero</td>
+<td>Gurobi <code>INFEASIBLE</code>, 127 nodes</td>
+<td>complete only for this fixed-support domain</td>
+</tr>
+<tr>
+<td>at most one new support location</td>
+<td>same, but one of the 156 outside locations may activate</td>
+<td>600.14 s <code>TIME_LIMIT</code>, 9,746 nodes, no incumbent</td>
+<td>no conclusion</td>
+</tr>
+<tr>
+<td>complete one-vector replacement</td>
+<td>all 23 vectors, each of the <code>3^9</code> ternary values; 452,709 candidates</td>
+<td>no objective below 153</td>
+<td>exact one-vector local optimum</td>
+</tr>
+<tr>
+<td>coefficient Hamming radius 1/2</td>
+<td>414 plus 85,284 nominal edits</td>
+<td>no objective below 153</td>
+<td>exact radius-two local result</td>
+</tr>
+<tr>
+<td>finite simultaneous-conjugation orbit</td>
+<td>1,487,976 bounded BFS matrices; 480 transformed cores remain ternary</td>
+<td>minimum <code>K=51</code>; it is BILR-equivalent</td>
+<td>no <code>K&lt;51</code> in this finite orbit only</td>
+</tr>
+<tr>
+<td>finite <code>P,Q,R</code> isotropy search</td>
+<td>depth two, 121 transforms per side, 7,607 closure checks, 23 valid cyclic candidates</td>
+<td>minimum 153</td>
+<td>no improvement in this finite isotropy neighborhood</td>
+</tr>
+<tr>
+<td>aggregate GF(2) contraction ILP</td>
+<td>511 nonzero factor-support patterns and all 511 contraction-rank cuts</td>
+<td>optimum <code>K=27</code></td>
+<td>valid relaxation, but no new bound</td>
+</tr>
+<tr>
+<td>CNF GF(2), <code>K&lt;=57</code></td>
+<td>Brent parities, column/degree constraints, contraction cuts, safe symmetry</td>
+<td>Kissat and CaDiCaL each <code>TIME_LIMIT</code> at 600 s</td>
+<td>no conclusion</td>
+</tr>
+<tr>
+<td>native-XOR GF(2), <code>K&lt;=50</code></td>
+<td>same necessary conditions with 12,482 native XORs</td>
+<td>CryptoMiniSat <code>TIME_LIMIT</code> at 900.65 s</td>
+<td>no conclusion</td>
+</tr>
+</tbody>
+</table></div>
+<p>The fixed BILR <code>K=51</code> pattern is accepted immediately by both the exact model
+and the native-XOR positive control.  A GF(2) <code>SAT</code> result would still be only
+a necessary support pattern requiring exact sign lifting; only a completed
+<code>UNSAT</code> proof could globally exclude the chosen support cap.  No such proof
+was obtained here.</p>
+<h3 id="cross-instance-fixed-a-truncation-audit">Cross-instance fixed-<code>A</code> truncation audit</h3>
+<p>For each of the same 480 ternary admissible conjugates, the script exhausts
+all deletions of one fixed <code>A</code> column (2,400 R22 candidates) and two fixed <code>A</code>
+columns (4,800 R21 candidates):</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>child</th>
+<th>operation</th>
+<th style="text-align:right">minimum found</th>
+<th>comparison</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>R22,S=4,T=6</code></td>
+<td>delete one fixed cube</td>
+<td style="text-align:right"><code>E=1,K=50</code>, objective <strong>1150</strong></td>
+<td>no value below 1150</td>
+</tr>
+<tr>
+<td><code>R21,S=3,T=6</code></td>
+<td>delete two fixed cubes</td>
+<td style="text-align:right"><code>E=2,K=49</code>, objective <strong>2147</strong></td>
+<td>no value below 2147</td>
+</tr>
+</tbody>
+</table></div>
+<p>This rules out only “bounded conjugation followed by fixed-<code>A</code> truncation” as
+a way to beat those reference values.  It is not a global result for either
+child instance.  See <code>artifacts/truncation_conjugation_orbit.json</code>.</p>
+<h3 id="reproduction">Reproduction</h3>
+<p>From this directory, the central deterministic checks are:</p>
+<pre><code class="language-powershell">python .\scripts\verify_lb90_combinatorics.py --json .\artifacts\lb90_combinatorial_audit.json
+
+python .\scripts\build_and_probe_lb90.py .\input\fastxgemm-n3r23s5t6.mps.gz `
+  --solution .\artifacts\bilr-equivalent-shear-strict-153.sol `
+  --output-model .\artifacts\fastxgemm-n3r23s5t6-lb90.mps.gz `
+  --json .\artifacts\lb90_probe.json `
+  --original-lp-log .\logs\lb90_original_lp.log `
+  --augmented-lp-log .\logs\lb90_augmented_lp.log `
+  --root-log .\logs\lb90_augmented_root.log
+
+python .\scripts\truncation_conjugation_orbit.py .\solutions\author-2017-exact-174.sol `
+  --json .\artifacts\truncation_conjugation_orbit.json `
+  --r22-core .\artifacts\truncation_orbit_best_r22_core.sol `
+  --r21-core .\artifacts\truncation_orbit_best_r21_core.sol
+</code></pre>
+<p>Other scripts have their complete parameters archived in the corresponding
+JSON and log files.</p>
+<h3 id="metric-warning">Metric warning</h3>
+<p><code>K</code> is the nonzero count in the cyclic core and the official exact objective
+is <code>3K</code>.  This is <strong>raw factor support</strong>, not the number of additions in an
+optimized common-subexpression-eliminated straight-line program.  Rank,
+raw support, and CSE/SLP additions must not be reported interchangeably.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

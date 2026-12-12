@@ -2,13 +2,13 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `analyze_and_check.py` | [`MIPLIB2017/instances/milo-v13-4-3d-4-0/scripts/analyze_and_check.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/milo-v13-4-3d-4-0/scripts/analyze_and_check.py) (access required) |
-| `make_local_branch_lp.py` | [`MIPLIB2017/instances/milo-v13-4-3d-4-0/scripts/make_local_branch_lp.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/milo-v13-4-3d-4-0/scripts/make_local_branch_lp.py) (access required) |
+| `analyze_and_check.py` | [View code](https://llm4mip.github.io/instances/references/milo-v13-4-3d-4-0/analyze_and_check.py) |
+| `make_local_branch_lp.py` | [View code](https://llm4mip.github.io/instances/references/milo-v13-4-3d-4-0/make_local_branch_lp.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/milo-v13-4-3d-4-0/README.md) (access required).
+[Instance research record](source.md)

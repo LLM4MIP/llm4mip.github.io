@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>fhnw-binschedule0 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="fhnw-binschedule0-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>fhnw-binschedule0</h1><span class="badge optimal">Optimal</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Optimal</li>
+<li>Primal bound: 15958</li>
+<li>Dual bound: 15958</li>
+<li>Normalized gap: 0</li>
+<li>Primal improvement vs MIPLIB v36: True</li>
+<li>MIPLIB v36 primal: 16088.0</li>
+<li>Primal difference (baseline minus result): 130</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 15642</li>
+<li>Dual difference (result minus baseline): 316</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Optimal, exact interval-order path-cover certificate</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 15,958</li>
+<li>Primal comparison: Attributed improvement</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>derive_interval_core.py</code></td>
+<td><a href="../../references/fhnw-binschedule0/derive_interval_core.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>verify_fixed_solution.py</code></td>
+<td><a href="../../references/fhnw-binschedule0/verify_fixed_solution.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>verify_interval_certificate.py</code></td>
+<td><a href="../../references/fhnw-binschedule0/verify_interval_certificate.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="fhnw-binschedule0"><code>fhnw-binschedule0</code></h3>
+<h3 id="result">Result</h3>
+<p><strong>Optimal objective: 15,958.</strong> This improves the public MIPLIB incumbent
+16,088 by 130 and closes the instance.</p>
+<p>The full 319,319-variable model is not solved by a long parameter sweep. The
+endpoint portion is projected to a 507-item interval-order problem. A compact
+matching/path-cover certificate proves that the two endpoint loads sum to at
+least 31,914; both loads are even, so their maximum is at least 15,958. A
+constructed solution has the six load values</p>
+<pre><code class="language-text">15956, 2631, 2987/2, 1533, 1187, 15958
+</code></pre>
+<p>and satisfies all 58,085 original rows, bounds, and integrality conditions.
+Fixing every original variable to the saved solution makes Gurobi report
+<code>OPTIMAL</code> with objective 15,958.</p>
+<h3 id="main-evidence">Main evidence</h3>
+<ul>
+<li><code>certificates/interval-order-certificate.json</code>:
+128 contracted interval groups, a matching of size 62, and an independently
+checkable minimum vertex cover of size 62.</li>
+<li><code>solutions/optimal-15958.sol</code>: the lifted
+sparse solution for the original MPS.</li>
+<li><code>scripts/derive_interval_core.py</code>: exact
+structural extraction, lower-bound construction, reduced feasibility search,
+lifting, and full-row validation.</li>
+<li><code>scripts/verify_interval_certificate.py</code>:
+standard-library verification of every compatibility arc, matching edge,
+vertex-cover edge, and lower-bound arithmetic in the compact certificate.</li>
+<li><code>scripts/verify_fixed_solution.py</code>:
+independent fixed-variable check in the original model.</li>
+</ul>
+<p>See the full structural report (<code>reports/structural-investigation.md</code>) for the
+proof and the boundary between combinatorial reasoning and solver use.</p>
+<h3 id="provenance">Provenance</h3>
+<ul>
+<li>Compressed MPS SHA-256:
+<code>5604233f73f5ff3b6d09e4e72f5763edef7c2c09eebf3610a674198b9709e0f2</code></li>
+<li>Previous public solution SHA-256:
+<code>ac459322370ad10aa1b7c00789a2b0737a81ba0e36060db7417b2dc2e506a77c</code></li>
+<li>New solution SHA-256:
+<code>d3925c25e937e777fbd1d3de1e3ad7e389a2a15fd58593e44e8dcea99097494a</code></li>
+<li>Certificate SHA-256:
+<code>7b4b8bebd35dcf3dd5ad802ff3539a226fe56b2881977b66b425b874b4f14cc2</code></li>
+<li><a href="https://miplib.zib.de/instance_details_fhnw-binschedule0.html">Official MIPLIB page</a></li>
+</ul>
+<h3 id="reproduction">Reproduction</h3>
+<p>From the repository root, with <code>gurobipy</code> available:</p>
+<pre><code class="language-powershell">python instances/fhnw-binschedule0/scripts/derive_interval_core.py `
+  instances/fhnw-binschedule0/input/fhnw-binschedule0.mps.gz `
+  instances/fhnw-binschedule0/solutions/public-16088.sol.gz `
+  --certificate instances/fhnw-binschedule0/certificates/interval-order-certificate.json `
+  --solution-out instances/fhnw-binschedule0/solutions/optimal-15958.sol `
+  --decision-target 15958
+</code></pre>
+<p>The optional reduced feasibility oracle contains 2,033 rows and 217,695
+binaries, and closed at its root in 6.95 seconds in this run. It constructs the
+upper-bound witness; the global lower bound comes from the interval-order
+certificate, not from this oracle's branch-and-bound bound.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

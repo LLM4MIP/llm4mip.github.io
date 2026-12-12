@@ -10,7 +10,7 @@ The separately archived original-global numerical solver lower bound is **6021.0
 
 The canonical complete solution (`solution/best.sol.gz`) includes every original variable and passes rational zero-tolerance validation. Validation (`reports/primal_validation.json`) binds the original model and serialized point. No sparse-default convention is needed for the published witness.
 
-Run `python verify.py --out /path/outside/package/receipt.json`, optionally adding `--tmp-dir /path/to/scratch`. Only Python's standard library is required. It checks outer and inner manifests, validates the complete original point, reassembles archive parts, safely extracts the dual evidence, and replays original-source equivalence, network and block audits, and exact DP pricing. It does not run a solver or replay the numerical search tree.
+Run `python verify.py --out ../receipt.json`, optionally adding `--tmp-dir ./scratch`. Only Python's standard library is required. It checks outer and inner manifests, validates the complete original point, reassembles archive parts, safely extracts the dual evidence, and replays original-source equivalence, network and block audits, and exact DP pricing. It does not run a solver or replay the numerical search tree.
 
 - Original model (`input/neos-4545615-waita.mps.gz`) and provenance (`input/provenance.json`)
 - Primal research archive: file 1 (`artifacts/research_primal.zip`)

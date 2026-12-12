@@ -148,5 +148,4 @@ python .\instances\graphdraw-mainerd\scripts\solve_compact_cpsat.py `
   --solution .\instances\graphdraw-mainerd\solutions\compact.sol
 ```
 
-See the Chinese study report (`reports/graphdraw-mainerd-study-zh.md`),
-`artifacts/`, and `logs/`.
+See `artifacts/` and `logs/`.

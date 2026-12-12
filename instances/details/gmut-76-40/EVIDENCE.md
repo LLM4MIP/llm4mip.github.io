@@ -2,12 +2,12 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `repair_official_id3.py` | [`MIPLIB2017/instances/gmut-76-40/scripts/repair_official_id3.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/gmut-76-40/scripts/repair_official_id3.py) (access required) |
+| `repair_official_id3.py` | [View code](https://llm4mip.github.io/instances/references/gmut-76-40/repair_official_id3.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/gmut-76-40/README.md) (access required).
+[Instance research record](source.md)

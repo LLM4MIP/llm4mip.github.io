@@ -2,11 +2,11 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `check_lp_dual_certificate.py` | [`MIPLIB2017/instances/core4284-1064/scripts/check_lp_dual_certificate.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/core4284-1064/scripts/check_lp_dual_certificate.py) (access required) |
+| `check_lp_dual_certificate.py` | [View code](https://llm4mip.github.io/instances/references/core4284-1064/check_lp_dual_certificate.py) |
 
 The following line numbers refer to the original source revision. These mentions have filename matches awaiting confirmation:
 
@@ -14,4 +14,4 @@ The following line numbers refer to the original source revision. These mentions
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/core4284-1064/README.md) (access required).
+[Instance research record](source.md)

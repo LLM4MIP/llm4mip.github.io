@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>nj2 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="nj2-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>nj2</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 382.0606208032</li>
+<li>Dual bound: no new nontrivial strict global lower bound</li>
+<li>Normalized gap: Not applicable</li>
+<li>Primal improvement vs MIPLIB v36: True</li>
+<li>MIPLIB v36 primal: No finite bound</li>
+<li>Primal difference (baseline minus result): Not applicable</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 47.1019816</li>
+<li>Dual difference (result minus baseline): Not applicable</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Exact lift, local-neighborhood closures, and zero-tolerance audit; global optimum open</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: no new nontrivial strict global lower bound</li>
+<li>Primal comparison: First finite solution</li>
+<li>Dual comparison: No final dual archived</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="verification-scope">Verification scope</h3>
+<p>The frozen v36 table had no finite primal value for these three instances. The project verified a feasible objective of 382.0606208032 on each original model, yielding three first finite values relative to v36.</p>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>build_and_check_nj_solution.py</code></td>
+<td><a href="../../references/nj1/build_and_check_nj_solution.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>connected_boundary_steepest_descent.py</code></td>
+<td><a href="../../references/nj1/connected_boundary_steepest_descent.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>connected_two_node_steepest_descent.py</code></td>
+<td><a href="../../references/nj1/connected_two_node_steepest_descent.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>exact_district_pair_copt.py</code></td>
+<td><a href="../../references/nj3/exact_district_pair_copt.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>exact_mps_solution_check.py</code></td>
+<td><a href="../../references/common/exact_mps_solution_check.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>extract_copt_assignment.py</code></td>
+<td><a href="../../references/nj2/extract_copt_assignment.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>gurobi13_structure.py</code></td>
+<td><a href="../../references/nj1/gurobi13_structure.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>nj1_nj2_projection.py</code></td>
+<td><a href="../../references/nj2/nj1_nj2_projection.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="nj2-improved-first-strict-incumbent-3820606208032">nj2: improved first strict incumbent, 382.0606208032</h3>
+<h3 id="result-and-claim-boundary">Result and claim boundary</h3>
+<p>This directory contains a new <strong>strictly feasible original-MPS solution</strong> with
+objective <code>382.0606208032</code>. The official MIPLIB page still listed <code>nj2</code> as
+<code>open</code>, <code>no_solution</code>, and with no objective value when checked on 2026-09-08.
+This is therefore a first public incumbent relative to that page, but there is
+no global lower bound or optimality claim.</p>
+<p>Current artifacts:</p>
+<ul>
+<li><code>solutions/compound-kick-382.0606208032.sol</code>,
+in MIPLIB-compatible <code>=obj=</code> format, SHA-256
+<code>0bc55ce1f872b5b4f1f78e037fe862b9934b5ba78616fbea95eeb140f61de3e6</code>;</li>
+<li><code>../nj1/analysis/final-assignment-382.0606208032.json</code>,
+the shared compact 595-label assignment, SHA-256
+<code>a13e58bd98050c830ca3436eb616410cb60fc64d3b2424f8bf5f29cac6ddeba5</code>;</li>
+<li><code>analysis/compound-kick-382.0606208032-validation.json</code>
+and <code>solutions/compound-kick-382.0606208032.independent-check.log</code>,
+two full zero-tolerance checks;</li>
+<li><code>../nj1/analysis/continuation-403-to-382.0606208032-archive.json</code>,
+the shared continuation, hash, terminal-neighborhood, and evidence record;</li>
+<li><code>../nj3/analysis/exact-pair-copt8-from382/</code>,
+COPT 8 computational closure of all 21 current adjacent-pair repartition
+subproblems;</li>
+<li><code>../nj3/analysis/exact-triple-copt8-from382/</code>
+and <code>../nj3/analysis/exact-quad-copt8-from382/</code>,
+all 39 current anchor-fixed connected triple and all 67 current anchor-fixed
+connected quad subproblems.</li>
+</ul>
+<p>The preceding <code>383.6229250390</code> artifacts are retained as:</p>
+<ul>
+<li><code>solutions/pair-recombination-383.6229250390.sol</code>,
+SHA-256 <code>819650f41259c7c8bf53e7eeca2babc915b943ae85f9b9bf5bc36c13efea8354</code>;</li>
+<li><code>../nj3/analysis/district-pair-recombination-from403.json</code>,
+the shared exact 11-step pair-recombination trace;</li>
+<li><code>analysis/pair-recombination-383.6229250390-validation.json</code>
+and <code>solutions/pair-recombination-383.6229250390.independent-check.log</code>,
+two full zero-tolerance checks.</li>
+</ul>
+<p>The preceding <code>403.4107959378</code> artifacts are retained as:</p>
+<ul>
+<li><code>solutions/large-neighborhood-403.4107959378.sol</code>,
+in MIPLIB-compatible <code>=obj=</code> format, SHA-256
+<code>154437fc5ba60a1d8d77d4e281166d5365e6f7f6ae8b7af7005e0328dffe6c6e</code>;</li>
+<li><code>../nj1/analysis/large-neighborhood-chain-403.4107959378.json</code>,
+the shared self-contained 46-move chain and final assignment;</li>
+<li><code>analysis/large-neighborhood-403.4107959378-validation.json</code>
+and <code>solutions/large-neighborhood-403.4107959378.independent-check.log</code>,
+two full zero-tolerance checks;</li>
+<li><code>../nj1/analysis/large-neighborhood-403.4107959378-archive.json</code>,
+the shared search, hash, terminal-neighborhood and evidence record.</li>
+</ul>
+<p>The preceding <code>438.5907110388</code> artifacts are retained as:</p>
+<ul>
+<li><code>solutions/copt8-post-descent-438.5907110388.sol</code>,
+in MIPLIB-compatible <code>=obj=</code> format, SHA-256
+<code>e1bed5a9dd958603b797f8c324cdbbd508c9c612ed4c4eb60d9994f4f6eebcf6</code>;</li>
+<li><code>analysis/copt8-post-two-node-assignment.json</code>,
+the shared improved 595-node assignment and exact move trace, SHA-256
+<code>35a3bfeca3331fd3c3f09511c56c5509ddabc9da95944f92386e15e60680e760</code>;</li>
+<li><code>analysis/copt8-post-descent-438.5907110388-validation.json</code>,
+full zero-tolerance Decimal reconstruction;</li>
+<li><code>solutions/copt8-post-descent-438.5907110388.independent-check.log</code>,
+independent repository-wide MPS check;</li>
+<li><code>analysis/copt8-post-descent-archive.json</code>,
+frozen COPT, extraction, reconstruction, exact-search, hash and evidence record.</li>
+</ul>
+<p>The earlier <code>529.9611973238</code>, <code>465.1832684642</code>, <code>459.0072494478</code>,
+<code>438.5907110388</code>, <code>403.4107959378</code>, and <code>383.6229250390</code> solutions
+remain under their original names as intermediate history.</p>
+<p>The independent result is:</p>
+<pre><code class="language-text">objective=382.0606208032
+rows=118975 exact_row_violations=0 row_violations_above_0=0 max_row_violation=0
+bound_violations_above_0=0 exact_integrality_violations=0
+</code></pre>
+<p>All twelve district populations lie in <code>[696025, 769290]</code>, and all twelve
+selected subgraphs are connected.</p>
+<h3 id="gurobi-13-read-only-structure-audit">Gurobi 13 read-only structure audit</h3>
+<p>The original MPS was first read on <code>research host</code> with Gurobi 13.0.1. The run did
+not call <code>optimize()</code> or <code>presolve()</code>; the complete snapshot is
+<code>analysis/nj2-gurobi13-structure.json</code>
+and the reader is
+<code>../nj1/experiments/gurobi13_structure.py</code>.</p>
+<p>Gurobi read:</p>
+<ul>
+<li>85,224 variables, 118,975 linear rows, and 364,332 nonzeros;</li>
+<li>70,944 continuous variables and 14,280 integral <code>[0,1]</code> variables;</li>
+<li>52,056 <code>&lt;=</code>, 7,747 equality, and 59,172 <code>&gt;=</code> rows;</li>
+<li>18,888 positive nonzero objective coefficients;</li>
+<li>the same 607 unit-coefficient partitioning rows as <code>nj1</code>;</li>
+<li>no quadratic, SOS, or general constraints;</li>
+<li>Gurobi fingerprint <code>349748728</code>.</li>
+</ul>
+<h3 id="exact-relationship-to-nj1">Exact relationship to nj1</h3>
+<p><code>analysis/nj1-nj2-projection.json</code> and
+<code>experiments/nj1_nj2_projection.py</code>
+exhaustively compare the two anonymous MPS files:</p>
+<ul>
+<li>the first 97,579 algebraic rows are coefficient-for-coefficient identical
+after shifting the two binary column families by 7,140;</li>
+<li>bounds, objective coefficients, and integrality agree on all 78,084 common
+variables;</li>
+<li><code>nj2</code> adds 7,140 continuous <code>q</code> columns and 21,396 rows, all matching three
+audited monotonic/root templates;</li>
+<li>those rows require the chosen connectivity root to be the minimum-index
+selected unit in its district.</li>
+</ul>
+<p>The constructive solver chooses the minimum selected index as every root and
+sets the <code>q</code> chain exactly, so the <code>nj1</code> assignment lifts directly to <code>nj2</code>.
+The full original-MPS validation above is stronger than relying on this
+interpretation alone.</p>
+<h3 id="method-and-background">Method and background</h3>
+<p>The shared constructive method is documented in
+<a href="../nj1/#source"><code>../nj1/README.md</code></a>. It recursively cuts population-balanced
+descendant subtrees from randomized DFS spanning trees, then reconstructs the
+original boundary, root, and population-flow variables. The best of 200
+deterministic restarts was <code>529.9611973238</code> at restart 163. Deterministic exact
+steepest descent over all feasible connected one-node boundary moves then
+applied 27 moves and improved it by <code>64.7779288596</code> to <code>465.1832684642</code>.
+Exact steepest descent over the union of one-node transfers, cross-district
+two-point exchanges, and connected adjacent-pair transfers applied five more
+moves and improved it to <code>459.0072494478</code>. A terminal exhaustive pass found no
+improvement among 114 feasible one-node transfers, 325 exchanges, and 155
+adjacent-pair transfers.</p>
+<p>A subsequent 1,800-second COPT 8.0.4 warm-start run found a different integer
+assignment. Its raw point reported <code>458.9242116973</code>, but the archived zero-
+tolerance check records nine row residuals up to <code>2.77e-11</code> and one assignment
+entry <code>1.1e-16</code> away from an integer, so the raw file is not claimed as strict.
+<code>experiments/extract_copt_assignment.py</code>
+rounds only that entry within an explicit <code>1e-9</code> tolerance. Deterministic exact
+lifting removes one redundant boundary variable and gives <code>458.9185121516</code>.
+One exact single-node move then reaches <code>458.5271075712</code>; the joint neighborhood
+applies three exchanges and four further single-node moves to reach
+<code>438.5907110388</code>.</p>
+<p>The terminal exact scan finds no improvement among 127 feasible one-node
+transfers, 375 exchanges, and 173 adjacent-pair transfers. A second replay is
+byte-identical. The total improvement from the original 529.9611973238
+construction is <code>91.3704862850</code> (17.24098%). This is local, not global,
+optimality; the COPT numerical bound is not promoted to a strict lower bound.</p>
+<p>The subsequent deterministic large-neighborhood search shared with <code>nj1</code>
+adds connected three-node transfers, connected two-for-one exchanges, and
+three-district one-node cycles. At each local minimum it evaluates feasible
+compound kicks and performs an exact one/two-node descent from every retained
+kick. Its 46-step exact chain, including deliberate worsening moves used to
+cross local basins, improves the objective through</p>
+<pre><code class="language-text">438.5907110388 -&gt; 434.5476868456 -&gt; 430.9422863344
+-&gt; 422.6463512340 -&gt; 410.5559967264 -&gt; 403.4107959378.
+</code></pre>
+<p>The final exhaustive round checked all 2,322 feasible compound kicks and fully
+descended each: none improved <code>403.4107959378</code>. The complete method, exact chain,
+compressed terminal outcomes, independent verifier and precise evidence boundary
+are documented in the
+<a href="../nj1/#larger-connected-neighborhood-search-403-stage"><code>nj1</code> large-neighborhood section</a>
+and shared archive (<code>../nj1/analysis/large-neighborhood-403.4107959378-archive.json</code>).
+This remains a neighborhood result, not a global lower bound.</p>
+<p>District-pair spanning-tree recombination next applies 11 exact accepted
+repartitions and improves <code>403.4107959378</code> to the historical strict incumbent
+<code>383.6229250390</code>. An exhaustive compound-kick round from that assignment then
+finds the current <code>382.0606208032</code>: its best path consists of one deliberately
+worsening connected-triple transfer followed by six exact one/two-node descent
+moves. At the current assignment a new large scan admits 2,133 exactly feasible
+compound kicks; fully descending all of them gives 1,950 equal and 183 worse
+outcomes, with no improvement. Three seeded pair scans also find no improving
+tree cut among 231,000 trees.</p>
+<p>More strongly,
+<code>../nj3/experiments/exact_district_pair_copt.py</code>
+optimizes an arbitrary connected repartition of each current adjacent district
+pair's entire node union with all other districts fixed. COPT 8 computationally
+closed all 21 of 21 adjacent pairs and reported the incumbent pair cut optimal,
+with zero delta, no timeout, and no unproved pair. This is a solver-backed
+computational certificate of complete two-district-repartition local optimality
+for the current adjacent pairs, not a separately formalized proof checker,
+global optimality result, or full-instance lower bound. The exact paths, full
+compressed outcomes, proof
+manifest, hashes, and evidence boundaries are documented in the
+<a href="../nj1/#district-pair-recombination-and-compound-continuation"><code>nj1</code> continuation section</a>
+and
+<code>shared continuation archive</code> (<code>../nj1/analysis/continuation-403-to-382.0606208032-archive.json</code>).</p>
+<p>The same assignment was also tested in every connected three- and
+four-district union of its current district-adjacency graph. COPT 8 closed all
+39 anchor-fixed triples and all 67 anchor-fixed quads with exact objective
+delta zero; one quad needed a longer retry. The archived
+<code>triple</code> (<code>../nj3/analysis/exact-triple-copt8-from382/</code>) and
+<code>quad</code> (<code>../nj3/analysis/exact-quad-copt8-from382/</code>) evidence fixes one current
+anchor per district, so it is local computational evidence rather than a
+global lower bound or a proof against repartitions that merge anchors.</p>
+<p>A new 1,800-second, 16-thread COPT 8.0.4 full-MPS run warm-started from the
+current <code>382.0606208032</code> witness and found no improvement. It stopped at the
+time limit after one node with numerical best bound
+<code>4.440892098500626e-16</code>; the shared
+<code>full-model archive</code> (<code>../nj3/analysis/copt8-full-model-from382/</code>) preserves the
+result and log. This numerical bound is not a strict certificate.</p>
+<p>The earlier COPT result, raw point, and log that seeded the <code>438.5907110388</code>
+stage are
+<code>analysis/copt8-warmstart-1800s-result.json</code>,
+<code>solutions/copt8-warmstart-1800s.raw.sol</code>,
+and <code>logs/copt8-warmstart-1800s.log</code>.
+A second 1,800-second, 32-thread follow-up warm-started at the preceding strict
+<code>438.5907110388</code> solution and found no improvement.  It processed one node and
+again ended with a near-zero numerical bound.  The compact
+<code>result</code> (<code>analysis/copt8-followup-438-1800s-result.json</code>) and
+<code>log</code> (<code>logs/copt8-followup-438-1800s.log</code>) are archived; this run adds no
+strict lower-bound information.</p>
+<p>Authoritative sources:</p>
+<ul>
+<li>MIPLIB page and decomposition:
+<a href="https://miplib.zib.de/instance_details_nj2.html">https://miplib.zib.de/instance_details_nj2.html</a> and
+<a href="https://miplib.zib.de/WebData/decomps_orig/nj2.dec">https://miplib.zib.de/WebData/decomps_orig/nj2.dec</a>;</li>
+<li>Validi and Buchanan (2022),
+<a href="https://doi.org/10.1007/s12532-022-00221-5">https://doi.org/10.1007/s12532-022-00221-5</a>, which explicitly discusses the
+unresolved <code>nj1</code>--<code>nj3</code> family and relevant cut/flow/symmetry techniques.</li>
+</ul>
+<p>Exact hashes are in <code>input/SHA256SUMS</code>. The archived
+<code>nj2.mps.gz</code> SHA-256 is
+<code>621fc2f4cc94c0a7188fe243fcdd5782add75ea06fcdf3efaa2e5f922f4fad06</code>.</p>
+<h3 id="reproduce">Reproduce</h3>
+<pre><code class="language-bash">python instances/nj2/experiments/nj1_nj2_projection.py \
+  instances/nj1/input/nj1.mps.gz \
+  instances/nj2/input/nj2.mps.gz \
+  instances/nj2/analysis/nj1-nj2-projection.json
+
+python instances/nj2/experiments/extract_copt_assignment.py \
+  instances/nj2/solutions/copt8-warmstart-1800s.raw.sol \
+  instances/nj2/analysis/copt8-warmstart-1800s-assignment.json
+
+python instances/nj1/experiments/connected_boundary_steepest_descent.py \
+  instances/nj1/input/nj1.mps.gz \
+  instances/nj2/analysis/copt8-warmstart-1800s-assignment.json \
+  instances/nj2/analysis/copt8-post-one-node-assignment.json
+
+python instances/nj1/experiments/connected_two_node_steepest_descent.py \
+  instances/nj1/input/nj1.mps.gz \
+  instances/nj2/analysis/copt8-post-one-node-assignment.json \
+  instances/nj2/analysis/copt8-post-two-node-assignment.json
+
+# Rebuild the historical 438.5907110388 stage.
+python instances/nj1/experiments/build_and_check_nj_solution.py \
+  instances/nj2/input/nj2.mps.gz \
+  instances/nj2/analysis/copt8-post-two-node-assignment.json \
+  instances/nj2/solutions/copt8-post-descent-438.5907110388.sol \
+  instances/nj2/analysis/copt8-post-descent-438.5907110388-validation.json
+
+python common/exact_mps_solution_check.py \
+  instances/nj2/input/nj2.mps.gz \
+  instances/nj2/solutions/copt8-post-descent-438.5907110388.sol \
+  --tolerance 0
+
+# Rebuild and independently check the current strict incumbent.
+python instances/nj1/experiments/build_and_check_nj_solution.py \
+  instances/nj2/input/nj2.mps.gz \
+  instances/nj1/analysis/final-assignment-382.0606208032.json \
+  instances/nj2/solutions/compound-kick-382.0606208032.sol \
+  instances/nj2/analysis/compound-kick-382.0606208032-validation.json
+
+python common/exact_mps_solution_check.py \
+  instances/nj2/input/nj2.mps.gz \
+  instances/nj2/solutions/compound-kick-382.0606208032.sol \
+  --tolerance 0
+</code></pre>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

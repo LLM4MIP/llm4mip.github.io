@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>a2864-99blp | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="a2864-99blp-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>a2864-99blp</h1><span class="badge optimal">Optimal</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Optimal</li>
+<li>Primal bound: -257</li>
+<li>Dual bound: -257</li>
+<li>Normalized gap: 0</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: -257</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: -282.960474</li>
+<li>Dual difference (result minus baseline): 25.960474</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Optimal, exact geometry crosswalk + published theorem; theorem computation not replayed locally</p>
+<p><strong>Source credit.</strong> LLM4MIP checked <a href="https://miplib.zib.de/downloads/solutions/a2864-99blp/1/a2864-99blp.sol.gz">the solution found during MIPLIB 2017 selection</a> of value −257. The matching lower bound follows from <a href="https://arxiv.org/abs/1711.06624">the theorem of Heinlein, Honold, Kiermaier, Kurz, and Wassermann</a> and the exact mapping to the MIPLIB model.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: -257 published theorem</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="verification-scope">Verification scope</h3>
+<p>Heinlein et al. proved that the maximum code size is 257. This gives a lower bound of −257 for the MIPLIB minimization model. The project checked the incidence correspondence in the original MPS and verified a feasible witness of objective −257.</p>
+<p><a href="https://arxiv.org/abs/1711.06624">Heinlein et al., Theorem 1</a></p>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>verify_geometry.py</code></td>
+<td><a href="../../references/a2864-99blp/verify_geometry.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="a2864-99blp-experiment-archive">a2864-99blp experiment archive</h3>
+<p>2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations. Reviewed lower bound: <strong>-257</strong>. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.</p>
+<h3 id="exact-geometry-crosswalk-and-theorem-transfer-result-2026-09-05">Exact geometry crosswalk and theorem-transfer result (2026-09-05)</h3>
+<p><strong>Global conclusion: the optimum is -257.</strong></p>
+<p>The official objective <strong>-257</strong> solution is exactly feasible. A new
+dependency-free streaming verifier reconstructs every MPS row and column as
+the incidence structure of four-dimensional subspaces of <code>GF(2)^8</code>, checking
+all 20,078,717 matrix entries.</p>
+<p>Accepting the published computational theorem <code>A_2(8,6;4)=257</code>, this exact
+crosswalk proves the MPS optimum is -257. The theorem's classification and
+LP/MILP computation were not replayed locally, so this is a
+<strong>literature-dependent theorem transfer</strong>, not a self-contained local
+lower-bound certificate.</p>
+<ul>
+<li>Compressed MPS SHA-256: <code>FC6534E01C67DCAB16D9FD83EAA93C8431AD9783F9039280D2F1A9FB07EE4E4A</code></li>
+<li>Official compressed solution SHA-256: <code>E55FED5C29C2C87229C180AAED36912557D3477A995395D5837F4257F818C58F</code></li>
+<li>Exact verifier: <code>scripts/verify_geometry.py</code></li>
+<li>Detailed report: <code>reports/geometry-theorem-transfer.md</code></li>
+<li>Machine-readable audit: <code>artifacts/exact-geometry-audit.json</code></li>
+</ul>
+<p>The controlled framework run documented below predates this crosswalk and is
+retained unchanged as experiment history.</p>
+<blockquote>
+<p><strong>Post-run audit correction (2026-09-04):</strong> the official public solution with
+objective <strong>-257</strong> was downloaded and independently checked against all
+22,117 original rows, bounds, and integrality conditions with zero violations.
+Therefore the run-produced value -72 is not the best known or best verified
+primal bound. The controller report below is retained as an immutable account
+of what that run itself found; its statement that the public target was -72 is
+incorrect. No optimality proof was obtained.</p>
+</blockquote>
+<h3 id="archived-framework-result-at-a-glance">Archived framework result at a glance</h3>
+<p>This controlled experiment ended with a <strong>partial feasible result</strong>:</p>
+<ul>
+<li>objective sense: minimization;</li>
+<li>best verified primal bound: <strong>-72</strong>;</li>
+<li>best solver-reported dual bound: <strong>-13841</strong>;</li>
+<li>controller common relative gap: <strong>191.2361111111</strong> (19,123.6111%);</li>
+<li>feasibility check: exact-decimal model evaluation at tolerance <code>1e-9</code>;</li>
+<li>optimality proved: <strong>no</strong>;</li>
+<li>infeasibility proved: <strong>no</strong>.</li>
+</ul>
+<p>The sourced public primal target was -72, so the experiment matched but did not improve it. It did not improve a sourced public dual bound, did not improve either short internal baseline bound, and did not reduce the internal gap. The -13841 value is a solver search bound, not an independently certified dual result.</p>
+<h3 id="instance">Instance</h3>
+<p><code>a2864-99blp</code> is a 200,787-variable pure binary set-packing model with 22,117 rows, including 22,100 inequalities and 17 equalities. All objective coefficients are -1 and all matrix coefficients are unit coefficients. It represents a finite-projective-geometry subspace-selection problem related to partial plane spreads in <code>PG(7,2)</code>.</p>
+<h3 id="experiment-design">Experiment design</h3>
+<p>Short generic Gurobi and COPT runs established an internal baseline of primal -72 and dual -13841. Five custom Python runs then tested structure-specific constructive packing, revised or enlarged neighborhoods, and proof/dual-oriented ideas. Two custom methods reproduced and verified the -72 incumbent; no custom method improved either bound. A proof-oriented run did not yield an independently checkable certificate, and an unsupported route was recorded honestly rather than interpreted as a mathematical result.</p>
+<p>Direct solver time was <strong>240.749638 s</strong> (42.42% of recorded experimental compute). Custom algorithm time was <strong>326.738679 s</strong> (57.58%). There were five distinct custom runs, three with ledger status <code>success</code>; the longest successful/scaled custom run lasted <strong>108.989013 s</strong>. The algorithm-first gates were met: multiple distinct methods, a scaled successful run, majority custom compute, and a successful run targeting proof or a valid dual bound. Meeting those execution gates does not mean the proof goal was achieved.</p>
+<p>Both direct solvers terminated by time limit. A time limit is neither optimality nor infeasibility. Solver acceptance and the controller's tolerance verification are reported separately.</p>
+<h3 id="reproducibility">Reproducibility</h3>
+<p>The controller managed time limits, threads, logs, and solution verification. Custom code ran CPU-only in a network-disabled bubblewrap sandbox with read-only model/tool inputs and controller-enforced time, memory, file-size, and thread limits. No explicit nondefault random seed, exact host specification, or solver version string appears in the compressed archival summaries; these details are not invented. Configured trusted capabilities included CaDiCaL and DRAT-trim, but no checked certificate resulted.</p>
+<p>See:</p>
+<ul>
+<li><code>final_report.md</code> for the narrative report, comparisons, compute accounting, failure analysis, and recommendation;</li>
+<li><code>background.md</code> for primary-source and structural research;</li>
+<li><code>strategy.md</code> and <code>method_selection.md</code> for algorithm design and pivots;</li>
+<li><code>experiments.md</code> for the controller-generated run table;</li>
+<li><code>experiments.json</code> for the machine-readable experiment ledger; and</li>
+<li><code>result.json</code> for the authoritative final result.</li>
+</ul>
+<p>Controller-managed JSON and ledger files must not be edited manually.</p>
+<h3 id="recommended-continuation">Recommended continuation</h3>
+<p>The next study should emphasize globally valid bound strengthening: symmetry-reduced projective-geometry counting/cover inequalities, independently validated before use. A complementary cardinality-73 pseudo-Boolean encoding is worthwhile only if it preserves all equalities exactly and produces a proof trace that is independently accepted by DRAT-trim. For primal work, use larger orbit-aware exchange neighborhoods with exact row-load/equality repair rather than repeating another short generic MIP run.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

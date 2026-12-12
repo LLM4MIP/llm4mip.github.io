@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>supportcase30 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="supportcase30-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>supportcase30</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: no feasible point; best partial 987/1,024</li>
+<li>Dual bound: 37 covering rows remain</li>
+<li>Normalized gap: Not applicable</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: No finite bound</li>
+<li>Primal difference (baseline minus result): Not applicable</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 0</li>
+<li>Dual difference (result minus baseline): Not applicable</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Global feasibility open</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 37 covering rows remain</li>
+<li>Primal comparison: No finite primal archived</li>
+<li>Dual comparison: No final dual archived</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>analyze_structure.py</code></td>
+<td><a href="../../references/supportcase30/analyze_structure.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>make_local_branch_lp.py</code></td>
+<td><a href="../../references/supportcase30/make_local_branch_lp.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>supportcase30_search.py</code></td>
+<td><a href="../../references/supportcase30/supportcase30_search.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="supportcase30"><code>supportcase30</code></h3>
+<h3 id="result">Result</h3>
+<p>No globally feasible solution was found, and global infeasibility was not proved.</p>
+<p>The best independently checked partial solution is <code>artifacts/supportcase30_best_partial.sol</code>. It selects exactly 114 binary variables, satisfies the four required group cardinalities <code>(30, 30, 24, 30)</code>, and covers 987 of the 1,024 covering rows. The remaining 37 uncovered rows make it a near-feasible point, <strong>not</strong> a feasible solution of the original MPS.</p>
+<p>Cold-start Gurobi 13.0.1 and COPT 8.0.4 feasibility runs both found zero feasible points in 15 minutes. A maximum-coverage reformulation, NoRel search, quota-preserving tabu search, and Hamming local branching were then used to quantify and improve the near-feasible points. None closed the global gap: an objective of 1,024 in the maximum-coverage model is equivalent to feasibility of the original instance.</p>
+<h3 id="input-and-structure">Input and structure</h3>
+<ul>
+<li>Compressed MPS SHA-256: <code>8398737D9C65B5C9F7435F4284C09E27218C44A54472229AC46EC5F570DE5D91</code></li>
+<li>Uncompressed MPS SHA-256: <code>1BFDA1A84217A8135D7628F723956D9BB4623B15A285F617033B3C4501BD1E1B</code></li>
+<li>Model: 1,024 binary variables, 1,024 covering rows, four cardinality equalities, and 12,288 nonzeros.</li>
+<li>Every covering row and every variable has covering degree 11.</li>
+<li>The four variable groups contain 256 variables each and require <code>(30, 30, 24, 30)</code> selections.</li>
+<li>Row-to-group profiles are <code>(0,1,9,1)</code>, <code>(1,0,1,9)</code>, <code>(1,9,1,0)</code>, and <code>(9,1,0,1)</code>, each occurring 256 times.</li>
+<li>Row-pair and column-pair covering intersections both have the Q10 radius-one signature: 495,616 pairs intersect in zero positions and 28,160 pairs intersect in two.</li>
+<li>MIPLIB metadata: <a href="https://miplib.zib.de/instance_details_supportcase30.html">instance page</a></li>
+</ul>
+<p>The intersection calculation verifies a structural signature; it is not by itself a complete graph-isomorphism proof.</p>
+<h3 id="experiment-summary">Experiment summary</h3>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th style="text-align:right">CPU threads</th>
+<th style="text-align:right">Limit</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gurobi direct feasibility</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>0 feasible points; 29,032 nodes</td>
+</tr>
+<tr>
+<td>COPT direct feasibility</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>0 feasible points; 19,027 nodes</td>
+</tr>
+<tr>
+<td>Gurobi maximum coverage</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>984/1,024</td>
+</tr>
+<tr>
+<td>Gurobi NoRel maximum coverage</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>985/1,024</td>
+</tr>
+<tr>
+<td>COPT maximum coverage, default</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>969/1,024</td>
+</tr>
+<tr>
+<td>COPT maximum coverage, aggressive heuristics</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>979/1,024</td>
+</tr>
+<tr>
+<td>Gurobi local branch, radius 20 around 984</td>
+<td style="text-align:right">24</td>
+<td style="text-align:right">600 s</td>
+<td>985/1,024; bound 992</td>
+</tr>
+<tr>
+<td>Gurobi local branch, radius 40 around 984</td>
+<td style="text-align:right">24</td>
+<td style="text-align:right">600 s</td>
+<td>986/1,024; bound 1,002</td>
+</tr>
+<tr>
+<td>Gurobi local branch, radius 30 around 986</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">600 s</td>
+<td><strong>987/1,024</strong>; bound 991</td>
+</tr>
+<tr>
+<td>Quota-preserving tabu from 985</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">180 s</td>
+<td>985/1,024</td>
+</tr>
+<tr>
+<td>Quota-preserving tabu from 986</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">180 s</td>
+<td>986/1,024</td>
+</tr>
+</tbody>
+</table></div>
+<p>All <code>research host</code> experiments used the COPT CPU solver only; the GPU was not used. A time-limit result with no feasible point is not an infeasibility certificate, and a local-branching bound applies only to its stated Hamming ball.</p>
+<h3 id="legacy-workspace-sync">Legacy workspace sync</h3>
+<p>The earlier <code>miplib/miplib</code> workspace was audited on 2026-09-02.  Its
+uncompressed MPS is byte-identical to this directory's compressed input after
+decompression, and its maximum-coverage LP and MIP start are byte-identical to
+the archived artifacts here.  Its three-minute Gurobi log is already preserved
+as <code>gurobi_mac_maxcover_3min.log</code> with private license data redacted.  The
+remaining legacy smoke runs and 979-row partial point are superseded by the
+longer runs and independently checked 987-row point in this study, so they were
+not duplicated.</p>
+<p>The scripts read the checked-in <code>.mps.gz</code> directly. For example:</p>
+<pre><code class="language-powershell">python .\instances\supportcase30\scripts\analyze_structure.py .\instances\supportcase30\input\supportcase30.mps.gz
+python .\instances\supportcase30\scripts\supportcase30_search.py .\instances\supportcase30\input\supportcase30.mps.gz --input-sol .\instances\supportcase30\artifacts\supportcase30_best_partial.sol --output checked.sol
+</code></pre>
+<p>See the full study (<code>reports/supportcase30-study.md</code>), exact structure checker (<code>scripts/analyze_structure.py</code>), quota-preserving search (<code>scripts/supportcase30_search.py</code>), and local-branch generator (<code>scripts/make_local_branch_lp.py</code>).</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

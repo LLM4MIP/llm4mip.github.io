@@ -1,6 +1,6 @@
 # a2864-99blp experiment archive
 
-2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations (`../../docs/dual-bound-audit-2026-09-14/cases/a2864-99blp.zh.md`). Reviewed lower bound: **-257**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
+2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations. Reviewed lower bound: **-257**. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.
 
 ## Exact geometry crosswalk and theorem-transfer result (2026-09-05)
 

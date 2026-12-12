@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lr1dr12vc10v70b-t360 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="lr1dr12vc10v70b-t360-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>lr1dr12vc10v70b-t360</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 999429.32494537874570974</li>
+<li>Dual bound: 985808.9916935659</li>
+<li>Normalized gap: 0.0136281104745022667785573974263926799561840064</li>
+<li>Primal improvement vs MIPLIB v36: True</li>
+<li>MIPLIB v36 primal: 1000790.979722782</li>
+<li>Primal difference (baseline minus result): 1361.65477740325429026</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 984474.155</li>
+<li>Dual difference (result minus baseline): 1334.8366935659</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Not established; numerical global bound and independently exact count-split bound are separate</p>
+<ul>
+<li>Primal validation: Exact rational original-MPS feasibility, zero residual</li>
+<li>Dual validation: See separately reported numerical and independent exact bounds</li>
+<li>Primal comparison: Attributed improvement</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>verify.py</code></td>
+<td><a href="../../references/lr1dr12vc10v70b-t360/verify.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<p>Strict feasible objective <strong>999429.32494537874570974</strong>, improved by <strong>1361.65477740292100017</strong> from the independently checked baseline. The instance remains <strong>open</strong>. The numerical global lower bound is <strong>985808.9916935659</strong>; the independently exact lower bound is approximately <strong>985662.423026476</strong>. The numerical gap is <strong>1.362811%</strong>.</p>
+<p>The exact primal is <code>49971466247268937285487/50000000000000000</code>. The strongest exact lower bound is <code>246415605756619018977312544620007139149/250000000000000000000000000000000</code> and comes from exhaustive integer count splitting. These values, hashes, baseline and separate numerical/exact gap definitions are in the result record (<code>reports/result-20261005.json</code>). No objective-lattice rounding or optimality claim is made.</p>
+<p>Primal research continued throughout the two-hour search window, combining time-window and route neighborhoods with continuous inventory repair, terminal-service choices and DP-guided changes. Every accepted improvement was returned to the complete original model. The final witness passes exact rational zero-tolerance checks for all 193,525 variables and 56,160 constraints. See the primal summary (<code>reports/primal_summary.json</code>) and validation (<code>reports/primal_validation.json</code>).</p>
+<p>Dual work audited integral inventory recourse, interval mixed-integer rounding cuts, canonical shortage bounds, exact Lagrangian port dynamic programs, and count-based relaxations. A complete two-leaf count split gives the strongest exact certificate. The stronger numerical tree bound remains archived solver evidence and is not promoted to an exact certificate. See the proof chain (<code>reports/proof.md</code>), dual summary (<code>reports/dual_summary.json</code>) and count-split check (<code>reports/exact_count_split_validation.json</code>).</p>
+<p>Run <code>python verify.py --out ../receipt.json</code>. Only the Python standard library is required. Verification checks every published-file hash, the full original point, the sanitized primal member manifest, and all three dual parts; it reassembles the sanitized public dual archive and verifies its SHA-256 before safely extracting and replaying the full mathematical certificate chain. Replay typically takes about four minutes. Use <code>--tmp-dir</code> to choose a temporary workspace with sufficient disk space. No solver or solver license is needed, and the numerical tree is not rerun.</p>
+<ul>
+<li>Original model (<code>input/lr1dr12vc10v70b-t360.mps.gz</code>), provenance (<code>input/provenance.json</code>), and complete solution (<code>solution/best.sol.gz</code>)</li>
+<li>Primal research archive (<code>artifacts/research_primal.zip</code>)</li>
+<li>Dual archive parts: part 1 (<code>artifacts/research_dual.tar.gz.part001</code>), part 2 (<code>artifacts/research_dual.tar.gz.part002</code>), part 3 (<code>artifacts/research_dual.tar.gz.part003</code>)</li>
+<li>Reassembly and replay recipe (<code>reports/dual_replay_recipe.json</code>)</li>
+<li>Publication transformation receipt (<code>reports/archive_transformations.json</code>)</li>
+<li>Package verifier (<code>verify.py</code>)</li>
+</ul>
+<p>The primal publication copy removes five confirmed numeric LicenseID log-banner lines and 28 standalone LicenseID parameter metadata lines; the dual publication copy removes eight standalone LicenseID parameter metadata lines. All models, solutions, mathematical certificates, source code, optimization log lines, and algorithm parameters retain their original bytes. The primal <code>PUBLICATION_TRANSFORMS.json</code> records original/public member hashes and <code>PUBLICATION_FILES.json</code> checks current bytes. The dual <code>PUBLICATION_TRANSFORMS.json</code> records its metadata-only changes, <code>RESEARCH_MANIFEST.json</code> preserves the original manifest, and <code>manifest.json</code> checks the current public bytes. Private original archives remain unchanged. The dual parts reproduce the sanitized public archive whose hash is recorded in the recipe.</p>
+<p>This adaptive research is excluded from frozen MIPLIB-v36/COPT10h benchmark counts (<code>comparison_eligible=false</code>). The research used at most eight physical cores per role including helpers; recorded resource switches, partial CPU/RSS accounting, interruptions and failed routes remain disclosed. Generic methods from another lr1 instance were reused with original-model checks; no historical instance bound was imported. This is an executable rational certificate, not a Lean formalization.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

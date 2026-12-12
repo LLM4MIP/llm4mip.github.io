@@ -2,20 +2,20 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `exact_mps_solution_check.py` | [`common/exact_mps_solution_check.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/common/exact_mps_solution_check.py) (access required) |
-| `export_copt_lp_dual.py` | [`MIPLIB2017/instances/ns2122698/experiments/export_copt_lp_dual.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ns2122698/experiments/export_copt_lp_dual.py) (access required) |
-| `gurobi_structure_read.py` | [`MIPLIB2017/instances/ns2122698/experiments/gurobi_structure_read.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ns2122698/experiments/gurobi_structure_read.py) (access required) |
-| `integer_group_graph.py` | [`MIPLIB2017/instances/ns2122698/experiments/integer_group_graph.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ns2122698/experiments/integer_group_graph.py) (access required) |
-| `launch_altman_parallel.sh` | [`MIPLIB2017/instances/ns2122698/experiments/launch_altman_parallel.sh`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ns2122698/experiments/launch_altman_parallel.sh) (access required) |
-| `ns_block_forensics.py` | [`MIPLIB2017/instances/ns2122698/experiments/ns_block_forensics.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ns2122698/experiments/ns_block_forensics.py) (access required) |
-| `rationalize_incumbent.py` | [`MIPLIB2017/instances/ns2122698/experiments/rationalize_incumbent.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ns2122698/experiments/rationalize_incumbent.py) (access required) |
-| `run_copt_search.py` | [`MIPLIB2017/instances/ns2122698/experiments/run_copt_search.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ns2122698/experiments/run_copt_search.py) (access required) |
-| `verify_exact_lp_dual.py` | [`MIPLIB2017/instances/ns2122698/experiments/verify_exact_lp_dual.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ns2122698/experiments/verify_exact_lp_dual.py) (access required) |
+| `exact_mps_solution_check.py` | [View code](https://llm4mip.github.io/instances/references/common/exact_mps_solution_check.py) |
+| `export_copt_lp_dual.py` | [View code](https://llm4mip.github.io/instances/references/ns2122698/export_copt_lp_dual.py) |
+| `gurobi_structure_read.py` | [View code](https://llm4mip.github.io/instances/references/ns2122698/gurobi_structure_read.py) |
+| `integer_group_graph.py` | [View code](https://llm4mip.github.io/instances/references/ns2122698/integer_group_graph.py) |
+| `launch_parallel.sh` | [View code](https://llm4mip.github.io/instances/references/ns2122698/launch_parallel.sh) |
+| `ns_block_forensics.py` | [View code](https://llm4mip.github.io/instances/references/ns2122698/ns_block_forensics.py) |
+| `rationalize_incumbent.py` | [View code](https://llm4mip.github.io/instances/references/ns2122698/rationalize_incumbent.py) |
+| `run_copt_search.py` | [View code](https://llm4mip.github.io/instances/references/ns2122698/run_copt_search.py) |
+| `verify_exact_lp_dual.py` | [View code](https://llm4mip.github.io/instances/references/ns2122698/verify_exact_lp_dual.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/ns2122698/README.md) (access required).
+[Instance research record](source.md)

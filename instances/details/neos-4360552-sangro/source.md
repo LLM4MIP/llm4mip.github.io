@@ -59,8 +59,7 @@ python scripts/compressed_active_layers_cpsat.py \
 ```
 
 The CP-SAT run is an exact integer exhaustive computation but does not emit a
-standalone LRAT/DRAT proof trace.  The full Chinese derivation and provenance
-are in `report.zh.md`.
+standalone LRAT/DRAT proof trace.
 
 ## Key SHA-256 values
 

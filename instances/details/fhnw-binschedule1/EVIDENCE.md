@@ -2,13 +2,13 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `derive_interval_core.py` | [`MIPLIB2017/instances/fhnw-binschedule1/scripts/derive_interval_core.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/fhnw-binschedule1/scripts/derive_interval_core.py) (access required) |
-| `verify_interval_certificate.py` | [`MIPLIB2017/instances/fhnw-binschedule1/scripts/verify_interval_certificate.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/fhnw-binschedule1/scripts/verify_interval_certificate.py) (access required) |
+| `derive_interval_core.py` | [View code](https://llm4mip.github.io/instances/references/fhnw-binschedule1/derive_interval_core.py) |
+| `verify_interval_certificate.py` | [View code](https://llm4mip.github.io/instances/references/fhnw-binschedule1/verify_interval_certificate.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/fhnw-binschedule1/README.md) (access required).
+[Instance research record](source.md)

@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>polygonpack5-15 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="polygonpack5-15-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>polygonpack5-15</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#record">Reproduction notes</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: -55,494,687.647606651289167114364938... (strict repair)</li>
+<li>Dual bound: no new global lower bound</li>
+<li>Normalized gap: Not applicable</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: -55494687.6476085</li>
+<li>Primal difference (baseline minus result): Not applicable</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: -66029891.1</li>
+<li>Dual difference (result minus baseline): Not applicable</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Improves the only audited official literal-zero solution but not the MIPLIB tolerance headline; global optimum open</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: no new global lower bound</li>
+<li>Primal comparison: No finite primal archived</li>
+<li>Dual comparison: No final dual archived</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>exact_mps_solution_check.py</code></td>
+<td><a href="../../references/common/exact_mps_solution_check.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>recover_geometry_xml.py</code></td>
+<td><a href="../../references/polygonpack5-15/recover_geometry_xml.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>screen_object_subsets15.py</code></td>
+<td><a href="../../references/polygonpack5-15/screen_object_subsets15.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#record">Reproduction notes</a></p>
+</section>
+<section id="record" aria-labelledby="record-title">
+<div class="reader-heading"><h2 id="record-title">Reproduction notes</h2>
+<a href="record.md" download>Download Markdown</a></div>
+<h3 id="current-repository-commands-polygonpack5-15">Current repository commands: polygonpack5-15</h3>
+<blockquote>
+<p>These instructions refer to the original research archive. The <a href="#evidence">public evidence notes</a> list the available scripts. Reproduction may also require separate inputs, solver installations and historical artifacts.</p>
+</blockquote>
+<p>Run these commands from the repository root. They use the current <code>MIPLIB2017/instances/</code> layout. The archive retains the original <code>README.md</code> and <code>SHA256SUMS</code>. The commands below update paths only and retain the original model, solution, parameters and verification scope.</p>
+<pre><code class="language-bash">python common/exact_mps_solution_check.py \
+  MIPLIB2017/instances/polygonpack5-15/input/polygonpack5-15.mps.gz \
+  MIPLIB2017/instances/polygonpack5-15/solutions/polygonpack5-15-strict.sol \
+  --tolerance 0
+
+for revision in 1 2 3 4 5 6 7; do
+  python common/exact_mps_solution_check.py \
+    MIPLIB2017/instances/polygonpack5-15/input/polygonpack5-15.mps.gz \
+    MIPLIB2017/instances/polygonpack5-15/input/polygonpack5-15-public-${revision}.sol.gz \
+    --tolerance 0
+done
+
+python MIPLIB2017/instances/polygonpack5-15/experiments/recover_geometry_xml.py \
+  MIPLIB2017/instances/polygonpack5-15/input/polygonpack5-15.mps.gz \
+  MIPLIB2017/instances/polygonpack5-15/analysis/reproduced-geometry-and-solution-audit.json \
+  --solution MIPLIB2017/instances/polygonpack5-15/solutions/polygonpack5-15-strict.sol \
+  --active-limit 1e-8
+
+python MIPLIB2017/instances/polygonpack5-15/experiments/screen_object_subsets15.py \
+  MIPLIB2017/instances/polygonpack5-15/input/polygonpack5-15.mps.gz \
+  -55494687.647606651289167114364937742743466392774487603790135450562431565816687970 \
+  MIPLIB2017/instances/polygonpack5-15/analysis/reproduced-objective-layer-screen.json
+
+(cd MIPLIB2017/instances/polygonpack5-15 &amp;&amp; sha256sum -c SHA256SUMS)
+</code></pre>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="polygonpack5-15-zero-tolerance-geometry-audit-and-a-strictly-feasible-solution">polygonpack5-15: zero-tolerance geometry audit and a strictly feasible solution</h3>
+<h3 id="current-conclusion">Current conclusion</h3>
+<p>This directory claims neither global optimality nor a new strict global lower bound.
+As of 2026-09-08, the <a href="https://miplib.zib.de/instance_details_polygonpack5-15.html">MIPLIB instance page</a>
+still marked the instance <code>open</code> and displayed the headline
+<code>-55494687.6476085*</code>.</p>
+<p>The study obtained a solution that is <strong>Decimal-zero feasible on the original MPS</strong>:</p>
+<pre><code class="language-text">-55494687.647606651289167114364937742743466392774487603790135450562431565816687970
+</code></pre>
+<p>An 80-digit <code>Decimal</code> replay of all 163,429 original constraints,
+all variable bounds and all integer variables found zero violations.
+The strict solution is <code>solutions/polygonpack5-15-strict.sol</code>;
+the verification output is <code>solutions/strict-candidate.validation.log</code>.</p>
+<p>This is a minimization model. The strict point is <strong>worse</strong> than the tolerance headline by
+<code>0.000001848710832885635062257256533607225512396209864549437568434183312030</code>,
+so it is not a headline incumbent improvement.
+Among seven public revisions, only revision 3 is Decimal-zero feasible,
+with objective <code>-54836088.62253</code>.
+The new strict point improves that sole official strict baseline by
+<code>658599.025076651289167114364937742743466392774487603790135450562431565816687970</code>.
+It can therefore be described as a new strict incumbent relative to the audited
+official strict point, but not as a MIPLIB headline improvement or an optimum.</p>
+<h3 id="background">Background</h3>
+<p>MIPLIB describes the problem as selecting a maximum-area subset of 15 possibly
+nonconvex polygons and packing them without overlap inside a given rectangle.
+Each polygon can be rotated by 0, 90, 180 or 270 degrees.
+The polygons have no fully enclosed holes, but can have concave “bays”.
+The official page gives no bibliography.</p>
+<p>Italian row names in the original MPS reveal the submitted formulation:</p>
+<ul>
+<li><code>contenimento</code>: containment within the container;</li>
+<li><code>vincoli_di_scelta_della_slice</code>: selecting a no-fit slice for an object pair and rotation pair;</li>
+<li><code>vincoli_di_non_sovrapposizione</code>: linear nonoverlap halfspaces activated by the selected slice.</li>
+</ul>
+<p>This matches piecewise no-fit-polygon MIP modeling.
+<a href="https://arxiv.org/abs/2206.00032">Lastra-Díaz and Ortuño's vertical-slice NFP paper</a>
+provides methodological context; it is not asserted to be this instance's source.
+The original polygon vertices were unavailable.
+“Geometry recovery” here therefore means exactly recovering the submitted decimal MPS,
+not independently checking collisions in unknown geometric data predating the MPS.</p>
+<h3 id="required-read-only-gurobi-structure-check">Required read-only Gurobi structure check</h3>
+<p>Gurobi 13.0.1 first read the original compressed MPS on <code>research host</code>
+without invoking <code>presolve()</code> or <code>optimize()</code>. The complete records are
+<code>analysis/gurobi-13.0.1-structure.json</code>
+and <code>logs/gurobi-13.0.1-structure.log</code>.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Property</th>
+<th style="text-align:right">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Variables</td>
+<td style="text-align:right">48,163</td>
+</tr>
+<tr>
+<td>Constraints</td>
+<td style="text-align:right">163,429</td>
+</tr>
+<tr>
+<td>Nonzeros</td>
+<td style="text-align:right">804,740</td>
+</tr>
+<tr>
+<td>Continuous variables</td>
+<td style="text-align:right">30</td>
+</tr>
+<tr>
+<td><code>0..1</code> Integer variables</td>
+<td style="text-align:right">48,133</td>
+</tr>
+<tr>
+<td>Nonzero objective columns</td>
+<td style="text-align:right">90: 60 negative coefficients, 30 positive coefficients</td>
+</tr>
+<tr>
+<td>Absolute nonzero matrix-coefficient range</td>
+<td style="text-align:right"><code>1e-5</code> to <code>44681.07324</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original model also has two empty, trivially satisfied rows with <code>-Infinity</code> RHS.
+The strict check retains the total of 163,429 rows without counting those trivial rows as violations.
+The compressed MPS SHA-256 is
+<code>b17ab6bd54ec97a9f6d8ae89b22d6890a5a9ae4a6260ad5a8974974796156f12</code>.
+The input file is <code>input/polygonpack5-15.mps.gz</code>.</p>
+<h3 id="exact-block-structure-recovered-from-the-mps">Exact block structure recovered from the MPS</h3>
+<p><code>analysis/exact-geometry-structure.json</code>
+is generated directly from the finite-decimal MPS literals.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Role</th>
+<th style="text-align:right">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Object-coordinate variables</td>
+<td style="text-align:right">30, representing 15 pairs of <code>(x_i,y_i)</code></td>
+</tr>
+<tr>
+<td>presence/orientation variables</td>
+<td style="text-align:right">60, representing <code>15 × 4</code></td>
+</tr>
+<tr>
+<td>no-fit slice binary variables</td>
+<td style="text-align:right">48,073</td>
+</tr>
+<tr>
+<td>containment rows</td>
+<td style="text-align:right">60</td>
+</tr>
+<tr>
+<td>orientation-cardinality rows</td>
+<td style="text-align:right">30</td>
+</tr>
+<tr>
+<td>slice-choice rows</td>
+<td style="text-align:right">1,680</td>
+</tr>
+<tr>
+<td>no-fit halfspace rows</td>
+<td style="text-align:right">161,659</td>
+</tr>
+</tbody>
+</table></div>
+<p>The 1,680 choice blocks are exactly
+<code>C(15,2) × 4 × 4</code>: one per unordered object pair and rotation pair.
+Containment right-hand sides recover a container of size <code>400 × 200</code>.
+The objective's 60 orientation terms have negative coefficients,
+the 30 nonnegative coordinate variables have positive costs,
+and slice variables have zero cost.
+These signs also support the presence-mask objective-layer screen below.</p>
+<p>Most objects differ in bounding boxes or orientation objectives.
+Objects 9 and 10 share bounding boxes and coordinate costs, but some rotation
+objectives differ. This directory has not proved exact equivalence of the projected
+no-fit unions, so object permutations were not used as certified symmetries.</p>
+<h3 id="strict-audit-of-every-public-revision">Strict audit of every public revision</h3>
+<p>The audit reads decimal strings directly from the MPS and solution files;
+omitted solution variables are zero.
+“Integrality violations” below counts every nonzero distance to an integer,
+including values smaller than normal solver tolerances.
+All revisions have zero bound violations.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th style="text-align:right">revision</th>
+<th style="text-align:right">literal objective</th>
+<th style="text-align:right">Row violations</th>
+<th style="text-align:right">Maximum row violation</th>
+<th style="text-align:right">Integrality violations</th>
+<th>Decimal-zero</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">1</td>
+<td style="text-align:right"><code>-46870192.423645968399858367376</code></td>
+<td style="text-align:right">5</td>
+<td style="text-align:right"><code>2.68e-14</code></td>
+<td style="text-align:right">0</td>
+<td>No</td>
+</tr>
+<tr>
+<td style="text-align:right">2</td>
+<td style="text-align:right"><code>-50940915.37687850269135430680</code></td>
+<td style="text-align:right">10</td>
+<td style="text-align:right"><code>3.539350e-14</code></td>
+<td style="text-align:right">0</td>
+<td>No</td>
+</tr>
+<tr>
+<td style="text-align:right">3</td>
+<td style="text-align:right"><code>-54836088.62253</code></td>
+<td style="text-align:right">0</td>
+<td style="text-align:right"><code>0</code></td>
+<td style="text-align:right">0</td>
+<td><strong>Yes</strong></td>
+</tr>
+<tr>
+<td style="text-align:right">4</td>
+<td style="text-align:right"><code>-54950356.265622078516613284742</code></td>
+<td style="text-align:right">11</td>
+<td style="text-align:right"><code>1.96504234e-12</code></td>
+<td style="text-align:right">0</td>
+<td>No</td>
+</tr>
+<tr>
+<td style="text-align:right">5</td>
+<td style="text-align:right"><code>-55494653.8357854045779237770972024416</code></td>
+<td style="text-align:right">17</td>
+<td style="text-align:right"><code>6.6597077934301472e-7</code></td>
+<td style="text-align:right">9</td>
+<td>No</td>
+</tr>
+<tr>
+<td style="text-align:right">6</td>
+<td style="text-align:right"><code>-55494686.5559903636301614737736</code></td>
+<td style="text-align:right">17</td>
+<td style="text-align:right"><code>8.2603912e-13</code></td>
+<td style="text-align:right">0</td>
+<td>No</td>
+</tr>
+<tr>
+<td style="text-align:right">7</td>
+<td style="text-align:right"><code>-55494687.64760849726010661386</code></td>
+<td style="text-align:right">9</td>
+<td style="text-align:right"><code>5.1602e-13</code></td>
+<td style="text-align:right">0</td>
+<td>No</td>
+</tr>
+</tbody>
+</table></div>
+<p>Complete per-revision evidence runs from
+<code>analysis/polygonpack5-15-public-1-exact-audit.json</code>
+through
+<code>analysis/polygonpack5-15-public-7-exact-audit.json</code>.
+The original public solutions are retained in <code>input/</code>.</p>
+<p>The MIPLIB page displays some tiny violations as <code>0e+00</code>.
+That does not mean literal-decimal replay of the serialized solution is exactly zero.
+The Decimal-zero criterion here is deliberately stricter than the page's solver tolerance.</p>
+<h3 id="strictly-repaired-point">Strictly repaired point</h3>
+<p>The repair first rounds and fixes every discrete variable, finding an interior feasible
+point only for the 30 coordinates.
+It then retains a safety margin of at most <code>1e-8</code> on inequalities involving coordinates,
+optimizes the coordinate objective and rationalizes coordinates to denominators
+no larger than <code>10^9</code>.
+Finally, it rereads the original MPS and checks the entire model.</p>
+<p>The strict point selects the following objects and rotations:</p>
+<pre><code class="language-text">{0:r2, 1:r3, 2:r3, 3:r3, 4:r2, 5:r2,
+ 10:r3, 11:r2, 12:r0, 13:r3, 14:r1}
+</code></pre>
+<p>The machine-readable audit is
+<code>analysis/strict-candidate-literal-audit.json</code>.
+SHA-256 hashes for the solution, audit and second checker log are:</p>
+<pre><code class="language-text">25cd76ec9819d44f798f8395109196f03eacd9a26ad59964ea84872f0d9cacb4  solutions/polygonpack5-15-strict.sol
+ba48396dccadc9b47c8c0c847659cf8ad9c7b66ee5118f5feb7401a1507e886d  analysis/strict-candidate-literal-audit.json
+3772739510d39fa790dc24554407e3c0ae7980f404da9fc1fd61798d00893935  solutions/strict-candidate.validation.log
+</code></pre>
+<h3 id="solver-experiments">Solver experiments</h3>
+<h4 id="fixed-discrete-layout">Fixed discrete layout</h4>
+<p>COPT 8.0.4 fixed all 48,133 discrete variables and reoptimized only the
+30 coordinates, returning status 1 in 0.262 seconds with numerical objective
+<code>-55494687.647608496</code>.
+See <code>experiments/fixed-pattern-summary.json</code>.
+This establishes only numerical coordinate optimization for a fixed discrete layout;
+the strict reference remains the rational safe point above.</p>
+<h4 id="orientationpresence-local-branching">Orientation/presence local branching</h4>
+<p>Coordinates and all slice variables remain free.
+Only the Hamming distance of the 60 orientation/presence bits from the strict point is restricted.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th style="text-align:right">Radius</th>
+<th style="text-align:right">Time limit / threads</th>
+<th style="text-align:right">Nodes</th>
+<th style="text-align:right">Numerical incumbent</th>
+<th style="text-align:right">Numerical bound</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">2</td>
+<td style="text-align:right">600 s / 12</td>
+<td style="text-align:right">1,715</td>
+<td style="text-align:right"><code>-55494687.647608496</code></td>
+<td style="text-align:right"><code>-61595755.95874563</code></td>
+<td>Time limit; discrete layout unchanged</td>
+</tr>
+<tr>
+<td style="text-align:right">3</td>
+<td style="text-align:right">420 s / 10</td>
+<td style="text-align:right">516</td>
+<td style="text-align:right"><code>-55494687.647608496</code></td>
+<td style="text-align:right"><code>-64580442.63032283</code></td>
+<td>Time limit; discrete layout unchanged</td>
+</tr>
+</tbody>
+</table></div>
+<p>Summaries are <code>experiments/radius2-summary.json</code>
+and <code>experiments/radius3-summary.json</code>.
+The script's <code>interpretation</code> text was hard-coded to radius 2;
+<code>radius_on_60_presence_orientation_bits=3</code> is the correct parameter in the radius 3 file.
+This textual defect does not change the numerical fields.</p>
+<h4 id="single-object-and-two-object-neighborhoods">Single-object and two-object neighborhoods</h4>
+<p><code>experiments/object-neighborhoods/</code> contains 38 summaries using 30-second
+limits and 4 threads: 15 single-object neighborhoods and 23 directed two-object exchanges.
+Every run ended at status 8, collectively exploring 26,219 nodes in approximately
+1,141.62 solver-seconds.
+All 38 incumbent signatures match the strict start;
+no new discrete layout required further strict validation.</p>
+<h4 id="exact-objective-layer-screening">Exact objective-layer screening</h4>
+<p><code>analysis/objective-layer-screen.json</code>
+enumerates all <code>2^15=32,768</code> presence masks.
+Because coordinate objective terms are nonnegative and slice costs are zero,
+summing each selected object's minimum coefficient across its four orientations gives
+a strict objective lower bound for that mask.
+The screen proves that 31,627 masks cannot strictly improve the current strict point;
+1,141 masks remain unexcluded.</p>
+<p>This is only objective-layer exclusion: it supplies no new global lower bound for
+the original MIP and does not close the remaining masks.</p>
+<h3 id="evidence-scope">Evidence scope</h3>
+<ul>
+<li>The strict solution gives a feasible upper bound for minimization, not a lower bound.</li>
+<li>COPT <code>best_bound</code> is numerical; local-branching bounds additionally apply only to restricted neighborhoods.</li>
+<li>Status 8 means a time limit, not neighborhood optimality or infeasibility.</li>
+<li>Fixed-pattern status 1 applies only to the fixed discrete layout.</li>
+<li>No portable global optimality proof is available; the instance must not be labeled <code>optimal</code>.</li>
+</ul>
+<h3 id="reproduce-the-zero-tolerance-checks">Reproduce the zero-tolerance checks</h3>
+<p>Run from the repository root:</p>
+<pre><code class="language-bash">python common/exact_mps_solution_check.py \
+  instances/polygonpack5-15/input/polygonpack5-15.mps.gz \
+  instances/polygonpack5-15/solutions/polygonpack5-15-strict.sol \
+  --tolerance 0
+
+for revision in 1 2 3 4 5 6 7; do
+  python common/exact_mps_solution_check.py \
+    instances/polygonpack5-15/input/polygonpack5-15.mps.gz \
+    instances/polygonpack5-15/input/polygonpack5-15-public-${revision}.sol.gz \
+    --tolerance 0
+done
+
+python instances/polygonpack5-15/experiments/recover_geometry_xml.py \
+  instances/polygonpack5-15/input/polygonpack5-15.mps.gz \
+  instances/polygonpack5-15/analysis/reproduced-geometry-and-solution-audit.json \
+  --solution instances/polygonpack5-15/solutions/polygonpack5-15-strict.sol \
+  --active-limit 1e-8
+
+python instances/polygonpack5-15/experiments/screen_object_subsets15.py \
+  instances/polygonpack5-15/input/polygonpack5-15.mps.gz \
+  -55494687.647606651289167114364937742743466392774487603790135450562431565816687970 \
+  instances/polygonpack5-15/analysis/reproduced-objective-layer-screen.json
+
+(cd instances/polygonpack5-15 &amp;&amp; sha256sum -c SHA256SUMS)
+</code></pre>
+<p>The first command should report zero row, bound and integrality violations;
+the revision loop reproduces the official-solution audit table.
+Geometry-recovery and objective-screening commands create new replay outputs.
+Do not overwrite archived files; compare the generated conclusion fields with the archived JSON.
+When Windows PowerShell lacks <code>sha256sum</code>, use <code>Get-FileHash -Algorithm SHA256</code>
+to check entries in <code>SHA256SUMS</code> individually.</p>
+<h3 id="file-inventory-and-exclusions">File inventory and exclusions</h3>
+<ul>
+<li><code>input/</code>: original MPS and seven official solution revisions;</li>
+<li><code>analysis/</code>: read-only Gurobi structure, exact geometry structure, seven official audits, strict-point audit and mask screen;</li>
+<li><code>solutions/</code>: final strict solution and second-checker log;</li>
+<li><code>experiments/</code>: structure recovery, objective screening, COPT scripts and local-experiment summaries;</li>
+<li><code>logs/</code>: Gurobi read log;</li>
+<li><code>SHA256SUMS</code>: SHA-256 of every archived file except the checksum list itself.</li>
+</ul>
+<p>The following older file was not archived:</p>
+<pre><code class="language-text">polygonpack5-15-rev7-polished-literal-audit.json
+</code></pre>
+<p>It came from an older parser without XML-solution support, which incorrectly treated a
+nonempty XML solution as all zeros.
+The earlier <code>*-polished-literal-audit-v2.json</code> used a <code>1e-5</code> safety margin and is also omitted.
+The final evidence is the <code>margin1e8</code> strict solution and two zero-tolerance checks in this directory.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

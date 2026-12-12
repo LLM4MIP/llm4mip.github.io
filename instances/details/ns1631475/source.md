@@ -59,6 +59,3 @@ floating-point bound is not used in the proof.
 | public solution | `4800e65a4062d59c7f10d721ae5ce32214c0111057db1ddd28a14f05952fb5dc` |
 | full verifier | `5f30c63107a131366de0e60cbf54a3d3c8ae66682c1bb92071b026262512115b` |
 | verification record | `fc3ca85dca8fb8696dac9eff9b37da08c66ef380471d315767726c44c06a399c` |
-
-See `report.zh.md` for the Chinese derivation and evidence
-boundary.

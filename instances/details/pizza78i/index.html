@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>pizza78i | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="pizza78i-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>pizza78i</h1><span class="badge optimal">Optimal</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Optimal</li>
+<li>Primal bound: 564039</li>
+<li>Dual bound: 564039</li>
+<li>Normalized gap: 0</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 564039</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 508093</li>
+<li>Dual difference (result minus baseline): 55946</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Exact original-model optimum: a source-derived voucher projection proves a lower bound of 564039 and an independently checked original integer witness attains it. This conclusion comes from the finite combinatorial proof, not the earlier COPT bound 495580.380952381. Read reports/PROOF.md for the implication chain and Lean obligations.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: exact_original_global_optimal</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>replay.py</code></td>
+<td><a href="../../references/primal-dual15-r51-r65-20261003/replay.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>run_frozen.py</code></td>
+<td><a href="../../references/primal-dual15-r51-r65-20261003/run_frozen.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>verify_original.py</code></td>
+<td><a href="../../references/dlr2/verify_original.frozen.py" data-preview="">Dual script</a></td>
+</tr>
+<tr>
+<td><code>verify_original.py</code></td>
+<td><a href="../../references/primal-dual15-r51-r65-20261003/verify_original.py" data-preview="">shared version</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="pizza78i-primal-and-dual-research">pizza78i: primal and dual research</h3>
+<p>Rank 56; completed 2026-10-01–03. All objectives are minimized.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th style="text-align:right">Frozen primal baseline</th>
+<th style="text-align:right">Accepted primal</th>
+<th style="text-align:right">Original global dual</th>
+<th>Optimal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">564039.0</td>
+<td style="text-align:right">564039</td>
+<td style="text-align:right">564039</td>
+<td>Yes: exact source proof</td>
+</tr>
+</tbody>
+</table></div>
+<p>Exact original-model optimum: a source-derived voucher projection proves a lower bound of 564039 and an independently checked original integer witness attains it. This conclusion comes from the finite combinatorial proof, not the earlier COPT bound 495580.380952381. Read reports/PROOF.md for the implication chain and Lean obligations.</p>
+<h3 id="method-parameters-and-evidence">Method, parameters and evidence</h3>
+<p>Primal and dual research ran concurrently, each with at most eight physical CPU cores. The role budget was 2–2.5 hours, including construction, checks and sealing; two simultaneous instances used at most 32 cores. Solver: COPT 8.0.6 on GPU-6. Actual native parameters, seeds, scope, solver logs and original-model validations are preserved byte-for-byte under <code>artifacts/research-20261003</code>. Historical configs and deadline fields describe the completed run; they must not be reused as a live clock.</p>
+<p>The result record (<code>reports/result-20261003.json</code>) contains source and selected solution hashes, residuals, scope and qualifications. The witness (<code>artifacts/research-20261003/primal/best.sol.gz</code>) is gzip-compressed without changing its represented point. The publication manifest (<code>artifacts/publication-manifest.json</code>) maps every retained file and byte-identical alias back to the campaign layout. Full logs are included, rather than only selected excerpts.</p>
+<h3 id="reproduce">Reproduce</h3>
+<p>Use a Linux server with Python 3 and NumPy/SciPy where imported by the frozen builders. Numerical reruns require a licensed matching COPT version. Download the original model and require SHA-256 <code>76b4436000fe2a70c04d64542b70c24db6a56c7a73a2d86e489c7757da10dd4b</code>.</p>
+<pre><code class="language-bash">python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/replay.py verify --instance pizza78i
+python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/replay.py materialize --instance pizza78i --root ./replay-pizza78i --download-source
+python3 MIPLIB2017/studies/primal-dual15-r51-r65-20261003/run_frozen.py --root ./replay-pizza78i verify_original.py inputs/pizza78i.mps.gz instances/pizza78i/primal/best.sol fresh-primal-check.json
+</code></pre>
+<p>The first command checks all published stored and decompressed hashes without a solver. The second restores unchanged code, certificate data, configs, reports and logs. Original/derived MPS and large regenerable arrays are omitted; their locations are explicitly listed. Generate those models/caches from the hash-matched original source using the archived builders before running the corresponding full export audit. The study reproduction guide (<code>../../studies/primal-dual15-r51-r65-20261003/REPRODUCE.md</code>) explains source paths, CPU portability, solver reruns and limitations. Mathematical dual replay starts from these original English method documents:</p>
+<ul>
+<li><code>artifacts/research-20261003/dual/sealed-final/README.md</code></li>
+<li><code>artifacts/research-20261003/dual/voucher-proof/PROOF.md</code></li>
+<li><code>artifacts/research-20261003/dual/sealed-final/REPRODUCE.md</code></li>
+</ul>
+<p>The exact source implications and certificates specify obligations for later Lean translation. No compiled Lean proof is claimed. Numerical global COPT bounds and numerical optimality are accepted solver conclusions; restricted-model bounds enter the global result only with a complete, checked region cover.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

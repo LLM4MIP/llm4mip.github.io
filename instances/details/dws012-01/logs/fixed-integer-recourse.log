@@ -1,0 +1,59 @@
+Set parameter TimeLimit to value 60
+Set parameter FeasibilityTol to value 1e-09
+Set parameter IntFeasTol to value 1e-09
+Set parameter MIPGap to value 0
+Set parameter OptimalityTol to value 1e-09
+Set parameter LogFile to value "dws012-01/logs/fixed_integer_recourse_opt_strict_t1.log"
+Set parameter NumericFocus to value 3
+Set parameter Threads to value 1
+
+Gurobi Optimizer version 13.0.2
+Copyright (c) 2026, Gurobi Optimization, LLC
+
+Read MPS format model from file dws012-01/model/dws012-01_official_integer_fixed.mps.gz
+Reading time = 0.02 seconds
+dws012-01: 14280 rows, 26148 columns, 132936 nonzeros
+
+
+
+Non-default parameters:
+TimeLimit  60
+FeasibilityTol  1e-09
+IntFeasTol  1e-09
+MIPGap  0
+OptimalityTol  1e-09
+NumericFocus  3
+Threads  1
+
+Optimize a model with 14280 rows, 26148 columns and 132936 nonzeros (Min)
+Model fingerprint: 0x8b69dbe4
+Model has 462 linear objective coefficients
+Variable types: 10572 continuous, 15576 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [3e-02, 1e+03]
+  Objective range  [1e+01, 5e+03]
+  Bounds range     [1e+00, 2e+03]
+  RHS range        [1e+00, 3e+02]
+
+Presolve removed 14272 rows and 26138 columns
+Presolve time: 0.01s
+Presolved: 8 rows, 10 columns, 22 nonzeros
+Variable types: 10 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 8.203055e+04, 5 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0    82030.552222 82030.5522  0.00%     -    0s
+     0     0          -    0      82030.5522 82030.5522  0.00%     -    0s
+
+Explored 1 nodes (5 simplex iterations) in 0.01 seconds (0.02 work units)
+Thread count was 1 (of 18 available processors)
+
+Solution count 1: 82030.6
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 8.203055222224e+04, best bound 8.203055222224e+04, gap 0.0000%
+
+Wrote result file 'dws012-01/solutions/official_fixed_integer_recourse_opt.sol'

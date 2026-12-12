@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>eva1aprime5x5opt | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="eva1aprime5x5opt-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>eva1aprime5x5opt</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: -17.94807560443689</li>
+<li>Dual bound: -458.919072061</li>
+<li>Normalized gap: 0.960890543241464557965180104705092782923149771</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: -17.94807560443689</li>
+<li>Primal difference (baseline minus result): 0</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: -52.0397187</li>
+<li>Dual difference (result minus baseline): -406.879353361</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Feasible; no <code>1e-6</code> improvement within bit radius 8; global optimum open</p>
+<p><strong>Source credit.</strong> The study retained and independently checked <a href="https://miplib.zib.de/instance_details_eva1aprime5x5opt.html">the published MIPLIB solution</a> as its best primal incumbent.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: -458.919072061</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>analyze_discrete_structure.py</code></td>
+<td><a href="../../references/eva1aprime5x5opt/analyze_discrete_structure.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>make_local_branch_model.py</code></td>
+<td><a href="../../references/eva1aprime5x5opt/make_local_branch_model.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="eva1aprime5x5opt"><code>eva1aprime5x5opt</code></h3>
+<h3 id="result">Result</h3>
+<p>The official objective <code>-17.94807560443689</code> remains the best strict incumbent
+in this study.  It has 14 selected member/material binaries and passes all rows,
+bounds, and integrality checks below <code>1e-9</code>.  Global optimality remains open.</p>
+<p>The main new result is a strict local certificate.  For the improvement target</p>
+<pre><code class="language-text">objective &lt;= -17.94807660443689
+</code></pre>
+<p>Gurobi 13.0.1 proves the model <strong>infeasible inside bit-Hamming radius 8</strong> of
+the official 400-bit material-selection vector.  The confirmation run used
+<code>FeasibilityTol=1e-9</code>, <code>IntFeasTol=1e-9</code>, <code>NumericFocus=3</code>, and
+<code>DualReductions=0</code>, and explicitly returned <code>Model is infeasible</code> after 71,682
+nodes and 492.69 seconds.  Radius 10 found no improving point in 900 seconds but
+did not close its tree, so the proved radius is 8.</p>
+<h3 id="input-and-provenance">Input and provenance</h3>
+<ul>
+<li>MPS SHA-256: <code>20EB8329BA8F417F782A89A22B1D1CFB9F6064536A5E16887879F5F90B224AF4</code></li>
+<li>Official compressed solution SHA-256: <code>69A596213BABBD53824B03758C4C0C3D2916C3AF4C20A2DA2A1B10777FC79000</code></li>
+<li><a href="https://miplib.zib.de/instance_details_eva1aprime5x5opt.html">MIPLIB instance page</a></li>
+<li>Hirota and Kanno, <a href="https://www.keisu.t.u-tokyo.ac.jp/data/2014/METR14-02.pdf"><em>Optimal Design of Periodic Frame Structures with Negative Thermal Expansion via Mixed Integer Programming</em></a>, DOI <a href="https://doi.org/10.1007/s11081-015-9276-z">10.1007/s11081-015-9276-z</a></li>
+</ul>
+<h3 id="recovered-structure">Recovered structure</h3>
+<p>The model selects a topology for a periodic frame made from two materials or
+void.  Its objective is <code>1000*x_1</code>, the scaled thermally induced displacement
+of an interface node.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Component</th>
+<th style="text-align:right">Count</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>continuous variables</td>
+<td style="text-align:right">1,312</td>
+<td>displacements, generalized stresses, and auxiliaries for two thermal/load states</td>
+</tr>
+<tr>
+<td>material-1 binaries</td>
+<td style="text-align:right">200</td>
+<td><code>x_1313</code> through <code>x_1512</code></td>
+</tr>
+<tr>
+<td>material-2 binaries</td>
+<td style="text-align:right">200</td>
+<td><code>x_1513</code> through <code>x_1712</code></td>
+</tr>
+<tr>
+<td>one-material rows</td>
+<td style="text-align:right">200</td>
+<td>at most one material for each candidate member</td>
+</tr>
+<tr>
+<td>crossing-member packing rows</td>
+<td style="text-align:right">3,424</td>
+<td>prohibit simultaneous intersecting members</td>
+</tr>
+<tr>
+<td>symmetry equalities</td>
+<td style="text-align:right">192</td>
+<td>pair symmetric member/material choices</td>
+</tr>
+</tbody>
+</table></div>
+<p>The 192 binary equalities induce 104 member symmetry orbits: 96 orbits of
+size two and eight singleton orbits.  The official design selects six
+material-1 members and eight material-2 members, occupying seven complete
+symmetry orbits.  Gurobi presolve reduces the original 400 binaries to 152.
+See <code>artifacts/discrete-structure-summary.txt</code>.</p>
+<h3 id="numerical-solution-audit">Numerical-solution audit</h3>
+<p>An aggressive default-tolerance Gurobi run reported the apparently improved
+value <code>-17.948224788857717</code>.  It had exactly the same binary pattern as the
+official solution, and exact-decimal recomputation found a maximum row residual
+of <code>1.9783e-7</code>.  Fixing all 400 binaries and reoptimizing with <code>1e-9</code>
+feasibility tolerance returned to <code>-17.948075604436321</code>, effectively the
+official objective.  The apparent improvement is therefore retained only as a
+numerical diagnostic, not as a new incumbent.</p>
+<p>A separate strict global Gurobi run changed the objective by only <code>1.9e-9</code>,
+again without changing a binary.  This is below the study's <code>1e-6</code>
+improvement margin and is also treated as same-pattern numerical noise.  Full
+checker results are in <code>artifacts/exact-check-summary.txt</code>.</p>
+<h3 id="experiments">Experiments</h3>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th style="text-align:right">Threads</th>
+<th style="text-align:right">Limit</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gurobi 13.0.1, default tolerance, NoRel + tree</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>numerical <code>-17.9482247889</code>; same binaries; fails strict <code>1e-9</code> audit</td>
+</tr>
+<tr>
+<td>Gurobi, fixed-pattern strict repair</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">under 1 s</td>
+<td>returns official objective</td>
+</tr>
+<tr>
+<td>Gurobi, strict global NoRel + tree</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>no new topology; lower bound <code>-497.110592744</code></td>
+</tr>
+<tr>
+<td>COPT 8.0.4, aggressive heuristics</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>official incumbent retained; lower bound <strong><code>-458.919072061</code></strong></td>
+</tr>
+<tr>
+<td>Gurobi strict local radius 2</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">7.54 s</td>
+<td>target infeasible/unbounded; tree closed</td>
+</tr>
+<tr>
+<td>Gurobi strict local radius 4</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">20.96 s</td>
+<td>target infeasible/unbounded; tree closed</td>
+</tr>
+<tr>
+<td>Gurobi strict local radius 6</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">112.86 s</td>
+<td>target infeasible/unbounded; tree closed</td>
+</tr>
+<tr>
+<td>Gurobi strict local radius 8, <code>DualReductions=0</code></td>
+<td style="text-align:right">64</td>
+<td style="text-align:right">492.69 s</td>
+<td><strong>target infeasible</strong>, 71,682 nodes</td>
+</tr>
+<tr>
+<td>Gurobi strict local radius 10</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>no solution; 69,002 nodes; time limit</td>
+</tr>
+</tbody>
+</table></div>
+<p>The global lower bound remains extremely weak relative to the incumbent, so no
+global optimality claim is made.  All COPT work on <code>research host</code> used CPU only;
+<strong>the GPU was not used</strong>.</p>
+<h3 id="method">Method</h3>
+<p>For an incumbent bit vector <code>z</code>, local branching adds</p>
+<pre><code class="language-text">sum(z_i = 1)(1 - z_i) + sum(z_i = 0) z_i &lt;= radius
+</code></pre>
+<p>together with the explicit strict-improvement cutoff.  This is the local-MILP
+search suggested for larger instances in the source paper.  The radius counts
+original material bits; symmetry equalities mean a physical symmetric member
+change commonly consumes two bits.</p>
+<p>Reproduce the structure and model generation with:</p>
+<pre><code class="language-powershell">python .\instances\eva1aprime5x5opt\scripts\analyze_discrete_structure.py `
+  .\instances\eva1aprime5x5opt\input\eva1aprime5x5opt.mps.gz `
+  .\instances\eva1aprime5x5opt\solutions\official-best.sol
+
+python .\instances\eva1aprime5x5opt\scripts\make_local_branch_model.py `
+  .\instances\eva1aprime5x5opt\input\eva1aprime5x5opt.mps.gz `
+  .\instances\eva1aprime5x5opt\solutions\official-best.sol `
+  8 .\instances\eva1aprime5x5opt\artifacts\eva_lb8.lp `
+  --cutoff=-17.94807660443689
+</code></pre>
+<p>See <code>scripts/</code>, <code>solutions/</code>, and <code>logs/</code>.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

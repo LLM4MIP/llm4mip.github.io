@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>neos-3691541-lonja | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="neos-3691541-lonja-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>neos-3691541-lonja</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#record">Reproduction notes</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 0.0918239856</li>
+<li>Dual bound: no new certified global bound</li>
+<li>Normalized gap: Not applicable</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: -0.007441450579999998</li>
+<li>Primal difference (baseline minus result): -0.099265436179999998</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: -0.019851233</li>
+<li>Dual difference (result minus baseline): Not applicable</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Exact subset witnesses plus complete-hint CP-SAT; public lower-valued pattern fails zero-tolerance feasibility; global optimum open</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: no new certified global bound</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: No final dual archived</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>exact_mps_solution_check.py</code></td>
+<td><a href="../../references/common/exact_mps_solution_check.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>merge_witness_catalogue.py</code></td>
+<td><a href="../../references/neos-3691541-lonja/merge_witness_catalogue.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>solve_lonja_exact_cpsat_completehint.py</code></td>
+<td><a href="../../references/neos-3691541-lonja/solve_lonja_exact_cpsat_completehint.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#record">Reproduction notes</a></p>
+</section>
+<section id="record" aria-labelledby="record-title">
+<div class="reader-heading"><h2 id="record-title">Reproduction notes</h2>
+<a href="record.md" download>Download Markdown</a></div>
+<h3 id="current-repository-commands-neos-3691541-lonja">Current repository commands: neos-3691541-lonja</h3>
+<blockquote>
+<p>These instructions refer to the original research archive. The <a href="#evidence">public evidence notes</a> list the available scripts. Reproduction may also require separate inputs, solver installations and historical artifacts.</p>
+</blockquote>
+<p>Run these commands from the repository root. They use the current <code>MIPLIB2017/instances/</code> layout. The archive retains the original <code>README.md</code> and <code>SHA256SUMS</code>. The commands below update paths only and retain the original model, solution, parameters and verification scope.</p>
+<pre><code class="language-bash">python MIPLIB2017/instances/neos-3691541-lonja/experiments/merge_witness_catalogue.py \
+  --glob 'MIPLIB2017/instances/neos-3691541-lonja/experiments/bitset-witnesses/seed-*.json' \
+  --audit MIPLIB2017/instances/neos-3691541-lonja/analysis/exact-subset-audit.json \
+  --output ./lonja-witness-merged.json --seconds 120 --workers 8
+
+python MIPLIB2017/instances/neos-3691541-lonja/experiments/solve_lonja_exact_cpsat_completehint.py \
+  --model MIPLIB2017/instances/neos-3691541-lonja/input/neos-3691541-lonja.mps.gz \
+  --hint MIPLIB2017/instances/neos-3691541-lonja/solutions/lonja-0.1046509635-catalogue-strict.sol \
+  --complete-hint --output-dir ./lonja-seed79 \
+  --time-limit 600 --threads 12 --seed 79
+</code></pre>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="neos-3691541-lonja-exact-subset-structure-and-a-strictly-feasible-solution">neos-3691541-lonja: exact subset structure and a strictly feasible solution</h3>
+<h3 id="current-conclusion">Current conclusion</h3>
+<p>As of 2026-09-08, the <a href="https://miplib.zib.de/instance_details_neos-3691541-lonja.html">MIPLIB instance page</a>
+still marked this instance <code>open</code> and displayed the starred tolerance-based objective
+<code>-0.00744145058*</code>.</p>
+<p>The best zero-tolerance feasible solution obtained in this directory is:</p>
+<pre><code class="language-text">0.0918239856 = 57389991 / 625000000
+</code></pre>
+<p>The solution is <code>solutions/lonja-0.0918239856-strict.sol</code>.
+The exact projection solver's internal Fraction replay, a second independent parser,
+and the repository's common checker all confirm zero violations of the bounds of
+10,300 variables, the integrality of 10,200 variables, and all 10,320 original MPS constraints.
+The maximum exact row violation is zero. See
+<code>analysis/cpsat-seed79-independent-validation.json</code>
+and
+<code>solutions/lonja-0.0918239856-strict.validation.log</code>.</p>
+<p>This is a strictly feasible upper bound, but it is worse than the MIPLIB headline by
+<code>0.09926543618</code>, so it <strong>does not improve MIPLIB's numerical upper bound</strong>.
+This directory also provides no global optimality proof or strict global lower bound.</p>
+<h3 id="background-and-gurobi-structure-inspection">Background and Gurobi structure inspection</h3>
+<p>MIPLIB classifies the instance as <code>neos-pseudoapplication-13</code> without a bibliography.
+The study reconstructs the model directly from the original coefficients rather than
+guessing its unknown application.</p>
+<p>Gurobi 13.0.1 first loaded the original MPS read-only on <code>research host</code>, without calling
+<code>presolve()</code> or <code>optimize()</code>. The records are
+<code>analysis/gurobi-13.0.1-structure.json</code>
+and <code>logs/gurobi-13.0.1-structure.log</code>.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Property</th>
+<th style="text-align:right">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Variables</td>
+<td style="text-align:right">10,300</td>
+</tr>
+<tr>
+<td>Constraints</td>
+<td style="text-align:right">10,320</td>
+</tr>
+<tr>
+<td>Nonzeros</td>
+<td style="text-align:right">40,568</td>
+</tr>
+<tr>
+<td>Binary variables</td>
+<td style="text-align:right">10,200</td>
+</tr>
+<tr>
+<td>Free continuous variables</td>
+<td style="text-align:right">100</td>
+</tr>
+<tr>
+<td>Nonzero objective columns</td>
+<td style="text-align:right">10,000</td>
+</tr>
+<tr>
+<td>Objective sense</td>
+<td style="text-align:right">Minimize</td>
+</tr>
+</tbody>
+</table></div>
+<p>The original MPS SHA-256 is
+<code>25a0730056fd49caac2d95064aeebb7627e889ec9c1e25165eac94e59d6f5f5c</code>.
+The MPS, DEC and official revision 2 are retained in <code>input/</code>.</p>
+<h3 id="exact-model-recovered-from-the-coefficients">Exact model recovered from the coefficients</h3>
+<p><code>analysis/exact-master-structure.json</code> records the complete block structure.
+The model has 100 items and 100 groups:</p>
+<ul>
+<li><code>10,000 = 100 × 100</code> binary assignment variables <code>x[i,j]</code>;</li>
+<li>each item is assigned to exactly one group, with <code>x[i,j] &lt;= y[j]</code>;</li>
+<li>100 group-activation variables <code>y[j]</code> satisfy <code>sum(y) &lt;= 15</code> and 3 additional constraints on <code>y</code>;</li>
+<li>100 free continuous variables <code>c[j]</code> are uniquely defined as weighted assignment sums and can therefore be eliminated exactly;</li>
+<li>100 relaxation variables <code>z[j]</code> control upper and lower deviations of <code>c[j]</code> from the target, with <code>sum(z) &lt;= 6</code>;</li>
+<li>only 15 groups have positive targets; the remaining 85 have zero targets.</li>
+</ul>
+<p>At least 9 positive-target groups must therefore satisfy exact subset-sum equations.
+This is not a 100×100 permutation model: a group can receive several items.
+The exact subset audit in <code>analysis/exact-subset-audit.json</code> finds that
+14 of the 15 positive targets are individually attainable; group 75 is not.</p>
+<h3 id="strict-audit-of-the-official-solution">Strict audit of the official solution</h3>
+<p>Official revision 2 has literal objective <code>-0.00744145058</code> and satisfies integrality
+and variable bounds, but violates 73 original MPS rows exactly, with maximum violation
+<code>9.3153731313792e-6</code>. The full records are
+<code>analysis/official-2-strict-validation.json</code>
+and <code>logs/official-2-common-checker.log</code>.</p>
+<p>Exactly reconstructing only the 100 continuous variables still leaves 9 row violations,
+with maximum <code>1747/125000000 = 0.000013976</code>; see
+<code>analysis/official-2-singleton-exactify.json</code>.
+The headline point therefore cannot be treated as a zero-tolerance feasible solution.</p>
+<h3 id="main-experiments">Main experiments</h3>
+<h4 id="bitset-witnesses-and-catalogue-master">Bitset witnesses and catalogue master</h4>
+<p>Python integer bitsets solve exact subset-sum problems for the 100 item weights.
+Several randomized item orders generated 1,288 witnesses covering the 14 attainable
+positive-target groups. Set packing over these candidates found 10 pairwise disjoint witnesses.
+The summary is <code>analysis/bitset-witness-catalogue-merged.json</code>;
+individual shards are in <code>experiments/bitset-witnesses/</code>.</p>
+<p>Selecting 9 exact groups and assigning the remaining items to 6 relaxed groups produced
+the strict point <code>0.10642427138</code>. An objective master over 1,288 witnesses and
+1,500 relaxed-assignment variables then reached CP-SAT <code>OPTIMAL</code> in 74.12 seconds,
+yielding the strict point <code>0.1046509635</code>.
+Here <code>OPTIMAL</code> applies <strong>only to the finite witness catalogue master</strong>, not globally to
+the original MPS. See <code>experiments/catalogue-objective/result.json</code>.</p>
+<h4 id="full-projected-cp-sat-model">Full projected CP-SAT model</h4>
+<p>The defining equalities eliminate all 100 continuous variables exactly, and all decimal
+coefficients are scaled to integers. The strict catalogue point supplies an explicit hint
+for all 10,200 binary variables, including variables omitted as zero.
+Each run used 600 seconds and 12 threads:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th style="text-align:right">seed</th>
+<th>Status</th>
+<th style="text-align:right">Strict incumbent</th>
+<th style="text-align:right">Numerical projected bound</th>
+<th>Conclusion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">73</td>
+<td><code>FEASIBLE</code></td>
+<td style="text-align:right"><code>0.1036652288</code></td>
+<td style="text-align:right"><code>-0.0179290875427</code></td>
+<td>Time limit; strictly verified</td>
+</tr>
+<tr>
+<td style="text-align:right">79</td>
+<td><code>FEASIBLE</code></td>
+<td style="text-align:right"><code>0.0918239856</code></td>
+<td style="text-align:right"><code>-0.0158844787159</code></td>
+<td>Time limit; strictly verified; current best</td>
+</tr>
+</tbody>
+</table></div>
+<p>Results and logs are in <code>experiments/cpsat-completehint-seed*/</code> and
+<code>logs/cpsat-completehint-seed*/</code>; both intermediate solutions are also in <code>solutions/</code>.
+These bounds are numerical solver outputs for the integer-scaled projection;
+they were not converted to portable proof files.</p>
+<h4 id="unsuccessful-experiments">Unsuccessful experiments</h4>
+<ul>
+<li>Full projected CP-SAT with a sparse official hint: 1,200 seconds, <code>UNKNOWN</code>, no incumbent;</li>
+<li>symmetry-reduced CP-SAT retaining only the 15 positive-target groups: 600 seconds, <code>UNKNOWN</code>, no incumbent;</li>
+<li>full-model COPT warm start from <code>0.1046509635</code>: 600 seconds, 5,366 nodes, no improvement,
+floating-point bound <code>-0.029989431010705035</code>;</li>
+<li>Hamming radius 40 over the 10,200 original binary variables: 600 seconds, 16,569 nodes,
+no improvement, restricted-neighborhood floating-point bound <code>0.044313566906055</code>.</li>
+</ul>
+<p>The corresponding results are in
+<code>experiments/cpsat-seed17-no-incumbent/</code>,
+<code>experiments/positive15-no-incumbent/</code>,
+<code>experiments/full-warm-copt8/</code> and
+<code>experiments/hamming40-copt8/</code>.</p>
+<h3 id="evidence-scope">Evidence scope</h3>
+<ul>
+<li><code>0.0918239856</code> is a strictly feasible upper bound for the original MPS, not an improvement over the MIPLIB headline.</li>
+<li>CP-SAT <code>FEASIBLE</code> and COPT status 8 indicate time-limit termination, not optimality.</li>
+<li>Catalogue <code>OPTIMAL</code> closes only the generated finite 1,288-witness master.</li>
+<li>The Hamming bound applies only to its restricted neighborhood; the other solver bounds are also numerical.</li>
+<li>This directory contains no DRAT, VIPR or other portable global lower-bound/optimality certificate.</li>
+<li>The instance therefore remains <code>open</code> and must not be described as <code>optimal</code>.</li>
+</ul>
+<h3 id="reproduction">Reproduction</h3>
+<p>From the repository root, verify the final and official solutions:</p>
+<pre><code class="language-bash">python common/exact_mps_solution_check.py \
+  instances/neos-3691541-lonja/input/neos-3691541-lonja.mps.gz \
+  instances/neos-3691541-lonja/solutions/lonja-0.0918239856-strict.sol \
+  --tolerance 0
+
+python common/exact_mps_solution_check.py \
+  instances/neos-3691541-lonja/input/neos-3691541-lonja.mps.gz \
+  instances/neos-3691541-lonja/input/neos-3691541-lonja-official-2.sol.gz \
+  --tolerance 0
+</code></pre>
+<p>With OR-Tools available, replay witness merging and the complete-hint search:</p>
+<pre><code class="language-bash">python instances/neos-3691541-lonja/experiments/merge_witness_catalogue.py \
+  --glob 'instances/neos-3691541-lonja/experiments/bitset-witnesses/seed-*.json' \
+  --audit instances/neos-3691541-lonja/analysis/exact-subset-audit.json \
+  --output LOCAL_ARTIFACT/lonja-witness-merged.json --seconds 120 --workers 8
+
+python instances/neos-3691541-lonja/experiments/solve_lonja_exact_cpsat_completehint.py \
+  --model instances/neos-3691541-lonja/input/neos-3691541-lonja.mps.gz \
+  --hint instances/neos-3691541-lonja/solutions/lonja-0.1046509635-catalogue-strict.sol \
+  --complete-hint --output-dir LOCAL_ARTIFACT/lonja-seed79 \
+  --time-limit 600 --threads 12 --seed 79
+</code></pre>
+<p>Check the hashes:</p>
+<pre><code class="language-bash">(cd instances/neos-3691541-lonja &amp;&amp; sha256sum -c SHA256SUMS)
+</code></pre>
+<p><code>SHA256SUMS</code> covers every archived file in this directory except the checksum list itself.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

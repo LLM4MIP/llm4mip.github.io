@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gsvm2rl9 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="gsvm2rl9-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>gsvm2rl9</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 7438.181167767967</li>
+<li>Dual bound: 2289.659530409</li>
+<li>Normalized gap: 0.692174810109381083807733092448274679162809351</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 7438.181021170049</li>
+<li>Primal difference (baseline minus result): -0.000146597918</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: 2889.25545</li>
+<li>Dual difference (result minus baseline): -599.595919591</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Feasible; no official-target improvement within <code>z</code> radius 8; global optimum open</p>
+<p><strong>Source credit.</strong> The strict incumbent retains the integer pattern of <a href="https://miplib.zib.de/instance_details_gsvm2rl9.html">the published MIPLIB solution</a>, with the continuous variables reoptimized and the full point checked.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 2,289.659530409</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="verification-scope">Verification scope</h3>
+<p>Hess and Brooks describe the ramp-loss SVM formulation. The comparison incumbent is documented in Lin et al.’s PartiMIP paper. The project record distinguishes the verified primal and the global bound from a bound obtained on a restricted branch.</p>
+<p><a href="https://scholarscompass.vcu.edu/ssor_pubs/6/">Model formulation</a> · <a href="https://doi.org/10.4230/LIPIcs.CP.2025.26">PartiMIP</a></p>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>analyze_structure.py</code></td>
+<td><a href="../../references/gsvm2rl9/analyze_structure.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="gsvm2rl9"><code>gsvm2rl9</code></h3>
+<h3 id="result">Result</h3>
+<p>Global optimality remains open.  The official MIPLIB incumbent reports
+<code>7438.18102117005</code>, but its two largest binary residuals are about <code>9.79e-9</code>.
+Because those values multiply a big-M coefficient of 100, the tolerance saves
+about <code>1.466e-4</code> in the continuous loss.  Rounding all 200 <code>z</code> values and
+reoptimizing the continuous variables gives the canonical strictly integral
+feasible value</p>
+<pre><code class="language-text">7438.181167767967106730404629
+</code></pre>
+<p>Its maximum recomputed row violation is <code>1.47e-15</code>, and its bound and
+integrality violations are zero.  This is the same strict value reported as the
+predecessor incumbent in the PartiMIP paper.</p>
+<p>The best <strong>global</strong> lower bound obtained here is <code>2289.659530409</code> from a
+15-minute Gurobi run.  A structure-based exhaustive split gives a much stronger
+restricted bound of <code>6093.430103120</code> when all of the last 20 samples have
+<code>z=1</code>, but the complementary branch only reaches <code>1966.167948991</code>; therefore
+the restricted bound is not a global certificate.</p>
+<p>Locally, all 20,101 fixed-binary LPs within <code>z</code>-Hamming radius 2 were
+enumerated.  The center is best, and the second-best pattern flips only <code>z_48</code>
+and has independently checked objective <code>7492.2058760486588</code>.  Gurobi and COPT
+independently proved that no pattern within Hamming radius 8 can attain the official
+published target <code>7438.18102117005</code>.  This cutoff-based radius-8 statement is
+not a proof against a hypothetical improvement smaller than the <code>1.466e-4</code>
+strict-versus-published tolerance interval.</p>
+<h3 id="input-and-provenance">Input and provenance</h3>
+<ul>
+<li>Compressed MPS SHA-256: <code>62FFB54A381BE8A7AE49FC4BEEF622514229B499BAF559323B4D78DC081DBAE2</code></li>
+<li>Uncompressed MPS SHA-256: <code>8D52F049DDBE8C4F60936303B357C24EB9189D4CE01D031AA34253EC79512E80</code></li>
+<li>Official solution <code>.sol.gz</code> SHA-256: <code>0F3F5B9D60F9AC69533F8799DDCD5DAB24D5761C4BFD8A74CC9B9883B19C72DC</code></li>
+<li>Browsing LP SHA-256: <code>FCC3B51005E3D538C3D752EE852265588FE2335E92F2B17742126C3E82054C42</code></li>
+<li>MIPLIB metadata and solution source: <a href="https://miplib.zib.de/instance_details_gsvm2rl9.html">instance page</a></li>
+<li>Model origin: Hess and Brooks, <a href="https://scholarscompass.vcu.edu/ssor_pubs/6/">GSVM2-RL ramp-loss SVM formulation</a></li>
+</ul>
+<h3 id="recovered-structure">Recovered structure</h3>
+<p>The original model has 801 variables, 600 constraints, 41,400 matrix nonzeros,
+and 200 bounded integer variables that presolve recognizes as binary.  The
+variable families are:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Family</th>
+<th style="text-align:right">Count</th>
+<th>Bounds / role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>u</code></td>
+<td style="text-align:right">200 continuous</td>
+<td>kernel expansion coefficients</td>
+</tr>
+<tr>
+<td><code>s</code></td>
+<td style="text-align:right">200 continuous</td>
+<td>absolute-value envelope for <code>u</code></td>
+</tr>
+<tr>
+<td><code>xi</code></td>
+<td style="text-align:right">200 continuous</td>
+<td>loss variables in <code>[0,2]</code></td>
+</tr>
+<tr>
+<td><code>z</code></td>
+<td style="text-align:right">200 binary</td>
+<td>ramp-loss truncation choices</td>
+</tr>
+<tr>
+<td><code>b</code></td>
+<td style="text-align:right">1 free continuous</td>
+<td>intercept</td>
+</tr>
+</tbody>
+</table></div>
+<p>For sample <code>i</code>, the classification row is</p>
+<pre><code class="language-text">sum_j y_i y_j K_ij u_j + y_i b + xi_i + 100 z_i &gt;= 1,
+</code></pre>
+<p>with <code>s_j + u_j &gt;= 0</code>, <code>s_j - u_j &gt;= 0</code>, and objective</p>
+<pre><code class="language-text">sum_j s_j + sum_i C_i xi_i + sum_i 2 C_i z_i.
+</code></pre>
+<p>There are 88 negative samples with <code>C=113.636363636364</code> and 112 positive
+samples with <code>C=89.2857142857143</code>.  Removing both label signs from the dense
+classification block recovers a symmetric positive-semidefinite Gram matrix of
+numerical rank exactly 10.  Samples 181--200 are all positive and form a
+high-similarity block: their mean within-block kernel value is <code>99.7371</code>, versus
+<code>0.9167</code> for the first 180 samples.</p>
+<p>The strict incumbent has 37 ones in <code>z</code> (7 negative and 30 positive), including
+all samples 181--200.  Only 10 <code>u</code> entries exceed <code>1e-9</code> in magnitude.  Its
+objective components are <code>2.599991625488</code> from <code>s</code>, <code>487.529228090520</code> from
+<code>xi</code>, and <code>6948.051948051959</code> from <code>z</code>.</p>
+<h3 id="experiment-summary">Experiment summary</h3>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th style="text-align:right">Threads</th>
+<th style="text-align:right">Limit</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gurobi 13.0.1, original model, bound focus</td>
+<td style="text-align:right">24</td>
+<td style="text-align:right">900 s</td>
+<td>numerical incumbent <code>7438.180988155</code>; strict checker rejects 4 rows above <code>1e-9</code>; global LB <strong><code>2289.659530409</code></strong></td>
+</tr>
+<tr>
+<td>COPT 8.0.4, original model</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>official tolerance-assisted incumbent retained; global LB <code>1779.016260733</code></td>
+</tr>
+<tr>
+<td>Gurobi, all last 20 <code>z=1</code></td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>strict incumbent retained; restricted LB <strong><code>6093.430103120</code></strong></td>
+</tr>
+<tr>
+<td>Gurobi, at least one of last 20 <code>z=0</code></td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>no solution; restricted LB <code>1966.167948991</code></td>
+</tr>
+<tr>
+<td>Gurobi, last 20 fixed and class counts <code>(7,30)</code></td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>strict incumbent retained; restricted LB <strong><code>6948.703493560</code></strong></td>
+</tr>
+<tr>
+<td>COPT, last 20 fixed and class counts <code>(7,30)</code></td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>strict incumbent retained; restricted LB <code>6948.216967885</code></td>
+</tr>
+<tr>
+<td>COPT, count pairs <code>(6,34)</code>, <code>(17,20)</code>, <code>(28,6)</code></td>
+<td style="text-align:right">8 each</td>
+<td style="text-align:right">300 s</td>
+<td>no solution; final bounds <code>7435.064935065</code>, <code>7435.095909177</code>, <code>7435.220997701</code>; all timed out</td>
+</tr>
+<tr>
+<td>Gurobi, count pair <code>(28,6)</code></td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">900 s</td>
+<td>no solution; restricted LB <code>7435.378726564</code>; time limit</td>
+</tr>
+<tr>
+<td>fixed-<code>z</code> LP enumeration, radius 2</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">132.29 s</td>
+<td><strong>20,101/20,101 patterns exhausted</strong>; second best <code>7492.205876049</code> at flip <code>z_48</code></td>
+</tr>
+<tr>
+<td>Gurobi strict-target local ball, radius 2</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">1.85 s</td>
+<td>infeasible; 1,239 nodes</td>
+</tr>
+<tr>
+<td>Gurobi strict-target local ball, radius 4</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">19.71 s</td>
+<td>infeasible; 14,698 nodes</td>
+</tr>
+<tr>
+<td>Gurobi strict-target local ball, radius 6</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">86.29 s</td>
+<td>infeasible; 78,789 nodes</td>
+</tr>
+<tr>
+<td>Gurobi strict-target local ball, radius 7</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">194.36 s</td>
+<td><strong>infeasible</strong>; 184,324 nodes</td>
+</tr>
+<tr>
+<td>Gurobi strict-target local ball, radius 8</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">219.40 s</td>
+<td><strong>infeasible</strong>; 408,054 nodes</td>
+</tr>
+<tr>
+<td>COPT strict-target local ball, radius 8</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">275.37 s</td>
+<td><strong>infeasible</strong>; 293,992 nodes</td>
+</tr>
+</tbody>
+</table></div>
+<p>All COPT experiments on <code>research host</code> were CPU-only; the GPU was not used.</p>
+<h3 id="reformulations-that-did-not-help">Reformulations that did not help</h3>
+<ul>
+<li>Replacing <code>+100 z_i</code> by an indicator that disables the row when <code>z_i=1</code> is
+<strong>not equivalent</strong>.  The coefficient 100 is active at the incumbent: the
+indicator relaxation produces an artificial objective near <code>6954.58</code>.</li>
+<li>An exact SOS2 piecewise-linear value-function model was equivalent but had a
+weaker early bound than the original formulation.</li>
+<li>An exact Benders master over the 200 <code>z</code> variables reached only about
+<code>590.188</code> after 420 seconds; its recourse cuts were too weak for this model.</li>
+<li>LP screening over every affordable pair of negative/positive <code>z</code> counts
+rules out only 2 of 720 pairs globally.  With all last 20 fixed, it rules out
+only 1 of 205 pairs.</li>
+</ul>
+<h3 id="reproduce">Reproduce</h3>
+<p>The structure and solution checker requires NumPy:</p>
+<pre><code class="language-powershell">python .\instances\gsvm2rl9\scripts\analyze_structure.py `
+  .\instances\gsvm2rl9\input\gsvm2rl9.mps.gz `
+  --solution .\instances\gsvm2rl9\solutions\official-z-reoptimized.sol
+</code></pre>
+<p>The generators themselves use only the Python standard library.  The LP
+enumeration, Benders experiment, and count screening require the COPT Python
+API.  See <code>scripts/</code>, <code>solutions/</code>, and <code>logs/</code>.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

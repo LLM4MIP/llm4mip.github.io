@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>neos-1420790 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="neos-1420790-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>neos-1420790</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 3119.806001594</li>
+<li>Dual bound: 3067.067291069953</li>
+<li>Normalized gap: 0.0169044839637789184845905174666510402115254096</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 3119.805057682128</li>
+<li>Primal difference (baseline minus result): -0.000943911872</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 3003.05309</li>
+<li>Dual difference (result minus baseline): 64.014201069953</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Original strict rational witness, separately graded numerical and independent exact dual evidence, verified core final-result packages; full trial archives retained locally.</p>
+<p><strong>Source credit.</strong> The retained primal is a continuous-variable repair of an integer pattern from <a href="https://miplib.zib.de/instance_details_neos-1420790.html">the published MIPLIB solution</a>.</p>
+<ul>
+<li>Primal validation: Exact rational original-MPS feasibility, zero residual</li>
+<li>Dual validation: numerical_solver</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>verify.py</code></td>
+<td><a href="../../references/neos-1420790/verify.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<blockquote>
+<p><strong>Core reproducible result package.</strong> The complete final original-model witness, validation, proof dependencies and selected solver evidence are published here. Full intermediate/failed-candidate archives remain unchanged locally. <code>python verify.py</code> reproduces the final original feasibility and exact lower bound; it provisions shared model/witness files into the proof bundle automatically. See scope and source hashes (<code>reports/core_publication_scope.json</code>).</p>
+</blockquote>
+<h3 id="neos-1420790">neos-1420790</h3>
+<p>Strict original-model primal <strong>3119.806001594</strong>; best global lower bound <strong>3067.0672910699532</strong> (numerical_solver); gap <strong>1.6904484%</strong>. Conclusion: <strong>open</strong>. Global optimality has not been established.</p>
+<p>The numerical solver bound is <strong>3067.0672910699532</strong>. The independently replayed rational lower bound is <strong>3066.7434033326062</strong>. Exact fractions, model and solution hashes are in the result record (<code>reports/result-20261006.json</code>).</p>
+<p>The strictly validated starting solution has objective 3119.806001594. The primal improvement is <strong>0 (no_improvement)</strong>. Repairing a public serialization establishes the baseline; it is not a research gain. Small numerical polishing is recorded separately from material improvement.</p>
+<p>The fresh original-model 300s numerical lower bound was 2977.7003753107961; the final numerical bound improves it by 89.3669157592. Later adaptive research uses more time, so this reports progress rather than an equal-budget solver comparison.</p>
+<p>Research notes and derivations: primal: proof (<code>reports/research_notes/primal/proof.md</code>) · dual: research_ledger (<code>reports/research_notes/dual/research_ledger.md</code>).</p>
+<p>This fresh experiment executed the primal and dual skills concurrently, with an allocation limit of eight physical cores per task including helpers and a shared 2–2.5 hour task budget. The primal summary (<code>reports/primal_summary.json</code>) and dual summary (<code>reports/dual_summary.json</code>) describe actual methods, timing, resource records, observed helper-affinity exceptions and corrections, failures and limits. The resource limit is the protocol, not a claim that every helper was correctly pinned from process creation. Frozen public-source provenance is in <code>input/provenance.json</code>.</p>
+<p>Run <code>python verify.py</code>. It verifies package hashes, reassembles archived parts when present, checks the complete original feasible vector with exact rational zero tolerance, and independently replays the accepted exact dual certificate without a solver license. Numerical solver bounds retain their numerical evidence grade. <code>python verify.py --artifacts-only</code> checks packaging only. Optimizer reruns require the recorded solvers and a new explicit time window; no Lean formalization is claimed.</p>
+<p>Archive records (<code>reports/archives.json</code>) identify the core dual proof bundle. The complete final primal witness and original model are provided in the outer package. The bundle retains all dependencies read by the proof checker, proof source and selected solver evidence. <code>verify.py</code> checks hashes, provisions shared files and replays the proof. Full intermediate and failed-trial archives remain local; their original hashes and the published scope are recorded in core publication scope (<code>reports/core_publication_scope.json</code>).</p>
+<p>The experiment is excluded from historical MIPLIB-v36 and COPT10h comparison counts. Its fresh-baseline gains are reported separately; historical comparison status is <code>not_assessed</code>.</p>
+<p>Large core files may be split into 8 MiB binary chunks for reliable transfer. <code>python verify.py</code> reassembles and checks their original SHA256 before any mathematical replay. Solution chunk order and original compressed hashes are in <code>reports/solution_parts.json</code> when present. Full trial archives remain local.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

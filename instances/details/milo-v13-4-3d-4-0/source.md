@@ -10,8 +10,7 @@ run (gap approximately 38.23%). It supersedes the earlier COPT bound
 217809.698264445. This is a floating-point solver bound, not an independently
 checked exact proof tree. The nominally smaller saved objective is a numerical
 tolerance effect: all 80 member choices are unchanged, so it is **not a new
-design or an improved upper bound**. See the latest report (`../../docs/ten-instance-results-2026-09-06.zh.md`)
-and run evidence (`../../studies/ten-instance-2026-09-06/hour-pass/runs/20260905-2h/milo-v13-4-3d-4-0/`).
+design or an improved upper bound**. See the run evidence (`../../studies/ten-instance-2026-09-06/hour-pass/runs/20260905-2h/milo-v13-4-3d-4-0/`).
 
 A strict local certificate was obtained around the incumbent design: **no better feasible solution can differ in at most seven of the 80 member choices**. Radius 8 and radius 16 searches found no improving solution, but reached their time limits, so they are not certificates.
 
@@ -89,4 +88,4 @@ python .\instances\milo-v13-4-3d-4-0\scripts\make_local_branch_lp.py `
   7 358152.26219370891 local-radius7.lp
 ```
 
-See the full Chinese study (`reports/milo-study.md`), exact checker (`scripts/analyze_and_check.py`), local-branch generator (`scripts/make_local_branch_lp.py`), official incumbent (`solutions/official-incumbent.sol`), and `logs/`.
+See exact checker (`scripts/analyze_and_check.py`), local-branch generator (`scripts/make_local_branch_lp.py`), official incumbent (`solutions/official-incumbent.sol`), and `logs/`.

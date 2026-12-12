@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>fhnw-schedule-paira100 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="fhnw-schedule-paira100-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>fhnw-schedule-paira100</h1><span class="badge optimal">Optimal</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Optimal</li>
+<li>Primal bound: -15.113116512593402</li>
+<li>Dual bound: -15.113116512593401992</li>
+<li>Normalized gap: Not applicable</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: -15.1131226682367</li>
+<li>Primal difference (baseline minus result): -0.000006155643298</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: -23.8016842</li>
+<li>Dual difference (result minus baseline): 8.688567687406598008</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Computational optimum; official lower headline is nonintegral, so no numerical primal improvement is claimed</p>
+<p>Reported numerical lower bound marginally exceeds primal; retain numerical qualification and do not clamp source values.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: -15.113116512593402 (Gurobi + audited valid cuts)</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>paira100_energy_solver.py</code></td>
+<td><a href="../../references/fhnw-schedule-paira100/paira100_energy_solver.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>paira100_proof_audit.py</code></td>
+<td><a href="../../references/fhnw-schedule-paira100/paira100_proof_audit.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="fhnw-schedule-paira100--solver-verified-opt---15113116512593402">fhnw-schedule-paira100 — solver-verified OPT = -15.113116512593402</h3>
+<p>2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations. Reviewed lower bound: <strong>-15.113116512593401992</strong>. Use this exact certified decimal; superseded floating-point headline digits below are historical. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.</p>
+<p>Official MIPLIB page: <a href="https://miplib.zib.de/instance_details_fhnw-schedule-paira100.html">https://miplib.zib.de/instance_details_fhnw-schedule-paira100.html</a></p>
+<h3 id="result">Result</h3>
+<p>The original Pair-A formulation is globally closed under strict integer
+semantics:</p>
+<pre><code class="language-text">primal = -15.113116512593402
+dual   = -15.113116512593402
+gap    = 0
+selected jobs = 23
+</code></pre>
+<p>This is a <strong>solver-verified global conclusion</strong>, not a portable formal MIP
+certificate. The full original model is retained, only independently audited
+valid inequalities are added, and the resulting proof model is solved to zero
+gap twice with different parameters. The final solution is then evaluated in
+the untouched official MPS.</p>
+<p>The MIPLIB headline <code>-15.1131226682367</code> is numerically lower, but its public
+solution contains three nonintegral binary values. Two selected-job variables
+near <code>5.406e-6</code> explain the apparent <code>6.15564e-6</code> advantage. Strict rounding and
+continuous repair give exactly the optimum above. This instance is therefore
+counted as a strictification and optimality closure, <strong>not</strong> as a numerical
+primal improvement over the headline.</p>
+<h3 id="structure-and-proof">Structure and proof</h3>
+<p>Gurobi reads 5,150 variables, 10,000 rows and 29,873 nonzeros. The first 100
+binaries select jobs, 100 continuous variables are start times, and the other
+4,950 binaries encode pairwise order. Twenty-seven jobs are fixed to zero and
+73 are eligible.</p>
+<p>The proof model adds:</p>
+<ul>
+<li>196 pair conflicts <code>z_i + z_j &lt;= 1</code> where neither relative order fits;</li>
+<li>2,292 interval-energy inequalities
+<code>sum_i e_i(a,b) z_i &lt;= b-a</code>, with completion deadline defined as
+<code>latest_start_i + processing_time_i</code>.</li>
+</ul>
+<p>The first two-thread run closes in 0.835 seconds and one node. A one-thread,
+Seed-73 reread of the frozen proof MPS closes in 3.141 seconds and eight nodes.
+The semantic audit verifies all 9,900 original pair rows, all 196 conflicts and
+all 2,292 energy rows. The final solution has zero bound/integrality violation,
+maximum original-row violation <code>6.66e-15</code>, and no row violation above <code>1e-9</code>.</p>
+<h3 id="alternative-common-deadline-sandwich">Alternative common-deadline sandwich</h3>
+<p>An independently supplied structural derivation gives a second route to the
+same global conclusion. It projects the model to 73 eligible selection
+binaries and nested common-deadline packing rows. To respect the literal last
+digits in the MPS, it constructs an inner model from the largest repeated
+processing-time coefficients and an outer model from the smallest ones:</p>
+<pre><code class="language-text">F_inner subset F_original subset F_outer.
+</code></pre>
+<p>The inner and outer deadlines are respectively <code>0.999999999999995</code> and
+<code>1.000000000000005</code>. Gurobi 13.0.2 solved both 73-binary models to zero gap in
+six nodes; both have the same 23-job optimum
+<code>-15.11311651259340199200</code>. The complete lifted witness
+<code>solutions/global-optimal-exact-decimal.sol</code>
+was then replayed against all 10,000 literal-decimal original rows: the row,
+bound, and integrality violations are all exactly zero. This alternative is
+still a solver-verified sandwich proof, not a portable DRAT/LRAT certificate.</p>
+<p>See the common-deadline report (<code>reports/common-deadline-sandwich-2026-09-08.md</code>)
+and its machine-readable result (<code>artifacts/common-deadline/result.json</code>).</p>
+<h3 id="evidence-and-reproduction">Evidence and reproduction</h3>
+<ul>
+<li><code>artifacts/summary.json</code> gives the compact result.</li>
+<li><code>artifacts/energy-proof-proof.mps.gz</code> is the
+frozen augmented model.</li>
+<li><code>artifacts/proof-semantic-audit.json</code> records the
+row-by-row semantic and original-MPS checks.</li>
+<li><code>solutions/global-optimal.sol</code> is the final witness.</li>
+<li><code>solutions/global-optimal-exact-decimal.sol</code>
+is the full exact-decimal witness from the alternative sandwich proof.</li>
+<li><code>common-deadline/</code> (<code>artifacts/common-deadline/</code>) contains the compact
+solutions, coefficient map and machine-readable alternative result.</li>
+</ul>
+<p>The strengthening and independent audit require Gurobi:</p>
+<pre><code class="language-sh">python scripts/paira100_energy_solver.py \
+  input/fhnw-schedule-paira100.mps.gz \
+  input/fhnw-schedule-paira100-public.sol.gz \
+  LOCAL_ARTIFACT/paira100.json LOCAL_ARTIFACT/paira100.log LOCAL_ARTIFACT/paira100.sol
+
+python scripts/paira100_proof_audit.py \
+  input/fhnw-schedule-paira100.mps.gz \
+  artifacts/energy-proof-proof.mps.gz \
+  solutions/global-optimal.sol \
+  input/fhnw-schedule-paira100-public.sol.gz \
+  LOCAL_ARTIFACT/paira100-audit.json LOCAL_ARTIFACT/paira100-rerun.sol LOCAL_ARTIFACT/paira100-rerun.log
+</code></pre>
+<p>Hashes of the official input, proof model and both full witnesses are in
+<code>input/SHA256SUMS</code>.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>graphdraw-mainerd | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="graphdraw-mainerd-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>graphdraw-mainerd</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: 38842</li>
+<li>Dual bound: 31882</li>
+<li>Normalized gap: 0.179187477472838679779619998970186911075639771</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: 38841.9999999991</li>
+<li>Primal difference (baseline minus result): -9E-10</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: 31493.2257</li>
+<li>Dual difference (result minus baseline): 388.7743</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>New global geometric proof; historical six-rectangle local exclusion remains separate; global optimum open</p>
+<p><strong>Source credit.</strong> The 38,842 witness reconstructs the layout from <a href="https://miplib.zib.de/downloads/solutions/graphdraw-mainerd/6/graphdraw-mainerd.sol.gz">Mars Davletshin, OptVerse, MIPLIB solution 6</a> and checks it on the original model.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: 31,882 (exact global certificate)</li>
+<li>Primal comparison: No difference above 1e-7</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>analyze_structure.py</code></td>
+<td><a href="../../references/graphdraw-mainerd/analyze_structure.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>exact_mps_solution_check.py</code></td>
+<td><a href="../../references/common/exact_mps_solution_check.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>solve_compact_cpsat.py</code></td>
+<td><a href="../../references/graphdraw-mainerd/solve_compact_cpsat.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="graphdraw-mainerd"><code>graphdraw-mainerd</code></h3>
+<h3 id="result">Result</h3>
+<p>The official objective <strong>38,842</strong> is independently reconstructed as a solution
+with zero violation in exact decimal arithmetic.  No better layout was found,
+and global optimality remains open.  The strongest range established in this
+study is</p>
+<pre><code class="language-text">31,882 &lt;= OPT &lt;= 38,842.
+</code></pre>
+<p>The lower bound 31,882 is certified by the new exact global geometric proof
+and rational branch certificates; see the 2026-09-14 proof and replay (<code>../../docs/dual-bound-audit-2026-09-14/README.md</code>). It improves the historical CP-SAT bound 31,769 by 113. The historical searches below are retained.  A strict local certificate additionally proves that no layout with
+objective at most 38,841.5 changes the positions of at most <strong>six</strong> of the 31
+rectangles.  Hence any strict improvement must move at least seven rectangles.</p>
+<h3 id="input-and-provenance">Input and provenance</h3>
+<ul>
+<li>MPS SHA-256: <code>922559B42529658AD1A1CF2539364CDDE65122C2457AED7186D66A344ECF986F</code></li>
+<li>Official compressed solution SHA-256: <code>11BFE42CABFB0AB3D672D705DBFDF60F98C8414C27951D224B726661B4786375</code></li>
+<li>Exact reconstructed solution SHA-256: <code>C0D4816AA2E98CE902D6AFCCFEAC3260FCA89FEE5DC32963CF56CB9F34DAE33A</code></li>
+<li><a href="https://miplib.zib.de/instance_details_graphdraw-mainerd.html">MIPLIB instance page</a></li>
+<li>Silva and Santos, <a href="https://doi.org/10.1016/j.endm.2017.03.027"><em>Drawing graphs with mathematical programming and variable neighborhood search</em></a></li>
+<li><a href="https://miplib.zib.de/download.html">MIPLIB download and solution archives</a></li>
+</ul>
+<p>MIPLIB lists the instance as open and gives the best submitted objective as
+<code>38841.9999999991</code>, obtained by Mars Davletshin with OptVerse in July 2024.</p>
+<h3 id="recovered-structure">Recovered structure</h3>
+<p>The original MPS places 31 named rectangles on a 62-by-62 integer coordinate
+range.  Its 2,050 variables split into</p>
+<ul>
+<li>1,860 pair-order variables: four directions for every one of the 465
+rectangle pairs;</li>
+<li>62 integer position variables;</li>
+<li>66 continuous coordinate-distance variables for 33 graph edges; and</li>
+<li>62 continuous deviations from the drawing center.</li>
+</ul>
+<p>The 17,980 triangle rows are transitivity inequalities for the pair orders.
+There are also 1,860 big-M non-overlap rows and 465 one-hot rows.  Rectangle
+dimensions range from 5 to 10 on one axis and 6 to 14 on the other; total area
+is 1,961, or 51.0% of the 62-by-62 placement area.</p>
+<p>The relationship graph has 33 edges.  Thirty rectangles form one connected
+component with cycle rank four, while <code>system</code> is isolated.  Twelve graph
+vertices are leaves.</p>
+<h3 id="objective-and-incumbent-audit">Objective and incumbent audit</h3>
+<p>The objective recovered from the MPS is</p>
+<pre><code class="language-text">126 * sum(edge Manhattan center distances)
++     sum(deviation from the drawing center).
+</code></pre>
+<p>For the official layout the two terms are <code>126 * 302.5</code> and <code>727</code>, giving
+exactly 38,842 after removing textual rounding.  Only nine of the 33 edges are
+at their individual geometric minimum; the other edges contain 61 distance
+units of excess.  The three largest excesses are 9, 8, and 6.5.</p>
+<p>Summing every edge's individual minimum and the explicit center-deviation
+lower bound gives the elementary valid bound 30,496.  Because coordinates are
+integral and all offsets are half-integral, every objective lies on a
+half-integer lattice, so the next strict target below 38,842 is 38,841.5.</p>
+<p>The downloaded solution has eight tiny decimal row residuals, all at most
+<code>9e-12</code>, and no integrality or bound violation.  The compact-model translator
+rewrites the same layout with exact integer/half-integer values; the shared
+checker then reports zero violations on all 20,661 original MPS rows even at
+tolerance zero.</p>
+<h3 id="exact-compact-reformulation">Exact compact reformulation</h3>
+<p><code>scripts/solve_compact_cpsat.py</code> replaces 1,860 order
+variables and 17,980 transitivity rows with one global <code>NoOverlap2D</code>
+constraint.  It retains only 62 positions, 66 doubled edge-distance variables,
+and 62 doubled center-deviation variables: 190 integer variables in total.
+All half-integral quantities and the objective are multiplied by two.</p>
+<p>The formulation is exact.  A non-overlapping coordinate layout induces
+transitive row/column orders, and an original MPS solution is a non-overlapping
+layout.  The omitted conditional distance rows are implied by the selected
+separation axis and the two rectangle sizes.  Translation of the CP solution
+back to all original variables provides an independent executable check of
+this correspondence.</p>
+<h3 id="experiments">Experiments</h3>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th style="text-align:right">CPU threads</th>
+<th style="text-align:right">Limit</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gurobi 13.0.1 on original MPS, official start</td>
+<td style="text-align:right">64</td>
+<td style="text-align:right">600 s</td>
+<td>incumbent 38,842; bound 31,424.3446368981</td>
+</tr>
+<tr>
+<td>COPT 8.0.4 on original MPS, official start</td>
+<td style="text-align:right">64</td>
+<td style="text-align:right">600 s</td>
+<td>incumbent 38,842; bound 31,406.044583688</td>
+</tr>
+<tr>
+<td>compact CP-SAT global, official hint</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">600 s</td>
+<td>incumbent 38,842; <strong>bound 31,769</strong></td>
+</tr>
+<tr>
+<td>compact CP-SAT, target <code>&lt;=38841.5</code>, at most 1 moved rectangle</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">300 s</td>
+<td><strong>infeasible in 0.23 s</strong></td>
+</tr>
+<tr>
+<td>same, at most 2 moved rectangles</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">300 s</td>
+<td><strong>infeasible in 1.02 s</strong></td>
+</tr>
+<tr>
+<td>same, at most 3 moved rectangles</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">300 s</td>
+<td><strong>infeasible in 11.58 s</strong></td>
+</tr>
+<tr>
+<td>same, at most 4 moved rectangles</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">300 s</td>
+<td><strong>infeasible in 70.47 s</strong></td>
+</tr>
+<tr>
+<td>same, at most 5 moved rectangles</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">300 s</td>
+<td><strong>infeasible in 127.88 s</strong></td>
+</tr>
+<tr>
+<td>same, at most 6 moved rectangles</td>
+<td style="text-align:right">48</td>
+<td style="text-align:right">300 s</td>
+<td><strong>infeasible in 250.83 s</strong></td>
+</tr>
+<tr>
+<td>same, at most 7 moved rectangles</td>
+<td style="text-align:right">64</td>
+<td style="text-align:right">300 s</td>
+<td>no improving layout found; time limit, no certificate</td>
+</tr>
+</tbody>
+</table></div>
+<p>All work on <code>research host</code> used CPU only; <strong>the GPU was not used</strong>.</p>
+<h3 id="interpretation-and-next-algorithm">Interpretation and next algorithm</h3>
+<p>Generic branch-and-bound spends most of its effort on a redundant extended
+ordering formulation.  The compact model gives a better bound, but its 600
+second search still does not improve the incumbent.  The local certificates
+show why coordinate descent and small swaps are ineffective: a better drawing
+must reorganize at least seven rectangles simultaneously.</p>
+<p>The next upper-bound search should therefore be a graph-aware variable
+neighborhood search.  Destroy a connected set containing endpoints of the
+largest excess edges, also free the rectangles blocking their shortest paths,
+and use the compact CP-SAT model to repair that neighborhood exactly.  The
+penalty 126 makes reducing edge length by one unit worthwhile even if center
+deviation rises by as much as 125.  For a global proof, valid packing cuts and
+component/subgraph distance lower bounds should be added to the compact model;
+longer runs on the unchanged original MPS are unlikely to be competitive.</p>
+<h3 id="reproduction">Reproduction</h3>
+<p>Run the structural and exact audits from the repository root:</p>
+<pre><code class="language-powershell">python .\instances\graphdraw-mainerd\scripts\analyze_structure.py `
+  .\instances\graphdraw-mainerd\input\graphdraw-mainerd.mps.gz `
+  .\instances\graphdraw-mainerd\solutions\official-38842.sol `
+  --json .\instances\graphdraw-mainerd\artifacts\structure-and-solution-audit.json
+
+python .\common\exact_mps_solution_check.py `
+  .\instances\graphdraw-mainerd\input\graphdraw-mainerd.mps.gz `
+  .\instances\graphdraw-mainerd\solutions\cpsat-reconstructed-38842.sol `
+  --tolerance 0
+</code></pre>
+<p>The compact solver requires OR-Tools:</p>
+<pre><code class="language-powershell">python .\instances\graphdraw-mainerd\scripts\solve_compact_cpsat.py `
+  .\instances\graphdraw-mainerd\input\graphdraw-mainerd.mps.gz `
+  --hint .\instances\graphdraw-mainerd\solutions\official-38842.sol `
+  --time-limit 600 --workers 32 `
+  --solution .\instances\graphdraw-mainerd\solutions\compact.sol
+</code></pre>
+<p>See <code>artifacts/</code> and <code>logs/</code>.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

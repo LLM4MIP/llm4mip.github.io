@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>rmine13 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="rmine13-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>rmine13</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: -3495.3706609999999806509</li>
+<li>Dual bound: -3504.68995907391278</li>
+<li>Normalized gap: 0.00265909343843224060801599547568785313198213445</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: -3495.3706624382535</li>
+<li>Primal difference (baseline minus result): -0.0000014382535193491</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: -3496.99083</li>
+<li>Dual difference (result minus baseline): -7.69912907391278</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Rounded public tolerance vector and closure flow=cut certificate; structured neighborhoods tested; global optimum open</p>
+<p><strong>Source credit.</strong> The strict primal comes from rounding <a href="https://miplib.zib.de/downloads/solutions/rmine13/2/rmine13.sol.gz">Edward Rothberg, MIPLIB solution 2</a> and replaying the resulting point on the original MPS.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: -3504.689959073912780 (portable exact)</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>exact_decimal_audit.py</code></td>
+<td><a href="../../references/rmine13/exact_decimal_audit.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>exact_lagrangian_certificate.py</code></td>
+<td><a href="../../references/rmine13/exact_lagrangian_certificate.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>rmine_lagrangian_exact_replay.py</code></td>
+<td><a href="../../references/rmine13/rmine_lagrangian_exact_replay.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="rmine13-strict-repair-an-exact-closure-bound-and-historical-experiments"><code>rmine13</code>: strict repair, an exact closure bound and historical experiments</h3>
+<p>Research date: 2026-09-08.</p>
+<p>Official MIPLIB page: <a href="https://miplib.zib.de/instance_details_rmine13.html">https://miplib.zib.de/instance_details_rmine13.html</a></p>
+<p>Official MPS: <a href="https://miplib.zib.de/WebData/instances/rmine13.mps.gz">Download <code>rmine13.mps.gz</code></a></p>
+<h3 id="current-conclusion">Current conclusion</h3>
+<p>The global optimum of <code>rmine13</code> remains <strong>open</strong>. The primal searches, finite cut screens
+and restricted-neighborhood certificates in this directory do not prove original-model
+optimality. The evidence is separated by type:</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>bound</th>
+<th style="text-align:right">value</th>
+<th>evidence status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>strict feasible UB</td>
+<td style="text-align:right"><code>-3495.3706609999999806509</code></td>
+<td>Round each variable of the public tolerance-based solution and replay the original MPS exactly with finite decimals</td>
+</tr>
+<tr>
+<td>strongest recorded numerical LB</td>
+<td style="text-align:right"><code>-3496.99083</code></td>
+<td>COPT 10-hour numerical dual bound; no portable proof trace</td>
+</tr>
+<tr>
+<td>portable exact global LB</td>
+<td style="text-align:right"><code>-3504.689959073912780</code></td>
+<td>Rational Lagrangian maximum-closure certificate with a feasible integer max-flow and equal-capacity cut</td>
+</tr>
+</tbody>
+</table></div>
+<p>For this minimization problem, the independently checkable strict interval is therefore</p>
+<pre><code class="language-text">-3504.689959073912780 &lt;= OPT &lt;= -3495.3706609999999806509.
+</code></pre>
+<p>Its width is <code>9.3192980739127993491</code>, or <code>0.266618%</code> of the absolute strict UB.
+The stronger COPT numerical bound gives a gap of
+<code>1.6201690000000193491</code> (<code>0.046352%</code>) relative to the strict UB,
+but does not replace the portable exact certificate.</p>
+<p>The earlier exact LB
+<code>-3508.946737452 = -877236684363 / 250000000</code> remains as a replayable historical result.
+The current certificate's <code>-3504.689959073912780</code> is larger and hence stronger for
+minimization, and supersedes it as the canonical portable exact LB.
+Neither matches the strict UB; neither proves optimality.</p>
+<h3 id="background-and-model-structure">Background and model structure</h3>
+<p><code>rmine13</code> is a MineLib open-pit production-scheduling instance; see the
+<a href="https://doi.org/10.1007/s10479-012-1258-3">MineLib paper</a>.
+The original model has 23,980 integer variables in <code>[0,1]</code>, 197,155 rows and
+485,784 nonzeros, representing 2,197 (<code>13^3</code>) blocks over 13 periods.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>row family</th>
+<th style="text-align:right">count</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>spatial precedence <code>gprec</code></td>
+<td style="text-align:right">175,346</td>
+<td>Three-dimensional slope/spatial precedence</td>
+</tr>
+<tr>
+<td>temporal precedence <code>tprec</code></td>
+<td style="text-align:right">21,783</td>
+<td>Cumulative time chain for the same block</td>
+</tr>
+<tr>
+<td>capacity <code>tcap</code></td>
+<td style="text-align:right">26</td>
+<td>Two resource-capacity constraints per period</td>
+</tr>
+</tbody>
+</table></div>
+<p>Removing the 26 capacity rows leaves 197,129 binary precedence rows with RHS 0
+and coefficients <code>+1/-1</code>. Fixing capacity multipliers therefore yields a
+maximum-closure/minimum-cut subproblem.</p>
+<p>The original MPS SHA-256 is
+<code>b99d1c9a31d724fade70872d02518e48b1ca60880b21206872303a0d147e4b95</code>.
+The current structure inventory is <code>artifacts/structure.json</code>;
+the earlier structure read is retained in
+<code>analysis/gurobi-13.0.1-structure.json</code>.</p>
+<h3 id="strict-primal-evidence">Strict primal evidence</h3>
+<p>MIPLIB solution ID 2 has objective <code>-3495.3706624382535</code> but is not exactly integral:
+3 variables differ from integers by up to approximately <code>5.8576e-6</code>,
+and two precedence rows each violate their constraint by <code>5e-9</code>.
+The original public solution and literal audit are
+<code>input/rmine13-public.sol.gz</code> and
+<code>logs/public-solution-exact.log</code>.</p>
+<p>Rounding each variable worsens the objective by only <code>0.0000014382534443491</code>
+and yields strict UB <code>-3495.3706609999999806509</code>.
+The canonical solution is <code>solutions/rmine13-strict-rounded.sol</code>;
+the independent Decimal-60 audit is
+<code>artifacts/strict-ub-exact-audit.json</code>:</p>
+<pre><code class="language-text">exact row violations             0 / 197155
+exact bound violations           0
+exact integrality violations     0
+</code></pre>
+<p>The earlier origin/main strict candidate,
+<code>solutions/rmine13-public-rounded-strict.sol</code>,
+and its audit,
+<code>logs/public-rounded-strict-exact.log</code>,
+are retained to preserve the original experiment entry points and hash provenance.</p>
+<h3 id="current-portable-exact-lower-bound">Current portable exact lower bound</h3>
+<p>The 26 rationalized capacity multipliers are in
+<code>artifacts/exact-lb-lambda.json</code>. The integer max-flow,
+equal-capacity cut and complete rational witness are in
+<code>artifacts/exact-lb-cert.json.gz</code>, with SHA-256
+<code>cdcb5882d1ee03817746325465a7ca473576cff06f5b21aa7f84aef0ba33290b</code>.</p>
+<p>Independent replay returns <code>verified=true</code>, with scaled flow and cut both equal to
+<code>1231971994479658124406100329</code>, and gives</p>
+<pre><code class="language-text">-876172489768478194996176911 / 250000000000000000000000
+  = -3504.689959073912780.
+</code></pre>
+<p>The saved output is <code>artifacts/exact-lb-verification.json</code>.
+The verifier neither calls Gurobi/COPT nor recomputes max-flow.
+It checks the model SHA, nonnegative multipliers, network capacities,
+flow capacities and conservation, <code>flow=cut</code> and the final rational bound.</p>
+<h3 id="current-structural-negative-results">Current structural negative results</h3>
+<p>These results exclude only their stated candidate sets or neighborhoods;
+they do not imply global optimality:</p>
+<ul>
+<li>The finite <code>K=80</code> pair-conflict screen added no cut;</li>
+<li>a 600-second triple-cover screen over periods 0--8 checked 881,568 triples,
+of which 866,619 had root-LP sum greater than 2, without finding an exact minimal triple cover;</li>
+<li>nonlocal one-for-one exchange scanned 1,454,216 pairs and three-period cycles scanned 33,628 cases,
+without a strict improvement satisfying precedence and both resources;</li>
+<li>the 4,800-column, 18,434-row multi-cone restricted master explored 2,616,228 nodes
+in 480.108 seconds without an incumbent; this does not prove the complete master infeasible;</li>
+<li>12 single-boundary subproblems each used all 193--277 generated columns for that boundary
+and excluded strict improvement at the root, but do not cover combinations across boundaries.</li>
+</ul>
+<p>Details and machine-readable records are
+<code>reports/structured-search.md</code>,
+<code>artifacts/multi-cone/</code>,
+<code>artifacts/triple-cover-screen-result.json</code> and
+<code>artifacts/triple-cover-screen-validation.json</code>.</p>
+<h3 id="earlier-originmain-experiments">Earlier origin/main experiments</h3>
+<p>All entry points below remain available for calibration and reproduction,
+but their older lower bounds have been superseded by the 10-hour numerical bound
+and the new exact certificate above.</p>
+<h4 id="short-full-model-runs">Short full-model runs</h4>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Run</th>
+<th style="text-align:right">Time limit</th>
+<th>Status</th>
+<th style="text-align:right">incumbent</th>
+<th style="text-align:right">numerical bound</th>
+<th style="text-align:right">nodes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Coordinated cold start without a start</td>
+<td style="text-align:right">600 s</td>
+<td>TIME_LIMIT</td>
+<td style="text-align:right"><code>-3475.085457</code></td>
+<td style="text-align:right"><code>-3502.2642471768054</code></td>
+<td style="text-align:right">544</td>
+</tr>
+<tr>
+<td>Strict-candidate warm start</td>
+<td style="text-align:right">600 s</td>
+<td>TIME_LIMIT</td>
+<td style="text-align:right"><code>-3495.3706610000013</code></td>
+<td style="text-align:right"><code>-3503.6206933022077</code></td>
+<td style="text-align:right">1</td>
+</tr>
+</tbody>
+</table></div>
+<p>Warm-start results and logs are in <code>experiments/full-rounded-start/</code>.
+The original cold-start directory is not included in this archive.
+Both rows are numerical and weaker than the current COPT 10-hour bound.</p>
+<h4 id="consecutive-three-period-and-five-period-windows">Consecutive three-period and five-period windows</h4>
+<p>Three-period windows fix extraction decisions outside the window.
+COPT numerically closed 9 of 11 windows; <code>[1,3]</code> and <code>[2,4]</code> reached the
+90-second limit. No strict incumbent improved.
+The <code>result.json</code>, <code>solver.log</code> and output solutions are retained under
+<code>experiments/</code> in directories named <code>extraction-window-*</code>.</p>
+<p>Window <code>[10,12]</code> displayed <code>-3495.3706614869925</code>,
+but its raw output had 23 nonintegral values and a tiny capacity residual.
+Rounding returned the strict UB, so the apparent gain of approximately <code>4.87e-7</code>
+was a tolerance effect:</p>
+<ul>
+<li><code>solutions/rmine13-window10-12-raw-copt.sol</code></li>
+<li><code>logs/window10-12-raw-copt-exact.log</code></li>
+<li><code>solutions/rmine13-window10-12-rounded.sol</code></li>
+<li><code>logs/window10-12-rounded-exact.log</code></li>
+</ul>
+<p>The four five-period windows <code>[0,4]</code>, <code>[3,7]</code>, <code>[6,10]</code>, <code>[8,12]</code>
+also timed out without changing the incumbent.
+Complete records are in <code>experiments/extraction-window5-*</code>.</p>
+<h4 id="superseded-early-closure-certificate">Superseded early closure certificate</h4>
+<p>The best floating-point result of the earlier 300-call closure-oracle search was
+<code>-3508.929020352369</code>, recorded in <code>analysis/lagrangian-search.json</code>.
+The older large-integer replay certificate
+<code>analysis/lagrangian-exact-replay.json</code>
+gives:</p>
+<pre><code class="language-text">integer max-flow = recomputed cut    2302599098935
+integer selected weight             -2016583787452
+closure violations                  0
+old exact lower bound               -877236684363 / 250000000
+                                    = -3508.946737452
+</code></pre>
+<p>This remains a valid strict global bound, but is strictly weaker than
+<code>-3504.689959073912780</code>.</p>
+<h4 id="solver-environment-and-license-correction">Solver environment and license correction</h4>
+<p>Earlier formal optimization mainly used COPT 8.0.4 on research host.
+An older statement that research host had a size-limited Gurobi license was incorrect.
+On 2026-09-08, research host was verified to have a <strong>full Gurobi 13.0.1 license</strong>
+capable of reading and optimizing this model size.
+The archive preserves the COPT runs that actually occurred;
+solver selection cannot be attributed to a Gurobi license size limit.</p>
+<h3 id="reproduction">Reproduction</h3>
+<p>From <code>instances/rmine13/</code>, check hashes of the old archive and current key files:</p>
+<pre><code class="language-sh">sha256sum -c SHA256SUMS
+sha256sum -c input/SHA256SUMS
+</code></pre>
+<p>Recheck the current strict UB:</p>
+<pre><code class="language-sh">python scripts/exact_decimal_audit.py \
+  --mps input/rmine13.mps.gz \
+  --solution solutions/rmine13-strict-rounded.sol \
+  --out LOCAL_ARTIFACT/rmine13-strict-ub-audit.json
+</code></pre>
+<p>Replay the current portable exact LB:</p>
+<pre><code class="language-sh">python scripts/exact_lagrangian_certificate.py verify \
+  input/rmine13.mps.gz \
+  artifacts/exact-lb-cert.json.gz
+</code></pre>
+<p>Rebuild the new certificate from the retained multipliers:</p>
+<pre><code class="language-sh">python scripts/exact_lagrangian_certificate.py make \
+  input/rmine13.mps.gz \
+  artifacts/exact-lb-lambda.json \
+  LOCAL_ARTIFACT/rmine13-exact-lb-cert.json.gz
+</code></pre>
+<p>Replay the older closure certificate:</p>
+<pre><code class="language-sh">python scripts/rmine_lagrangian_exact_replay.py \
+  --mps input/rmine13.mps.gz \
+  --search-result analysis/lagrangian-search.json \
+  --out replay.json \
+  --multiplier-places 6 \
+  --weight-places 9
+</code></pre>
+<p>The older replay should return <code>exact_bound_decimal = -3508.946737452</code> and
+<code>flow_cut_equality_verified = true</code>.
+The earlier exact checker, COPT search and window-experiment entry points remain
+under <code>scripts/</code> and <code>experiments/</code>; they do not change the conclusion
+that optimality remains unproved.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

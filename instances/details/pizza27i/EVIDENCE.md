@@ -2,13 +2,13 @@
 
 ## Script references
 
-The links below locate scripts mentioned by the source record. Historical commands may require their original working directory, inputs, and dependencies.
+These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.
 
-| Reference | Verified location |
+| Script | Public copy |
 | --- | --- |
-| `fresh_streaming_check.py` | [`MIPLIB2017/instances/pizza27i/scripts/fresh_streaming_check.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/pizza27i/scripts/fresh_streaming_check.py) (access required) |
-| `verify.py` | [`MIPLIB2017/instances/pizza27i/verify.py`](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/pizza27i/verify.py) (access required) |
+| `fresh_streaming_check.py` | [View code](https://llm4mip.github.io/instances/references/pizza27i/fresh_streaming_check.py) |
+| `verify.py` | [View code](https://llm4mip.github.io/instances/references/pizza27i/verify.py) |
 
 ## Research record
 
-[Pinned instance record](https://github.com/Huangyc98/MIPLIB_openproblem/blob/57d4f53b00fce852b80e1361ec138854cf753336/MIPLIB2017/instances/pizza27i/README.md) (access required).
+[Instance research record](source.md)

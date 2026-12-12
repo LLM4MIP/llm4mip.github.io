@@ -104,9 +104,6 @@ Given the matching LRAT file, replay it with
 The checks rerun directly from this publication tree are summarized in
 `artifacts/publication-audit.json`.
 
-The complete Chinese derivation, failed-attempt accounting, and provenance are
-in `reports/optimality-proof.zh.md`.
-
 ## Historical experiments
 
 The older Gurobi/COPT logs and neighborhood scripts are retained for

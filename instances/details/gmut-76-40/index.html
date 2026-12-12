@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gmut-76-40 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="gmut-76-40-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>gmut-76-40</h1><span class="badge open">Open</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Open</li>
+<li>Primal bound: -14169477.7859</li>
+<li>Dual bound: -14171086.31587</li>
+<li>Normalized gap: 0.000113507880352025655140732073088608739901878891</li>
+<li>Primal improvement vs MIPLIB v36: False</li>
+<li>MIPLIB v36 primal: -14169477.79550346</li>
+<li>Primal difference (baseline minus result): -0.00960346</li>
+<li>Dual improvement vs historical COPT 10h: False</li>
+<li>Historical COPT 10h dual: -14170137.1</li>
+<li>Dual difference (result minus baseline): -949.21587</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Exact-decimal primal audit; 0.0114% numerical gap; global optimum open</p>
+<p><strong>Source credit.</strong> LLM4MIP repaired <a href="https://miplib.zib.de/downloads/solutions/gmut-76-40/3/gmut-76-40.sol.gz">Mars Davletshin, MIPLIB solution 3</a> and checked the result against the original model.</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: -14,171,086.31587 (solver)</li>
+<li>Primal comparison: Above v36 primal</li>
+<li>Dual comparison: Below historical COPT bound</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>repair_official_id3.py</code></td>
+<td><a href="../../references/gmut-76-40/repair_official_id3.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="gmut-76-40--strict-incumbent-repair-global-optimum-open"><code>gmut-76-40</code> — strict incumbent repair; global optimum open</h3>
+<p>Official MIPLIB page: <a href="https://miplib.zib.de/instance_details_gmut-76-40.html">https://miplib.zib.de/instance_details_gmut-76-40.html</a></p>
+<h3 id="result">Result</h3>
+<p>The instance remains <strong>globally open</strong>.  The imported material supplies a
+solver-free strict repair of MIPLIB solution ID 3, but no optimality
+certificate.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th style="text-align:right">value</th>
+<th>evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>strict feasible upper bound</td>
+<td style="text-align:right"><strong><code>-14169477.7859</code></strong></td>
+<td>exact-decimal replay: zero row, bound and integrality violation</td>
+</tr>
+<tr>
+<td>local numerical lower bound</td>
+<td style="text-align:right"><code>-14171086.31587</code></td>
+<td>Gurobi 13.0.2 log; floating-point branch-and-bound evidence only</td>
+</tr>
+<tr>
+<td>numerical gap</td>
+<td style="text-align:right"><code>0.0114%</code></td>
+<td>solver-reported</td>
+</tr>
+<tr>
+<td>global optimum</td>
+<td style="text-align:right">unknown</td>
+<td>no portable dual certificate</td>
+</tr>
+</tbody>
+</table></div>
+<p>MIPLIB's displayed point <code>-14169477.79550346</code> is slightly better
+numerically, but the downloaded ID 3 vector contains 14 fractional binary
+entries.  Its largest integrality violation is about <code>7.95e-7</code>; it is a
+tolerance-feasible point, not the strict vector claimed above.</p>
+<h3 id="repair-and-structure">Repair and structure</h3>
+<p>The original timber-harvest model has 24,338 variables, including 24,332
+binary-valued integer columns and six continuous harvest-age variables, and
+2,586 rows.  Rounding the 14 near-integral binary values and rebuilding the
+six <code>H_t</code> variables from their defining equalities yields
+<code>solutions/strict-repaired.sol</code>.  Exact arithmetic on
+the finite-decimal MPS then reports:</p>
+<pre><code class="language-text">objective=-14169477.7859
+row violations=0
+bound violations=0
+integrality violations=0
+</code></pre>
+<p>The repair can be regenerated with
+<code>scripts/repair_official_id3.py</code> after downloading
+the original MPS to <code>input/gmut-76-40.mps.gz</code>.</p>
+<p>The sanitized baseline log (<code>logs/baseline-numerical.log</code>) is retained only as
+numerical lower-bound evidence.  Its source run was configured with a
+30-second solver limit but reports 64.62 elapsed seconds, so it is not used for
+runtime comparison.</p>
+<h3 id="evidence-boundary">Evidence boundary</h3>
+<p>The strict vector is a portable primal certificate.  The lower bound is a
+solver number under floating-point tolerances, and the run stopped with a
+nonzero gap.  Therefore this package does <strong>not</strong> prove optimality.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>

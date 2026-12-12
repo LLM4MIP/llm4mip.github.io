@@ -67,6 +67,3 @@ proofs.  The first exact target-107 tree on `research host` stopped after 261 pr
 nodes with 262 open nodes.  A local repeat was paused by the user after 120
 processed nodes with 121 open nodes.  Both are archived as partial exploration
 only.  There are currently no active experiments for this instance.
-
-See `report.zh.md` for the full Chinese summary and precise
-evidence boundary.

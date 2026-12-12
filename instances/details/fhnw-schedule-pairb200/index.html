@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNJSLE077H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JNJSLE077H');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>fhnw-schedule-pairb200 | MIPLIB instance | LLM4MIP</title>
+  <link rel="icon" type="image/png" href="../../../assets/llm4mip-icon.png">
+  <link rel="stylesheet" href="../../../assets/site.css?v=20261211-evidence-nav">
+  <link rel="stylesheet" href="../../reader.css">
+</head>
+<body class="detail-page instances-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <div class="nav-branding">
+        <a class="brand" href="../../../"><img class="brand-icon" src="../../../assets/llm4mip-icon.png" width="1254" height="1254" alt=""><span>LLM<span class="brand-four">4</span>MIP</span></a>
+        <div class="affiliation-marks" role="group" aria-label="Author affiliations">
+          <img src="../../../assets/shufe-mark.png" width="32" height="31" alt="Shanghai University of Finance and Economics">
+          <img class="affiliation-stanford" src="../../../assets/stanford-mark.png" width="42" height="42" alt="Stanford University">
+          <img class="affiliation-copt" src="../../../assets/copt-logo.png" width="90" height="32" alt="COPT, Cardinal Operations">
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="../../../">Overview</a>
+        <a href="../../" aria-current="page">Instances</a>
+        <a href="../../../evidence/">Attribution</a>
+        <a href="../../../skill/">Skill comparison</a>
+        <a href="../../../case-study/">Case study</a>
+        <a href="../../../related-works/">Recent works</a>
+        <!-- Temporarily hidden: <a href="../../../solver-replacement/">Replace solvers?</a> -->
+        <!-- Temporarily hidden: <a href="../../../technical-report.pdf">Report</a> -->
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="page-shell reader" tabindex="-1">
+    <div class="reader-top">
+      <a href="../../#catalogue">← Instance catalogue</a>
+      <a href="fhnw-schedule-pairb200-findings.tar.gz" download>Download result bundle</a>
+    </div>
+    <div class="reader-title"><h1>fhnw-schedule-pairb200</h1><span class="badge optimal">Optimal</span></div>
+    <nav class="reader-nav" aria-label="Instance sections"><a href="#summary">Summary</a> <a href="#evidence">Evidence</a> <a href="#source">Source record</a></nav>
+    <section id="summary" aria-labelledby="summary-title">
+<div class="reader-heading"><h2 id="summary-title">Summary</h2>
+<a href="summary.md" download>Download Markdown</a></div>
+<p>Result snapshot: 2026-10-06.</p>
+<p><a href="#evidence">Evidence and reproduction notes</a></p>
+<h3 id="current-result">Current result</h3>
+<ul>
+<li>Conclusion: Optimal</li>
+<li>Primal bound: -19.36996120464520581</li>
+<li>Dual bound: -19.36996120464520581</li>
+<li>Normalized gap: 0</li>
+<li>Primal improvement vs MIPLIB v36: True</li>
+<li>MIPLIB v36 primal: -19.24094384259708</li>
+<li>Primal difference (baseline minus result): 0.12901736204812581</li>
+<li>Dual improvement vs historical COPT 10h: True</li>
+<li>Historical COPT 10h dual: -51.5610835</li>
+<li>Dual difference (result minus baseline): 32.19112229535479419</li>
+</ul>
+<h3 id="verification-and-qualifications">Verification and qualifications</h3>
+<p>Computational optimum; independent rerun and Pair-A cross-check, no portable formal lower-bound proof</p>
+<ul>
+<li>Primal validation: Historical evidence grade; see instance report</li>
+<li>Dual validation: -19.3699612046452058100 (Gurobi + audited valid cuts)</li>
+<li>Primal comparison: Attributed improvement</li>
+<li>Dual comparison: Improved</li>
+</ul>
+<h3 id="files-and-provenance">Files and provenance</h3>
+<p><a href="result.json" data-preview="">Result data</a> · <a href="#source">Source research record</a></p>
+<p>The result bundle contains this summary, the result data, the source research record,
+and the project license. Numerical and tolerance-based conclusions retain their
+stated qualifications. The source-model qualification for tagus is recorded in its
+own result. These are project results against fixed baselines.</p>
+<p>The bundle also includes the evidence and reproduction notes linked above.</p>
+</section>
+<section id="evidence" aria-labelledby="evidence-title">
+<div class="reader-heading"><h2 id="evidence-title">Evidence</h2>
+<a href="EVIDENCE.md" download>Download Markdown</a></div>
+<h3 id="script-references">Script references</h3>
+<p>These scripts accompany the research record. Running them may require the original directory structure, model inputs and dependencies.</p>
+<div class="reader-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Public copy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>audit_common_deadline_master.py</code></td>
+<td><a href="../../references/fhnw-schedule-pairb200/audit_common_deadline_master.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>pairb_common_deadline_master.py</code></td>
+<td><a href="../../references/fhnw-schedule-pairb200/pairb_common_deadline_master.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>pairb_energy_solver.py</code></td>
+<td><a href="../../references/fhnw-schedule-pairb200/pairb_energy_solver.py" data-preview="">View code</a></td>
+</tr>
+<tr>
+<td><code>pairb_proof_audit.py</code></td>
+<td><a href="../../references/fhnw-schedule-pairb200/pairb_proof_audit.py" data-preview="">View code</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="research-record">Research record</h3>
+<p><a href="#source">Instance research record</a></p>
+</section>
+<section id="source" aria-labelledby="source-title">
+<div class="reader-heading"><h2 id="source-title">Source record</h2>
+<a href="source.md" download>Download Markdown</a></div>
+<h3 id="fhnw-schedule-pairb200--solver-verified-opt---193699612046452058100">fhnw-schedule-pairb200 — solver-verified OPT = -19.3699612046452058100</h3>
+<p>2026-09-14 independent dual-bound review: adopted bound, proof chain, checks, and limitations. Reviewed lower bound: <strong>-19.36996120464520581</strong>. Use this exact certified decimal; superseded floating-point headline digits below are historical. This review distinguishes exact, literature, and numerical evidence; historical statements below remain dated records.</p>
+<p>Official MIPLIB page: <a href="https://miplib.zib.de/instance_details_fhnw-schedule-pairb200.html">https://miplib.zib.de/instance_details_fhnw-schedule-pairb200.html</a></p>
+<h3 id="result">Result</h3>
+<p>This study finds a new strictly feasible solution and closes the augmented
+model globally:</p>
+<pre><code class="language-text">MIPLIB tolerance objective   -19.240943842597080
+strict rounded public point  -19.240943297855996
+new optimum                  -19.3699612046452058100
+improvement vs MIPLIB          0.129017362048127
+</code></pre>
+<p>The new solution selects 30 of 200 optional jobs.  Direct substitution into
+the untouched Pair-B MPS gives zero bound and integrality violations, maximum
+row violation <code>4.22e-15</code>, and no violation above <code>1e-9</code>.</p>
+<p>This is a <strong>solver-verified global conclusion</strong>, not a portable formal MIP
+proof.  The lower bound is a zero-gap Gurobi solve after adding independently
+audited valid inequalities; no DRAT/LRAT or rational branch-and-bound trace is
+claimed.</p>
+<h3 id="recovered-model-and-strengthening">Recovered model and strengthening</h3>
+<p>Gurobi reads 40,200 variables, 99,554 rows and 298,554 nonzeros.  The first 200
+binary variables select jobs, the next 200 continuous variables are start
+times, and the remaining binaries encode the two possible orders for each of
+the <code>C(200,2)=19,900</code> job pairs.  MIPLIB describes Pair A, Pair B and Slot as
+three formulations of the same continuous-time project selection/scheduling
+problem with values, release dates and deadlines.</p>
+<p>The original pairwise big-M formulation has a very weak relaxation.  With the
+new incumbent loaded, a 600-second original-model run still ended with bound
+<code>-52.84948950967261</code> and gap <code>172.84%</code>.  The successful proof model adds:</p>
+<ul>
+<li>4,368 conflict inequalities <code>z_i + z_j &lt;= 1</code> when neither order of a pair
+fits the two release/deadline windows;</li>
+<li>1,500 interval energetic inequalities
+<code>sum_i e_i(a,b) z_i &lt;= b-a</code>, selected from 31,481 candidate intervals, where
+<code>e_i(a,b)</code> is the minimum processing of job <code>i</code> forced into <code>[a,b]</code>.</li>
+</ul>
+<p>The resulting 105,422-row model closes at the root node:</p>
+<pre><code class="language-text">primal = -19.369961204645204
+dual   = -19.369961204645204
+gap    = 0
+nodes  = 1
+</code></pre>
+<p>An additional proof path avoids the large pair formulation entirely. All 146
+eligible jobs share completion deadline 1. For every release threshold <code>t</code>,
+the necessary capacity inequality</p>
+<pre><code class="language-text">sum_{i: r_i &gt;= t} p_i z_i &lt;= D_safe-t
+</code></pre>
+<p>Here <code>D_safe = max_i d_i + 1e-12 = 1.000000000001</code>, so MPS input roundoff
+cannot remove an original feasible selection. The inequalities give a
+200-binary relaxation with 54 fixed-zero rows and 146 release-suffix rows.
+This compact master closes in 0.018 seconds and nine nodes at bound
+<code>-19.369961204645204</code>, matching the independently audited Pair-B witness up to
+floating-point display precision. Every master row is separately checked
+against data recovered from the official MPS.</p>
+<h3 id="independent-checks">Independent checks</h3>
+<ol>
+<li><code>artifacts/energy-cuts-original-mps-audit.json</code>
+evaluates the new solution on the untouched Pair-B MPS.</li>
+<li><code>artifacts/energy-cuts-proof-proof.mps.gz</code>
+is the frozen augmented model.  A different seed and parameter set again
+closes it in one node; see
+<code>artifacts/proof-model-independent-run.json</code>.</li>
+<li><code>artifacts/proof-semantic-audit.json</code> checks all
+99,500 pair rows, 4,368 conflict cuts and 1,500 energetic cuts against the
+recovered scheduling semantics.  All support, coefficient and RHS checks
+pass.</li>
+<li>The same 30-job selection is reconstructed in the official Pair-A MPS with
+the same objective and maximum row violation <code>2.84e-14</code>; see
+<code>artifacts/paira-cross-formulation-direct-audit.json</code>.</li>
+<li><code>common-deadline-master/</code> (<code>artifacts/common-deadline-master/</code>) archives the
+compact release-suffix model, zero-gap log, result and semantic audit. This
+is a second structural lower-bound route independent of the 1,500 selected
+interval cuts.</li>
+</ol>
+<p>The new witness is
+<code>solutions/new-optimal-candidate.sol</code>.</p>
+<h3 id="reproduction">Reproduction</h3>
+<p>The strengthening requires Gurobi:</p>
+<pre><code class="language-sh">python scripts/pairb_energy_solver.py \
+  input/fhnw-schedule-pairb200.mps.gz \
+  input/fhnw-schedule-pairb200-public.sol.gz \
+  LOCAL_ARTIFACT/pairb-proof.json LOCAL_ARTIFACT/pairb-proof.log LOCAL_ARTIFACT/pairb-proof.sol \
+  --max-energy-cuts 1500 --threads 2
+</code></pre>
+<p>The semantic audit of the frozen proof model is:</p>
+<pre><code class="language-sh">python scripts/pairb_proof_audit.py \
+  input/fhnw-schedule-pairb200.mps.gz \
+  artifacts/energy-cuts-proof-proof.mps.gz \
+  experiments/energy-cuts-proof.json \
+  LOCAL_ARTIFACT/pairb-semantic-audit.json
+</code></pre>
+<p>The compact common-deadline master and its row audit can be regenerated with:</p>
+<pre><code class="language-sh">python scripts/pairb_common_deadline_master.py \
+  input/fhnw-schedule-pairb200.mps.gz solutions/new-optimal-candidate.sol \
+  LOCAL_ARTIFACT/pairb200-master --jobs 200 --threads 1 --seed 41 \
+  --deadline-safety 1e-12
+
+python scripts/audit_common_deadline_master.py \
+  input/fhnw-schedule-pairb200.mps.gz \
+  LOCAL_ARTIFACT/common-deadline-master.mps.gz \
+  LOCAL_ARTIFACT/pairb200-master-audit.json --jobs 200 --deadline-safety 1e-12
+</code></pre>
+<p>Input, proof-model and final-witness hashes are recorded in
+<code>input/SHA256SUMS</code> and the audit JSON files.</p>
+</section>
+    <a href="#main">Back to top ↑</a>
+  </main>
+  <dialog aria-labelledby="file-title">
+    <div class="reader-heading">
+      <h2 id="file-title"></h2>
+      <a id="file-download" download>Download</a>
+      <form method="dialog"><button class="button small" autofocus>Close</button></form>
+    </div>
+    <pre tabindex="0" aria-live="polite"></pre>
+  </dialog>
+  <script src="../../reader.js"></script>
+</body>
+</html>
