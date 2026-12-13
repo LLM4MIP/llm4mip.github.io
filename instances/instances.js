@@ -89,10 +89,11 @@
     const term = search.value.trim().toLowerCase();
     const status = filter.value;
     const visible = data.filter(record => {
+      if (status === "has-solution" && !record.solutions?.length) return false;
       if (status === "primal-improved" && !record.primalImprovement) return false;
       if (status === "dual-improved" && !record.dualImprovement) return false;
       if (status === "resolved" && record.status === "open") return false;
-      if (!["all", "resolved", "primal-improved", "dual-improved"].includes(status) && record.status !== status) return false;
+      if (!["all", "resolved", "has-solution", "primal-improved", "dual-improved"].includes(status) && record.status !== status) return false;
       if (!term) return true;
       return [record.instance, record.bestResult, record.bestBound, record.resultSummary, record.studyStatus, record.globalMethod, record.evidenceLevel]
         .filter(Boolean).join(" ").toLowerCase().includes(term);

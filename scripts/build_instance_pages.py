@@ -71,6 +71,8 @@ def download_links(row):
     for i, solution in enumerate(row['solutions']):
         filename = escape(Path(solution['path']).name)
         label = 'Exact values' if i else 'Download solution'
+        if solution.get('exactDecimal'):
+            label = 'Download exact solution'
         style = 'light' if i else 'solution-download'
         links.append(f'<a class="button small {style}" href="{filename}" download '
                      f'title="{filename}">{label} · {escape(solution["format"])} (gzip)</a>')

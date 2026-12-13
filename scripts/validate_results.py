@@ -15,10 +15,14 @@ def read(p): return json.loads((ROOT/p).read_text(encoding='utf-8'))
 def check_solutions(record, row):
     name = row['instance']
     files = record.get('solutions', [])
-    assert bool(files) == row['primal_improvement'], name
-    assert len(files) == len({file['format'] for file in files}), name
+    if row['primal_improvement']:
+        assert files, name
+    assert len(files) == len({file['path'] for file in files}), name
     for i, file in enumerate(files):
         suffix = {'SOL': 'sol.gz', 'Rational JSON': 'rational.json.gz'}[file['format']]
+        if file.get('exactDecimal'):
+            assert i > 0 and file['format'] == 'SOL', name
+            suffix = 'exact.sol.gz'
         assert file['path'] == f'details/{name}/{name}.{suffix}'
         path = ROOT / 'instances' / file['path']
         assert path.stat().st_size == file['bytes'] > 0, name
@@ -38,6 +42,9 @@ def main():
     assert len(rows)==len({r['instance'] for r in rows})==217
     assert download['rows']==rows and download['metrics']==metrics
     assert sum(r['primal_improvement'] for r in rows)==59
+    available = sum(bool(record.get('solutions')) for record in records)
+    assert available == 64
+    assert f'Solution available ({available})' in (ROOT / 'instances/index.html').read_text(encoding='utf-8')
     assert sum(r['dual_improvement'] for r in rows)==136
     assert Counter(r['status'] for r in records)=={'optimal':49,'infeasible':2,'unbounded':1,'open':165}
     by_name={r['instance']:r for r in rows}

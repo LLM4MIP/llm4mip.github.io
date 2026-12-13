@@ -1465,7 +1465,15 @@
     "archiveBytes": 9854,
     "archiveSha256": "a64809f589b8b093021c9c0f5dc579067c48cea67016c10348c221084b66e17d",
     "includedFiles": 7,
-    "evidence": "details/fhnw-schedule-paira100/EVIDENCE.md"
+    "evidence": "details/fhnw-schedule-paira100/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/fhnw-schedule-paira100/fhnw-schedule-paira100.sol.gz",
+        "format": "SOL",
+        "bytes": 13962,
+        "sha256": "a21fbb7bf97351de0835652b16d775da332492d2366f15da8dfd4c798ffc32e4"
+      }
+    ]
   },
   {
     "instance": "fhnw-schedule-paira200",
@@ -1503,6 +1511,13 @@
         "format": "SOL",
         "bytes": 52431,
         "sha256": "8acc0ddad91d144dc98be5b00c0942ad7f0db98826361d1139f6f15a90d82a2a"
+      },
+      {
+        "path": "details/fhnw-schedule-paira200/fhnw-schedule-paira200.exact.sol.gz",
+        "format": "SOL",
+        "bytes": 51631,
+        "sha256": "938d6ef61d1087a082ee3d5fc631d6b8ee87b84fa84ed15fea0e1a7aced51e37",
+        "exactDecimal": true
       }
     ]
   },
@@ -1542,6 +1557,13 @@
         "format": "SOL",
         "bytes": 97207,
         "sha256": "7bbf62a28e1196a58492246594ade874117658f47484caf5769c6db04bb04ef7"
+      },
+      {
+        "path": "details/fhnw-schedule-paira400/fhnw-schedule-paira400.exact.sol.gz",
+        "format": "SOL",
+        "bytes": 195588,
+        "sha256": "7f4b8249af7957b65afc367b67b0c10ede6b069be13b91d36bc31d712a4092b2",
+        "exactDecimal": true
       }
     ]
   },
@@ -1581,6 +1603,13 @@
         "format": "SOL",
         "bytes": 4148,
         "sha256": "aede74278e09c87ab0e316c7a4e7b91e9dbbac651e5d53a92ca9bde9a35250df"
+      },
+      {
+        "path": "details/fhnw-schedule-pairb200/fhnw-schedule-pairb200.exact.sol.gz",
+        "format": "SOL",
+        "bytes": 94553,
+        "sha256": "b74f97f17a73f78bc65fd3d7028a0c6c41e39a16045af73d3f898e2807b646d8",
+        "exactDecimal": true
       }
     ]
   },
@@ -1620,6 +1649,13 @@
         "format": "SOL",
         "bytes": 11945,
         "sha256": "56e8bc7f5849c4503d443cf97f2c6e9f53d062d58820d9ca1e4d71cc4cd90d8f"
+      },
+      {
+        "path": "details/fhnw-schedule-pairb400/fhnw-schedule-pairb400.exact.sol.gz",
+        "format": "SOL",
+        "bytes": 368424,
+        "sha256": "550ca9034625d6c3cc7c70c8d7c3bd6f536a470419beecacf849671623fac762",
+        "exactDecimal": true
       }
     ]
   },
@@ -1652,7 +1688,15 @@
     "archiveBytes": 6937,
     "archiveSha256": "50cbc1b333142d9152616b75fe81d6c765070d600ff3ca5b0beb92e7aea5d354",
     "includedFiles": 6,
-    "evidence": "details/gasprod1-1/EVIDENCE.md"
+    "evidence": "details/gasprod1-1/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/gasprod1-1/gasprod1-1.sol.gz",
+        "format": "SOL",
+        "bytes": 44851,
+        "sha256": "1b56ddab8d5894439d015d8719026fed27d9d0beba6509503d930d3d5d0fd30f"
+      }
+    ]
   },
   {
     "instance": "genus-g31-8",
@@ -1683,7 +1727,15 @@
     "archiveBytes": 8841,
     "archiveSha256": "e7c7154ca62ceb064a5c29488f91f4bcf8096d1fce42e58f9bb8a907d9c0faf9",
     "includedFiles": 6,
-    "evidence": "details/genus-g31-8/EVIDENCE.md"
+    "evidence": "details/genus-g31-8/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/genus-g31-8/genus-g31-8.sol.gz",
+        "format": "SOL",
+        "bytes": 8987,
+        "sha256": "7fcb6a788a1924302a395ded5bc61a6c2ebdf4c4c204206b7f94cca3dad1c624"
+      }
+    ]
   },
   {
     "instance": "genus-g61-25",
@@ -1745,7 +1797,15 @@
     "archiveBytes": 8897,
     "archiveSha256": "4cb0f2c9685293382d379d073937b8e4fc76d8cd27753b3a80c18ae5a645c4fb",
     "includedFiles": 6,
-    "evidence": "details/genus-sym-g31-8/EVIDENCE.md"
+    "evidence": "details/genus-sym-g31-8/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/genus-sym-g31-8/genus-sym-g31-8.sol.gz",
+        "format": "SOL",
+        "bytes": 1055,
+        "sha256": "5230a6162a301e1bb04961abb44be5f1ab6e8a4a2088f3a8fefe3cea31a8addd"
+      }
+    ]
   },
   {
     "instance": "genus-sym-g62-2",
@@ -3508,7 +3568,15 @@
     "archiveBytes": 2162,
     "archiveSha256": "d58331dceb2cb357a76bb61222ce83fb7f7d0b6ff16ce5d384201b7e4aafb406",
     "includedFiles": 5,
-    "evidence": "details/neos-3615091-sutlej/EVIDENCE.md"
+    "evidence": "details/neos-3615091-sutlej/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/neos-3615091-sutlej/neos-3615091-sutlej.sol.gz",
+        "format": "SOL",
+        "bytes": 457742,
+        "sha256": "a378760a0b980cb29b672cdfe3247d03e77347c61a7fef7b12bf2ec7ee8e94c9"
+      }
+    ]
   },
   {
     "instance": "neos-3634244-kauru",

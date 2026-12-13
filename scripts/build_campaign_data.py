@@ -69,15 +69,17 @@ def replace_block(text, key, replacement):
     return text
 
 def solution_files(folder):
-    """List the archived solution first and any exact rational companion second."""
+    """List the original download first, then any exact companion."""
     files = []
-    for suffix, label in [('sol.gz', 'SOL'), ('rational.json.gz', 'Rational JSON')]:
+    for suffix, label in [('sol.gz', 'SOL'), ('exact.sol.gz', 'SOL'), ('rational.json.gz', 'Rational JSON')]:
         path = folder / f'{folder.name}.{suffix}'
         if path.is_file():
             with gzip.open(path, 'rb') as solution:
                 digest = hashlib.sha256(solution.read()).hexdigest()
             files.append(dict(path=path.relative_to(SITE / 'instances').as_posix(),
                               format=label, bytes=path.stat().st_size, sha256=digest))
+            if suffix == 'exact.sol.gz':
+                files[-1]['exactDecimal'] = True
     return files
 
 def main():
@@ -174,7 +176,8 @@ own result. These are project results against fixed baselines.
         if evidence_text:
             records[-1]['evidence'] = f'details/{name}/{evidence.name}'
         solutions = solution_files(folder)
-        assert bool(solutions) == row['primal_improvement'], name
+        if row['primal_improvement']:
+            assert solutions, name
         if solutions:
             records[-1]['solutions'] = solutions
     grades=Counter(r['evidenceGrade'] for r in records if r['status']!='open')
@@ -199,6 +202,8 @@ own result. These are project results against fixed baselines.
     for label,n,color in campaign['statusItems']: status_html+=f'<div class="legend-item"><span class="swatch" style="background:{color}"></span><span>{label}</span><strong>{n}</strong></div>'
     status_html+='</div>'
     options=[('all',f"All {len(rows)}"),('resolved',f"Resolved ({metrics['resolved']})")]+[(k,f'{label} ({counts[k]})') for k,(label,_) in STATUS.items()]+[('primal-improved',f"Primal improvement ({metrics['primal_improvements']})"),('dual-improved',f"Dual improvement ({metrics['dual_improvements']})")]
+    available = sum(bool(r.get('solutions')) for r in records)
+    options.insert(1, ('has-solution', f'Solution available ({available})'))
     options_html=''.join(f'<option value="{k}">{escape(label)}</option>' for k,label in options)
     page=(SITE/'instances/index.html').read_text(encoding='utf-8')
     page=replace_block(page,'STATUS',status_html);page=replace_block(page,'OPTIONS',options_html)

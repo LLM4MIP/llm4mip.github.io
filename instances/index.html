@@ -85,11 +85,11 @@
           <div class="field">
             <label for="instance-filter">Benchmark outcome</label>
             <select id="instance-filter"><!-- CAMPAIGN_OPTIONS_START -->
-<option value="all">All 217</option><option value="resolved">Resolved (52)</option><option value="optimal">Optimal (49)</option><option value="infeasible">Infeasible (2)</option><option value="unbounded">Unbounded (1)</option><option value="open">Open (165)</option><option value="primal-improved">Primal improvement (59)</option><option value="dual-improved">Dual improvement (136)</option>
+<option value="all">All 217</option><option value="has-solution">Solution available (64)</option><option value="resolved">Resolved (52)</option><option value="optimal">Optimal (49)</option><option value="infeasible">Infeasible (2)</option><option value="unbounded">Unbounded (1)</option><option value="open">Open (165)</option><option value="primal-improved">Primal improvement (59)</option><option value="dual-improved">Dual improvement (136)</option>
 <!-- CAMPAIGN_OPTIONS_END --></select>
           </div>
         </div>
-        <p class="note">Select <strong>Primal improvement</strong> to find all 59 solution downloads. Files are gzip-compressed SOL files, except for <a href="details/nb10tb/">nb10tb</a>, which uses rational JSON.</p>
+        <p class="note">Select <strong>Solution available</strong> to find all downloads. Files use gzip-compressed SOL format, except for <a href="details/nb10tb/">nb10tb</a>, which uses rational JSON. Some detail pages also offer exact values.</p>
         <p id="instance-count" class="result-count" aria-live="polite"></p>
         <p class="scroll-hint">Swipe sideways to see every column.</p>
         <div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable instance results table">
@@ -104,7 +104,7 @@
   </main>
 
   <footer class="footer"><div class="footer-inner"><span>LLM4MIP · 217-instance catalogue</span><span>Contact <a href="mailto:llm4mip@gmail.com">llm4mip@gmail.com</a> · <a href="../">Overview</a><!-- Temporarily hidden: · <a href="../technical-report.pdf">Technical report</a> --></span></div></footer>
-  <script src="data.js?v=20261213-solutions"></script>
-  <script src="instances.js?v=20261213-solutions"></script>
+  <script src="data.js?v=20261213-solutions-2"></script>
+  <script src="instances.js?v=20261213-solutions-2"></script>
 </body>
 </html>
