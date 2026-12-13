@@ -401,7 +401,7 @@ details > div { padding: 0.8rem 0 0; color: var(--muted); }
 .results-table td { padding: 0.75rem 0.75rem; border-top: 1px solid var(--line); vertical-align: top; }
 .results-table tbody tr:nth-child(even) { background: #fbfbfa; }
 .results-table tbody tr:hover { background: #f5f5f1; }
-.results-table .instance-name { font: 500 0.77rem/1.5 var(--mono); overflow-wrap: anywhere; }
+.results-table .instance-name { min-width: 9rem; font: 500 0.77rem/1.5 var(--mono); overflow-wrap: anywhere; }
 .results-table .measure-cell { min-width: 10.5rem; }
 .measure-value { display: block; font: 500 0.78rem/1.5 var(--mono); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
 .measure-note { display: block; margin-top: 0.3rem; color: var(--muted); font-size: 0.7rem; line-height: 1.5; }
@@ -411,6 +411,7 @@ details > div { padding: 0.8rem 0 0; color: var(--muted); }
 .results-table .finding > small { display: block; margin-bottom: 0.6rem; color: var(--muted); line-height: 1.5; }
 .result-links { display: flex; flex-wrap: wrap; gap: 0.4rem; min-width: 170px; }
 .result-links a { white-space: nowrap; }
+.button.solution-download:not(:hover) { background: var(--cardinal); border-color: var(--cardinal); }
 .scroll-hint { display: block; margin: 0 0 0.6rem; color: var(--muted); font-size: 0.75rem; }
 .badge { display: inline-block; padding: 0.25rem 0.4rem; border-radius: 3px; background: #eee; color: #444; font-size: 0.66rem; font-weight: 500; line-height: 1.4; }
 .badge.concluded { background: #e7f0ed; color: #205649; }

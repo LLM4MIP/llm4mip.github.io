@@ -4,13 +4,33 @@ from collections import Counter
 from decimal import Decimal, getcontext
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
-import hashlib,json,tarfile,re
+import gzip,hashlib,json,tarfile,re
 
 REFERENCE_URL = 'https://llm4mip.github.io/instances/references/'
 
 ROOT=Path(__file__).resolve().parents[1]
 getcontext().prec=100
 def read(p): return json.loads((ROOT/p).read_text(encoding='utf-8'))
+
+def check_solutions(record, row):
+    name = row['instance']
+    files = record.get('solutions', [])
+    assert bool(files) == row['primal_improvement'], name
+    assert len(files) == len({file['format'] for file in files}), name
+    for i, file in enumerate(files):
+        suffix = {'SOL': 'sol.gz', 'Rational JSON': 'rational.json.gz'}[file['format']]
+        assert file['path'] == f'details/{name}/{name}.{suffix}'
+        path = ROOT / 'instances' / file['path']
+        assert path.stat().st_size == file['bytes'] > 0, name
+        with gzip.open(path, 'rb') as stream:
+            raw = stream.read()
+        assert raw and hashlib.sha256(raw).hexdigest() == file['sha256'], name
+        if i == 0 and row['selected_solution_sha256']:
+            assert file['sha256'] == row['selected_solution_sha256'], name
+        if file['format'] == 'Rational JSON':
+            values = json.loads(raw)
+            assert isinstance(values, dict) and values, name
+            assert all(re.fullmatch(r'-?\d+(?:/[1-9]\d*)?', v) for v in values.values()), name
 
 def main():
     rows=read('data/campaign-catalogue.json'); metrics=read('data/campaign-metrics.json')
@@ -30,6 +50,7 @@ def main():
     references=set()
     for record in records:
         row=by_name[record['instance']]
+        check_solutions(record, row)
         assert (record['bestResult'],record['bestBound'])==(row['final_primal'],row['final_dual'])
         for flag,field in [('primalImprovement','primal_improvement'),('dualImprovement','dual_improvement')]:assert record[flag]==row[field]
         for result,baseline,gain,sign in [('final_primal','v36_primal','primal_gain',-1),('final_dual','copt10h_dual','dual_gain',1)]:
@@ -98,19 +119,28 @@ def main():
         for member,expected in sorted(aggregate_files.items()):
             assert tar.extractfile(member).read()==expected, member
     class Links(HTMLParser):
-        def __init__(self): super().__init__();self.links=[];self.ids=set()
+        def __init__(self): super().__init__();self.links=[];self.ids=set();self.downloads=[]
         def handle_starttag(self,tag,attrs):
             self.links.extend(v for k,v in attrs if k in ('src','href') and v)
             self.ids.update(v for k,v in attrs if k=='id')
+            attr = dict(attrs)
+            if tag == 'a' and 'download' in attr:
+                href = attr.get('href', '')
+                if href.endswith(('.sol.gz', '.rational.json.gz')):
+                    self.downloads.append(href)
     pages = (
         'index.html', 'instances/index.html', 'skill/index.html', 'solver-replacement/index.html',
         'related-works/index.html', 'case-study/index.html', 'case-study/supportcase26.html',
         'case-study/allcolor58.html', 'evidence/index.html',
     )
     instance_pages = {}
+    expected = {r['instance']: [Path(s['path']).name for s in r.get('solutions', [])] for r in records}
+    actual = {p.relative_to(details) for p in details.glob('*/*.gz') if p.name.endswith(('.sol.gz', '.rational.json.gz'))}
+    assert actual == {Path(name) / f for name, files in expected.items() for f in files}
     for path in details.glob('*/index.html'):
         page = Links()
         page.feed(path.read_text(encoding='utf-8'))
+        assert page.downloads == expected[path.parent.name], path
         assert {'summary', 'evidence'} <= page.ids and {'source','record'} & page.ids, path
         instance_pages[path] = page
     assert len(instance_pages) == len(records)

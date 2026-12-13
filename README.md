@@ -16,12 +16,22 @@ an equal-budget causal comparison or a live MIPLIB leaderboard.
 
 - `index.html`: overview and interactive result charts.
 - `instances/`: searchable complete catalogue and current per-instance result bundles.
+- [Solution downloads](https://llm4mip.github.io/instances/#catalogue) for all 59 primal improvements. Select **Primal improvement** in the catalogue, then **Download solution** on a row or its detail page.
 - `data/campaign-catalogue.json`: 217 current results and comparison decisions.
 - `data/campaign-metrics.json`: current headline totals.
 - `data/result-provenance.json`: source hashes and baseline definitions.
 - `downloads/results-217.json`, `.csv`, `.tar.gz`: complete downloadable results.
 - `skill/`: the separately frozen 20-instance skill comparison.
 - `solver-replacement/`: workflow discussion and comparison evidence.
+
+The solution files are separate from the result bundles. After decompression,
+58 instances use SOL format. The exact solution for `nb10tb` uses JSON, with
+variable names mapped to integer or fraction strings. The detail pages for
+`neos-5151569-mologa` and `snp-10-052-052` also offer exact rational JSON.
+The `solutions` entries in `instances/instances.json` give paths relative to
+`instances/`, compressed sizes in bytes and SHA-256 hashes of the decompressed
+files. The status of each instance indicates whether the study reported
+optimality. For open instances the file contains the reported incumbent.
 
 Per-instance bundles contain the current summary, result JSON, source research
 record and license. The website hosts the same source files for direct access.

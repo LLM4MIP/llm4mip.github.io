@@ -63,6 +63,20 @@ def render_section(folder, key, src, label, ids):
 {html}</section>'''
 
 
+def download_links(row):
+    bundle = f'<a href="{escape(Path(row["archive"]).name)}" download>Download result bundle</a>'
+    if not row.get('solutions'):
+        return bundle
+    links = [bundle]
+    for i, solution in enumerate(row['solutions']):
+        filename = escape(Path(solution['path']).name)
+        label = 'Exact values' if i else 'Download solution'
+        style = 'light' if i else 'solution-download'
+        links.append(f'<a class="button small {style}" href="{filename}" download '
+                     f'title="{filename}">{label} · {escape(solution["format"])} (gzip)</a>')
+    return '<div class="reader-nav">' + ' '.join(links) + '</div>'
+
+
 def main():
     catalogue = (SITE / 'instances/index.html').read_text(encoding='utf-8')
     head = catalogue.split('    <div class="hero">', 1)[0]
@@ -91,7 +105,7 @@ def main():
   <main id="main" class="page-shell reader" tabindex="-1">
     <div class="reader-top">
       <a href="../../#catalogue">← Instance catalogue</a>
-      <a href="{escape(Path(row['archive']).name)}" download>Download result bundle</a>
+      {download_links(row)}
     </div>
     <div class="reader-title"><h1>{title}</h1><span class="badge {row['status']}">{escape(row['statusLabel'])}</span></div>
     <nav class="reader-nav" aria-label="Instance sections">{' '.join(nav)}</nav>

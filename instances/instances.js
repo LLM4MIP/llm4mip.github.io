@@ -66,6 +66,17 @@
       source.textContent = hasSource ? "Source record" : "Research record";
       wrap.append(source);
     }
+    const solution = record.solutions?.[0];
+    if (solution) {
+      const link = document.createElement("a");
+      link.className = "button small solution-download";
+      link.href = solution.path;
+      link.download = "";
+      link.textContent = solution.format === "SOL" ? "Download solution" : "Download solution (JSON)";
+      link.title = `${solution.format} · gzip · ${formatBytes(solution.bytes)}`;
+      link.setAttribute("aria-label", `Download solution for ${record.instance} (${link.title})`);
+      wrap.append(link);
+    }
     wrap.append(archive);
     const meta = document.createElement("span");
     meta.className = "download-meta";

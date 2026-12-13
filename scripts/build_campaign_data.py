@@ -68,6 +68,18 @@ def replace_block(text, key, replacement):
     assert n==1, (key,n)
     return text
 
+def solution_files(folder):
+    """List the archived solution first and any exact rational companion second."""
+    files = []
+    for suffix, label in [('sol.gz', 'SOL'), ('rational.json.gz', 'Rational JSON')]:
+        path = folder / f'{folder.name}.{suffix}'
+        if path.is_file():
+            with gzip.open(path, 'rb') as solution:
+                digest = hashlib.sha256(solution.read()).hexdigest()
+            files.append(dict(path=path.relative_to(SITE / 'instances').as_posix(),
+                              format=label, bytes=path.stat().st_size, sha256=digest))
+    return files
+
 def main():
     rows=read('data/campaign-catalogue.json'); metrics=read('data/campaign-metrics.json')
     display_summaries=read('data/campaign-display-summaries.json')
@@ -161,6 +173,10 @@ own result. These are project results against fixed baselines.
             archiveSha256=hashlib.sha256(archive.read_bytes()).hexdigest(),includedFiles=len(files)))
         if evidence_text:
             records[-1]['evidence'] = f'details/{name}/{evidence.name}'
+        solutions = solution_files(folder)
+        assert bool(solutions) == row['primal_improvement'], name
+        if solutions:
+            records[-1]['solutions'] = solutions
     grades=Counter(r['evidenceGrade'] for r in records if r['status']!='open')
     assert sum(grades.values())==metrics['resolved']
     campaign=dict(metrics,statusCounts=dict(counts),evidenceCounts=dict(grades),

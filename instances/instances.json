@@ -59,7 +59,15 @@
     "archiveBytes": 10145,
     "archiveSha256": "71edfdbe4acbea54a6919975f9c7c9254a66e67c627411b37ef62d944caecd74",
     "includedFiles": 7,
-    "evidence": "details/allcolor58/EVIDENCE.md"
+    "evidence": "details/allcolor58/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/allcolor58/allcolor58.sol.gz",
+        "format": "SOL",
+        "bytes": 11966,
+        "sha256": "73d5c1f5504e552298467399d2cfb1b8dba79c9703afd8e339f65a5e6c45a23d"
+      }
+    ]
   },
   {
     "instance": "assign1-10-4",
@@ -152,7 +160,15 @@
     "archiveBytes": 2179,
     "archiveSha256": "cc80a5b0de8ad38dce69cb9fb88a202ff5ed8f722e81f44d4e06c1dcd4e9225f",
     "includedFiles": 5,
-    "evidence": "details/bharat/EVIDENCE.md"
+    "evidence": "details/bharat/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/bharat/bharat.sol.gz",
+        "format": "SOL",
+        "bytes": 2043479,
+        "sha256": "69cf60bd1337ef90cad45feabc1c89c7f4690647c613154b97fea66ad4ac74c0"
+      }
+    ]
   },
   {
     "instance": "bley_xs1",
@@ -214,7 +230,15 @@
     "archiveBytes": 8343,
     "archiveSha256": "4da1cddf7005cf711cdff8b47204666696a994dc4f54f9c48a9861198c3353af",
     "includedFiles": 7,
-    "evidence": "details/bley_xs1noM/EVIDENCE.md"
+    "evidence": "details/bley_xs1noM/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/bley_xs1noM/bley_xs1noM.sol.gz",
+        "format": "SOL",
+        "bytes": 1225,
+        "sha256": "2ac0f308b1933c96f8158da4ae5933034d89cd615f472df5af1f39d4fe81b807"
+      }
+    ]
   },
   {
     "instance": "bmocbd3",
@@ -245,7 +269,15 @@
     "archiveBytes": 2163,
     "archiveSha256": "deafaa2865688633c4b764d70157bdd538e33f1af1db0f71327b23d3560a0714",
     "includedFiles": 5,
-    "evidence": "details/bmocbd3/EVIDENCE.md"
+    "evidence": "details/bmocbd3/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/bmocbd3/bmocbd3.sol.gz",
+        "format": "SOL",
+        "bytes": 1002403,
+        "sha256": "d9d338bb9d17cfa5de40013d776a28b62b40f40dd3c12b11994e63981b4f30b3"
+      }
+    ]
   },
   {
     "instance": "bppc6-06",
@@ -369,7 +401,15 @@
     "archiveBytes": 8817,
     "archiveSha256": "1f31203115406eae63d965278d5247e0363b124c985c68286b7a6932ede10d03",
     "includedFiles": 7,
-    "evidence": "details/circ10-3/EVIDENCE.md"
+    "evidence": "details/circ10-3/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/circ10-3/circ10-3.sol.gz",
+        "format": "SOL",
+        "bytes": 702,
+        "sha256": "225d20f0c59ca9574e84fce000aa2d96136169148bad9374ca8bd13662b55f43"
+      }
+    ]
   },
   {
     "instance": "cmflsp40-36-2-10",
@@ -586,7 +626,15 @@
     "archiveBytes": 17495,
     "archiveSha256": "ec0b805dff35d394ff649fa5e9dfd691fe81c421c7adf419fdbaeaa131b8127b",
     "includedFiles": 12,
-    "evidence": "details/cvrpa-n64k9vrpi/EVIDENCE.md"
+    "evidence": "details/cvrpa-n64k9vrpi/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/cvrpa-n64k9vrpi/cvrpa-n64k9vrpi.sol.gz",
+        "format": "SOL",
+        "bytes": 215612,
+        "sha256": "256a337f452f117720cfa66d965fcad31c9085f1b18ffafe62694e924172c4ed"
+      }
+    ]
   },
   {
     "instance": "cvrpb-n45k5vrpi",
@@ -617,7 +665,15 @@
     "archiveBytes": 26717,
     "archiveSha256": "2913de52f1b38b1d88785911c94fce95c38f29e324419205d686af5d7ee18001",
     "includedFiles": 11,
-    "evidence": "details/cvrpb-n45k5vrpi/EVIDENCE.md"
+    "evidence": "details/cvrpb-n45k5vrpi/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/cvrpb-n45k5vrpi/cvrpb-n45k5vrpi.sol.gz",
+        "format": "SOL",
+        "bytes": 110917,
+        "sha256": "56db8c38a8b626a700c1e240858de9cd13d9568ca96ad7d02a1c5e7ae02da42d"
+      }
+    ]
   },
   {
     "instance": "cvrpp-n16k8vrpi",
@@ -865,7 +921,15 @@
     "archiveBytes": 8074,
     "archiveSha256": "33ecabd6bca2c7cff4c052b4c934a723358e2495d42bafb6d3a6e6a8515fbf57",
     "includedFiles": 9,
-    "evidence": "details/dlr2/EVIDENCE.md"
+    "evidence": "details/dlr2/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/dlr2/dlr2.sol.gz",
+        "format": "SOL",
+        "bytes": 5714431,
+        "sha256": "cf0ee0133296ce3ab34f571eb5257b1d8e209d0efcc9474ebf8e92a1550dc12c"
+      }
+    ]
   },
   {
     "instance": "ds-big",
@@ -958,7 +1022,15 @@
     "archiveBytes": 9410,
     "archiveSha256": "cc276988a86549d971e6569aa6714fbc2c042dd77e1971f0e3baf12d04747688",
     "includedFiles": 6,
-    "evidence": "details/dws012-02/EVIDENCE.md"
+    "evidence": "details/dws012-02/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/dws012-02/dws012-02.sol.gz",
+        "format": "SOL",
+        "bytes": 2660,
+        "sha256": "7fb6ed4fd602819dd650354639fd6ebef17a88bd1535f41192c504b6607027e2"
+      }
+    ]
   },
   {
     "instance": "dws012-03",
@@ -1144,7 +1216,15 @@
     "archiveBytes": 6029,
     "archiveSha256": "a57b01671967bd6abda70e1f8bdf4c73c7b83d076ad800f00016699f922031e0",
     "includedFiles": 7,
-    "evidence": "details/fastxgemm-n3r21s3t6/EVIDENCE.md"
+    "evidence": "details/fastxgemm-n3r21s3t6/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/fastxgemm-n3r21s3t6/fastxgemm-n3r21s3t6.sol.gz",
+        "format": "SOL",
+        "bytes": 44383,
+        "sha256": "486e6a8b3c504356c582daf81c1602714b2f1c19ec61e97cf5d7d5b79fa197f2"
+      }
+    ]
   },
   {
     "instance": "fastxgemm-n3r22s4t6",
@@ -1175,7 +1255,15 @@
     "archiveBytes": 13678,
     "archiveSha256": "e1fbb9f8f1c89c46010b68c7318c4046f7cf835e472b05f5009f34974ea79259",
     "includedFiles": 8,
-    "evidence": "details/fastxgemm-n3r22s4t6/EVIDENCE.md"
+    "evidence": "details/fastxgemm-n3r22s4t6/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/fastxgemm-n3r22s4t6/fastxgemm-n3r22s4t6.sol.gz",
+        "format": "SOL",
+        "bytes": 46783,
+        "sha256": "4d5cb3c7a1f0740a5654121eefba47dc7fb16cbb9c22024abd7e13b5ec6ff852"
+      }
+    ]
   },
   {
     "instance": "fastxgemm-n3r23s5t6",
@@ -1268,7 +1356,15 @@
     "archiveBytes": 14682,
     "archiveSha256": "4f5146c76e11186b35b6ff48f53e098544831d0a79cb80555d4ad88a415b5b01",
     "includedFiles": 8,
-    "evidence": "details/fhnw-binschedule0/EVIDENCE.md"
+    "evidence": "details/fhnw-binschedule0/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/fhnw-binschedule0/fhnw-binschedule0.sol.gz",
+        "format": "SOL",
+        "bytes": 8757,
+        "sha256": "d3925c25e937e777fbd1d3de1e3ad7e389a2a15fd58593e44e8dcea99097494a"
+      }
+    ]
   },
   {
     "instance": "fhnw-binschedule1",
@@ -1299,7 +1395,15 @@
     "archiveBytes": 15893,
     "archiveSha256": "f4c569eae637bb5122f71a9c263c7ff017aed404764863e8a2922045820e093b",
     "includedFiles": 7,
-    "evidence": "details/fhnw-binschedule1/EVIDENCE.md"
+    "evidence": "details/fhnw-binschedule1/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/fhnw-binschedule1/fhnw-binschedule1.sol.gz",
+        "format": "SOL",
+        "bytes": 38557,
+        "sha256": "08535f23342f5db0b28ed939347a1caba3a564ec556cd5fcdc53d305d27f969f"
+      }
+    ]
   },
   {
     "instance": "fhnw-binschedule2",
@@ -1392,7 +1496,15 @@
     "archiveBytes": 6778,
     "archiveSha256": "58a884c1864c40a22ced21a3871a03e72eb9fce5bf3f59ed6b0e6a817403219d",
     "includedFiles": 7,
-    "evidence": "details/fhnw-schedule-paira200/EVIDENCE.md"
+    "evidence": "details/fhnw-schedule-paira200/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/fhnw-schedule-paira200/fhnw-schedule-paira200.sol.gz",
+        "format": "SOL",
+        "bytes": 52431,
+        "sha256": "8acc0ddad91d144dc98be5b00c0942ad7f0db98826361d1139f6f15a90d82a2a"
+      }
+    ]
   },
   {
     "instance": "fhnw-schedule-paira400",
@@ -1423,7 +1535,15 @@
     "archiveBytes": 3539,
     "archiveSha256": "871f1327bf94f374f0e14ceda84cf9bf616ff05dc1e6850b13d178a23917221a",
     "includedFiles": 5,
-    "evidence": "details/fhnw-schedule-paira400/EVIDENCE.md"
+    "evidence": "details/fhnw-schedule-paira400/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/fhnw-schedule-paira400/fhnw-schedule-paira400.sol.gz",
+        "format": "SOL",
+        "bytes": 97207,
+        "sha256": "7bbf62a28e1196a58492246594ade874117658f47484caf5769c6db04bb04ef7"
+      }
+    ]
   },
   {
     "instance": "fhnw-schedule-pairb200",
@@ -1454,7 +1574,15 @@
     "archiveBytes": 11522,
     "archiveSha256": "d19751f362b69e785db7d8901faaa51b60570942361d6832a4316b9b2a24144b",
     "includedFiles": 9,
-    "evidence": "details/fhnw-schedule-pairb200/EVIDENCE.md"
+    "evidence": "details/fhnw-schedule-pairb200/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/fhnw-schedule-pairb200/fhnw-schedule-pairb200.sol.gz",
+        "format": "SOL",
+        "bytes": 4148,
+        "sha256": "aede74278e09c87ab0e316c7a4e7b91e9dbbac651e5d53a92ca9bde9a35250df"
+      }
+    ]
   },
   {
     "instance": "fhnw-schedule-pairb400",
@@ -1485,7 +1613,15 @@
     "archiveBytes": 7997,
     "archiveSha256": "00ab898ace9b083a727d4818a90dda924e74d7c996003c7fc7c22833f3bc3fb5",
     "includedFiles": 7,
-    "evidence": "details/fhnw-schedule-pairb400/EVIDENCE.md"
+    "evidence": "details/fhnw-schedule-pairb400/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/fhnw-schedule-pairb400/fhnw-schedule-pairb400.sol.gz",
+        "format": "SOL",
+        "bytes": 11945,
+        "sha256": "56e8bc7f5849c4503d443cf97f2c6e9f53d062d58820d9ca1e4d71cc4cd90d8f"
+      }
+    ]
   },
   {
     "instance": "gasprod1-1",
@@ -1950,7 +2086,15 @@
     "archiveBytes": 16380,
     "archiveSha256": "dbfb70abc806b103b5c7da3566a5076e227fafe57acf1e290fbc2c3ec94386c8",
     "includedFiles": 6,
-    "evidence": "details/graphdraw-grafo2/EVIDENCE.md"
+    "evidence": "details/graphdraw-grafo2/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/graphdraw-grafo2/graphdraw-grafo2.sol.gz",
+        "format": "SOL",
+        "bytes": 26289,
+        "sha256": "ca95595e216ea9e32f8a217f2f2ec23f7610cb30f1c5bcfbdd7fabd9dc807c00"
+      }
+    ]
   },
   {
     "instance": "graphdraw-mainerd",
@@ -2229,7 +2373,15 @@
     "archiveBytes": 8273,
     "archiveSha256": "a05a223fd477afd62d467cd966156765e84e4652bbfd2c8d3c309cfa023caf9f",
     "includedFiles": 9,
-    "evidence": "details/ivu06-big/EVIDENCE.md"
+    "evidence": "details/ivu06-big/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/ivu06-big/ivu06-big.sol.gz",
+        "format": "SOL",
+        "bytes": 423,
+        "sha256": "1bff111ab4dc9d94a24cfa09277b6bfe7c2097b40dfc5a275059f61405cd0aab"
+      }
+    ]
   },
   {
     "instance": "ivu59",
@@ -2260,7 +2412,15 @@
     "archiveBytes": 8237,
     "archiveSha256": "1c92e9f624942ab8165d28aa704bea49f085a0d7ffd17ad97f2f363147a5d055",
     "includedFiles": 9,
-    "evidence": "details/ivu59/EVIDENCE.md"
+    "evidence": "details/ivu59/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/ivu59/ivu59.sol.gz",
+        "format": "SOL",
+        "bytes": 839,
+        "sha256": "fe664d45c274bbcdb69cc4afb1358c1b4161dc8c32e85c70d573544e091c9f53"
+      }
+    ]
   },
   {
     "instance": "kottenpark09",
@@ -2322,7 +2482,15 @@
     "archiveBytes": 14711,
     "archiveSha256": "5dd32ac3adc932cd60c61df5f1cd416fb47ef5705ea48ff17f39734c75620df9",
     "includedFiles": 10,
-    "evidence": "details/liu/EVIDENCE.md"
+    "evidence": "details/liu/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/liu/liu.sol.gz",
+        "format": "SOL",
+        "bytes": 2825,
+        "sha256": "e90882a2bcc6632397180e9d0d5055aa346e764748a8844ef8fc42bf8961443e"
+      }
+    ]
   },
   {
     "instance": "lr1dr02vc05v8a-t360",
@@ -2384,7 +2552,15 @@
     "archiveBytes": 2056,
     "archiveSha256": "013b6993935ace7feb7eec01f1ad3b436bf7092d539520e7302fed5b9975f216",
     "includedFiles": 5,
-    "evidence": "details/lr1dr04vc05v17a-t360/EVIDENCE.md"
+    "evidence": "details/lr1dr04vc05v17a-t360/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/lr1dr04vc05v17a-t360/lr1dr04vc05v17a-t360.sol.gz",
+        "format": "SOL",
+        "bytes": 159541,
+        "sha256": "fcc5b573e847612de930f04a9753f02b83559eed670869a02b960b81897f6c0b"
+      }
+    ]
   },
   {
     "instance": "lr1dr12vc10v70b-t360",
@@ -2415,7 +2591,15 @@
     "archiveBytes": 6361,
     "archiveSha256": "67a2f9c2c3e90e168d331f97d3eb887659c424cc359a60bf20d0a905d46b5087",
     "includedFiles": 6,
-    "evidence": "details/lr1dr12vc10v70b-t360/EVIDENCE.md"
+    "evidence": "details/lr1dr12vc10v70b-t360/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/lr1dr12vc10v70b-t360/lr1dr12vc10v70b-t360.sol.gz",
+        "format": "SOL",
+        "bytes": 896336,
+        "sha256": "c6a507bbf0514d5cdfe26dc6f4ed6ab819baf15b359e6f1cf8ab0a68dde1f982"
+      }
+    ]
   },
   {
     "instance": "lr2-22dr3-333vc4v17a-t60",
@@ -2446,7 +2630,15 @@
     "archiveBytes": 2197,
     "archiveSha256": "26c2249e2c3dc5ed1f9d8d2eeef808cfce773adb82580faecbc59963326b46f4",
     "includedFiles": 5,
-    "evidence": "details/lr2-22dr3-333vc4v17a-t60/EVIDENCE.md"
+    "evidence": "details/lr2-22dr3-333vc4v17a-t60/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/lr2-22dr3-333vc4v17a-t60/lr2-22dr3-333vc4v17a-t60.sol.gz",
+        "format": "SOL",
+        "bytes": 327219,
+        "sha256": "64b55a64637341451cde95676189f202a5ff5a867e8c5ef8f63df047576b0232"
+      }
+    ]
   },
   {
     "instance": "milo-v12-6-r1-75-1",
@@ -2663,7 +2855,15 @@
     "archiveBytes": 5654,
     "archiveSha256": "cb0d0db6be3837c05ec4d185b0582e013ebb96cf71296cd27d9d96ab5c1f6bc6",
     "includedFiles": 6,
-    "evidence": "details/n3705/EVIDENCE.md"
+    "evidence": "details/n3705/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/n3705/n3705.sol.gz",
+        "format": "SOL",
+        "bytes": 23201,
+        "sha256": "df6ce21ea8d7168012d39234f2d71236c5a3c50aae329e143cc2aa082bf6c08b"
+      }
+    ]
   },
   {
     "instance": "n3707",
@@ -2694,7 +2894,15 @@
     "archiveBytes": 5632,
     "archiveSha256": "06fcf5200e660914604b07929406ba9841b93fedd345777af19f2b30628542dd",
     "includedFiles": 6,
-    "evidence": "details/n3707/EVIDENCE.md"
+    "evidence": "details/n3707/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/n3707/n3707.sol.gz",
+        "format": "SOL",
+        "bytes": 23243,
+        "sha256": "047bde9194c630045e416840f795630d31c8bc308cfc838e070aaf69fb83bd05"
+      }
+    ]
   },
   {
     "instance": "n3709",
@@ -2756,7 +2964,15 @@
     "archiveBytes": 5763,
     "archiveSha256": "ff9558324490685fb4597964d2bb47e9491e17467bc150bb998acf92538f0367",
     "includedFiles": 6,
-    "evidence": "details/n370b/EVIDENCE.md"
+    "evidence": "details/n370b/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/n370b/n370b.sol.gz",
+        "format": "SOL",
+        "bytes": 23192,
+        "sha256": "bcb7e4440fca83d923bece4258ce49594b270b108e109f616d257b4cf3d36abd"
+      }
+    ]
   },
   {
     "instance": "nag",
@@ -2787,7 +3003,15 @@
     "archiveBytes": 2632,
     "archiveSha256": "8ffaa1769794954f8edda90f484bc4e8e877b20e4866733c08afa04f8a408b60",
     "includedFiles": 5,
-    "evidence": "details/nag/EVIDENCE.md"
+    "evidence": "details/nag/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/nag/nag.sol.gz",
+        "format": "SOL",
+        "bytes": 8483,
+        "sha256": "03097d342b358aa4e83c5af1c14efb38d7323e4b4ecbf465c4bf0071bdb4bd36"
+      }
+    ]
   },
   {
     "instance": "nb10tb",
@@ -2818,7 +3042,15 @@
     "archiveBytes": 2121,
     "archiveSha256": "8122a07a44df54c7e4b476cf34e95c567ad399e7a4659136ecc6624641aacaed",
     "includedFiles": 5,
-    "evidence": "details/nb10tb/EVIDENCE.md"
+    "evidence": "details/nb10tb/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/nb10tb/nb10tb.rational.json.gz",
+        "format": "Rational JSON",
+        "bytes": 463193,
+        "sha256": "5a0055e6becb3d16ae529c6364dbab4435fa6f5f46289712d4645e258e39da37"
+      }
+    ]
   },
   {
     "instance": "neos-1420546",
@@ -2849,7 +3081,15 @@
     "archiveBytes": 6417,
     "archiveSha256": "4acae294a23c93c7adedf780bec8a7d2ad800401f7586613fa76fc58055ed453",
     "includedFiles": 6,
-    "evidence": "details/neos-1420546/EVIDENCE.md"
+    "evidence": "details/neos-1420546/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/neos-1420546/neos-1420546.sol.gz",
+        "format": "SOL",
+        "bytes": 91749,
+        "sha256": "99ecc05ba1f102d92ca5d711d78d2ac3fed63523e113e528c0d10668e36b05e2"
+      }
+    ]
   },
   {
     "instance": "neos-1420790",
@@ -3097,7 +3337,15 @@
     "archiveBytes": 5550,
     "archiveSha256": "90c484efa0a1bfebd4c8b8bed5b6efcc9e415eb5dc7d7ebdc6cd6a45f8ded316",
     "includedFiles": 6,
-    "evidence": "details/neos-3208254-reiu/EVIDENCE.md"
+    "evidence": "details/neos-3208254-reiu/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/neos-3208254-reiu/neos-3208254-reiu.sol.gz",
+        "format": "SOL",
+        "bytes": 83094,
+        "sha256": "7abc32209a2f0f90b83e959ba4ddc196a7793b4287b235bdc1c7f6f441344abc"
+      }
+    ]
   },
   {
     "instance": "neos-3355120-tarago",
@@ -3190,7 +3438,15 @@
     "archiveBytes": 8777,
     "archiveSha256": "df672972367f4efad1a369f0689c042b4bee5ad248cbd8795de95e6dd8e37049",
     "includedFiles": 7,
-    "evidence": "details/neos-3594536-henty/EVIDENCE.md"
+    "evidence": "details/neos-3594536-henty/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/neos-3594536-henty/neos-3594536-henty.sol.gz",
+        "format": "SOL",
+        "bytes": 60089,
+        "sha256": "cb7cc7efda11f21b62e9d00f993a0923cb3d3e5b341e661fb6abc87ce340607e"
+      }
+    ]
   },
   {
     "instance": "neos-3603137-hoteo",
@@ -3438,7 +3694,15 @@
     "archiveBytes": 2038,
     "archiveSha256": "8c20085ee769819678f4e6d6f74e8bed4b30e5e1d1b1bb9461b7c313648d48cf",
     "includedFiles": 5,
-    "evidence": "details/neos-4230265-orari/EVIDENCE.md"
+    "evidence": "details/neos-4230265-orari/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/neos-4230265-orari/neos-4230265-orari.sol.gz",
+        "format": "SOL",
+        "bytes": 88702,
+        "sha256": "4c3aeca1e86895bb91d537a7f7bef355147af34a029be9bfc88b964b65bf867f"
+      }
+    ]
   },
   {
     "instance": "neos-4232544-orira",
@@ -3562,7 +3826,15 @@
     "archiveBytes": 7149,
     "archiveSha256": "5e462f6552ceb0c819d78d89c73fe319ed352c398d576b1e8a939d6208007740",
     "includedFiles": 7,
-    "evidence": "details/neos-4290317-perth/EVIDENCE.md"
+    "evidence": "details/neos-4290317-perth/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/neos-4290317-perth/neos-4290317-perth.sol.gz",
+        "format": "SOL",
+        "bytes": 152130,
+        "sha256": "998290baacffffd58383c606d21c09f62d6340388abe182ccf78e1ab502a17c6"
+      }
+    ]
   },
   {
     "instance": "neos-4292145-piako",
@@ -3779,7 +4051,15 @@
     "archiveBytes": 8136,
     "archiveSha256": "252659055dd61d4b73637b2dfcc13ae2a81e971a354e7a9f75ad40c40a89d578",
     "includedFiles": 9,
-    "evidence": "details/neos-4535459-waipa/EVIDENCE.md"
+    "evidence": "details/neos-4535459-waipa/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/neos-4535459-waipa/neos-4535459-waipa.sol.gz",
+        "format": "SOL",
+        "bytes": 584846,
+        "sha256": "9487b741164e730bc52133ca519eb27ce5766658dc277441a65ecbefa77e4d72"
+      }
+    ]
   },
   {
     "instance": "neos-4545615-waita",
@@ -4027,7 +4307,21 @@
     "archiveBytes": 4579,
     "archiveSha256": "80e4bdd54fc193a3933d5560518d0f037a8fd0dfeab843988742b8743a90d8e2",
     "includedFiles": 6,
-    "evidence": "details/neos-5151569-mologa/EVIDENCE.md"
+    "evidence": "details/neos-5151569-mologa/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/neos-5151569-mologa/neos-5151569-mologa.sol.gz",
+        "format": "SOL",
+        "bytes": 257028,
+        "sha256": "118cafaa64d29bee013bcffbb5db9862c69c3661e70456ef43fde5df08de9297"
+      },
+      {
+        "path": "details/neos-5151569-mologa/neos-5151569-mologa.rational.json.gz",
+        "format": "Rational JSON",
+        "bytes": 273635,
+        "sha256": "3cf7266dfe86ce0b7997abca2a78759cb302470db86322b1f9cee84209c8f9b1"
+      }
+    ]
   },
   {
     "instance": "neos-5189128-totara",
@@ -4058,7 +4352,15 @@
     "archiveBytes": 2067,
     "archiveSha256": "c73c28d547318fbde493a038e8717378e3f5d82f076842d0bb84f6f497e93fc9",
     "includedFiles": 5,
-    "evidence": "details/neos-5189128-totara/EVIDENCE.md"
+    "evidence": "details/neos-5189128-totara/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/neos-5189128-totara/neos-5189128-totara.sol.gz",
+        "format": "SOL",
+        "bytes": 84727,
+        "sha256": "c08909e5e086012051f08c04ea3931bf9278aa635ec5787d5794e29e8344e6ba"
+      }
+    ]
   },
   {
     "instance": "neos-5221106-oparau",
@@ -4089,7 +4391,15 @@
     "archiveBytes": 16289,
     "archiveSha256": "93af5292311ad39cac1885e7f75a5ff894d813469b5db7c416f8a2aead7ff264",
     "includedFiles": 6,
-    "evidence": "details/neos-5221106-oparau/EVIDENCE.md"
+    "evidence": "details/neos-5221106-oparau/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/neos-5221106-oparau/neos-5221106-oparau.sol.gz",
+        "format": "SOL",
+        "bytes": 710,
+        "sha256": "a1b36ad39a4ee4a9ff5d2a180b483b83deb348d316b9899045bf571c0fd46ab1"
+      }
+    ]
   },
   {
     "instance": "neos-5266653-tugela",
@@ -4120,7 +4430,15 @@
     "archiveBytes": 7727,
     "archiveSha256": "ec24e7ad559b7c9ef2faebf3b29e0288267bd98eb9d6055fccb567429b66cb2e",
     "includedFiles": 7,
-    "evidence": "details/neos-5266653-tugela/EVIDENCE.md"
+    "evidence": "details/neos-5266653-tugela/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/neos-5266653-tugela/neos-5266653-tugela.sol.gz",
+        "format": "SOL",
+        "bytes": 1872,
+        "sha256": "72c2b23adfc018c337fbc6386e6e35a05e285d5c41758e0ea7e2111b1df5a674"
+      }
+    ]
   },
   {
     "instance": "neos-848198",
@@ -4182,7 +4500,15 @@
     "archiveBytes": 43242,
     "archiveSha256": "0254d2038bb22bf4d0fd87b4202b057070c34adb064438bc0fa94566c9cfa6b0",
     "includedFiles": 23,
-    "evidence": "details/nj1/EVIDENCE.md"
+    "evidence": "details/nj1/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/nj1/nj1.sol.gz",
+        "format": "SOL",
+        "bytes": 6361,
+        "sha256": "98024c992d8c5e20f72a4f3d7e0c4c7d9c8c0c18c2cf3682eee1aeda48063950"
+      }
+    ]
   },
   {
     "instance": "nj2",
@@ -4213,7 +4539,15 @@
     "archiveBytes": 24700,
     "archiveSha256": "6df6bd3a105cf727146db465846deba0a0ec62d711e726b074a5a06f2344dfa3",
     "includedFiles": 13,
-    "evidence": "details/nj2/EVIDENCE.md"
+    "evidence": "details/nj2/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/nj2/nj2.sol.gz",
+        "format": "SOL",
+        "bytes": 22397,
+        "sha256": "0bc55ce1f872b5b4f1f78e037fe862b9934b5ba78616fbea95eeb140f61de3e6"
+      }
+    ]
   },
   {
     "instance": "nj3",
@@ -4244,7 +4578,15 @@
     "archiveBytes": 21327,
     "archiveSha256": "a219602ebe7fb684c7c97aa855ac3c922e4d9d28239ae5e00d57d96de63199c2",
     "includedFiles": 13,
-    "evidence": "details/nj3/EVIDENCE.md"
+    "evidence": "details/nj3/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/nj3/nj3.sol.gz",
+        "format": "SOL",
+        "bytes": 22397,
+        "sha256": "0bc55ce1f872b5b4f1f78e037fe862b9934b5ba78616fbea95eeb140f61de3e6"
+      }
+    ]
   },
   {
     "instance": "ns1456591",
@@ -4368,7 +4710,15 @@
     "archiveBytes": 5183,
     "archiveSha256": "5fa3a64f2933d3b8fd787005c7b2769c9ece8e62d4e835951088e23acacc3bdf",
     "includedFiles": 6,
-    "evidence": "details/ns1690781/EVIDENCE.md"
+    "evidence": "details/ns1690781/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/ns1690781/ns1690781.sol.gz",
+        "format": "SOL",
+        "bytes": 13520,
+        "sha256": "82a02021dfafb80cce109eac228f243d8b6b774319cd499e29d748de55892b0e"
+      }
+    ]
   },
   {
     "instance": "ns1828997",
@@ -4430,7 +4780,15 @@
     "archiveBytes": 2088,
     "archiveSha256": "1e8ade1ec8120a34fee54429e4b8ce2c4420af1260422de83d75d9976c47d645",
     "includedFiles": 5,
-    "evidence": "details/ns1849932/EVIDENCE.md"
+    "evidence": "details/ns1849932/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/ns1849932/ns1849932.sol.gz",
+        "format": "SOL",
+        "bytes": 2990,
+        "sha256": "e8ce1b42585ec94a8404214a7b4ab417005222e73bad322a0755b3d64d784258"
+      }
+    ]
   },
   {
     "instance": "ns1856153",
@@ -4461,7 +4819,15 @@
     "archiveBytes": 16389,
     "archiveSha256": "1a8963d3ee28455e1ed6cea4819e93f68e6948b8b5d796c2357631342e57eb74",
     "includedFiles": 6,
-    "evidence": "details/ns1856153/EVIDENCE.md"
+    "evidence": "details/ns1856153/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/ns1856153/ns1856153.sol.gz",
+        "format": "SOL",
+        "bytes": 27716,
+        "sha256": "ffb61ce29b31db5ee1d7221062f589071d4b8349cfbac88fb15809d0f5ffb98f"
+      }
+    ]
   },
   {
     "instance": "ns1904248",
@@ -4492,7 +4858,15 @@
     "archiveBytes": 4855,
     "archiveSha256": "61dbfb0ab880ca7429c593e033a75e707c914c5d5acdbc48b70ff8869a1dc154",
     "includedFiles": 6,
-    "evidence": "details/ns1904248/EVIDENCE.md"
+    "evidence": "details/ns1904248/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/ns1904248/ns1904248.sol.gz",
+        "format": "SOL",
+        "bytes": 89561,
+        "sha256": "73624e2114e6250c85dc76be933cb5579419e8b89f4d659ef411348531e11042"
+      }
+    ]
   },
   {
     "instance": "ns1905797",
@@ -4523,7 +4897,15 @@
     "archiveBytes": 25563,
     "archiveSha256": "d684972fab916fa56292e263196f3761069e96cc572e5d3a89e551a511638d2b",
     "includedFiles": 12,
-    "evidence": "details/ns1905797/EVIDENCE.md"
+    "evidence": "details/ns1905797/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/ns1905797/ns1905797.sol.gz",
+        "format": "SOL",
+        "bytes": 1300,
+        "sha256": "e8faedb2b88ae0567487e76cbe93a612f1816b2de5070382fb201dfa4fd48691"
+      }
+    ]
   },
   {
     "instance": "ns2122698",
@@ -4678,7 +5060,15 @@
     "archiveBytes": 2147,
     "archiveSha256": "1e272c82cc40c88dbfdc028b8c1eb71100d652e21576a5924ac5e97b5798a44e",
     "includedFiles": 5,
-    "evidence": "details/nucorsav/EVIDENCE.md"
+    "evidence": "details/nucorsav/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/nucorsav/nucorsav.sol.gz",
+        "format": "SOL",
+        "bytes": 126147,
+        "sha256": "49daac29d0e331afb031113402b186e8b6f246071ddb59467c94ff9824559f2e"
+      }
+    ]
   },
   {
     "instance": "pb-gfrd-pnc",
@@ -4833,7 +5223,15 @@
     "archiveBytes": 2064,
     "archiveSha256": "4c9db7cd9d839c03e98d0891bcc0741ce711d240661970985d0fe917a1cb257a",
     "includedFiles": 5,
-    "evidence": "details/polygonpack3-15/EVIDENCE.md"
+    "evidence": "details/polygonpack3-15/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/polygonpack3-15/polygonpack3-15.sol.gz",
+        "format": "SOL",
+        "bytes": 96270,
+        "sha256": "316c5cda9f19051ad507b1918d858507f53e47ad774a8844240fc80e13c0a703"
+      }
+    ]
   },
   {
     "instance": "polygonpack4-10",
@@ -5050,7 +5448,15 @@
     "archiveBytes": 16309,
     "archiveSha256": "2991fb8842ac5d69a0ca695f98310a7ef75885df49e57472ba949494198fd4b5",
     "includedFiles": 6,
-    "evidence": "details/r4l4-02-tree-bounds-50/EVIDENCE.md"
+    "evidence": "details/r4l4-02-tree-bounds-50/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/r4l4-02-tree-bounds-50/r4l4-02-tree-bounds-50.sol.gz",
+        "format": "SOL",
+        "bytes": 38801,
+        "sha256": "22f24eea9a6cae6a249404b7f1780f90565b2c87f14929295e51386ebec1f6e0"
+      }
+    ]
   },
   {
     "instance": "ramos3",
@@ -5205,7 +5611,15 @@
     "archiveBytes": 11172,
     "archiveSha256": "cb769f6b5a8164f51980f54c7a9147986a4abbae03d9c5f3334f5591591bbf77",
     "includedFiles": 7,
-    "evidence": "details/rmine15/EVIDENCE.md"
+    "evidence": "details/rmine15/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/rmine15/rmine15.sol.gz",
+        "format": "SOL",
+        "bytes": 107497,
+        "sha256": "3a20ccd9aa85b26f3def0911dc092ef0797f20fbdf2c490e8f3a954388824493"
+      }
+    ]
   },
   {
     "instance": "rmine21",
@@ -5360,7 +5774,15 @@
     "archiveBytes": 6280,
     "archiveSha256": "6d5d1d5dcfd861bd5325e19bfb36cc35e28f350a4585a91a93946b020df16b4d",
     "includedFiles": 6,
-    "evidence": "details/rwth-timetable/EVIDENCE.md"
+    "evidence": "details/rwth-timetable/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/rwth-timetable/rwth-timetable.sol.gz",
+        "format": "SOL",
+        "bytes": 4942347,
+        "sha256": "4f59d3b0b9d2814d7cf09e2a38a86b90e2bda05611d47fbf396a548ed7d05b50"
+      }
+    ]
   },
   {
     "instance": "s82",
@@ -6011,7 +6433,15 @@
     "archiveBytes": 5727,
     "archiveSha256": "c8d4242fae811294a07441f78de91f42118cee2c059b37102c14eea239dd2c75",
     "includedFiles": 6,
-    "evidence": "details/snp-04-052-052/EVIDENCE.md"
+    "evidence": "details/snp-04-052-052/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/snp-04-052-052/snp-04-052-052.sol.gz",
+        "format": "SOL",
+        "bytes": 897597,
+        "sha256": "ec7e9932d2fe05d1fce587bd809cdf65256abd95e7b6e73b8331abeacf5c4475"
+      }
+    ]
   },
   {
     "instance": "snp-06-004-052",
@@ -6073,7 +6503,15 @@
     "archiveBytes": 6525,
     "archiveSha256": "809476a2257f2c7143cd71fbf4ddad6ff3825c0ed5cee75f73a75b7137e8f3bb",
     "includedFiles": 6,
-    "evidence": "details/snp-10-004-052/EVIDENCE.md"
+    "evidence": "details/snp-10-004-052/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/snp-10-004-052/snp-10-004-052.sol.gz",
+        "format": "SOL",
+        "bytes": 2436062,
+        "sha256": "f432a91cccdfa312e1064b1d12bb267854622b853b4f19cbe2fbee0cf51f34c2"
+      }
+    ]
   },
   {
     "instance": "snp-10-052-052",
@@ -6104,7 +6542,21 @@
     "archiveBytes": 4605,
     "archiveSha256": "8175a5a19a6f940f79f6c246b65978fdfbcc140948b4b066a9739548b22a6753",
     "includedFiles": 6,
-    "evidence": "details/snp-10-052-052/EVIDENCE.md"
+    "evidence": "details/snp-10-052-052/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/snp-10-052-052/snp-10-052-052.sol.gz",
+        "format": "SOL",
+        "bytes": 2066415,
+        "sha256": "4d6e0bd1b0d141d9e8a4fa534e474c4b3f8c4ba524cdb4803fdeaf96d98ca734"
+      },
+      {
+        "path": "details/snp-10-052-052/snp-10-052-052.rational.json.gz",
+        "format": "Rational JSON",
+        "bytes": 2230448,
+        "sha256": "a83e5a7f4004ec7ce423361e30b2016d33237f07a7c47aee20354a0b3276bfa9"
+      }
+    ]
   },
   {
     "instance": "sorrell7",
@@ -6166,7 +6618,15 @@
     "archiveBytes": 2157,
     "archiveSha256": "c848624f1d81bfd4cf148e7229a430544da3770c6d2155db94d17bf126ffcff2",
     "includedFiles": 5,
-    "evidence": "details/splan1/EVIDENCE.md"
+    "evidence": "details/splan1/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/splan1/splan1.sol.gz",
+        "format": "SOL",
+        "bytes": 3180291,
+        "sha256": "bdc8bc0e2d9bd343257ea6274afe4e533932dba60b7d980e5d2e76567daee4e5"
+      }
+    ]
   },
   {
     "instance": "stockholm",
@@ -6321,7 +6781,15 @@
     "archiveBytes": 5045,
     "archiveSha256": "4175bf102e38a2d1958bd80d4bf68319cbc30052b83e97e3e2ef1d16eb6bb3b3",
     "includedFiles": 6,
-    "evidence": "details/supportcase31/EVIDENCE.md"
+    "evidence": "details/supportcase31/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/supportcase31/supportcase31.sol.gz",
+        "format": "SOL",
+        "bytes": 1338735,
+        "sha256": "cdeff359072b51cdbfd6c8af2c645da5d52a1da3657d58521f24d12e88a066a9"
+      }
+    ]
   },
   {
     "instance": "supportcase35",
@@ -6383,7 +6851,15 @@
     "archiveBytes": 5880,
     "archiveSha256": "ba569ce79a228fabdfeacfdb4c66e5dd8f098f6a1e409f1d8cfeef3176504a1c",
     "includedFiles": 6,
-    "evidence": "details/supportcase38/EVIDENCE.md"
+    "evidence": "details/supportcase38/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/supportcase38/supportcase38.sol.gz",
+        "format": "SOL",
+        "bytes": 12297173,
+        "sha256": "5d62c3947a6c528fc6e252f727db073e2bd52b5b7f34bf6590191f87fbfbe976"
+      }
+    ]
   },
   {
     "instance": "supportcase39",
@@ -6414,7 +6890,15 @@
     "archiveBytes": 10706,
     "archiveSha256": "7ff343943f4cb42a72b474108abba957dc028d0ab8ef36d36f9af7d450b33a6d",
     "includedFiles": 10,
-    "evidence": "details/supportcase39/EVIDENCE.md"
+    "evidence": "details/supportcase39/EVIDENCE.md",
+    "solutions": [
+      {
+        "path": "details/supportcase39/supportcase39.sol.gz",
+        "format": "SOL",
+        "bytes": 2780,
+        "sha256": "c6253a555b8940108be4e404844ce2fb08861d175ef9d477784015c7dc30b4fa"
+      }
+    ]
   },
   {
     "instance": "supportcase41",
